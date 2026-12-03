@@ -17,6 +17,19 @@ Una volta che Marked sta controllando una cartella, visualizzerà automaticament
 
 Funziona particolarmente bene con strumenti agenti come Cursor, Claude e Copilot che rigenerano continuamente specifiche, elenchi di cose da fare o note di architettura mentre si esegue l'iterazione di una funzionalità.
 
+## Revisionare grandi gruppi di file generati dall'IA [reviewing-ai-generated-files]
+
+Quando un agente di IA produce un'intera cartella di file — documenti generati, rapporti di revisione del codice, riepiloghi di test o piani in più passi — spesso vuoi leggerli in ordine, invece di saltare all'ultimo file salvato. Attiva la **revisione della cartella** scegliendo **Storia > Revisiona questa cartella** in una finestra di cartella controllata (o da un singolo file dentro quella cartella).
+
+In modalità di revisione:
+
+- Marked apre il primo file non revisionato nell'ordine naturale del Finder e ci resta anche mentre gli agenti continuano a scrivere altri file nella cartella.
+- Premi **⌃⌘↩** (**Storia > Segna come revisionato e successivo**) per spuntare il file corrente e passare al successivo non revisionato.
+- Il titolo della finestra e la barra laterale di revisione tengono l'avanzamento (per esempio `42 / 118`), e puoi filtrare la barra laterale su Tutti, Non revisionati o Revisionati.
+- Se un agente modifica un file che avevi già spuntato, Marked lo segnala con un trattino nella casella della barra laterale e lo conta di nuovo come non revisionato, così non ti perdi un risultato rigenerato.
+
+Vedi [Revisionare una cartella](Folder_Watching.html#review-a-folder) per i dettagli.
+
 ## Scorrimento fino alla prima modifica [scrolling-to-the-first-change]
 
 Quando *Scorri per modificare* è abilitato nelle preferenze di Marked, l'anteprima non si limita a ricaricarsi: **scorre direttamente alla prima area modificata** del file quando si aggiorna.

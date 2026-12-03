@@ -133,6 +133,18 @@ El Administrador de estilos muestra una leyenda debajo de la tabla que muestra c
 Se asignan atajos. Los primeros nueve estilos habilitados reciben {% kbd cmd 1 %} hasta
 {% kbd cmd 9 %} ({% kbd cmd 0 %} está reservado), los diez siguientes reciben {% kbd opt cmd 1 %} hasta {% kbd opt cmd 0 %}, y así sucesivamente. Puede ver los atajos de teclado asignados en el menú emergente Estilo en cualquier Vista previa.
 
+### Usar ⌘1–⌘9 para las pestañas [cmd-number-tabs]
+
+Si mantiene los documentos abiertos en pestañas, puede asignar {% kbd cmd 1 %} a {% kbd cmd 9 %} al cambio de pestaña, como hacen Safari, Chrome y Terminal. En Ajustes {% prefspane General %}, desactive **Usar ⌘1–⌘9 para seleccionar estilos**.
+
+Con la opción desactivada:
+
+- {% kbd cmd 1 %} a {% kbd cmd 8 %} cambian a la primera hasta la octava pestaña de la ventana actual, y {% kbd cmd 9 %} salta a la última pestaña.
+- Los atajos de estilo suben un grupo, así que {% kbd opt cmd 1 %} selecciona el primer estilo (lo que hacía {% kbd cmd 1 %}), {% kbd opt cmd 0 %} el décimo, y {% kbd ctrl cmd 1 %} a {% kbd ctrl cmd 0 %} los diez siguientes. Así 20 estilos tienen un atajo.
+- Los atajos de pestaña también aparecen en **Ventana → Seleccionar pestaña**.
+
+La opción no tiene efecto cuando **Nuevos documentos abiertos en** está en **Ventanas separadas**, porque no hay pestañas entre las que cambiar.
+
 ## Filtrado de estilos deshabilitados [filtering-disabled-styles]
 
 Una casilla de verificación en la parte inferior de la ventana le permite mostrar u ocultar personas deshabilitadas.

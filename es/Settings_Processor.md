@@ -23,7 +23,7 @@ Acceso completo al disco
 
 Para explorar las diferencias entre los procesadores, consulte [Markdown Dingus](Markdown_Dingus.html).
 
-###HTML
+### HTML [html]
 
 Generar identificaciones en titulares
 : genera ID de encabezado según el contenido de la etiqueta h1-h6.
@@ -34,7 +34,7 @@ Utilice ID de notas al pie aleatorias
 Procesar Markdown dentro de HTML
 : De forma predeterminada, Markdown dentro de las etiquetas HTML generalmente se ignora. Esta opción obliga a Marked a continuar procesando dentro de los elementos del bloque. Tenga en cuenta que algunas marcas pueden causar problemas.
 
-### Representación [html]
+### Representación [rendering]
 
 Conservar saltos de línea en los párrafos
 : Respete los saltos de línea en el texto del párrafo, reemplazándolos con saltos duros en lugar de concatenar con la línea anterior.
@@ -63,8 +63,14 @@ Renderizar `==highlight==` y `~~delete~~`
 Renderizar `~text~` como guión bajo
 : Si esta opción está habilitada, `~text~` rodeado de tildes simples se mostrará subrayado. Esto entra en conflicto con la sintaxis de MultiMarkdown para el subíndice y está deshabilitado de forma predeterminada.
 
+Tratar +++ como saltos de página
+: Cuando está activado, una línea de tres o más caracteres `+` se trata como un salto de página (igual que `<!--BREAK-->`). Compatible con iA Writer. Desactivado de forma predeterminada.
+
 Quitar anotaciones de iA Writer
 : Si está activado, Marked quita el bloque de anotaciones de iA Writer al final del archivo antes de la vista previa. Ese bloque es una línea `Annotations:` con un hash SHA-256, y luego líneas de rangos `@nombre` y `&nombre`, a menudo con un `---` solo justo encima. Desactivado de forma predeterminada. Si después de la línea `Annotations:` hay prosa normal, el archivo no se modifica.
+
+Compatibilidad con iA Writer
+: Cuando está activado, Marked admite los bloques de contenido de iA Writer. Una línea que empieza por `/` seguido de una ruta de archivo (se permiten hasta tres espacios al inicio) incluye ese archivo: los archivos de texto y Markdown se insertan, los de código se convierten en bloques de código y las imágenes se muestran. Un título opcional puede seguir a la ruta entre comillas o paréntesis. Una línea que contiene solo la URL de una imagen muestra la imagen. Las líneas dentro de bloques de código delimitados y bloques `<pre>` no se convierten nunca. Desactive la opción si las líneas que empiezan por una ruta se sustituyen cuando no deberían. Activado de forma predeterminada.
 
 ### Apex [apex]
 

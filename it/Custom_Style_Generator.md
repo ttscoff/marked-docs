@@ -61,7 +61,7 @@ Configura famiglie e pesi di caratteri:
 - **Peso grassetto**: spessore del carattere per il testo in grassetto
 - **Spaziatura lettere**: spaziatura dei caratteri per intestazioni e corpo del testo
 
-###Caratteri Google
+### Caratteri Google [google-fonts]
 
 Aggiungi Google Fonts al tuo stile:
 
@@ -72,7 +72,7 @@ Aggiungi Google Fonts al tuo stile:
 
 I caratteri aggiunti vengono visualizzati in un elenco sotto i controlli: fai clic su × per rimuoverli.
 
-### Colori [google-fonts]
+### Colori [colors]
 
 Imposta i colori per vari elementi:
 
@@ -87,13 +87,13 @@ Imposta i colori per vari elementi:
 
 I colori delle singole intestazioni (H1–H6) possono essere impostati separatamente: utilizza **Ripristina** per eliminare una sostituzione e tornare al colore dell'intestazione.
 
-### Modalità oscura [colors]
+### Modalità oscura [dark-mode]
 
 Attiva la **Modalità oscura** per visualizzare in anteprima e configurare i colori della modalità oscura. Se abilitato, vedrai controlli colore separati per le varianti della modalità oscura. Gli stili della modalità oscura si applicano quando `.inverted` è impostato sull'elemento del corpo in Contrassegnato.
 
 Utilizza **Genera colori** per creare automaticamente una tavolozza in modalità scura basata sui colori della modalità luce.
 
-### Immagini [dark-mode]
+### Immagini [images]
 
 Controllare l'aspetto dell'immagine:
 
@@ -101,7 +101,7 @@ Controllare l'aspetto dell'immagine:
 - **Raggio bordo**: angoli arrotondati (ad es. "8px", "0")
 - **Allineamento**: impostazione predefinita del documento, a sinistra, al centro o a destra
 
-### Citazioni [images]
+### Citazioni [blockquotes]
 
 Citazioni di stile:
 
@@ -114,7 +114,7 @@ Citazioni di stile:
 
 Sono disponibili controlli separati per i blockquote in modalità oscura.
 
-### Elenchi [blockquotes]
+### Elenchi [lists]
 
 Configura l'aspetto dell'elenco:
 
@@ -122,7 +122,7 @@ Configura l'aspetto dell'elenco:
 - **Margine sinistro**: spaziatura dal bordo sinistro
 - **Margine sinistro nidificato**: spaziatura per elenchi nidificati (può essere "ereditato")
 
-### Elenchi di definizioni [lists]
+### Elenchi di definizioni [definition-lists]
 
 Elenchi di definizioni di stile (`<dl>`, `<dt>`, `<dd>`):
 
@@ -130,7 +130,7 @@ Elenchi di definizioni di stile (`<dl>`, `<dt>`, `<dd>`):
 - Impostazioni **DT** (termine): dimensione, peso e stile del carattere
 - Impostazioni **DD** (definizione): dimensione, spessore, stile e rientro del carattere
 
-### Tabelle [definition-lists]
+### Tabelle [tables]
 
 Stile completo della tabella:
 
@@ -149,7 +149,7 @@ Stile completo della tabella:
 
 Sono disponibili controlli separati per le tabelle in modalità oscura.
 
-### Blocchi di codice [tables]
+### Blocchi di codice [code-blocks]
 
 Blocchi di codice di stile e codice in linea:
 
@@ -162,7 +162,7 @@ Blocchi di codice di stile e codice in linea:
 
 Sono disponibili controlli separati per i blocchi di codice in modalità oscura.
 
-### Note a piè di pagina [code-blocks]
+### Note a piè di pagina [footnotes]
 
 Note di stile:
 
@@ -172,7 +172,7 @@ Note di stile:
 
 Sono disponibili controlli separati per le note a piè di pagina della modalità oscura.
 
-### Ombra esterna [footnotes]
+### Ombra esterna [drop-shadow]
 
 Aggiungi ombre esterne agli elementi:
 

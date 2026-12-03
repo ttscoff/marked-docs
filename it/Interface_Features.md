@@ -76,11 +76,11 @@ La pagina [Navigazione documento](Document_Navigation.html) copre il sommario (i
 Premendo i tasti virgola ({% kbd , %}) e punto ({% kbd . %}) si salterà avanti e indietro tra le intestazioni del documento. Tenendo premuto Shift ({% kbd shift  %}) salterai solo tra le intestazioni di livello 1 e 2.
 
 
-##Schermo intero
+## Schermo intero [full-screen]
 
 La modalità a schermo intero può essere attivata dal menu Anteprima o digitando {% kbd ctrl cmd F %}.
 
-## Facendo clic su collegamenti esterni [full-screen]
+## Facendo clic su collegamenti esterni [clicking-external-links]
 
 ![][10]
 
@@ -90,7 +90,7 @@ Facendo clic su un collegamento esterno nell'anteprima del documento, questo ver
 
 Guarda un [video di panoramica su YouTube](https://www.youtube.com/watch?v=nrt7YZPrnv0&list=PLNoOPRHOBV0ptk_ka386xltm3VyVw6QgZ&index=1).
 
-## Titoli comprimibili ## [clicking-external-links]
+## Titoli comprimibili ## [collapsibleheadlines]
 
 Quando "Sezioni comprimi titoli" è abilitato in {% prefspane Preview %}, facendo clic sui titoli si comprimerà la sezione tra quel titolo e quello successivo allo stesso livello. Le sottosezioni all'interno di quella sezione sono nascoste. Facoltativamente, puoi limitare questo comportamento a {% kbd cmd %} clic.
 
@@ -108,7 +108,7 @@ Puoi comprimere/espandere tutte le sezioni di un documento contemporaneamente co
 
 Per ulteriori dettagli, vedere il [video di navigazione del documento su YouTube](https://www.youtube.com/watch?v=Z2p5BvBpbmA&list=PLNoOPRHOBV0ptk_ka386xltm3VyVw6QgZ&index=2).
 
-## Indicatori/interruttori personalizzati del processore ## [collapsibleheadlines]
+## Indicatori/interruttori personalizzati del processore ## [custom-processor-indicatorstoggles]
 
 ![][indicatori]
 
@@ -116,21 +116,21 @@ Per ulteriori dettagli, vedere il [video di navigazione del documento su YouTube
 
 Quando il processore personalizzato e/o il preprocessore sono abilitati, nella barra degli strumenti vengono visualizzati gli indicatori luminosi. Questi possono essere usati per vedere se il processore è acceso o meno per il documento corrente (l'indicatore verrà evidenziato) e facendo clic su di essi si alternerà l'uso rispettivamente del preprocessore e del processore personalizzati.
 
-## Scorri per modificare [custom-processor-indicatorstoggles]
+## Scorri per modificare [scrolltoedit]
 
 La funzione "scorri per modificare" di Marked tiene traccia delle differenze tra l'ultimo aggiornamento e l'ultimo, cercando di trovare il punto in cui hai apportato le modifiche più recenti. Marked ne tiene sempre traccia e nell'anteprima viene visualizzata una piccola linea rossa per mostrare la posizione della prima modifica rilevata. In {% prefspane Preview %}, puoi attivare "Scorri fino alla prima modifica" e quando un'anteprima si aggiorna, la visualizzazione scorrerà delicatamente fino a quella posizione.
 
 Con "Scorri fino alla prima modifica" disattivato, puoi comunque premere il tasto "e" in qualsiasi momento nell'anteprima per andare all'ultimo punto di modifica memorizzato.
 
-## Scorrimento automatico [scrolltoedit]
+## Scorrimento automatico [autoscroll]
 
 Consulta la pagina dedicata [Autoscroll](Autoscroll.html). Quando si utilizza lo scorrimento automatico come teleprompter, [la sintassi speciale può inserire pause](Special_Syntax.html#pauses).
 
-## Panoramica dello zoom [autoscroll]
+## Panoramica dello zoom [zoom-overview]
 
 Vedi la pagina [Panoramica Zoom](Zoom_Overview.html) ({% kbd z %} nell'anteprima; funziona anche in Ripetizione di parole con {% kbd ctrl cmd w %}).
 
-## Riferimento al ribasso [zoom-overview]
+## Riferimento al ribasso [markdown-reference]
 
 ![][11]
 
@@ -138,6 +138,6 @@ Vedi la pagina [Panoramica Zoom](Zoom_Overview.html) ({% kbd z %} nell'anteprima
 
 Seleziona Riferimento Markdown dal menu {% appmenu Help %} per visualizzare una guida che fluttua sulle altre finestre. Questo è utile per coloro che stanno ancora imparando la sintassi di Markdown. Puoi aprire questo pannello tramite la tastiera usando {% kbd opt cmd M %}.
 
-## Scorciatoie da tastiera globali [markdown-reference]
+## Scorciatoie da tastiera globali [global-keyboard-shortcuts]
 
 In {% prefspane General %}, puoi designare una scorciatoia da tastiera personalizzata per attivare Segnato e una per sollevare solo la finestra anteriore in alto senza uscire dall'editor.

@@ -13,3 +13,22 @@ Las aplicaciones de Notebook que dejan archivos individuales en el disco (las cl
 **nvUltra** también ofrece **[Vista previa de archivo(s) en Marked](nvUltra.html)** en su menú contextual cuando desea abrir notas específicas en Marked directamente en lugar de adjuntar Marked al flujo de observación de carpetas completa descrito anteriormente.
 
 Marked también expone el mismo comportamiento del observador en otros nombres de menú cuando consolidas muchos capítulos pequeños en lo que parece una experiencia de lectura; consulte también [Documentos de archivos múltiples](Multi-File_Documents.html) para manuscritos que combinan intencionalmente múltiples fuentes de Markdown.
+
+## Revisar una carpeta [review-a-folder]
+
+Cuando necesite leer un lote de archivos en orden, como un conjunto de prompts generados o borradores de capítulos, active el modo de revisión de la carpeta. En una ventana de carpeta, elija **Historia > Revisar esta carpeta**. Si está viendo un solo archivo, el mismo comando abre su carpeta en modo de revisión.
+
+![Barra lateral de revisión y progreso][folder-review]
+
+En el modo de revisión:
+
+- Marked abre el primer archivo que aún no ha revisado, en el orden de nombres del Finder (`file2.md` va antes de `file10.md`).
+- **Historia > Marcar como revisado y siguiente** (⌃⌘↩) marca el archivo actual y abre el siguiente sin revisar.
+- El título de la ventana y la barra lateral de revisión muestran el progreso, por ejemplo «42 / 118».
+- Haga clic en un archivo de la barra lateral para abrirlo, o en su casilla para marcarlo como revisado o sin revisar. Un guion en la casilla significa que el archivo cambió después de revisarlo, así que vuelve a contar como sin revisar.
+- El menú emergente de la barra lateral muestra todos los archivos, solo los sin revisar o solo los revisados. **Historia > Mostrar barra lateral de revisión** oculta o muestra la barra lateral.
+- Guardar otros archivos de la carpeta actualiza el recuento sin apartarle del archivo que está leyendo.
+
+Marked recuerda el progreso de cada carpeta, y una carpeta que estaba revisando se vuelve a abrir en modo de revisión. El modo de revisión lista solo los archivos que están directamente en la carpeta, no los de las subcarpetas. Elija de nuevo **Revisar esta carpeta** para desactivar el modo; el progreso se conserva.
+
+[folder-review]: images/Folder_Review.jpg @2x width=512px height=415px class=center

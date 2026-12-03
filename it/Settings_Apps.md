@@ -35,7 +35,7 @@ Mostra commenti e annotazioni per impostazione predefinita
 : se selezionato, le annotazioni effettuate nei documenti Scrivener, Fountain, Word e CriticMarkup verranno visualizzate evidenziate nell'anteprima. Deseleziona per nasconderlo completamente. Questi possono anche essere attivati ​​durante la lettura di un documento dal menu {% appmenu Gear, Proofing ({{ctrl}}{{cmd}}C)%}.
 : quando i commenti sono abilitati, i commenti e le note a piè di pagina verranno visualizzati in una barra laterale. Passare il mouse sopra un commento indicherà il punto in cui si trova nel documento.
 
-####Doc
+#### DocC [docc]
 
 [(Informazioni sul supporto DocC)](DocC_Support.html)
 
@@ -45,12 +45,12 @@ Risolvi i riferimenti alle immagini DocC
 Risolvi varianti di immagini scure e @2x
 : per le immagini locali con estensione file (`images/icon.png`), rileva i file associati `~dark` e `@2x` nella stessa cartella ed emette markup reattivo `<picture>`. Funziona con qualsiasi documento Markdown o HTML, non solo con i cataloghi DocC. Vedi [Varianti immagine](Image_Variants.html).
 
-#### Segnapunto [docc]
+#### Hookmark [hookmark]
 
 Risolvi gli URL hook:// nelle immagini e nei collegamenti
 : Marked può leggere gli URL creati da Hookmark, risolvendoli nel loro percorso su disco.
 
-#### Leanpub/GitBook [hookmark]
+#### Leanpub/GitBook [leanpubgitbook]
 
 Abilita il supporto Leanpub
 : interpreta i file denominati `Book.txt` come file indice e gestisce la sintassi Leanpub speciale.
@@ -58,12 +58,12 @@ Abilita il supporto Leanpub
 Abilita il supporto GitBook
 : interpreta i file denominati `SUMMARY.md` come file di indice per la documentazione di GitBook.
 
-#### Markdownifier [leanpubgitbook]
+#### Markdownifier [markdownifier]
 
 Utilizza collegamenti in linea
 : i documenti Markdown creati da Markdownifier utilizzeranno collegamenti in linea anziché di riferimento.
 
-#### MarteModifica [markdownifier]
+#### MarsEdit [marsedit]
 
 Includi il titolo del post come intestazione Markdown (h1)
 : utilizza il titolo del post selezionato come intestazione Markdown.
@@ -71,12 +71,12 @@ Includi il titolo del post come intestazione Markdown (h1)
 Mostra i metadati come tabella
 : se abilitato, i metadati come categorie e titoli verranno visualizzati come tabella Markdown nell'anteprima.
 
-#### Cartelle [marsedit]
+#### Cartelle [folders]
 
 Visualizza in anteprima solo queste estensioni
 : Quando si apre una cartella, Marked cercherà il documento modificato più di recente, utilizzando per impostazione predefinita estensioni come `md`, `mmd` e `html`. L'elenco qui sovrascrive l'impostazione predefinita.
 
-#### Scrivener [folders]
+#### Scrivener [scrivener]
 
 [(Informazioni sul supporto Scrivener)](Scrivener_Support.html)
 

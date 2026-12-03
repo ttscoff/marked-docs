@@ -23,7 +23,7 @@ Accesso completo al disco
 
 Per esplorare le differenze tra i processori, dai un'occhiata al [Markdown Dingus](Markdown_Dingus.html).
 
-###HTML
+### HTML [html]
 
 Genera ID sui titoli
 : genera ID di intestazione in base al contenuto del tag h1-h6.
@@ -34,7 +34,7 @@ Utilizza ID note a piè di pagina casuali
 Processo Markdown all'interno dell'HTML
 : per impostazione predefinita, il Markdown all'interno dei tag HTML viene solitamente ignorato. Questa opzione forza Marked a continuare l'elaborazione all'interno degli elementi del blocco. Tieni presente che alcuni markup potrebbero causare problemi.
 
-### Rappresentazione [html]
+### Rappresentazione [rendering]
 
 Conservare le interruzioni di riga nei paragrafi
 : Rispetta le interruzioni di riga nel testo del paragrafo, sostituendole con interruzioni rigide invece di concatenarle con la riga precedente.
@@ -63,8 +63,14 @@ Rendering `==highlight==` e `~~delete~~`
 Rendi `~text~` come carattere di sottolineatura
 : Se questa opzione è abilitata, `~text~` circondato da singole tilde verrà visualizzato come sottolineato. Ciò è in conflitto con la sintassi MultiMarkdown per il pedice ed è disabilitato per impostazione predefinita.
 
+Tratta +++ come interruzioni di pagina
+: Se è attivo, una riga di tre o più caratteri `+` viene trattata come un'interruzione di pagina (come `<!--BREAK-->`). Compatibile con iA Writer. Disattivo per impostazione predefinita.
+
 Rimuovi le annotazioni di iA Writer
 : Se è attivo, Marked rimuove il blocco di annotazioni di iA Writer alla fine del file prima dell'anteprima. Quel blocco è una riga `Annotations:` con un hash SHA-256, poi righe di intervalli `@nome` e `&nome`, spesso con un `---` da solo subito sopra. Disattivo per impostazione predefinita. Se dopo la riga `Annotations:` c'è prosa normale, il file non viene modificato.
+
+Compatibilità con iA Writer
+: Se è attivo, Marked supporta i blocchi di contenuto di iA Writer. Una riga che inizia con `/` seguito da un percorso di file (sono consentiti fino a tre spazi iniziali) include quel file: i file di testo e Markdown vengono inseriti, i file di codice diventano blocchi di codice e le immagini vengono mostrate. Un titolo facoltativo può seguire il percorso tra virgolette o parentesi. Una riga che contiene solo l'URL di un'immagine mostra l'immagine. Le righe dentro i blocchi di codice recintati e i blocchi `<pre>` non vengono mai convertite. Disattiva l'opzione se delle righe che iniziano con un percorso vengono sostituite quando non dovrebbero. Attivo per impostazione predefinita.
 
 ### Apex [apex]
 

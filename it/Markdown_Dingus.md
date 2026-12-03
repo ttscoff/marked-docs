@@ -178,7 +178,16 @@ seleziona l'intero paragrafo sotto il cursore (compreso il suo
 fine riga finale), lo taglia e lo incolla sopra o sotto il file
 paragrafo adiacente in modo che i paragrafi non si uniscano.
 
-### Incolla URL intelligente [magic-links-and-footnotes-f6-f7]
+### Collegamenti magici e note (F6 / F7) [magic-links-and-footnotes-f6-f7]
+
+L'editor del Dingus può creare per te __collegamenti in stile riferimento__ e __note a piè di pagina__, assegnando il numero successivo disponibile e aggiungendo la definizione corrispondente in fondo al documento.
+
+* __F6 (collegamento di riferimento)__: con del testo selezionato, racchiude la selezione come `[testo][n]` e aggiunge una riga `[n]: ` in fondo al documento, dove puoi scrivere l'URL. Per creare un nuovo collegamento di riferimento serve una selezione. Quando il cursore è già su un collegamento di riferimento o sulla sua definizione, **F6** salta tra il marcatore in linea e la definizione (o crea la definizione se manca).
+* __F7 (nota a piè di pagina)__: inserisce un marcatore di nota numerato `[^n]` sul cursore, oppure dopo la parola corrente se il cursore è al suo interno, e aggiunge `[^n]: ` con il testo selezionato come corpo della nota, se c'è una selezione. Quando il cursore è su un marcatore o una definizione di nota esistente, **F7** salta dall'uno all'altra.
+
+I numeri di riferimento e di nota vengono scelti automaticamente, così non devi tenere il conto degli ID a mano. Nessuna delle due scorciatoie funziona dentro i blocchi di codice recintati o rientrati.
+
+### Incolla URL intelligente [smart-url-paste]
 
 Quando incolli e gli appunti contengono un URL del modulo
 `protocol://...` senza spazi:
@@ -191,7 +200,7 @@ Quando incolli e gli appunti contengono un URL del modulo
 Ciò semplifica la trasformazione degli URL copiati in collegamenti senza
 digitazione manuale.
 
-### Selezione intelligente (⌥⌘↑ / ⌥⌘↓) [smart-url-paste]
+### Selezione intelligente (⌥⌘↑ / ⌥⌘↓) [smart-selection]
 
 L'editor Dingus supporta l'__espansione della selezione semantica__:
 

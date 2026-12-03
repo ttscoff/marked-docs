@@ -18,6 +18,30 @@ NSPasteboard* pb = [NSPasteboard pasteboardWithName:@"mkStreamingPreview"];
 [pb setString:rawString forType:(NSString*)kUTTypeUTF8PlainText];
 ```
 
+### Dichiarare un URL di base per le risorse relative [declaring-a-base-url-for-relative-assets]
+
+Puoi anche fornire un URL di base per l'anteprima in streaming, così gli URL relativi di immagini e altre risorse funzionano come nell'app di origine. Se l'URL di base include un nome di file, quel nome e l'estensione vengono messi a disposizione dei processori personalizzati, ma non è obbligatorio. Per includere l'URL di base, metti un oggetto NSURL negli appunti:
+
+```obj-c
+NSString *rawString = @"The text to be processed\n\n![](images/screenshots/mainwindow-feature-stats.jpg)";
+NSURL *baseURL = [NSURL fileURLWithPath:@"/Users/username/Documents/HelpDocs/Main Window.md"];
+NSPasteboard* pb = [NSPasteboard pasteboardWithName:@"mkStreamingPreview"];
+[pb clearContents];
+[pb writeObjects:@[rawString, baseURL]];
+```
+
+Oppure in Swift:
+
+```swift
+let rawString = "The text to be processed\n\n![](images/screenshots/mainwindow-feature-stats.jpg)"
+let baseURL = URL(fileURLWithPath: "/Users/username/Documents/HelpDocs/Main Window.md")
+let pb = NSPasteboard(name: "mkStreamingPreview")
+pb.clearContents()
+pb.writeObjects([rawString, baseURL])
+```
+
+Se si usa la versione Mac App Store di Marked e il baseURL non è accessibile dalla sandbox, il permesso viene chiesto la prima volta che l'URL viene caricato nell'anteprima.
+
 ### Dichiarare l'app di origine e il formato [declaring-the-origin-app-and-format]
 
 Metti una parola chiave `source` o `format` in un commento HTML all'inizio del testo inviato. Marked legge il commento e lo toglie dall'anteprima, così la nota resta compatibile con i processori GFM e MultiMarkdown. Lo spazio dopo i due punti è facoltativo (`source:Bear.app` e `source: Bear.app` sono uguali) e la parola chiave non distingue maiuscole e minuscole.

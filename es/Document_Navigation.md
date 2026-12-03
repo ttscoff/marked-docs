@@ -2,7 +2,7 @@
 
 # <%= @title %>
 
-Esta página describe cómo moverse por vistas previas largas: la [Tabla de contenido](#tabla de contenido), [búsqueda rápida](#búsqueda rápida), [marcadores](#marcadores-y-mini-mapa) y el [Minimapa](#minimapa). Para conocer los atajos de desplazamiento que se aplican en todas partes (como {% kbd j %}/{% kbd k %}), consulte [Navegación con teclado](Interface_Features.html#keyboardnavigation) en [Funciones de interfaz](Interface_Features.html).
+Esta página describe cómo moverse por vistas previas largas: la [Tabla de contenido](#tabla de contenido), [búsqueda rápida](#búsqueda rápida), [marcadores](#marcadores-y-mini-mapa), el [Minimapa](#minimapa) y el [recorrido de los archivos de una carpeta](#browsing-a-folder-of-files). Para conocer los atajos de desplazamiento que se aplican en todas partes (como {% kbd j %}/{% kbd k %}), consulte [Navegación con teclado](Interface_Features.html#keyboardnavigation) en [Funciones de interfaz](Interface_Features.html).
 
 ## Tabla de contenidos [table-of-contents]
 
@@ -90,3 +90,17 @@ Presione {% kbd 0 %} o Escape para cerrar el Mini Mapa.
 ### Descripción general de Zoom (relacionada) [zoom-overview-related]
 
 Para obtener una descripción general a escala de texto sin el minimapa, consulte [Descripción general del zoom](Zoom_Overview.html) ({% kbd z %}).
+
+## Recorrer los archivos de una carpeta [browsing-a-folder-of-files]
+
+Para revisar una serie de documentos uno tras otro, use {% appmenu Historia, Archivo siguiente de la carpeta %} ({% kbd ctrl cmd ] %}) y {% appmenu Historia, Archivo anterior de la carpeta %} ({% kbd ctrl cmd [ %}). Marked cambia el archivo siguiente o anterior de la misma carpeta en la ventana actual, en el orden del Finder (`2-second.md` antes de `10-tenth.md`), así que puede recorrer cientos de archivos sin abrir una ventana o una pestaña nueva para cada uno.
+
+- Solo se incluyen los archivos de la familia Markdown (`.md`, `.markdown`, `.txt` y similares). Un documento en otro formato, como OPML o Fountain, avanza entre los archivos de su propio tipo y los archivos Markdown.
+- Los archivos ocultos y las subcarpetas se omiten, y la navegación se detiene en el primer y en el último archivo en lugar de volver a empezar.
+- Si el archivo siguiente ya está abierto en otra ventana, Marked trae esa ventana al frente en lugar de abrirlo dos veces.
+- Los comandos no están disponibles para documentos sin guardar, carpetas y vistas previas del portapapeles.
+- Las compilaciones de Marked de la Mac App Store piden una vez acceso a la carpeta, para poder ver los demás archivos.
+
+Los archivos que recorre quedan registrados en el menú Historia, así que {% kbd cmd [ %} y {% kbd cmd ] %} (Atrás y Adelante) deshacen el recorrido.
+
+Si abre archivos desde el Finder, el Dock o Abrir con, el ajuste **Archivos abiertos desde el Finder** en {% prefspane General %} puede sustituir el documento del frente en lugar de abrir una ventana nueva.
