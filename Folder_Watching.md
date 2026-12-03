@@ -14,7 +14,7 @@ Marked also exposes the same watcher behavior under other menu names when you co
 
 ## Review a folder [review-a-folder]
 
-When you need to read a batch of files in order, such as a set of generated prompts or chapter drafts, turn on review mode for the folder. Choose **History > Review This Folder** in a folder window. If you're viewing a single file, the same command opens its folder in review mode.
+When you need to read a batch of files in order, such as a set of generated prompts or chapter drafts, turn on review mode for the folder. Choose **History > Review This Folder** in a folder window, or right-click the preview (away from a link or image) and choose **Review This Folder**. If you're viewing a single file, the same command opens its folder in review mode.
 
 ![Folder review sidebar and progress][folder-review]
 
@@ -27,6 +27,6 @@ In review mode:
 - The sidebar's popup shows all files, only unreviewed files, or only reviewed files. **History > Show Review Sidebar** hides or shows the sidebar.
 - Saving other files in the folder updates the count without switching away from the file you're reading.
 
-Marked remembers review progress for each folder, and a folder you were reviewing reopens in review mode. Review mode lists only files directly inside the folder, not files in subfolders. Choose **Review This Folder** again to turn review mode off; your progress is kept.
+Marked remembers review progress for each folder, and a folder you were reviewing reopens in review mode. Review mode lists only files directly inside the folder, not files in subfolders. Along with Markdown and text files, it lists the other documents Marked previews as text: Word (`.docx`) files, OPML, Bike (`.bike` and `.biked`), and Tree Outliner outlines, and TextBundle packages. Images, PDFs, HTML, and other files are left out. Choose **Review This Folder** again to turn review mode off; your progress is kept.
 
 [folder-review]: images/Folder_Review.jpg @2x width=512px height=415px class=center
