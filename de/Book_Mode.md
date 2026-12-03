@@ -25,7 +25,7 @@ Ein Klick auf einen Link zu einer anderen Stelle im Dokument, etwa eine Fußnote
 
 ## Untere Leiste und Inhalt [page-bar]
 
-Die Leiste am unteren Fensterrand hat Schaltflächen für die erste, die vorherige, die nächste und die letzte Seite, eine Reihe von Seitenmarkierungen zum Springen und die aktuelle Seitenzahl. **Contents** öffnet eine Liste der Überschriften mit ihren Seitenzahlen; ein Klick springt zu dieser Seite.
+Die Leiste am unteren Fensterrand hat Schaltflächen für die erste, die vorherige, die nächste und die letzte Seite, eine Reihe von Seitenmarkierungen zum Springen und die aktuelle Seitenzahl. **Inhaltsverzeichnis** öffnet eine Liste der Überschriften mit ihren Seitenzahlen; ein Klick springt zu dieser Seite.
 
 ## Text auswählen [selecting-text]
 
