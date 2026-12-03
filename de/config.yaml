@@ -318,6 +318,19 @@ Sections:
     wiki_keywords:
     - lesemodus
     - fokusmodus
+  - title: Buchmodus
+    file: Book_Mode
+    description: Der Buchmodus macht aus der Vorschau Seiten, die Sie wie in einem Buch umblättern, mit derselben Paginierung wie beim paginierten PDF-Export.
+    keywords:
+    - buchmodus
+    - seiten
+    - umblättern
+    - paginierung
+    - doppelseite
+    - inhalt
+    - lesen
+    wiki_keywords:
+    - buchmodus
   - title: Dokument befragen
     file: AI_Ask_About_Document
     description: Dokument befragen nutzt Apple Intelligence und das geräteinterne Sprachmodell neuerer macOS-Versionen, um Ihre Markdown-Vorschau zusammenzufassen und ...
