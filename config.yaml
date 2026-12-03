@@ -307,6 +307,21 @@ Sections:
     - criticmarkup
     - export highlights
     wiki_keywords: [reading mode, highlights, focus mode]
+  - title: Book Mode
+    file: Book_Mode
+    description: Book Mode turns the preview into pages you can turn like a book, using the same pagination as paginated PDF export.
+    keywords:
+    - book mode
+    - page flip
+    - page curl
+    - pagination
+    - pages
+    - spread
+    - contents
+    - reading
+    wiki_keywords:
+    - book mode
+    - page flip
   - title: Ask About Document
     file: AI_Ask_About_Document
     description: Ask About Document uses Apple Intelligence and the on-device language model built into recent versions of macOS to summarize your Markdown preview and...
