@@ -51,7 +51,7 @@ These libraries are concatenated into Marked's preview bundle (`marked.min.js` a
 | [Modernizr](https://modernizr.com/) | Faruk Ates, Paul Irish, Alex Sexton | MIT | Feature detection |
 | [html5shiv](https://github.com/aFarkas/html5shiv) | Alexander Farkas | MIT/GPL2 | HTML5 element support (via Modernizr build) |
 | [Yepnope](https://github.com/SlexAxton/yepnope) | Alex Sexton and Paul Irish | MIT/WTFPL | Script loading (via Modernizr build) |
-| [BookBlock](https://tympanus.net/codrops/2012/09/03/bookblock-a-content-flip-plugin/) | Codrops | MIT | Page-flip presentation mode |
+| [StPageFlip](https://github.com/Nodlik/StPageFlip) | Oleg Litovski | MIT | Book Mode page curl |
 | [jwerty](https://github.com/keithamus/jwerty) | Keith Cirkel; Ben Alman (throttle/debounce) | MIT | Keyboard shortcuts |
 | [bidiweb](https://github.com/tylergaw/js-bidiweb) | Hasen el Judy | WTFPL | Bidirectional text detection |
 | [strftime.js](https://github.com/phillipTellis/strftime-js) | Philip S Tellis | BSD | Date formatting |
