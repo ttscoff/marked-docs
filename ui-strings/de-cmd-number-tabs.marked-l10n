@@ -24,7 +24,7 @@
 # EN: Use ⌘1–⌘9 to select styles
 # DRAFT: ⌘1–⌘9 zur Stilauswahl verwenden
 
-"tooltip.useCommandNumberForStyles" = "Ist diese Option aktiviert, wählen ⌘1 bis ⌘9 Stile aus. Deaktivieren Sie sie, um mit ⌘1 bis ⌘8 zum jeweiligen Tab und mit ⌘9 zum letzten Tab zu wechseln; Stil-Kurzbefehle beginnen dann bei ⌥⌘1 (⌥⌘1–0, dann ⌃⌘1–0). Hat keine Wirkung, wenn \"Neue Dokumente öffnen in\" auf \"Separate Fenster\" eingestellt ist.";
+"tooltip.useCommandNumberForStyles" = "Ist diese Option aktiviert, wählen ⌘1 bis ⌘9 Stile aus. Deaktivieren Sie sie, um mit ⌘1 bis ⌘8 zum jeweiligen Tab und mit ⌘9 zum letzten Tab zu wechseln; Stil-Kurzbefehle beginnen dann bei ⌥⌘1 (⌥⌘1–0, dann ⌃⌘1–0). Hat keine Wirkung, wenn „Neue Dokumente öffnen in“ auf „Separate Fenster“ eingestellt ist.";
 # EN: When checked, ⌘1 through ⌘9 select styles. Uncheck to use ⌘1 through ⌘8 to switch to that tab and ⌘9 to jump to the last tab; style shortcuts then start at ⌥⌘1 (⌥⌘1–0, then ⌃⌘1–0). Has no effect when "New documents open in" is set to Separate windows.
 # DRAFT: Ist diese Option aktiviert, wählen ⌘1 bis ⌘9 Stile aus. Deaktivieren Sie sie, um mit ⌘1 bis ⌘8 zum jeweiligen Tab und mit ⌘9 zum letzten Tab zu wechseln; Stil-Kurzbefehle beginnen dann bei ⌥⌘1 (⌥⌘1–0, dann ⌃⌘1–0). Hat keine Wirkung, wenn "Neue Dokumente öffnen in" auf "Separate Fenster" eingestellt ist.
 

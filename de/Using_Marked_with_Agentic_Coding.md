@@ -24,7 +24,7 @@ Im Durchsichtsmodus:
 - Marked öffnet die erste nicht durchgesehene Datei in natürlicher Finder-Reihenfolge und bleibt dabei, selbst wenn Agenten im Hintergrund weitere Dateien im Ordner schreiben.
 - Drücken Sie **⌃⌘↩** (**Verlauf > Als durchgesehen markieren und weiter**), um die aktuelle Datei abzuhaken und zur nächsten nicht durchgesehenen zu wechseln.
 - Fenstertitel und Durchsichts-Seitenleiste zeigen Ihren Fortschritt (z. B. `42 / 118`), und die Seitenleiste lässt sich nach Alle, Nicht durchgesehen oder Durchgesehen filtern.
-- Ändert ein Agent eine bereits abgehakte Datei, markiert Marked sie in der Seitenleiste mit einem Strich im Kästchen und zählt sie wieder als nicht durchgesehen, sodass Ihnen keine neu generierte Ausgabe entgeht.
+- Ändert ein Agent eine bereits abgehakte Datei, markiert Marked sie in der Seitenleiste mit einem Strich im Kontrollkästchen und zählt sie wieder als nicht durchgesehen, sodass Ihnen keine neu generierte Ausgabe entgeht.
 
 Weitere Details finden Sie unter [Einen Ordner durchsehen](Folder_Watching.html#review-a-folder).
 
