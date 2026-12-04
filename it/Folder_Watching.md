@@ -29,6 +29,8 @@ In modalità di revisione:
 - Il menu a comparsa della barra laterale mostra tutti i file, solo quelli non revisionati o solo quelli revisionati. **Storia > Mostra barra laterale di revisione** nasconde o mostra la barra laterale.
 - Salvare altri file nella cartella aggiorna il conteggio senza allontanarti dal file che stai leggendo.
 
-Marked ricorda l'avanzamento di ogni cartella, e una cartella che stavi revisionando si riapre in modalità di revisione. La modalità di revisione elenca solo i file direttamente nella cartella, non quelli nelle sottocartelle. Scegli di nuovo **Revisiona questa cartella** per disattivare la modalità; l'avanzamento viene conservato.
+Marked ricorda l'avanzamento di ogni cartella, e una cartella che stavi revisionando si riapre in modalità di revisione. La modalità di revisione elenca solo i file direttamente nella cartella, non quelli nelle sottocartelle. Oltre ai file Markdown e di testo, include documenti Word (`.docx`), OPML, Bike (`.bike` e `.biked`), strutture Tree Outliner e pacchetti TextBundle. Immagini, PDF, HTML e altri file sono esclusi. Scegli di nuovo **Revisiona questa cartella** per disattivare la modalità; l'avanzamento viene conservato.
+
+Puoi anche attivare la revisione facendo clic destro sull'anteprima (lontano da un collegamento o un'immagine) e scegliendo **Revisiona questa cartella**.
 
 [folder-review]: images/Folder_Review.jpg @2x width=512px height=415px class=center
