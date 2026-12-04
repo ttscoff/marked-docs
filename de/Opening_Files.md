@@ -26,6 +26,18 @@ Marked kann auch **`.rtf`- und `.rtfd`-Dateien** direkt öffnen (z. B. Exporte a
 
 Marked kann **`.pdf`-Dateien** auf die gleiche Weise öffnen: Die Konvertierung läuft im Hintergrund, und sobald sie abgeschlossen ist, wird die Vorschau aktualisiert. Das funktioniert am besten bei kürzeren, textbasierten PDFs; große Handbücher und gescannte Dokumente sind langsamer und ungenauer. Details und Einschränkungen finden Sie unter [PDF-Unterstützung](PDF_Support.html).
 
+## Über das Teilen-Menü [from-the-share-menu]
+
+Marked bringt eine macOS-**Share-Erweiterung** mit, über die Sie eine Datei oder eine Textauswahl aus einer anderen App an Marked senden. Wählen Sie im Teilen-Menü der App **Marked**, und Marked öffnet sich sofort, ohne Zwischenfenster. Die Erweiterung ist in Marked enthalten und muss nicht separat installiert werden. Fehlt **Marked** im Menü, erfahren Sie unter [Share-Erweiterung](Share_Extension.html), wie Sie sie aktivieren.
+
+### Datei teilen [file-share]
+
+Wählen Sie im **Finder** eine Markdown- oder Textdatei aus und wählen Sie **Teilen → Marked**. Sie können dazu mit der rechten Maustaste auf die Datei klicken oder sie auswählen und in der Finder-Symbolleiste auf **Teilen** klicken. Andere Apps, die Dateien teilen, funktionieren genauso. Marked öffnet die Datei und überwacht sie, als hätten Sie sie auf das Dock-Symbol gezogen oder mit {% appmenu Ablage, Öffnen… ({{cmd}}O) %} geöffnet.
+
+### Text teilen [text-share]
+
+Markieren Sie Text in einer App wie **TextEdit**, **Safari** oder **Mail** und wählen Sie **Teilen → Marked**. Marked öffnet eine temporäre Vorschau der Auswahl, wie Sie sie auch über {% appmenu Ablage, Neu, Zwischenablage-Vorschau ({{shift}}{{cmd}}V) %} erhalten. Klartext, HTML, RTF und Markdown werden unterstützt, wenn die Quell-App sie bereitstellt. Speichern Sie die Vorschau später mit {% appmenu Ablage, Zwischenablage-Vorschau speichern %}.
+
 ## Aus der Zwischenablage [from-the-clipboard]
 
 Wenn Sie kompatiblen Text (z. B. Markdown) in Ihrer Zwischenablage haben, können Sie eine sofortige Vorschau öffnen, indem Sie {% appmenu Ablage, Neu, Zwischenablage-Vorschau ({{shift}}{{cmd}}V) %} auswählen. Falls Sie eine Auswahl aus einem Webbrowser oder einer anderen App kopiert haben, die HTML oder RTF in die Zwischenablage gelegt hat, konvertiert Marked sie für die Vorschau in Markdown. Wenn Sie RTF aus einer App wie TextEdit oder Pages einfügen, werden größere Schriftgrößen grob in Überschriftenebenen umgewandelt (z. B. wird sehr großer Text zu einer Überschrift der Ebene 1, kleinerer großer Text zur Ebene 2 usw.). Sie können mehrere Zwischenablage-Vorschauen gleichzeitig geöffnet haben und sie über {% appmenu Ablage, Zwischenablage-Vorschau speichern %} in einer neuen Datei speichern.

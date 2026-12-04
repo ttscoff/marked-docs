@@ -14,7 +14,7 @@ Marked verwendet dasselbe Überwachungsverhalten auch unter anderen Menünamen, 
 
 ## Einen Ordner durchsehen [review-a-folder]
 
-Wenn Sie eine Reihe von Dateien der Reihe nach lesen möchten, etwa eine Folge generierter Prompts oder Kapitelentwürfe, schalten Sie für den Ordner den Durchsichtsmodus ein. Wählen Sie in einem Ordnerfenster **Verlauf > Diesen Ordner durchsehen**. Wenn Sie gerade eine einzelne Datei ansehen, öffnet derselbe Befehl deren Ordner im Durchsichtsmodus.
+Wenn Sie eine Reihe von Dateien der Reihe nach lesen möchten, etwa eine Folge generierter Prompts oder Kapitelentwürfe, schalten Sie für den Ordner den Durchsichtsmodus ein. Wählen Sie in einem Ordnerfenster **Verlauf > Diesen Ordner durchsehen**, oder klicken Sie mit der rechten Maustaste in die Vorschau (nicht auf einen Link oder ein Bild) und wählen Sie **Diesen Ordner durchsehen**. Wenn Sie gerade eine einzelne Datei ansehen, öffnet derselbe Befehl deren Ordner im Durchsichtsmodus.
 
 ![Durchsichts-Seitenleiste und Fortschritt][folder-review]
 
@@ -27,6 +27,6 @@ Im Durchsichtsmodus:
 - Das Einblendmenü der Seitenleiste zeigt alle Dateien, nur nicht durchgesehene oder nur durchgesehene Dateien. **Verlauf > Durchsichts-Seitenleiste anzeigen** blendet die Seitenleiste aus oder ein.
 - Wenn andere Dateien im Ordner gespeichert werden, aktualisiert sich die Anzahl, ohne dass Marked von der Datei wegwechselt, die Sie gerade lesen.
 
-Marked merkt sich den Fortschritt für jeden Ordner, und ein Ordner, den Sie gerade durchsehen, öffnet sich wieder im Durchsichtsmodus. Der Durchsichtsmodus listet nur Dateien direkt im Ordner auf, keine Dateien in Unterordnern. Wählen Sie erneut **Diesen Ordner durchsehen**, um den Durchsichtsmodus auszuschalten; Ihr Fortschritt bleibt erhalten.
+Marked merkt sich den Fortschritt für jeden Ordner, und ein Ordner, den Sie gerade durchsehen, öffnet sich wieder im Durchsichtsmodus. Der Durchsichtsmodus listet nur Dateien direkt im Ordner auf, keine Dateien in Unterordnern. Neben Markdown- und Textdateien listet er auch die anderen Dokumente auf, die Marked als Text anzeigt: Word-Dateien (`.docx`), OPML, Bike (`.bike` und `.biked`), Tree-Outliner-Gliederungen und TextBundle-Pakete. Bilder, PDFs, HTML und andere Dateien bleiben außen vor. Wählen Sie erneut **Diesen Ordner durchsehen**, um den Durchsichtsmodus auszuschalten; Ihr Fortschritt bleibt erhalten.
 
 [folder-review]: images/Folder_Review.jpg @2x width=512px height=415px class=center
