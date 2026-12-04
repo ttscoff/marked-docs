@@ -29,6 +29,8 @@ En el modo de revisión:
 - El menú emergente de la barra lateral muestra todos los archivos, solo los sin revisar o solo los revisados. **Historia > Mostrar barra lateral de revisión** oculta o muestra la barra lateral.
 - Guardar otros archivos de la carpeta actualiza el recuento sin apartarle del archivo que está leyendo.
 
-Marked recuerda el progreso de cada carpeta, y una carpeta que estaba revisando se vuelve a abrir en modo de revisión. El modo de revisión lista solo los archivos que están directamente en la carpeta, no los de las subcarpetas. Elija de nuevo **Revisar esta carpeta** para desactivar el modo; el progreso se conserva.
+Marked recuerda el progreso de cada carpeta, y una carpeta que estaba revisando se vuelve a abrir en modo de revisión. El modo de revisión lista solo los archivos que están directamente en la carpeta, no los de las subcarpetas. Además de los archivos Markdown y de texto, incluye documentos de Word (`.docx`), OPML, Bike (`.bike` y `.biked`), esquemas de Tree Outliner y paquetes TextBundle. Se excluyen las imágenes, los PDF, HTML y los demás archivos. Elija de nuevo **Revisar esta carpeta** para desactivar el modo; el progreso se conserva.
+
+También puede activar la revisión haciendo clic con el botón derecho en la vista previa (fuera de un enlace o imagen) y eligiendo **Revisar esta carpeta**.
 
 [folder-review]: images/Folder_Review.jpg @2x width=512px height=415px class=center
