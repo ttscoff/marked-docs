@@ -31,11 +31,30 @@ La primera vez que publicas un documento, Marked muestra una pequeña hoja de op
 
 Marked crea un TextPack en segundo plano (Markdown, activos y `highlights.json` opcional), lo carga y registra la URL compartida en esta Mac.
 
+### Publicar en una colección [publish-to-collection]
+
+Para publicar directamente en una colección concreta, elija {% appmenu Archivo, Publicar, Publicar en una colección %} y seleccione la colección en el submenú.
+
+También puede elegir **Crear nueva colección…**, **Gestionar colecciones…** o **Gestionar dominios…** directamente desde el menú para configurar las colecciones en [share.markedapp.com](https://share.markedapp.com).
+
 ### Actualizar una publicación existente [update-an-existing-publish]
 
 Después de vincular un documento a Compartir, el elemento del menú dice **Actualizar documento publicado** en lugar de **Publicar…**. Elíjalo para cargar una nueva versión TextPack. Marked envía el hash de contenido del servidor para que se detecten ediciones simultáneas desde otra Mac o la web.
 
 Si alguien más actualizó el documento en Compartir primero, Marked pregunta si desea **Sobrescribir** con la versión de esta Mac, **Abrir en Web** o **Cancelar**.
+
+## Publicar en Micro.blog [post-to-microblog]
+
+Si ha conectado su cuenta de Micro.blog en [Ajustes de Marked Share](https://share.markedapp.com/settings), puede enviar los documentos publicados directamente a Micro.blog:
+
+1. Publique primero el documento en Marked Share.
+2. Elija {% appmenu Archivo, Publicar, Publicar en Micro.blog… %}.
+3. Seleccione el formato de la entrada:
+   - **Documento completo** — publica en el blog todo el contenido Markdown.
+   - **Extracto con enlace** — publica un resumen breve que enlaza al documento de Marked Share.
+4. Haga clic en **Publicar**. Marked publica la entrada y le permite copiar el enlace de inmediato o abrir la entrada en el navegador.
+
+También puede enviar a Micro.blog documentos ya publicados haciendo clic con el botón derecho en la ventana **Documentos publicados**.
 
 ## Después de publicar [after-publishing]
 

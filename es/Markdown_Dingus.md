@@ -178,7 +178,16 @@ selecciona todo el párrafo debajo del cursor (incluido su
 nueva línea final), lo corta y lo pega encima o debajo del
 párrafo adyacente para que los párrafos no se fusionen.
 
-### Pegar URL inteligente [magic-links-and-footnotes-f6-f7]
+### Enlaces mágicos y notas (F6 / F7) [magic-links-and-footnotes-f6-f7]
+
+El editor del Dingus puede crear por usted __enlaces de estilo referencia__ y __notas al pie__, asignando el siguiente número disponible y añadiendo la definición correspondiente al final del documento.
+
+* __F6 (enlace de referencia)__: con texto seleccionado, envuelve la selección como `[texto][n]` y añade una línea `[n]: ` al final del documento, donde puede escribir la URL. Crear un enlace de referencia nuevo exige una selección. Cuando el cursor ya está en un enlace de referencia o en su definición, **F6** salta entre el marcador en línea y la definición (o crea la definición si falta).
+* __F7 (nota al pie)__: inserta un marcador de nota numerado `[^n]` en el cursor, o después de la palabra actual si el cursor está dentro de ella, y añade `[^n]: ` con el texto seleccionado como cuerpo de la nota, si hay una selección. Cuando el cursor está en un marcador o una definición de nota existente, **F7** salta de uno a la otra.
+
+Los números de referencia y de nota se eligen solos, así que no tiene que llevar la cuenta de los ID a mano. Ninguno de los dos atajos funciona dentro de bloques de código delimitados o sangrados.
+
+### Pegar URL inteligente [smart-url-paste]
 
 Cuando pegas y el portapapeles contiene una URL del formulario
 `protocol://...` sin espacios:
@@ -191,7 +200,7 @@ Cuando pegas y el portapapeles contiene una URL del formulario
 Esto facilita convertir las URL copiadas en enlaces sin
 escritura manual.
 
-### Selección inteligente (⌥⌘ ↑ / ⌥⌘↓) [smart-url-paste]
+### Selección inteligente (⌥⌘ ↑ / ⌥⌘↓) [smart-selection]
 
 El editor Dingus admite __expansión de selección semántica__:
 

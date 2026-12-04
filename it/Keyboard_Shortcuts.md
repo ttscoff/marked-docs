@@ -108,6 +108,18 @@ Premere "?" in qualsiasi momento per visualizzare i seguenti collegamenti nella 
 |        **{{shift}}{{cmd}}F** | Vista focalizzata |
 [Navigazione in anteprima]
 
+### Modalità di lettura [readingmode]
+
+Mentre la modalità di lettura è attiva, `j`/`k` si spostano di un'unità di lettura invece di scorrere, e `h` evidenzia invece di aprire questo HUD (premi `?` per l'HUD).
+
+|                     Scorciatoia | Funzione                                      |
+| ---------------------------: | :-------------------------------------------- |
+|         **{{ctrl}}{{opt}}R** | Attiva o disattiva la modalità di lettura    |
+| **j**/**k** o **{{d}}**/**{{u}}** | Unità di lettura successiva/precedente  |
+|                        **h** | Evidenzia la selezione o alterna l'unità corrente |
+|                  **c**/**C** | Scorre commenti e note                            |
+[Modalità di lettura]
+
 ### Navigazione del sommario [TableofContentsNavigation]
 
 Quando il sommario è aperto, è possibile navigare tramite tastiera.

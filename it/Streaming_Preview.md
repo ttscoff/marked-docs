@@ -4,7 +4,7 @@
 
 Aprendo {% appmenu File, New, Streaming Preview %}, Marked riceve aggiornamenti in tempo reale su un tavolo di montaggio con nome invece di guardare un file su disco. L'app di origine deve integrarsi con Marked.
 
-[Curio](Curio.html), [Drafts](Drafts.html) e [The Archive](The_Archive.html) e [Traverse](Traverse.html) documentano i propri interruttori e comandi di menu. nvUltra, nvALT, Bear e altri utilizzano lo stesso canale: apri l'anteprima in streaming in Marked, abilita l'integrazione nel tuo editor e inizia a digitare; gli aggiornamenti arrivano quasi in tempo reale.
+[Curio](Curio.html), [Drafts](Drafts.html), [nvALT](nvALT.html), [nvUltra](nvUltra.html), [The Archive](The_Archive.html) e [Traverse](Traverse.html) documentano i propri interruttori e comandi di menu. Bear e gli altri usano lo stesso canale: apri l'anteprima in streaming in Marked, abilita l'integrazione nel tuo editor e inizia a digitare; gli aggiornamenti arrivano quasi in tempo reale.
 
 ## Sviluppatori [developers]
 
@@ -17,6 +17,30 @@ NSPasteboard* pb = [NSPasteboard pasteboardWithName:@"mkStreamingPreview"];
 [pb clearContents];
 [pb setString:rawString forType:(NSString*)kUTTypeUTF8PlainText];
 ```
+
+### Dichiarare un URL di base per le risorse relative [declaring-a-base-url-for-relative-assets]
+
+Puoi anche fornire un URL di base per l'anteprima in streaming, così gli URL relativi di immagini e altre risorse funzionano come nell'app di origine. Se l'URL di base include un nome di file, quel nome e l'estensione vengono messi a disposizione dei processori personalizzati, ma non è obbligatorio. Per includere l'URL di base, metti un oggetto NSURL negli appunti:
+
+```obj-c
+NSString *rawString = @"The text to be processed\n\n![](images/screenshots/mainwindow-feature-stats.jpg)";
+NSURL *baseURL = [NSURL fileURLWithPath:@"/Users/username/Documents/HelpDocs/Main Window.md"];
+NSPasteboard* pb = [NSPasteboard pasteboardWithName:@"mkStreamingPreview"];
+[pb clearContents];
+[pb writeObjects:@[rawString, baseURL]];
+```
+
+Oppure in Swift:
+
+```swift
+let rawString = "The text to be processed\n\n![](images/screenshots/mainwindow-feature-stats.jpg)"
+let baseURL = URL(fileURLWithPath: "/Users/username/Documents/HelpDocs/Main Window.md")
+let pb = NSPasteboard(name: "mkStreamingPreview")
+pb.clearContents()
+pb.writeObjects([rawString, baseURL])
+```
+
+Se si usa la versione Mac App Store di Marked e il baseURL non è accessibile dalla sandbox, il permesso viene chiesto la prima volta che l'URL viene caricato nell'anteprima.
 
 ### Dichiarare l'app di origine e il formato [declaring-the-origin-app-and-format]
 

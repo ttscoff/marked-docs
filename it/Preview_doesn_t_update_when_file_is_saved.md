@@ -4,7 +4,7 @@
 
 Le anteprime non si aggiornano come previsto?
 
-##La macchina del tempo
+## Time Machine [time-machine]
 
 Sono stati segnalati alcuni problemi relativi ad aggiornamenti lenti (o inesistenti) durante l'esecuzione di Time Machine. Le funzionalità di aggiornamento di Marked potrebbero essere compromesse se Time Machine utilizza la parte dell'unità in cui si trova il file in quel momento. Questo di solito si risolve da solo quando Time Machine termina la sua corsa.
 

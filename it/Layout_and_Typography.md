@@ -31,7 +31,7 @@ In {% prefspane Style %} sotto "Layout e tipografia", puoi aggiungere estensioni
 Attiva o disattiva la modalità struttura predefinita con la casella di controllo _Utilizza stile APA_. Questo può essere attivato temporaneamente dal menu Ingranaggio della finestra del documento.
 
 
-##Poesia
+## Poesia [poetry]
 
 L'opzione _Stile codice letterale blocchi come poesia_ in {% prefspane Style %} farà sì che i blocchi rientrati di 4 o più spazi vengano visualizzati utilizzando lo stile "poesia" del tema. Di solito si tratta di una sezione in corsivo senza evidenziazione della sintassi.
 
@@ -39,10 +39,10 @@ Le interruzioni di riga vengono conservate in questi blocchi per impostazione pr
 
 > Questa impostazione aggiunge una classe corpo "poesia" che può essere utilizzata in temi personalizzati per definire lo stile di blocchi di codice e altri elementi quando la "modalità poesia" è abilitata.
 
-## Avvolgimento del blocco di codice [poetry]
+## Avvolgimento del blocco di codice [code-block-wrapping]
 
 L'opzione _Consenti ai temi di racchiudere il testo all'interno dei blocchi di codice_ consente allo Stile di anteprima di determinare come formattare i blocchi di codice. La disabilitazione di questa opzione forza tutti i blocchi di codice a scorrere l'overflow orizzontale anziché a capo, indipendentemente dallo stile di anteprima corrente.
 
-## Funziona a schermo intero [code-block-wrapping]
+## Funziona a schermo intero [working-full-screen]
 
 Quando utilizzi Contrassegnato in modalità a schermo intero (Control-Comando-F), potresti voler limitare la larghezza del testo visualizzato per creare una colonna centrata di contenuto leggibile. La casella di controllo _Limita larghezza del testo nell'anteprima_ abiliterà un dispositivo di scorrimento con il quale è possibile definire la larghezza massima del contenuto visualizzato. Ciò influisce anche sulla visualizzazione non a schermo intero.

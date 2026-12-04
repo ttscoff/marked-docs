@@ -2,7 +2,7 @@
 
 #<%= @title %>
 
-##AppleScript
+## AppleScript [applescript]
 
 Marked include un [dizionario AppleScript](AppleScript_Support.html) completo per l'apertura di file, il controllo dell'anteprima (ricaricamento, scorrimento, evidenziazioni, scorrimento automatico, lettura veloce), la lettura delle statistiche, l'impostazione dei processori, la copia di HTML o RTF, la modifica degli stili di anteprima e l'esportazione in Markdown, HTML, PDF, EPUB, DOCX, ODT, TextBundle, RTF e OPML. **Titoli di anteprima/sommario** tramite AppleScript è [documentato come lavoro in corso](AppleScript_Support.html#table-of-contents-work-in-progress) e non è ancora affidabile.
 
@@ -21,14 +21,18 @@ Vedi [Supporto AppleScript](AppleScript_Support.html) per l'elenco dei comandi, 
 L'integrazione AppleScript consente inoltre ad applicazioni come Tags.app di funzionare direttamente all'interno di Marked.
 
 {% note %}
-## Scorciatoie [applescript]
+## Scorciatoie
 
 Contrassegnato include [Azioni scorciatoie] native su macOS 13 o versioni successive. Utilizza **Apri ed esporta file** per flussi di lavoro dal Finder a PDF, **Esporta documento** per tutto ciò che è già aperto in Contrassegnato o **Imposta stile anteprima** per modificare i temi prima dell'esportazione. Le azioni di esportazione accettano **profili**, anteprima **stili** e opzioni come **dimensione pagina**, **margini** e **dimensione carattere** (stessa semantica dei record AppleScript `with`).
 
 {% endnote %}
 
 
-## Pacchetto bonus contrassegnato [url-handler]
+## Gestore URL [url-handler]
+
+Il [gestore URL di Marked][urlhandler] permette un'integrazione ampia semplicemente chiamando degli URL, da AppleScript o con un comando `open` in uno script di shell.
+
+## Pacchetto bonus contrassegnato [marked-bonus-pack]
 
 Il Marked Bonus Pack è una raccolta di script, comandi e servizi. Alcuni funzionano con più editor, altri sono specifici per determinati editor. I Servizi generalmente funzioneranno con qualsiasi editor che disponga delle capacità necessarie. Il resto è organizzato in cartelle in base all'applicazione con cui lavorano.
 

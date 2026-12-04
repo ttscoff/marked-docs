@@ -17,6 +17,19 @@ Una vez que Marked esté observando una carpeta, mostrará automáticamente el *
 
 Esto funciona especialmente bien con herramientas agentes como Cursor, Claude y Copilot que regeneran continuamente especificaciones, listas de tareas pendientes o notas de arquitectura mientras itera sobre una característica.
 
+## Revisar lotes grandes de archivos generados por IA [reviewing-ai-generated-files]
+
+Cuando un agente de IA produce una carpeta entera de archivos — documentos generados, informes de revisión de código, resúmenes de pruebas o planes de varios pasos — a menudo conviene leerlos en orden, en lugar de saltar al último archivo guardado. Active la **revisión de carpeta** eligiendo **Historia > Revisar esta carpeta** en una ventana de carpeta observada (o desde cualquier archivo suelto dentro de esa carpeta).
+
+En el modo de revisión:
+
+- Marked abre el primer archivo sin revisar en el orden natural del Finder y se queda en él aunque los agentes sigan escribiendo otros archivos de la carpeta.
+- Pulse **⌃⌘↩** (**Historia > Marcar como revisado y siguiente**) para marcar el archivo actual y avanzar al siguiente sin revisar.
+- El título de la ventana y la barra lateral de revisión llevan el progreso (por ejemplo, `42 / 118`), y puede filtrar la barra lateral para mostrar Todos, Sin revisar o Revisados.
+- Si un agente edita un archivo que ya había marcado, Marked lo señala con un guion en la casilla de la barra lateral y lo cuenta de nuevo como sin revisar, para que no se le pase un resultado regenerado.
+
+Consulte [Revisar una carpeta](Folder_Watching.html#review-a-folder) para los detalles.
+
 ## Desplazarse hasta el primer cambio [scrolling-to-the-first-change]
 
 Cuando *Desplazarse para editar* está habilitado en las preferencias de Marked, la vista previa no solo se recarga, sino que **se desplaza directamente a la primera área modificada** del archivo cuando se actualiza.

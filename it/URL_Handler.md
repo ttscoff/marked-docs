@@ -182,11 +182,11 @@ Esegui un comando JavaScript in una finestra del documento. L'intera API JavaScr
 
 Funzionerà sulla finestra in primo piano se non viene fornito un nome file (o non viene passato "tutto")
 
-##aiuto
+## aiuto [help]
 
 Aprire il sistema di guida interno Marked, specificando facoltativamente un argomento. Questo è principalmente per uso interno, ma accessibile tramite URL. È possibile copiare l'URL di una determinata sezione facendo clic con il pulsante destro del mouse sull'icona del segnalibro a destra del titolo e selezionando __Copia collegamento__. La guida e la ricerca in-app di **Marked 3** utilizzano lo schema `x-marked-3` per questi collegamenti in modo che macOS li apra in Marked 3 quando è installato anche Marked 2; gli esempi seguenti utilizzano questo formato.
 
-##### dingo
+##### dingus [dingus-2]
 
 Apri Markdown Dingus per testare diversi processori Markdown.
 
@@ -208,7 +208,7 @@ Esempi:
 
 *Nota:* Si apre la finestra Markdown Dingus, che consente di testare e confrontare diversi processori Markdown (MultiMarkdown, CommonMark (GFM), Discount e Kramdown) fianco a fianco. Perfetto per sperimentare la sintassi Markdown e comprendere le differenze del processore.
 
-##### Parametri:
+##### Parametri: [parameters-7]
 
 **pagina** _(facoltativo)_: il titolo esatto di una pagina esistente, con hash di ancoraggio opzionale
 
@@ -221,13 +221,13 @@ La destinazione può essere specificata solo dal percorso (senza stringa di quer
 	x-marked-3://help/Keyword_Highlighting:editingkeywords
 
 
-## estratto [help]
+## estratto [extract]
 
 Estrai il contenuto da un URL Web e aprilo come nuovo documento in Marked.
 
 	x-marked://extract?url=https://example.com
 
-##### Parametri: [dingus-2]
+##### Parametri: [parameters-8]
 
 **url** _(obbligatorio)_: l'URL web da cui estrarre il contenuto. Deve iniziare con `http://` o `https://`
 
@@ -244,7 +244,7 @@ Estrai il contenuto da un URL Web e aprilo come nuovo documento in Marked.
 - Quando `manual=true`, Marked apre Style Stealer, precompila il campo URL (se fornito), sopprime qualsiasi finestra di dialogo Apri automatica e consente di selezionare ed estrarre in modo interattivo stili/contenuti prima di salvare.
 - Se omesso o `false`, Marked esegue l'estrattore automatico (Markdownifier) ​​e apre il risultato direttamente come un nuovo documento temporaneo.
 
-##### Esempi: [parameters-7]
+##### Esempi: [examples]
 
 	x-marked://extract?url=https://news.ycombinator.com
 
@@ -256,13 +256,13 @@ Estrai il contenuto da un URL Web e aprilo come nuovo documento in Marked.
 
 *Nota:* questo comando utilizza il servizio di estrazione dei contenuti di Marked per recuperare pagine Web, estrarre contenuti puliti utilizzando Leggibilità, convertirli nel formato Markdown e aprire il risultato in un nuovo documento temporaneo. Il contenuto estratto include metadati (titolo, URL di origine, data) ed è formattato come Markdown pulito. Perfetto per acquisire e modificare rapidamente contenuti web.
 
-## aperto [extract]
+## aperto [open]
 
 Apre il documento specificato in Contrassegnato.
 
 	x-marked://open?file=/Users/nomeutente/Desktop/report.md
 
-##### Parametri: [parameters-8]
+##### Parametri: [parameters-9]
 
 **file** *(obbligatorio)*: il percorso POSIX completo del documento da aprire o un elenco di percorsi separati da virgole
 
@@ -278,47 +278,47 @@ Se il percorso del file fornito non esiste o non può essere aperto, Marked verr
 
 Contrassegnato aprirà i file anche se sul gestore URL viene chiamato solo il percorso di un file, ad es. `x-marked:///Users/username/Desktop/report.md`.
 
-## incolla [open]
+## incolla [paste]
 
 Crea un nuovo documento dal contenuto corrente degli appunti.
 
 	x-contrassegnato://paste
 
-##### Parametri: [parameters-9]
+##### Parametri: [parameters-10]
 
 **speedread** *(opzionale)*: imposta su `1` per avviare automaticamente la lettura veloce dopo aver aperto l'anteprima degli appunti.
 
 *Nota:* Questo crea un documento temporaneo utilizzando il comando "Anteprima Appunti". Qualsiasi testo negli appunti viene aggiunto a un nuovo documento vuoto, che viene quindi aperto in Contrassegnato. Se chiuso senza salvare, viene scartato.
 
-##anteprima
+## anteprima [preview]
 
 Visualizza l'anteprima del testo specificato in un nuovo documento.
 
 	x-marked://preview?text=Some%20text%20to%20%2A%2Apreview%2A%2A%0A
 
-##### Parametri:
+##### Parametri: [parameters-11]
 
 **testo** *(obbligatorio)*: il testo da inserire nell'anteprima. Il testo codificato in percentuale non verrà codificato prima della visualizzazione del documento.
 
 **speedread** *(opzionale)*: imposta su `1` per avviare automaticamente la lettura veloce dopo aver aperto il testo di anteprima.
 
-## flusso [paste]
+## flusso [stream]
 
 Apri una finestra di anteprima degli appunti in streaming.
 
 	x-contrassegnato://stream
 
-##### Parametri: [parameters-10]
+##### Parametri: [parameters-12]
 
 **speedread** *(opzionale)*: imposta su `1` per avviare automaticamente la lettura veloce dopo aver aperto l'anteprima dello streaming.
 
 *Nota:* Questo crea un documento temporaneo utilizzando il comando "Anteprima Appunti". Il testo passato viene aggiunto a un nuovo documento vuoto, che viene quindi aperto in Contrassegnato. Se chiuso senza salvare, viene scartato.
 
-## aggiorna [preview]
+## aggiorna [refresh]
 
 Aggiorna l'anteprima di un documento o tutte le anteprime aperte.
 
-##### Parametri: [parameters-11]
+##### Parametri: [parameters-13]
 
 **file**: parametro di query contenente percorsi/nomi file separati da virgole (i file devono essere attualmente aperti in Contrassegnato). La chiamata senza il parametro `file` o `?file=all` aggiornerà tutte le finestre aperte.
 
@@ -334,11 +334,11 @@ Se chiamato senza il parametro `file` ma i percorsi dei documenti specificati ne
 
 	x-marked://refresh/nomefile1/nomefile2
 
-##stile
+## stile [style]
 
 Imposta lo stile di anteprima (CSS) per uno o più documenti.
 
-##### Parametri:
+##### Parametri: [parameters-14]
 
 **css** _(richiesto)_: stringa di query contenente il nome o il percorso di uno stile. Gli stili devono essere presenti nel menu Stile di Marked come stili personalizzati predefiniti o aggiunti manualmente.
 

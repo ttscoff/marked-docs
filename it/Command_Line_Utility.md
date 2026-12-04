@@ -190,7 +190,7 @@ pbpaste | markdown | mk
 grep -r "TODO" . | head -20 | mk
 ```
 
-##Sorgente aperta
+## Sorgente aperta [open-source]
 
 Lo strumento da riga di comando `mk` è open source e disponibile su GitHub:
 
@@ -204,7 +204,7 @@ Puoi:
 
 Lo strumento è scritto in Swift e può essere compilato utilizzando Xcode. Vedi [README](https://github.com/ttscoff/mk) per le istruzioni di costruzione.
 
-##Versione
+## Versione [version]
 
 Controlla la versione `mk` installata con:
 
@@ -212,7 +212,7 @@ Controlla la versione `mk` installata con:
 mk --version
 ```
 
-## Funzionalità correlate [open-source]
+## Funzionalità correlate [related-features]
 
 - Consulta [Gestore URL](URL_Handler) per ulteriori informazioni sullo schema URL di Marked
 - Vedi [Anteprima in streaming](Streaming_Preview) per i dettagli sulla funzione di anteprima in streaming

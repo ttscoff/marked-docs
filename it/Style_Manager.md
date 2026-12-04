@@ -133,6 +133,18 @@ La Gestione stili visualizza una legenda sotto la tabella che mostra come funzio
 vengono assegnate le scorciatoie. I primi nove stili abilitati ricevono {% kbd cmd 1 %} through
 {% kbd cmd 9 %} ({% kbd cmd 0 %} è riservato), i dieci successivi ricevono da {% kbd opt cmd 1 %} a {% kbd opt cmd 0 %} e così via. Puoi vedere le scorciatoie da tastiera assegnate nel menu a comparsa Stile su qualsiasi Anteprima.
 
+### Usare ⌘1–⌘9 per i pannelli [cmd-number-tabs]
+
+Se tieni i documenti aperti in pannelli, puoi assegnare {% kbd cmd 1 %} fino a {% kbd cmd 9 %} al cambio di pannello, come fanno Safari, Chrome e Terminale. In Impostazioni {% prefspane General %}, deseleziona **Usa ⌘1–⌘9 per selezionare gli stili**.
+
+Con l'opzione deselezionata:
+
+- {% kbd cmd 1 %} fino a {% kbd cmd 8 %} passano al primo fino all'ottavo pannello della finestra corrente, e {% kbd cmd 9 %} salta all'ultimo pannello.
+- Le scorciatoie degli stili salgono di un gruppo, così {% kbd opt cmd 1 %} seleziona il primo stile (quello che faceva {% kbd cmd 1 %}), {% kbd opt cmd 0 %} il decimo, e {% kbd ctrl cmd 1 %} fino a {% kbd ctrl cmd 0 %} i dieci successivi. Venti stili hanno così una scorciatoia.
+- Le scorciatoie dei pannelli sono elencate anche in **Finestra → Seleziona pannello**.
+
+L'opzione non ha effetto quando **Nuovi documenti aperti in** è impostato su **Finestre separate**, perché non ci sono pannelli tra cui passare.
+
 ## Filtraggio degli stili disabilitati [filtering-disabled-styles]
 
 Una casella di controllo nella parte inferiore della finestra consente di mostrare o nascondere le opzioni disabilitate

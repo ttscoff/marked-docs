@@ -31,11 +31,30 @@ La prima volta che pubblichi un documento, Marked mostra un piccolo foglio di op
 
 Marked crea un TextPack in background (Markdown, risorse e `highlights.json` facoltativo), lo carica e registra l'URL di condivisione su questo Mac.
 
+### Pubblica in una raccolta [publish-to-collection]
+
+Per pubblicare direttamente in una raccolta precisa, scegli {% appmenu File, Pubblica, Pubblica nella raccolta %} e seleziona la raccolta dal sottomenu.
+
+Puoi anche scegliere **Crea nuova raccolta…**, **Gestisci raccolte…** o **Gestisci domini…** direttamente dal menu per configurare le raccolte su [share.markedapp.com](https://share.markedapp.com).
+
 ### Aggiorna una pubblicazione esistente [update-an-existing-publish]
 
 Dopo aver collegato un documento a Condividi, la voce di menu riporta **Aggiorna documento pubblicato** anziché **Pubblica…**. Sceglilo per caricare una nuova versione TextPack. Marked invia l'hash del contenuto del server in modo che vengano rilevate le modifiche simultanee da un altro Mac o dal Web.
 
 Se qualcun altro ha aggiornato prima il documento su Condividi, Marked chiede se **Sovrascrivere** con la versione di questo Mac, **Apri sul Web** o **Annulla**.
+
+## Pubblica su Micro.blog [post-to-microblog]
+
+Se hai collegato il tuo account Micro.blog in [Impostazioni di Marked Share](https://share.markedapp.com/settings), puoi inviare i documenti pubblicati direttamente a Micro.blog:
+
+1. Pubblica prima il documento su Marked Share.
+2. Scegli {% appmenu File, Pubblica, Pubblica su Micro.blog… %}.
+3. Seleziona il formato del post:
+   - **Documento completo** — pubblica sul blog l'intero contenuto Markdown.
+   - **Estratto con collegamento** — pubblica un breve riassunto che rimanda al documento su Marked Share.
+4. Fai clic su **Pubblica**. Marked pubblica il post e ti permette subito di copiare il collegamento o di aprire il post nel browser.
+
+Puoi anche inviare a Micro.blog documenti già pubblicati facendo clic destro nella finestra **Documenti pubblicati**.
 
 ## Dopo la pubblicazione [after-publishing]
 

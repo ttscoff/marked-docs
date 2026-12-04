@@ -596,6 +596,16 @@ Sections:
     wiki_keywords:
     - bozze
     - anteprima in streaming delle bozze
+  - title: Finis
+    file: Finis
+    description: Trascina un progetto Finis (.finis) su Marked per vedere in anteprima il libro compilato. Marked segue l'ordine, i titoli, le interruzioni di pagina e il frontespizio del progetto.
+    keywords:
+    - finis
+    - progetto
+    - compilare
+    - capitoli
+    wiki_keywords:
+    - finis
   - title: Controllo delle cartelle
     file: Folder_Watching
     description: Rilascia una cartella di note di testo semplice su Marked. Contrassegnato apre una finestra di anteprima che tiene sempre traccia del file idoneo modificato più di recente all'interno di quella cartella...
@@ -670,6 +680,19 @@ Sections:
     - compositore
     - compositore multimarkdown
     wiki_keywords: [multimarkdown composer]
+  - title: nvALT
+    file: nvALT
+    description: nvALT inizia a trasmettere appena è aperto. Il menu Condividi in alto a destra nell'editor può anche aprire la nota corrente direttamente in Marked quando l'estensione Condividi è attiva.
+    keywords:
+    - nvalt
+    - nv alt
+    - notational velocity
+    - anteprima in streaming
+    - condividi
+    - estensione condividi
+    - note
+    wiki_keywords:
+    - nvalt
   - title: nvUltra
     file: nvUltra
     description: Nel Navigatore cartelle di nvUltra (o ovunque si sfoglino le note), fare clic tenendo premuto il tasto Control sui file per aprire il menu contestuale e scegliere Anteprima file in Contrassegnato.

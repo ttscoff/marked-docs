@@ -73,26 +73,26 @@ GFM non replica i flussi di lavoro **metadati MultiMarkdown**, **IAL Kramdown** 
 
 ---
 
-##Sconto
+## Sconto [discount]
 
 **Ideale per:** Un processore **veloce, basato su C** che tiene traccia del **Markdown classico** e di un **set di funzionalità più vecchio basato su GitHub**: utile quando si desidera un comportamento più vicino al **Markdown originale** oltre a tabelle, note a piè di pagina ed estensioni correlate senza il regolamento completo di CommonMark.
 
 Casa del progetto: [Sconto](https://www.pell.portland.or.us/~orc/Code/discount/).
 
-### Punti di forza
+### Punti di forza [strengths-4]
 
 - **Tabelle in stile PHP Markdown Extra** e molte estensioni (note a piè di pagina, codice protetto quando abilitato, ecc. --- vedere le [Specifiche GFM sconti](Discount_GFM_Spec.html) di Marked per ciò che Marked abilita).
 - **Extra "GitHub" facoltativi** nello sconto upstream (ad esempio elenchi di caselle di controllo se compilati con i flag giusti); Contrassegnato documenta la combinazione fornita nella pagina delle specifiche di sconto.
 - **Tipografia in stile SmartyPants** e altre comodità descritte sul sito Discount (sebbene tutti i processori inclusi forniscano effettivamente funzionalità tipografiche).
 - Filosoficamente vicino a **Markdown di John Gruber** più estensioni pratiche, piuttosto che alla suite completa di test CommonMark.
 
-### Quando scegliere qualcos'altro
+### Quando scegliere qualcos'altro [when-to-pick-something-else-4]
 
 Per una **parità pixel-perfetta con github.com** di oggi, preferisci **CommonMark (GFM)**. Per **metadati e citazioni MultiMarkdown**, utilizzare **MultiMarkdown**.
 
 ---
 
-## Confronto rapido [discount]
+## Confronto rapido [quick-comparison]
 
 | Preoccupazione | MultiMarkdown | Kramdown | Marchio comune (GFM) | Sconto |
 |--------|-------|--------|------------|----------|
@@ -104,7 +104,7 @@ Per una **parità pixel-perfetta con github.com** di oggi, preferisci **CommonMa
 
 ---
 
-## Vedi anche [quick-comparison]
+## Vedi anche [see-also]
 
 - [Impostazioni: Processore](Settings_Processor.html): processore predefinito e opzioni correlate
 - [Markdown Dingus](Markdown_Dingus.html): prova i processori fianco a fianco in Marked

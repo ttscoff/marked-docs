@@ -4,7 +4,7 @@
 
 Al abrir {% appmenu File, New, Streaming Preview %}, Marked recibe actualizaciones en vivo a través de un portapapeles con nombre en lugar de mirar un archivo en el disco. La aplicación fuente debe integrarse con Marked.
 
-[Curio](Curio.html), [Borradores](Drafts.html) y [The Archive](The_Archive.html) y [Traverse](Traverse.html) documentan sus propios cambios y comandos de menú. nvUltra, nvALT, Bear y otros usan el mismo canal: abra la vista previa de la transmisión en Marked, habilite la integración en su editor y comience a escribir; Las actualizaciones llegan casi en tiempo real.
+[Curio](Curio.html), [Borradores](Drafts.html), [nvALT](nvALT.html), [nvUltra](nvUltra.html), [The Archive](The_Archive.html) y [Traverse](Traverse.html) documentan sus propios interruptores y comandos de menú. Bear y otros usan el mismo canal: abra la vista previa de la transmisión en Marked, habilite la integración en su editor y comience a escribir; las actualizaciones llegan casi en tiempo real.
 
 ## Desarrolladores [developers]
 
@@ -17,6 +17,30 @@ NSPasteboard* pb = [NSPasteboard pasteboardWithName:@"mkStreamingPreview"];
 [pb clearContents];
 [pb setString:rawString forType:(NSString*)kUTTypeUTF8PlainText];
 ```
+
+### Declarar una URL base para los recursos relativos [declaring-a-base-url-for-relative-assets]
+
+También puede indicar una URL base para la vista previa en streaming, de modo que las URL relativas de imágenes y otros recursos funcionen como en la app de origen. Si la URL base incluye un nombre de archivo, ese nombre y la extensión quedan a disposición de los procesadores personalizados, pero no es obligatorio. Para incluir la URL base, ponga un objeto NSURL en el portapapeles:
+
+```obj-c
+NSString *rawString = @"The text to be processed\n\n![](images/screenshots/mainwindow-feature-stats.jpg)";
+NSURL *baseURL = [NSURL fileURLWithPath:@"/Users/username/Documents/HelpDocs/Main Window.md"];
+NSPasteboard* pb = [NSPasteboard pasteboardWithName:@"mkStreamingPreview"];
+[pb clearContents];
+[pb writeObjects:@[rawString, baseURL]];
+```
+
+O en Swift:
+
+```swift
+let rawString = "The text to be processed\n\n![](images/screenshots/mainwindow-feature-stats.jpg)"
+let baseURL = URL(fileURLWithPath: "/Users/username/Documents/HelpDocs/Main Window.md")
+let pb = NSPasteboard(name: "mkStreamingPreview")
+pb.clearContents()
+pb.writeObjects([rawString, baseURL])
+```
+
+Si se usa la versión de Marked de la Mac App Store y la baseURL no es accesible desde el sandbox, el permiso se pide la primera vez que la URL se carga en la vista previa.
 
 ### Declarar la app de origen y el formato [declaring-the-origin-app-and-format]
 

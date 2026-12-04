@@ -76,11 +76,11 @@ I titoli nel documento compilato diventano l'EPUB [indice dei contenuti](Documen
 
 Gli EPUB esportati si aprono direttamente in **Apple Books** (fai doppio clic sul file o utilizza **File → Aggiungi alla libreria**). Funzionano anche con Kobo, Thorium, Calibre e la maggior parte delle app compatibili con EPUB 3.
 
-###Libri Apple
+### Libri Apple [apple-books]
 
 Trascina un `.epub` esportato sull'app Libri o aggiungilo tramite **File → Importa**. La tipografia personalizzata e la copertina del tuo tema Marked vengono portate avanti. Utilizza Apple Books su Mac, iPad o iPhone per verificare il layout prima della condivisione.
 
-### Pubblicazione diretta Kindle (KDP) [apple-books]
+### Pubblicazione diretta Kindle (KDP) [kindle-direct-publishing-kdp]
 
 EPUB è un formato di caricamento accettato per [Kindle Direct Publishing](https://kdp.amazon.com/). Esporta da Marked e carica il file `.epub`; Amazon lo converte per la consegna Kindle. KDP accetta anche [DOCX](Working_With_DOCX.html). Consulta i [formati di eBook supportati](https://kdp.amazon.com/en_US/help/topic/G200634390) di Amazon per i requisiti attuali.
 

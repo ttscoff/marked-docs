@@ -2,7 +2,7 @@
 
 #<%= @title %>
 
-Questa pagina descrive come spostarsi nelle anteprime lunghe: il [Sommario](#tabella dei contenuti), la [ricerca veloce](#ricerca veloce), i [segnalibri](#segnalibri-e-mini-mappa) e la [minimappa](#minimappa). Per le scorciatoie di scorrimento applicabili ovunque (come {% kbd j %}/{% kbd k %}), vedere [Navigazione tramite tastiera](Interface_Features.html#keyboardnavigation) in [Funzioni interfaccia](Interface_Features.html).
+Questa pagina descrive come spostarsi nelle anteprime lunghe: il [Sommario](#tabella dei contenuti), la [ricerca veloce](#ricerca veloce), i [segnalibri](#segnalibri-e-mini-mappa), la [minimappa](#minimappa) e lo [scorrimento dei file di una cartella](#browsing-a-folder-of-files). Per le scorciatoie di scorrimento applicabili ovunque (come {% kbd j %}/{% kbd k %}), vedere [Navigazione tramite tastiera](Interface_Features.html#keyboardnavigation) in [Funzioni interfaccia](Interface_Features.html).
 
 ## Sommario [table-of-contents]
 
@@ -90,3 +90,17 @@ Premi {% kbd 0 %} o Esc per chiudere la minimappa.
 ### Panoramica dello zoom (correlato) [zoom-overview-related]
 
 Per una panoramica in scala del testo senza la minimappa, vedi [Panoramica zoom](Zoom_Overview.html) ({% kbd z %}).
+
+## Sfogliare i file di una cartella [browsing-a-folder-of-files]
+
+Per rivedere una serie di documenti uno dopo l'altro, usa {% appmenu Storia, File successivo nella cartella %} ({% kbd ctrl cmd ] %}) e {% appmenu Storia, File precedente nella cartella %} ({% kbd ctrl cmd [ %}). Marked sostituisce nella finestra corrente il file successivo o precedente della stessa cartella, nell'ordine del Finder (`2-second.md` prima di `10-tenth.md`), così puoi scorrere centinaia di file senza aprire una finestra o un pannello nuovo per ciascuno.
+
+- Sono inclusi solo i file della famiglia Markdown (`.md`, `.markdown`, `.txt` e simili). Un documento in un altro formato, come OPML o Fountain, si sposta tra i file del suo tipo e i file Markdown.
+- I file nascosti e le sottocartelle vengono saltati, e la navigazione si ferma al primo e all'ultimo file invece di ricominciare.
+- Se il file successivo è già aperto in un'altra finestra, Marked porta avanti quella finestra invece di aprirlo due volte.
+- I comandi non sono disponibili per i documenti non salvati, le cartelle e le anteprime degli appunti.
+- Le build di Marked del Mac App Store chiedono una volta l'accesso alla cartella, per poter vedere gli altri file.
+
+I file che scorri vengono registrati nel menu Storia, così {% kbd cmd [ %} e {% kbd cmd ] %} (Indietro e Avanti) ripercorrono il percorso.
+
+Se apri i file dal Finder, dal Dock o con Apri con, l'impostazione **File aperti dal Finder** in {% prefspane General %} può sostituire il documento in primo piano invece di aprire una nuova finestra.

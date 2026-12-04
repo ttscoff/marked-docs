@@ -108,6 +108,18 @@ Presione "?" en cualquier momento para ver los siguientes accesos directos en la
 |        **{{shift}}{{cmd}}F** | Vista de enfoque |
 [Navegación previa]
 
+### Modo de lectura [readingmode]
+
+Mientras el modo de lectura está activo, `j`/`k` avanzan por unidad de lectura en lugar de desplazarse, y `h` resalta en lugar de abrir este HUD (pulse `?` para el HUD).
+
+|                     Atajo | Función                                      |
+| ---------------------------: | :-------------------------------------------- |
+|         **{{ctrl}}{{opt}}R** | Activar o desactivar el modo de lectura      |
+| **j**/**k** o **{{d}}**/**{{u}}** | Unidad de lectura siguiente/anterior    |
+|                        **h** | Resaltar la selección o alternar la unidad actual |
+|                  **c**/**C** | Recorrer comentarios y notas                      |
+[Modo de lectura]
+
 ### Navegación por la tabla de contenidos [TableofContentsNavigation]
 
 Cuando la tabla de contenido está abierta, puede navegar mediante el teclado.

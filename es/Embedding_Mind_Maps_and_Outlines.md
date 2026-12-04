@@ -33,24 +33,39 @@ OPML (lenguaje de marcado del procesador de esquemas) es un formato XML para esq
 
 Consulte [Bike](Bike.html) para abrir un archivo `.bike`. Los esquemas de Bike incluidos siguen la casilla **Bike outlines**: activada dibuja un mapa mental Mermaid (el nombre del archivo, sin `.bike`, es el nodo raíz); desactivada dibuja una lista Markdown anidada sin título de documento.
 
+### OmniOutliner (.ooutline) [omnioutliner-ooutline]
+
+Los esquemas de OmniOutliner se incluyen del mismo modo. La casilla **OmniOutliner outlines** bajo **Embed as Mermaid mind maps:** elige entre un diagrama Mermaid y una lista Markdown. Abrir un archivo de OmniOutliner se describe en [OmniOutliner y OPML](OmniOutliner_and_OPML.html).
+
 ### Tree Outliner (.treeoutline) [tree-outliner-treeoutline]
 
 Consulte [Tree Outliner](Tree_Outliner.html). La casilla **Tree Outliner outlines** controla tanto abrir un archivo `.treeoutline` como incluirlo. Activada dibuja un mapa mental Mermaid con el título del documento como raíz. Desactivada compila títulos y listas; **Headings through level** en el grupo *Tree Outliner* fija hasta qué nivel llegan los títulos.
 
-## Insertar mapas como diagramas de sirena [embed-maps-as-mermaid-diagrams]
+## Incrustar como mapas mentales Mermaid [embed-as-mermaid-mind-maps]
 
-Cuando está **habilitado** (el valor predeterminado), Marked convierte mapas mentales y esquemas incluidos en diagramas [Sirena](https://mermaid.js.org/):
+En {% prefspane Apps %}, bajo *Mapas mentales y esquemas*, el grupo **Embed as Mermaid mind maps:** tiene una casilla por formato:
 
-**iThoughts, FerventMind, MindManager, FreeMind, OPML y Bike**: renderizados como diagramas de mapas mentales de sirena con un diseño de árbol ordenado. Para iThoughts y MindManager, la información de forma (redondeada, rectangular, hexágono, etc.) se conserva cuando esté disponible. FreeMind (`.mm`) y OPML utilizan el mismo formato de mapa mental. Los esquemas de bicicletas (`.bike`) utilizan el nombre de archivo incluido (menos la extensión) como nodo raíz del mapa mental. Las etiquetas de los nodos son texto sin formato (los enlaces se convierten en texto de enlace; las tareas se muestran como prefijos ☐ / ☑). Mermaid se incluye de forma predeterminada en cada vista previa de Markdown.
+- **Bike outlines**
+- **Mind maps (iThoughts)** (cubre también FreeMind y MindManager)
+- **FerventMind files**
+- **OPML files**
+- **OmniOutliner outlines**
+- **Tree Outliner outlines**
 
-Cuando **deshabilitado**:
+Cuando la casilla de un formato está **activada** (el valor predeterminado para los formatos admitidos), Marked convierte los archivos incluidos de ese tipo en diagramas [Mermaid](https://mermaid.js.org/):
 
-- **iThoughts**: la imagen de vista previa incorporada (`preview.png`) del archivo .itmz está incrustada como una imagen base64. El texto alternativo de la imagen utiliza el nombre del archivo.
-- **FerventMind**: se incrusta la imagen de vista previa del mapa (`preview.png`).
-- **MindManager**: el esquema está incrustado como una lista Markdown anidada.
-- **FreeMind**: el esquema está incrustado como una lista Markdown anidada.
-- **OPML**: el esquema está incrustado como una lista Markdown anidada (sin mapa mental).
-- **Bicicleta**: el esquema está incrustado como una lista Markdown anidada (sin H1); los elementos de encabezado de nivel superior se vuelven H2, los encabezados anidados están en negrita y las tareas se convierten en casillas de verificación de GitHub.
+**iThoughts, FerventMind, MindManager, FreeMind, OPML, Bike, OmniOutliner y Tree Outliner** — Se representan como diagramas mindmap de Mermaid con el diseño de árbol ordenado. Para iThoughts y MindManager, la información de forma (redondeado, rectángulo, hexágono, etc.) se conserva cuando está disponible. FreeMind (`.mm`) y OPML usan el mismo formato de mapa mental. Los esquemas de Bike (`.bike`) usan el nombre del archivo incluido (sin la extensión) como nodo raíz. Tree Outliner usa el título del documento como raíz. Las etiquetas de los nodos son texto sin formato (los enlaces se convierten en el texto del enlace; las tareas aparecen como prefijos ☐ / ☑). Mermaid se incluye de forma predeterminada en cada vista previa de Markdown.
+
+Cuando la casilla de un formato está **desactivada**:
+
+- **iThoughts** — La imagen de vista previa integrada (`preview.png`) del archivo .itmz se incrusta como imagen base64. El texto alternativo usa el nombre del archivo.
+- **FerventMind** — Se incrusta la imagen de vista previa del mapa (`preview.png`).
+- **MindManager** — El esquema se incrusta como una lista Markdown anidada.
+- **FreeMind** — El esquema se incrusta como una lista Markdown anidada.
+- **OPML** — El esquema se incrusta como una lista Markdown anidada (sin mapa mental).
+- **Bike** — El esquema se incrusta como una lista Markdown anidada (sin título del documento). Las filas de título van en negrita y las tareas se convierten en casillas de GitHub. Consulte [Bike](Bike.html).
+- **OmniOutliner** — El esquema se incrusta como una lista o lista de verificación Markdown anidada.
+- **Tree Outliner** — El esquema se compila en títulos y listas Markdown. El título del documento es el título de nivel 1, y **Headings through level** fija hasta qué nivel llegan los títulos. Consulte [Tree Outliner](Tree_Outliner.html).
 
 ## Incluir sintaxis [include-syntax]
 

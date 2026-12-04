@@ -591,6 +591,16 @@ Sections:
     wiki_keywords:
     - damas
     - vista previa de transmisión de borradores
+  - title: Finis
+    file: Finis
+    description: Arrastre un proyecto de Finis (.finis) a Marked para previsualizar el libro compilado. Marked sigue el orden, los títulos, los saltos de página y la portadilla del proyecto.
+    keywords:
+    - finis
+    - proyecto
+    - compilar
+    - capítulos
+    wiki_keywords:
+    - finis
   - title: Vigilancia de carpetas
     file: Folder_Watching
     description: Coloque una carpeta de notas de texto sin formato en Marked. Marcado abre una ventana de vista previa que siempre rastrea el archivo elegible editado más recientemente dentro de esa carpeta...
@@ -665,6 +675,19 @@ Sections:
     - compositor
     - compositor multimarkdown
     wiki_keywords: [multimarkdown composer]
+  - title: nvALT
+    file: nvALT
+    description: nvALT empieza a transmitir en cuanto está abierto. El menú Compartir de la esquina superior derecha del editor también puede abrir la nota actual directamente en Marked cuando la extensión Compartir está activada.
+    keywords:
+    - nvalt
+    - nv alt
+    - notational velocity
+    - vista previa de transmisión
+    - compartir
+    - extensión compartir
+    - notas
+    wiki_keywords:
+    - nvalt
   - title: nvUltra
     file: nvUltra
     description: En el Navegador de carpetas de nvUltra (o dondequiera que busque notas), haga clic y haga clic en los archivos para abrir el menú contextual y elija Vista previa de archivos en Marcados.

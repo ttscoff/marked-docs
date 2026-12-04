@@ -26,6 +26,18 @@ Marked can also open **`.rtf` and `.rtfd`** files directly (for example exports 
 
 Marked can open **`.pdf`** files the same way: conversion runs in the background, then the preview updates when finished. This works best for shorter, text-based PDFs; large manuals and scanned documents are slower and less accurate. See [PDF Support](PDF_Support.html) for details and limitations.
 
+## From the Share menu [from-the-share-menu]
+
+Marked includes a macOS **Share** extension, so you can send a file or a text selection to Marked from another app. Choose **Marked** in that app's Share menu and Marked opens immediately. There is no extra window. The extension is bundled with Marked. You do not install it separately. If **Marked** is missing from the menu, see [Using the Share Extension](Share_Extension.html) to turn it on.
+
+### File Share [file-share]
+
+In **Finder**, select a Markdown or text file and choose **Share → Marked**. You can right-click the file, or select it and use the Share button in the Finder toolbar. Other apps that share a file work the same way. Marked opens the file and watches it, just as if you had dragged it to the Dock icon or used {% appmenu File, Open... ({{cmd}}O) %}.
+
+### Text Share [text-share]
+
+Select text in an app such as **TextEdit**, **Safari**, or **Mail**, then choose **Share → Marked**. Marked opens a transient preview of the selection, the same kind you get from {% appmenu File, New, Clipboard Preview ({{shift}}{{cmd}}V) %}. Plain text, HTML, RTF, and Markdown are supported when the source app provides them. Save the preview later with {% appmenu File, Save Transient Preview %}.
+
 ## From the Clipboard [from-the-clipboard]
 
 If you have compatible (e.g. Markdown) text in your clipboard, you can open an instant preview by selecting {% appmenu File, New, Clipboard Preview ({{shift}}{{cmd}}V) %}. If you copied a selection from a web browser or other app that put HTML or RTF on the clipboard, Marked converts it to Markdown for preview. When you paste RTF from an app like TextEdit or Pages, larger font sizes are roughly converted to heading levels (e.g. very large text becomes a level 1 heading, smaller large text becomes level 2, and so on). You can have multiple clipboard previews open at once, and you can save them to a new file by choosing {% appmenu File, Save Transient Preview %}.
