@@ -14,6 +14,7 @@ Inizia con [Anteprima Live Markdown su Mac](Live_Markdown_Preview_on_Mac.html) p
 | **Bike** strutture `.bike` e `.biked` | [Bike](Bike.html) |
 | **Curio** (anteprima in streaming) | [Curio](Curio.html) |
 | ** Drafts** (anteprima in streaming + azioni) | [Drafts](Drafts.html) |
+| **Finis** progetti `.finis` | [Finis](Finis.html) |
 | **DEVONthink** (integrazione del menu Script) | [DEVONthink](DEVONthink.html) |
 | **FerventMind** mappe `.fvmd` | [FerventMind](FerventMind.html) |
 | **Visualizzazione cartelle** (nvALT, nvUltra, ecc.) | [Visione cartella](Folder_Watching.html) |
@@ -25,6 +26,7 @@ Inizia con [Anteprima Live Markdown su Mac](Live_Markdown_Preview_on_Mac.html) p
 | **Microsoft Word** | [Microsoft Word](Microsoft_Word.html) |
 | **MindNode** | [MindNode](MindNode.html) |
 | **MultiMarkdown_Composer** | [MultiMarkdown_Composer](MultiMarkdown_Composer.html) |
+| **nvALT** (anteprima in streaming) | [nvALT](nvALT.html) |
 | **nvUltra** | [nvUltra](nvUltra.html) |
 | **Obsidian** | [Obsidian](Obsidian.html) |
 | **OmniOutliner/OPML** | [OmniOutliner e OPML](OmniOutliner_and_OPML.html) |

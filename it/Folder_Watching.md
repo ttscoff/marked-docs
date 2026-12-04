@@ -10,7 +10,7 @@ Gli aggiornamenti vengono eseguiti ogni volta che viene salvato un file controll
 
 Le app per notebook che lasciano singoli file sul disco (classiche **nvALT**, **nvUltra**, librerie in stile **Notational Velocity**, cartelle Git sincronizzate, cartelle scratch di Dropbox, ecc.) si accoppiano naturalmente con la visualizzazione delle cartelle: scrivi in una finestra e mantieni Marked bloccato accanto ad essa senza riaprire manualmente le anteprime.
 
-**nvUltra** offre anche **[Anteprima file in Marked](nvUltra.html)** nel suo menu contestuale quando desideri aprire note specifiche in Marked direttamente invece di allegare Marked al flusso di controllo dell'intera cartella descritto sopra.
+**nvUltra** offre anche **[Anteprima file in Marked](nvUltra.html)** nel suo menu contestuale quando vuoi aprire note specifiche in Marked direttamente, e **[Enable Marked Streaming Preview](nvUltra.html#streaming-preview)** nel menu Vista per un'anteprima dal vivo mentre scrivi. **nvALT** trasmette automaticamente mentre è aperto; vedi [nvALT](nvALT.html).
 
 Marked espone anche lo stesso comportamento dell'osservatore sotto altri nomi di menu quando si consolidano molti piccoli capitoli in quella che sembra un'unica esperienza di lettura; vedere anche [Documenti multi-file](Multi-File_Documents.html) per i manoscritti che uniscono intenzionalmente più fonti Markdown.
 

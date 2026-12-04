@@ -10,7 +10,7 @@ Las actualizaciones se ejecutan cada vez que se guarda un archivo observado: si 
 
 Las aplicaciones de Notebook que dejan archivos individuales en el disco (las clásicas **nvALT**, **nvUltra**, bibliotecas de estilo **Notational Velocity**, carpetas Git sincronizadas, carpetas temporales de Dropbox, etc.) se combinan naturalmente con la observación de carpetas: escribes en una ventana y mantienes Marcado fijado junto a ella sin volver a abrir manualmente las vistas previas.
 
-**nvUltra** también ofrece **[Vista previa de archivo(s) en Marked](nvUltra.html)** en su menú contextual cuando desea abrir notas específicas en Marked directamente en lugar de adjuntar Marked al flujo de observación de carpetas completa descrito anteriormente.
+**nvUltra** también ofrece **[Vista previa de archivo(s) en Marked](nvUltra.html)** en su menú contextual cuando quiere abrir notas concretas en Marked directamente, y **[Enable Marked Streaming Preview](nvUltra.html#streaming-preview)** en el menú Vista para una vista previa en vivo mientras escribe. **nvALT** transmite automáticamente mientras está abierto; consulte [nvALT](nvALT.html).
 
 Marked también expone el mismo comportamiento del observador en otros nombres de menú cuando consolidas muchos capítulos pequeños en lo que parece una experiencia de lectura; consulte también [Documentos de archivos múltiples](Multi-File_Documents.html) para manuscritos que combinan intencionalmente múltiples fuentes de Markdown.
 
