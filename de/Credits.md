@@ -51,7 +51,7 @@ Diese Bibliotheken sind im Vorschaupaket von Marked (`marked.min.js` und zugehö
 | [Modernizr](https://modernizr.com/) | Faruk Ates, Paul Irish, Alex Sexton | MIT | Merkmalserkennung |
 | [html5shiv](https://github.com/aFarkas/html5shiv) | Alexander Farkas | MIT/GPL2 | HTML5-Elementunterstützung (über Modernizr-Build) |
 | [Yepnope](https://github.com/SlexAxton/yepnope) | Alex Sexton und Paul Irish | MIT/WTFPL | Laden des Skripts (über Modernizr-Build) |
-| [StPageFlip](https://github.com/Nodlik/StPageFlip) | Oleg Litovski | MIT | Seitenwölbung im Buchmodus |
+| [StPageFlip](https://github.com/Nodlik/StPageFlip) | Oleg Litovski | MIT | Umblättern im Buchmodus |
 | [jwerty](https://github.com/keithamus/jwerty) | Keith Cirkel; Ben Alman (Throttling/Debouncing) | MIT | Tastaturkürzel |
 | [bidiweb](https://github.com/tylergaw/js-bidiweb) | Hasen el Judy | WTFPL | Bidirektionale Texterkennung |
 | [strftime.js](https://github.com/phillipTellis/strftime-js) | Philip S Tellis | BSD | Datumsformatierung |
