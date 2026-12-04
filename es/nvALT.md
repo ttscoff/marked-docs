@@ -5,7 +5,7 @@
 ## Vista previa en streaming [streaming-preview]
 
 1. Abra nvALT.
-2. En Marked, elija {% appmenu Archivo, Nuevo, Vista previa de corrido %}.
+2. En Marked, elija {% appmenu Archivo, Nuevo, Vista previa de transmisión %}.
 
 Marked muestra una vista previa en vivo de la nota que está editando, y se actualiza mientras escribe.
 
