@@ -15,11 +15,22 @@ La finestra di dialogo di salvataggio dell'EPUB ti consente di impostare:
 * **Titolo** --- per impostazione predefinita vengono utilizzati i metadati MultiMarkdown o il nome del file
 * **Autore** --- per impostazione predefinita è il nome utente di macOS; l'ultimo autore inserito verrà ricordato per la successiva esportazione
 * **Data** --- Formato ISO; modificabile in fase di salvataggio
-* **Immagine di copertina** --- PNG o JPG opzionale; Contrassegnato genera un'anteprima della copertina predefinita quando non ne è impostata alcuna
+* **Immagine di copertina** --- PNG o JPG opzionale. Marked mostra una copertina generata quando non ne è impostata alcuna. Fai clic su **Edit Cover…** per progettarne una, oppure trascina un'immagine nel riquadro. Una copertina progettata viene ricordata per quel documento e ricompare all'esportazione successiva.
 
 Marked incorpora immagini locali nell'EPUB e può scaricare immagini remote in modo che il file finito sia autonomo. Gli EPUB esportati vengono convalidati come XHTML ben formati prima del salvataggio, producendo file che soddisfano gli standard EPUB per la distribuzione e l'accessibilità.
 
 Consulta [Esporta profili](Exporting.html#export-profiles) per salvare i metadati EPUB e esportare le impostazioni per un uso ripetuto.
+
+## Progettare una copertina [designing-a-cover]
+
+Nella finestra di salvataggio dell'EPUB, **Edit Cover…** apre una finestra di copertina sopra la finestra di dialogo. I nomi dei controlli restano in inglese nell'app.
+
+* **Logo** mette il titolo e l'autore su un colore. **Solid** usa un solo colore. **Gradient** usa un colore in alto e un colore in basso. Il colore in basso parte come una tonalità più scura del colore in alto e resta com'è dopo che lo modifichi. **Font** sceglie una famiglia di caratteri installata sul Mac. Titolo e autore la condividono. Puoi aggiungere un logo e un'immagine di sfondo. Uno sfondo può essere **Tile**, **Fill** o **Stretch**.
+* **Full Cover** usa un'immagine come intera copertina. Un ritratto di circa 5:8, come 1600 per 2560, corrisponde alla dimensione di una copertina generata.
+
+**Use Cover** mette il risultato nel riquadro della copertina. **Cancel**, o chiudere la finestra, lascia invariata la copertina attuale.
+
+Marked memorizza stile, colori, carattere e immagini con quel documento. La volta successiva in cui salvi un EPUB dello stesso file, il riquadro mostra quella copertina, anche dopo aver chiuso Marked e averlo riaperto. Cambiare titolo o autore nella finestra di salvataggio aggiorna il testo di una copertina progettata. Un'immagine trascinata nel riquadro resta finché il file è ancora sul disco.
 
 ## Stile con temi integrati [styling-with-built-in-themes]
 

@@ -13,11 +13,24 @@ Im Dialog zum Speichern von EPUB können Sie Folgendes festlegen:
 * **Titel** – standardmäßig aus den MultiMarkdown-Metadaten oder dem Dateinamen
 * **Autor** – standardmäßig Ihr macOS-Benutzername; der zuletzt eingegebene Name wird für den nächsten Export gespeichert
 * **Datum** – ISO-Format; kann beim Speichern bearbeitet werden
-* **Titelbild** – optionale PNG- oder JPG-Datei; ist keines festgelegt, erzeugt Marked eine Standardvorschau
+* **Titelbild** – optionale PNG- oder JPG-Datei. Ist keines festgelegt, zeigt Marked ein erzeugtes Titelbild. **Edit Cover…** öffnet den Titelbild-Editor. Sie können auch ein Bild auf das Feld ziehen. Ein gestaltetes Titelbild merkt sich Marked für dieses Dokument und zeigt es beim nächsten Export wieder an.
 
 Marked bettet lokale Bilder in das EPUB ein und kann externe Bilder herunterladen, sodass die fertige Datei eigenständig ist. Vor dem Speichern prüft Marked das exportierte EPUB auf wohlgeformtes XHTML. So entstehen Dateien, die den EPUB-Standards für Verteilung und Barrierefreiheit entsprechen.
 
 Unter [Exportprofile](Exporting.html#export-profiles) erfahren Sie, wie Sie EPUB-Metadaten und Exporteinstellungen zur erneuten Verwendung speichern.
+
+## Titelbild gestalten [designing-a-cover]
+
+<!-- MT-DRAFT: machine translation; human review required -->
+
+Im Dialog zum Speichern von EPUB öffnet **Edit Cover…** ein Fenster über dem Dialog. Die Beschriftungen in diesem Fenster stehen in der App noch auf Englisch.
+
+* **Logo** setzt Titel und Autor auf eine Farbe. **Solid** verwendet eine Farbe. **Gradient** verwendet eine obere und eine untere Farbe. Die untere Farbe beginnt als dunklere Schattierung des Farbtons der oberen Farbe und bleibt stehen, sobald Sie sie ändern. **Font** wählt eine auf dem Mac installierte Schriftfamilie. Titel und Autor verwenden dieselbe Schrift. Sie können ein Logo und ein Hintergrundbild hinzufügen. Ein Hintergrund kann **Tile**, **Fill** oder **Stretch** sein.
+* **Full Cover** verwendet ein Bild als gesamtes Titelbild. Ein Hochformat von etwa 5:8, zum Beispiel 1600×2560, entspricht der Größe eines erzeugten Titelbilds.
+
+**Use Cover** übernimmt den Entwurf in das Titelfeld. **Cancel** oder das Schließen des Fensters lässt das aktuelle Titelbild unverändert.
+
+Marked speichert Stil, Farben, Schrift und Bilder zu diesem Dokument. Beim nächsten EPUB-Export derselben Datei erscheint das Titelbild im Feld, auch nachdem Sie Marked beendet und wieder geöffnet haben. Wenn Sie Titel oder Autor im Speicherdialog ändern, aktualisiert Marked den Text auf einem gestalteten Titelbild. Ein Bild, das Sie auf das Feld ziehen, bleibt erhalten, solange die Datei noch vorhanden ist.
 
 ## Gestaltung mit integrierten Stilen [styling-with-built-in-themes]
 

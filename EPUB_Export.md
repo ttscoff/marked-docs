@@ -13,11 +13,22 @@ The EPUB save dialog lets you set:
 * **Title** --- defaults to MultiMarkdown metadata or the filename
 * **Author** --- defaults to your macOS user name; the last author you enter is remembered for the next export
 * **Date** --- ISO format; editable at save time
-* **Cover image** --- optional PNG or JPG; Marked generates a default cover preview when none is set
+* **Cover image** --- optional PNG or JPG. Marked shows a generated cover when none is set. Click **Edit Cover…** to design one, or drop an image on the well. A cover you design is remembered for that document and shows up again the next time you export it.
 
 Marked embeds local images in the EPUB and can download remote images so the finished file is self-contained. Exported EPUBs are validated as well-formed XHTML before saving, producing files that meet EPUB standards for distribution and accessibility.
 
 See [Export Profiles](Exporting.html#export-profiles) to save EPUB metadata and export settings for repeat use.
+
+## Designing a cover [designing-a-cover]
+
+In the EPUB save dialog, **Edit Cover…** opens a cover window above the dialog.
+
+* **Logo** places the title and author on a color. **Solid** uses one color. **Gradient** uses a top color and a bottom color. The bottom color starts as a darker shade of the top color, and it stays put once you change it. **Font** chooses one font family installed on your Mac. The title and the author both use it. You can add a logo and a background image. A background can **Tile**, **Fill**, or **Stretch**.
+* **Full Cover** uses one image as the whole cover. A portrait about 5:8, such as 1600 by 2560, matches the size of a generated cover.
+
+**Use Cover** puts the design in the cover well. **Cancel**, or closing the window, leaves the current cover alone.
+
+Marked stores the style, colors, font, and images with that document. The next time you save an EPUB of the same file, the cover well shows that cover, including after you quit Marked and open it again. Changing the title or author in the save dialog updates the text on a designed cover. An image you drop on the well is kept when that file is still on disk.
 
 ## Styling with built-in themes [styling-with-built-in-themes]
 

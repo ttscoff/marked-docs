@@ -15,11 +15,22 @@ A caixa de diálogo para salvar EPUB permite definir:
 * **Título** --- o padrão é metadados MultiMarkdown ou o nome do arquivo
 * **Autor** --- o padrão é seu nome de usuário do macOS; o último autor inserido será lembrado para a próxima exportação
 * **Data** --- Formato ISO; editável na hora de salvar
-* **Imagem da capa** --- PNG ou JPG opcional; Marcado gera uma visualização de capa padrão quando nenhuma está definida
+* **Imagem da capa** --- PNG ou JPG opcional. O Marked mostra uma capa gerada quando nenhuma está definida. Clique em **Edit Cover…** para criar uma, ou solte uma imagem na área. Uma capa criada fica guardada para aquele documento e volta a aparecer na próxima exportação.
 
 Marked incorpora imagens locais no EPUB e pode baixar imagens remotas para que o arquivo finalizado seja independente. Os EPUBs exportados são validados como XHTML bem formados antes de serem salvos, produzindo arquivos que atendem aos padrões EPUB para distribuição e acessibilidade.
 
 Consulte [Exportar perfis](Exporting.html#export-profiles) para salvar metadados EPUB e exportar configurações para uso repetido.
+
+## Criar uma capa [designing-a-cover]
+
+No diálogo de salvar EPUB, **Edit Cover…** abre uma janela de capa sobre o diálogo. Os nomes dos controles continuam em inglês no app.
+
+* **Logo** coloca o título e o autor sobre uma cor. **Solid** usa uma cor. **Gradient** usa uma cor no topo e uma cor embaixo. A cor de baixo começa como um tom mais escuro da cor de cima e permanece assim depois que você a altera. **Font** escolhe uma família de fontes instalada no Mac. O título e o autor usam a mesma. Você pode adicionar um logotipo e uma imagem de fundo. O fundo pode ser **Tile**, **Fill** ou **Stretch**.
+* **Full Cover** usa uma imagem como a capa inteira. Um retrato de cerca de 5:8, como 1600 por 2560, corresponde ao tamanho de uma capa gerada.
+
+**Use Cover** coloca o resultado na área da capa. **Cancel**, ou fechar a janela, deixa a capa atual como está.
+
+O Marked guarda o estilo, as cores, a fonte e as imagens com aquele documento. Na próxima vez que você salvar um EPUB do mesmo arquivo, a área mostra essa capa, inclusive depois de sair do Marked e abri-lo de novo. Mudar o título ou o autor no diálogo atualiza o texto de uma capa criada. Uma imagem solta na área permanece enquanto o arquivo ainda estiver no disco.
 
 ## Estilo com temas integrados [styling-with-built-in-themes]
 

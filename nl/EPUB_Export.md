@@ -13,11 +13,22 @@ In het dialoogvenster EPUB voor opslaan kunt u het volgende instellen:
 * **Titel** --- standaard ingesteld op MultiMarkdown metadata of de bestandsnaam
 * **Auteur** --- standaard uw macOS-gebruikersnaam; de laatste auteur die u invoert, wordt onthouden voor de volgende export
 * **Datum** --- ISO-formaat; bewerkbaar op tijd besparen
-* **Omslagafbeelding** --- optioneel PNG of JPG; Marked genereert een standaard omslagvoorbeeld als er geen is ingesteld
+* **Omslagafbeelding** --- optioneel PNG of JPG. Marked toont een gegenereerde omslag als er geen is ingesteld. Klik op **Edit Cover…** om er een te ontwerpen, of sleep een afbeelding op het vak. Een ontworpen omslag wordt voor dat document onthouden en verschijnt weer bij de volgende export.
 
 Marked sluit lokale afbeeldingen in de EPUB in en kan afbeeldingen op afstand downloaden, zodat het voltooide bestand op zichzelf staat. Geëxporteerde EPUBs worden gevalideerd als goed opgemaakte XHTML voordat ze worden opgeslagen, waardoor bestanden worden geproduceerd die voldoen aan de EPUB-normen voor distributie en toegankelijkheid.
 
 Zie [Export Profiles](Exporting.html#export-profiles) om EPUB metadata op te slaan en instellingen te exporteren voor herhaald gebruik.
+
+## Een omslag ontwerpen [designing-a-cover]
+
+In het EPUB-bewaardialoogvenster opent **Edit Cover…** een omslagvenster boven het dialoogvenster. De knopnamen in dat venster staan in de app nog in het Engels.
+
+* **Logo** zet de titel en de auteur op een kleur. **Solid** gebruikt één kleur. **Gradient** gebruikt een kleur bovenaan en een kleur onderaan. De onderste kleur begint als een donkerdere tint van de bovenste kleur en blijft staan zodra u die wijzigt. **Font** kiest één lettertypefamilie die op de Mac is geïnstalleerd. Titel en auteur gebruiken hetzelfde lettertype. U kunt een logo en een achtergrondafbeelding toevoegen. Een achtergrond kan **Tile**, **Fill** of **Stretch** zijn.
+* **Full Cover** gebruikt één afbeelding als de hele omslag. Een staand beeld van ongeveer 5:8, zoals 1600 bij 2560, komt overeen met de grootte van een gegenereerde omslag.
+
+**Use Cover** zet het ontwerp in het omslagvak. **Cancel**, of het venster sluiten, laat de huidige omslag ongewijzigd.
+
+Marked bewaart de stijl, de kleuren, het lettertype en de afbeeldingen bij dat document. De volgende keer dat u een EPUB van hetzelfde bestand bewaart, toont het vak die omslag, ook nadat u Marked hebt afgesloten en opnieuw hebt geopend. De titel of de auteur wijzigen in het bewaardialoogvenster werkt de tekst op een ontworpen omslag bij. Een afbeelding die u op het vak sleept, blijft staan zolang dat bestand nog op schijf staat.
 
 ## Styling met ingebouwde thema's [styling-with-built-in-themes]
 

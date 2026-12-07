@@ -13,11 +13,22 @@ La boîte de dialogue d'enregistrement EPUB vous permet de définir :
 * **Titre** : par défaut les métadonnées MultiMarkdown ou le nom du fichier
 * **Auteur** : par défaut, votre nom d'utilisateur macOS ; le dernier auteur saisi est mémorisé pour le prochain export
 * **Date** : Format ISO ; modifiable au moment de la sauvegarde
-* **Image de couverture** : PNG ou JPG facultatif ; Marked génère un aperçu de la couverture par défaut lorsqu'aucun n'est défini
+* **Image de couverture** : PNG ou JPG facultatif. Marked affiche une couverture générée lorsqu'aucune n'est définie. Cliquez sur **Edit Cover…** pour en concevoir une, ou déposez une image dans le cadre. Une couverture conçue est mémorisée pour ce document et réapparaît au prochain export.
 
 Marked intègre des images locales dans l'EPUB et peut télécharger des images distantes afin que le fichier final soit autonome. Les EPUB exportés sont validés comme XHTML bien formés avant d'être enregistrés, produisant des fichiers conformes aux normes EPUB en matière de distribution et d'accessibilité.
 
 Voir [Exporter les profils](Exporting.html#export-profiles) pour enregistrer les métadonnées EPUB et exporter les paramètres pour une utilisation répétée.
+
+## Concevoir une couverture [designing-a-cover]
+
+Dans la boîte de dialogue d'enregistrement EPUB, **Edit Cover…** ouvre une fenêtre de couverture au-dessus de la boîte de dialogue. Les libellés de cette fenêtre restent en anglais dans l'app.
+
+* **Logo** place le titre et l'auteur sur une couleur. **Solid** utilise une seule couleur. **Gradient** utilise une couleur en haut et une couleur en bas. La couleur du bas commence comme une teinte plus sombre de la couleur du haut, et elle reste en place dès que vous la modifiez. **Font** choisit une famille de polices installée sur le Mac. Le titre et l'auteur la partagent. Vous pouvez ajouter un logo et une image d'arrière-plan. Un arrière-plan peut être **Tile**, **Fill** ou **Stretch**.
+* **Full Cover** utilise une image pour toute la couverture. Un portrait d'environ 5:8, par exemple 1600 par 2560, correspond à la taille d'une couverture générée.
+
+**Use Cover** place le résultat dans le cadre de la couverture. **Cancel**, ou la fermeture de la fenêtre, laisse la couverture actuelle inchangée.
+
+Marked enregistre le style, les couleurs, la police et les images avec ce document. La prochaine fois que vous enregistrez un EPUB du même fichier, le cadre affiche cette couverture, y compris après avoir quitté Marked et l'avoir rouvert. Modifier le titre ou l'auteur dans la boîte de dialogue met à jour le texte d'une couverture conçue. Une image déposée dans le cadre est conservée tant que le fichier est encore sur le disque.
 
 ## Style avec des thèmes intégrés [styling-with-built-in-themes]
 

@@ -15,11 +15,22 @@ Az EPUB mentési párbeszédpanelen a következőket állíthatja be:
 * **Cím** --- alapértelmezés szerint a MultiMarkdown metaadatok vagy a fájlnév
 * **Szerző** --- az alapértelmezett macOS-felhasználónév; az utoljára megadott szerzőt a rendszer megjegyzi a következő exportnál
 * **Dátum** --- ISO formátum; időmegtakarítással szerkeszthető
-* **Borítókép** --- opcionális PNG vagy JPG; A Megjelölt alapértelmezett borító előnézetet generál, ha nincs beállítva
+* **Borítókép** --- opcionális PNG vagy JPG. Ha nincs beállítva, a Marked egy generált borítót mutat. A **Edit Cover…** gombbal tervezhet egyet, vagy húzzon egy képet a mezőre. A megtervezett borítót a Marked megjegyzi ehhez a dokumentumhoz, és a következő exportáláskor újra megjeleníti.
 
 A Marked helyi képeket ágyaz be az EPUB-ba, és távoli képeket tölthet le, így a kész fájl önálló. Az exportált EPUB-fájlokat a rendszer jól formázott XHTML-ként érvényesíti a mentés előtt, és olyan fájlokat állít elő, amelyek megfelelnek az EPUB-szabványoknak a terjesztés és a hozzáférhetőség tekintetében.
 
 Lásd: [Profilok exportálása](Exporting.html#export-profiles) az EPUB metaadatok mentéséhez és a beállítások exportálásához az ismételt felhasználáshoz.
+
+## Borító tervezése [designing-a-cover]
+
+Az EPUB mentési párbeszédpanelen az **Edit Cover…** egy borítóablakot nyit a párbeszédpanel fölött. A gombfeliratok az appban egyelőre angolul vannak.
+
+* A **Logo** a címet és a szerzőt egy színre helyezi. A **Solid** egy színt használ. A **Gradient** egy felső és egy alsó színt használ. Az alsó szín a felső szín sötétebb árnyalataként indul, és a helyén marad, amint módosítja. A **Font** egy, a Macen telepített betűcsaládot választ. A cím és a szerző ugyanazt használja. Hozzáadhat egy logót és egy háttérképet. A háttér lehet **Tile**, **Fill** vagy **Stretch**.
+* A **Full Cover** egy képet használ a teljes borítóként. Egy körülbelül 5:8 arányú álló kép, például 1600×2560, megfelel egy generált borító méretének.
+
+A **Use Cover** a tervet a borítómezőbe teszi. A **Cancel**, vagy az ablak bezárása, a jelenlegi borítót változatlanul hagyja.
+
+A Marked ehhez a dokumentumhoz menti a stílust, a színeket, a betűtípust és a képeket. Amikor legközelebb ugyanannak a fájlnak az EPUB-ját menti, a borítómező ezt a borítót mutatja, akkor is, ha közben kilépett a Markedből és újra megnyitotta. A cím vagy a szerző módosítása a mentési párbeszédpanelen frissíti a szöveget a tervezett borítón. A mezőre húzott kép megmarad, amíg a fájl a lemezen van.
 
 ## Stílus kialakítása beépített témákkal [styling-with-built-in-themes]
 

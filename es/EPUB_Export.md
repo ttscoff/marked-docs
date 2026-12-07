@@ -15,11 +15,22 @@ El cuadro de diálogo para guardar EPUB le permite configurar:
 * **Título** --- el valor predeterminado es los metadatos de MultiMarkdown o el nombre del archivo
 * **Autor** --- el valor predeterminado es su nombre de usuario de macOS; el último autor que ingresa se recuerda para la próxima exportación
 * **Fecha** --- Formato ISO; editable al momento de guardar
-* **Imagen de portada** --- PNG o JPG opcional; Marcado genera una vista previa de portada predeterminada cuando no hay ninguna configurada
+* **Imagen de portada** --- PNG o JPG opcional. Marked muestra una portada generada cuando no hay ninguna. Pulse **Edit Cover…** para diseñarla, o suelte una imagen en el recuadro. Marked recuerda la portada diseñada para ese documento y la vuelve a mostrar la próxima vez que lo exporte.
 
 Marked incorpora imágenes locales en el EPUB y puede descargar imágenes remotas para que el archivo final sea autónomo. Los EPUB exportados se validan como XHTML bien formado antes de guardarlos, lo que produce archivos que cumplen con los estándares EPUB de distribución y accesibilidad.
 
 Consulte [Exportar perfiles](Exporting.html#export-profiles) para guardar metadatos EPUB y exportar configuraciones para su uso repetido.
+
+## Diseñar una portada [designing-a-cover]
+
+En el diálogo para guardar el EPUB, **Edit Cover…** abre una ventana de portada encima del diálogo. Los nombres de los controles siguen en inglés en la app.
+
+* **Logo** coloca el título y el autor sobre un color. **Solid** usa un solo color. **Gradient** usa un color superior y un color inferior. El color inferior empieza como un tono más oscuro del color superior y se queda así en cuanto usted lo cambia. **Font** elige una familia de fuentes instalada en el Mac. El título y el autor la comparten. Puede añadir un logotipo y una imagen de fondo. El fondo puede ser **Tile**, **Fill** o **Stretch**.
+* **Full Cover** usa una imagen como portada completa. Un retrato de unas 5:8, como 1600 por 2560, coincide con el tamaño de una portada generada.
+
+**Use Cover** coloca el diseño en el recuadro de la portada. **Cancel**, o cerrar la ventana, deja la portada actual como está.
+
+Marked guarda el estilo, los colores, la fuente y las imágenes con ese documento. La próxima vez que guarde un EPUB del mismo archivo, el recuadro muestra esa portada, también después de salir de Marked y volver a abrirlo. Si cambia el título o el autor en el diálogo, se actualiza el texto de una portada diseñada. Una imagen que suelte en el recuadro se conserva mientras el archivo siga en el disco.
 
 ## Estilo con temas integrados [styling-with-built-in-themes]
 
