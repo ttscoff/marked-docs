@@ -1,0 +1,57 @@
+# Help translation gap — de — EPUB_Export.md
+# Feature: EPUB cover generator (Edit Cover)
+# Generated: 2026-12-07
+#
+# A machine translation of the new cover section is already on main in
+# de/EPUB_Export.md, marked with an MT-DRAFT comment, so help can be built
+# before this review. Please correct that German. Do not machine-overwrite
+# the rest of the page.
+#
+# The cover window buttons are still English in the app. Keep those labels
+# as written (Edit Cover…, Logo, Solid, Gradient, Font, Tile, Fill, Stretch,
+# Full Cover, Use Cover, Cancel) unless the app strings change.
+#
+# Return: PR to ttscoff/marked-docs with the corrected de/EPUB_Export.md.
+
+=== LOCATION ===
+File: de/EPUB_Export.md
+Section: the cover bullet under "EPUB exportieren", and the new section
+"Titelbild gestalten" [designing-a-cover], inserted before
+"Gestaltung mit integrierten Stilen".
+
+=== ENGLISH TARGET ===
+
+* **Cover image** --- optional PNG or JPG. Marked shows a generated cover when none is set. Click **Edit Cover…** to design one, or drop an image on the well. A cover you design is remembered for that document and shows up again the next time you export it.
+
+## Designing a cover [designing-a-cover]
+
+In the EPUB save dialog, **Edit Cover…** opens a cover window above the dialog.
+
+* **Logo** places the title and author on a color. **Solid** uses one color. **Gradient** uses a top color and a bottom color. The bottom color starts as a darker shade of the top color, and it stays put once you change it. **Font** chooses one font family installed on your Mac. The title and the author both use it. You can add a logo and a background image. A background can **Tile**, **Fill**, or **Stretch**.
+* **Full Cover** uses one image as the whole cover. A portrait about 5:8, such as 1600 by 2560, matches the size of a generated cover.
+
+**Use Cover** puts the design in the cover well. **Cancel**, or closing the window, leaves the current cover alone.
+
+Marked stores the style, colors, font, and images with that document. The next time you save an EPUB of the same file, the cover well shows that cover, including after you quit Marked and open it again. Changing the title or author in the save dialog updates the text on a designed cover. An image you drop on the well is kept when that file is still on disk.
+
+=== GERMAN APPLIED (machine translation on main; please correct) ===
+
+* **Titelbild** – optionale PNG- oder JPG-Datei. Ist keines festgelegt, zeigt Marked ein erzeugtes Titelbild. **Edit Cover…** öffnet den Titelbild-Editor. Sie können auch ein Bild auf das Feld ziehen. Ein gestaltetes Titelbild merkt sich Marked für dieses Dokument und zeigt es beim nächsten Export wieder an.
+
+## Titelbild gestalten [designing-a-cover]
+
+<!-- MT-DRAFT: machine translation; human review required -->
+
+Im Dialog zum Speichern von EPUB öffnet **Edit Cover…** ein Fenster über dem Dialog. Die Beschriftungen in diesem Fenster stehen in der App noch auf Englisch.
+
+* **Logo** setzt Titel und Autor auf eine Farbe. **Solid** verwendet eine Farbe. **Gradient** verwendet eine obere und eine untere Farbe. Die untere Farbe beginnt als dunklere Schattierung des Farbtons der oberen Farbe und bleibt stehen, sobald Sie sie ändern. **Font** wählt eine auf dem Mac installierte Schriftfamilie. Titel und Autor verwenden dieselbe Schrift. Sie können ein Logo und ein Hintergrundbild hinzufügen. Ein Hintergrund kann **Tile**, **Fill** oder **Stretch** sein.
+* **Full Cover** verwendet ein Bild als gesamtes Titelbild. Ein Hochformat von etwa 5:8, zum Beispiel 1600×2560, entspricht der Größe eines erzeugten Titelbilds.
+
+**Use Cover** übernimmt den Entwurf in das Titelfeld. **Cancel** oder das Schließen des Fensters lässt das aktuelle Titelbild unverändert.
+
+Marked speichert Stil, Farben, Schrift und Bilder zu diesem Dokument. Beim nächsten EPUB-Export derselben Datei erscheint das Titelbild im Feld, auch nachdem Sie Marked beendet und wieder geöffnet haben. Wenn Sie Titel oder Autor im Speicherdialog ändern, aktualisiert Marked den Text auf einem gestalteten Titelbild. Ein Bild, das Sie auf das Feld ziehen, bleibt erhalten, solange die Datei noch vorhanden ist.
+
+=== NOTES ===
+- Keep the anchor byte-identical: [designing-a-cover]
+- Keep the English control names listed above until the app is localized.
+- Sie throughout. The rest of de/EPUB_Export.md is already reviewed German; only this bullet and section are new.
