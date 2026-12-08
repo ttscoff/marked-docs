@@ -13,24 +13,22 @@ Im Dialog zum Speichern von EPUB können Sie Folgendes festlegen:
 * **Titel** – standardmäßig aus den MultiMarkdown-Metadaten oder dem Dateinamen
 * **Autor** – standardmäßig Ihr macOS-Benutzername; der zuletzt eingegebene Name wird für den nächsten Export gespeichert
 * **Datum** – ISO-Format; kann beim Speichern bearbeitet werden
-* **Titelbild** – optionale PNG- oder JPG-Datei. Ist keines festgelegt, zeigt Marked ein erzeugtes Titelbild. **Edit Cover…** öffnet den Titelbild-Editor. Sie können auch ein Bild auf das Feld ziehen. Ein gestaltetes Titelbild merkt sich Marked für dieses Dokument und zeigt es beim nächsten Export wieder an.
+* **Coverbild** – optionale PNG- oder JPG-Datei. Ist keines festgelegt, zeigt Marked ein erzeugtes Coverbild. Mit **Edit Cover…** gestalten Sie selbst eines, oder Sie ziehen ein Bild auf das Feld. Ein selbst gestaltetes Coverbild merkt sich Marked für dieses Dokument und zeigt es beim nächsten Export wieder an.
 
 Marked bettet lokale Bilder in das EPUB ein und kann externe Bilder herunterladen, sodass die fertige Datei eigenständig ist. Vor dem Speichern prüft Marked das exportierte EPUB auf wohlgeformtes XHTML. So entstehen Dateien, die den EPUB-Standards für Verteilung und Barrierefreiheit entsprechen.
 
 Unter [Exportprofile](Exporting.html#export-profiles) erfahren Sie, wie Sie EPUB-Metadaten und Exporteinstellungen zur erneuten Verwendung speichern.
 
-## Titelbild gestalten [designing-a-cover]
+## Coverbild gestalten [designing-a-cover]
 
-<!-- MT-DRAFT: machine translation; human review required -->
+Im Dialog zum Speichern von EPUB öffnet **Edit Cover…** ein eigenes Fenster über dem Dialog. Die Beschriftungen in diesem Fenster sind in der App noch englisch.
 
-Im Dialog zum Speichern von EPUB öffnet **Edit Cover…** ein Fenster über dem Dialog. Die Beschriftungen in diesem Fenster stehen in der App noch auf Englisch.
+* **Logo** setzt Titel und Autor auf eine Hintergrundfarbe. Bei **Solid** ist das eine einzige Farbe, bei **Gradient** ein Verlauf von einer oberen zu einer unteren Farbe. Die untere Farbe ist anfangs ein dunklerer Ton der oberen; sobald Sie sie selbst ändern, bleibt sie so. Unter **Font** wählen Sie eine auf Ihrem Mac installierte Schriftfamilie, die für Titel und Autor gilt. Zusätzlich können Sie ein Logo und ein Hintergrundbild einfügen. Den Hintergrund können Sie mit **Tile** kacheln, mit **Fill** formatfüllend skalieren oder mit **Stretch** strecken.
+* **Full Cover** verwendet ein einzelnes Bild als komplettes Coverbild. Ein Hochformat von etwa 5:8, zum Beispiel 1600 × 2560 Pixel, entspricht der Größe eines erzeugten Coverbilds.
 
-* **Logo** setzt Titel und Autor auf eine Farbe. **Solid** verwendet eine Farbe. **Gradient** verwendet eine obere und eine untere Farbe. Die untere Farbe beginnt als dunklere Schattierung des Farbtons der oberen Farbe und bleibt stehen, sobald Sie sie ändern. **Font** wählt eine auf dem Mac installierte Schriftfamilie. Titel und Autor verwenden dieselbe Schrift. Sie können ein Logo und ein Hintergrundbild hinzufügen. Ein Hintergrund kann **Tile**, **Fill** oder **Stretch** sein.
-* **Full Cover** verwendet ein Bild als gesamtes Titelbild. Ein Hochformat von etwa 5:8, zum Beispiel 1600×2560, entspricht der Größe eines erzeugten Titelbilds.
+**Use Cover** übernimmt den Entwurf in das Feld des Speicherdialogs. Mit **Cancel** oder durch Schließen des Fensters bleibt das bisherige Coverbild unverändert.
 
-**Use Cover** übernimmt den Entwurf in das Titelfeld. **Cancel** oder das Schließen des Fensters lässt das aktuelle Titelbild unverändert.
-
-Marked speichert Stil, Farben, Schrift und Bilder zu diesem Dokument. Beim nächsten EPUB-Export derselben Datei erscheint das Titelbild im Feld, auch nachdem Sie Marked beendet und wieder geöffnet haben. Wenn Sie Titel oder Autor im Speicherdialog ändern, aktualisiert Marked den Text auf einem gestalteten Titelbild. Ein Bild, das Sie auf das Feld ziehen, bleibt erhalten, solange die Datei noch vorhanden ist.
+Marked speichert Stil, Farben, Schrift und Bilder zusammen mit dem Dokument. Wenn Sie dieselbe Datei das nächste Mal als EPUB speichern, zeigt das Feld wieder dieses Coverbild, auch wenn Marked zwischendurch beendet war. Ändern Sie Titel oder Autor im Speicherdialog, passt Marked den Text auf einem gestalteten Coverbild an. Ein Bild, das Sie auf das Feld gezogen haben, bleibt erhalten, solange die Datei noch auf der Festplatte liegt.
 
 ## Gestaltung mit integrierten Stilen [styling-with-built-in-themes]
 
