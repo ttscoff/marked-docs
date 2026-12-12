@@ -122,7 +122,7 @@ With "Scroll to first edit" turned off, you can still press the "e" key at any t
 
 ## Autoscroll [autoscroll]
 
-See the dedicated [Autoscroll](Autoscroll.html) page. When using Autoscroll as a teleprompter, [special syntax can insert pauses](Special_Syntax.html#pauses).
+See the dedicated [Autoscroll](Autoscroll.html) topic. [Teleprompter](Teleprompter.html) is a preview mode with its own theme, [Follow Voice](Teleprompter.html#follow-voice), and [voice recording](Teleprompter.html#recording). [Special syntax can insert pauses](Special_Syntax.html#pauses).
 
 ## Zoom Overview [zoom-overview]
 

@@ -322,6 +322,20 @@ Sections:
     wiki_keywords:
     - book mode
     - page flip
+  - title: Teleprompter
+    file: Teleprompter
+    description: Teleprompter is a preview mode with a built-in large-type theme, play and pause, rewind, Follow Voice, and voice recording.
+    keywords:
+    - teleprompter
+    - follow voice
+    - microphone
+    - speech
+    - autoscroll
+    - reading
+    - scrolling
+    wiki_keywords:
+    - teleprompter
+    - follow voice
   - title: Ask About Document
     file: AI_Ask_About_Document
     description: Ask About Document uses Apple Intelligence and the on-device language model built into recent versions of macOS to summarize your Markdown preview and...

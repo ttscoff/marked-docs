@@ -122,6 +122,16 @@ Im Lesemodus springen `j`/`k` von Leseeinheit zu Leseeinheit statt zu scrollen, 
 | **c**/**C** | Kommentare und Fußnoten durchlaufen |
 [Lesemodus]
 
+### Teleprompter [teleprompter]
+
+Solange Teleprompter aktiv ist, startet oder pausiert die Leertaste Bildlauf, Stimme folgen und eine Aufnahme gemeinsam.
+
+| Tastenkürzel | Funktion |
+| ---: | :--- |
+| **Space** | Bildlauf, Stimme folgen und Aufnahme starten oder pausieren |
+| **{{esc}}** | Teleprompter verlassen |
+[Teleprompter]
+
 ### Inhaltsverzeichnis-Navigation [TableofContentsNavigation]
 
 Wenn das Inhaltsverzeichnis geöffnet ist, können Sie per Tastatur navigieren.

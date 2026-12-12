@@ -331,6 +331,20 @@ Sections:
     - lesen
     wiki_keywords:
     - buchmodus
+  - title: Teleprompter
+    file: Teleprompter
+    description: Teleprompter ist ein Vorschaumodus mit eingebautem Thema in großer Schrift, Wiedergabe und Pause, Zurückspulen, Stimme folgen und Sprachaufnahme.
+    keywords:
+    - teleprompter
+    - stimme folgen
+    - mikrofon
+    - sprache
+    - aufnahme
+    - autoscroll
+    - lesen
+    wiki_keywords:
+    - teleprompter
+    - stimme folgen
   - title: Dokument befragen
     file: AI_Ask_About_Document
     description: Dokument befragen nutzt Apple Intelligence und das geräteinterne Sprachmodell neuerer macOS-Versionen, um Ihre Markdown-Vorschau zusammenzufassen und ...

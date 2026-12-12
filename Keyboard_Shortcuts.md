@@ -122,6 +122,16 @@ While Reading Mode is active, `j`/`k` move by reading unit instead of scrolling,
 |                  **c**/**C** | Cycle comments and footnotes                  |
 [Reading Mode]
 
+### Teleprompter [teleprompter]
+
+While Teleprompter is on, Space plays or pauses the scroll, Follow Voice, and a recording together.
+
+| Shortcut | Function                                        |
+| -------: | :---------------------------------------------- |
+|  **Space** | Play or pause the scroll, Follow Voice, and a recording |
+| **{{esc}}** | Leave Teleprompter                           |
+[Teleprompter]
+
 ### Table of Contents Navigation [TableofContentsNavigation]
 
 When the Table of Contents is open, you can navigate via keyboard.

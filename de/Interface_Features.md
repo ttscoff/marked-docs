@@ -122,7 +122,7 @@ Ist „Zur ersten Bearbeitung scrollen“ deaktiviert, können Sie in der Vorsch
 
 ## Autoscroll [autoscroll]
 
-Siehe die eigene Seite [Autoscroll](Autoscroll.html). Wenn Sie Autoscroll als Teleprompter nutzen, lassen sich mit [spezieller Syntax](Special_Syntax.html#pauses) Pausen einfügen.
+Siehe das eigene Thema [Autoscroll](Autoscroll.html). [Teleprompter](Teleprompter.html) ist ein Vorschaumodus mit eigenem Thema, [Stimme folgen](Teleprompter.html#follow-voice) und [Sprachaufnahme](Teleprompter.html#recording). [Spezielle Syntax kann Pausen einfügen](Special_Syntax.html#pauses).
 
 ## Zoom-Übersicht [zoom-overview]
 

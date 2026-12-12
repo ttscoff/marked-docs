@@ -14,4 +14,4 @@ Return ({% kbd return %}) pauses or resumes scrolling.
 
 Press {% kbd s %} again, or Escape, to leave autoscroll mode.
 
-When using Marked like a teleprompter, you can add scripted pauses in the Markdown source&#8212;see [Autoscroll pauses](Special_Syntax.html#pauses) under [Marked Special Syntax](Special_Syntax.html).
+For a large-type layout, on-screen controls, [Follow Voice](Teleprompter.html#follow-voice), and [voice recording](Teleprompter.html#recording), use [Teleprompter](Teleprompter.html). Scripted pauses in the Markdown source still work there. See [Autoscroll pauses](Special_Syntax.html#pauses) under [Marked Special Syntax](Special_Syntax.html).
