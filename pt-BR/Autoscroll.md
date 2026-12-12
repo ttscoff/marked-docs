@@ -16,4 +16,4 @@ Return ({% kbd return %}) pausa ou retoma a rolagem.
 
 Pressione {% kbd s %} novamente ou Escape para sair do modo de rolagem automática.
 
-Ao usar Marcado como um teleprompter, você pode adicionar pausas com script na fonte do Markdown — consulte [Pausas de rolagem automática](Special_Syntax.html#pauses) em [Sintaxe especial marcada](Special_Syntax.html).
+Para tipo grande, controles na pré-visualização, [Seguir a voz](Teleprompter.html#follow-voice) e [gravação de voz](Teleprompter.html#recording), use o [Teleprompter](Teleprompter.html). As pausas com script na fonte Markdown continuam funcionando ali. Consulte [Pausas de rolagem automática](Special_Syntax.html#pauses) em [Sintaxe especial marcada](Special_Syntax.html).

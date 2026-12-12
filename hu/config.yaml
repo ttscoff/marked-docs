@@ -289,6 +289,17 @@ Sections:
     wiki_keywords:
     - automatikus görgetés
     - kihangosított görgetés
+  - title: Teleprompter
+    file: Teleprompter
+    description: A Teleprompter nagy betűs beépített témájú előnézeti mód, lejátszással és szünettel, visszatekeréssel, Hang követésével és hangfelvétellel.
+    keywords:
+    - teleprompter
+    - hang követése
+    - mikrofon
+    - felvétel
+    wiki_keywords:
+    - teleprompter
+    - hang követése
   - title: Gyorsolvasás
     file: Speed_Reading
     description: A Speed ​​Read egy RSVP-stílusú olvasási mód, amely egy-egy szót jelenít meg fókuszált fedvényben.

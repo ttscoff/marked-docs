@@ -106,6 +106,16 @@ Druk op "?" om op elk gewenst moment de volgende snelkoppelingen in het voorbeel
 |        **{{shift}}{{cmd}}F** | Focusweergave |
 [Voorbeeldnavigatie]
 
+### Teleprompter [teleprompter]
+
+Zolang Teleprompter aan staat, start of pauzeert de spatiebalk het scrollen, Stem volgen en een opname samen.
+
+| Snelkoppeling | Functie |
+| ---: | :--- |
+| **Space** | Scrollen, Stem volgen en een opname starten of pauzeren |
+| **{{esc}}** | Teleprompter sluiten |
+[Teleprompter]
+
 ### Inhoudsopgave Navigatie [TableofContentsNavigation]
 
 Wanneer de inhoudsopgave geopend is, kunt u via het toetsenbord navigeren.

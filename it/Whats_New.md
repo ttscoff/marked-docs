@@ -4,6 +4,7 @@
 
 Consulta il [registro completo delle modifiche](changelog.html) per maggiori dettagli.
 
+- [Gobbo elettronico](Teleprompter.html) dà all'anteprima un tema integrato a caratteri grandi, con play e pausa, riavvolgimento, [Segui la voce](Teleprompter.html#follow-voice) e [registrazione della voce](Teleprompter.html#recording)
 - Esportazione DOCX completamente riscritta con struttura valida, stili personalizzati, intestazioni e piè di pagina, conversione MathJax, rilevamento delle modifiche <-> CriticMarkup
 - Apri file DOCX, esporta Markdown pulito o DOCX pulito
 - Gestione CriticMarkup completamente riscritta, nessuna dipendenza dagli script

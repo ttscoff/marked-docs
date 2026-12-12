@@ -284,6 +284,17 @@ Sections:
     wiki_keywords:
     - desplazamiento automático
     - desplazamiento manos libres
+  - title: Teleprónter
+    file: Teleprompter
+    description: El teleprónter es un modo de vista previa con un tema integrado de tipo grande, reproducción y pausa, rebobinado, Seguir la voz y grabación de voz.
+    keywords:
+    - teleprónter
+    - seguir la voz
+    - micrófono
+    - grabación
+    wiki_keywords:
+    - teleprónter
+    - seguir la voz
   - title: Lectura rápida
     file: Speed_Reading
     description: Speed ​​Read es un modo de lectura de estilo RSVP que muestra una palabra a la vez en una superposición enfocada.

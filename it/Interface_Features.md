@@ -124,7 +124,7 @@ Con "Scorri fino alla prima modifica" disattivato, puoi comunque premere il tast
 
 ## Scorrimento automatico [autoscroll]
 
-Consulta la pagina dedicata [Autoscroll](Autoscroll.html). Quando si utilizza lo scorrimento automatico come teleprompter, [la sintassi speciale può inserire pause](Special_Syntax.html#pauses).
+Consulta il tema [Scorrimento automatico](Autoscroll.html). Il [Gobbo elettronico](Teleprompter.html) è una modalità di anteprima con un tema proprio, [Segui la voce](Teleprompter.html#follow-voice) e [registrazione della voce](Teleprompter.html#recording). [La sintassi speciale può inserire pause](Special_Syntax.html#pauses).
 
 ## Panoramica dello zoom [zoom-overview]
 

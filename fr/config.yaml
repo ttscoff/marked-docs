@@ -289,6 +289,17 @@ Sections:
     wiki_keywords:
     - défilement automatique
     - défilement mains libres
+  - title: Télésouffleur
+    file: Teleprompter
+    description: Le télésouffleur est un mode d'aperçu avec un thème intégré en grands caractères, lecture et pause, retour, Suivre la voix et enregistrement de la voix.
+    keywords:
+    - télésouffleur
+    - suivre la voix
+    - microphone
+    - enregistrement
+    wiki_keywords:
+    - télésouffleur
+    - suivre la voix
   - title: Lecture rapide
     file: Speed_Reading
     description: Speed ​​Read est un mode de lecture de style RSVP qui affiche un mot à la fois dans une superposition ciblée.

@@ -1,0 +1,223 @@
+# Marked Localization Update
+# Locale: nl (Dutch)
+# Feature: Teleprompter and Follow Voice
+# Generated: 2026-12-12
+# Machine translation. Correct the DRAFT lines and return this file.
+#
+# HOW TO TRANSLATE
+# ----------------
+# Fill in or correct the string on each line: "key" = "your translation";
+# Keep keys unchanged. Do not translate the product name Marked.
+#
+# Return this file with translations filled in (same filename).
+# We merge with: python3 scripts/merge_localization_updates.py <this-file>
+
+=== BEGIN MarkdownDocument.strings ===
+"tp.name" = "Teleprompter";
+# EN: Teleprompter
+# DRAFT: Teleprompter
+
+"tp.follow" = "Stem volgen";
+# EN: Follow Voice
+# DRAFT: Stem volgen
+
+"tp.follow.stop" = "Stem volgen stoppen";
+# EN: Stop Follow Voice
+# DRAFT: Stem volgen stoppen
+
+"tp.voice.noMic" = "Er is geen microfooningang beschikbaar.";
+# EN: No microphone input is available.
+# DRAFT: Er is geen microfooningang beschikbaar.
+
+"tp.voice.stopped" = "Spraakherkenning is gestopt. Start Stem volgen opnieuw om verder te gaan.";
+# EN: Speech recognition stopped. Start Follow Voice again to resume.
+# DRAFT: Spraakherkenning is gestopt. Start Stem volgen opnieuw om verder te gaan.
+
+"tp.voice.unavailable" = "Spraakherkenning op het apparaat is niet beschikbaar voor de huidige taal.";
+# EN: On-device speech recognition is unavailable for your current language.
+# DRAFT: Spraakherkenning op het apparaat is niet beschikbaar voor de huidige taal.
+
+"tp.voice.allowSpeech" = "Sta spraakherkenning voor Marked toe in Systeeminstellingen om je stem te volgen.";
+# EN: Allow speech recognition for Marked in System Settings to follow your voice.
+# DRAFT: Sta spraakherkenning voor Marked toe in Systeeminstellingen om je stem te volgen.
+
+"tp.voice.allowMic" = "Sta microfoontoegang voor Marked toe in Systeeminstellingen om je stem te volgen.";
+# EN: Allow microphone access for Marked in System Settings to follow your voice.
+# DRAFT: Sta microfoontoegang voor Marked toe in Systeeminstellingen om je stem te volgen.
+
+"tp.voice.needVertical" = "Open een voorbeeld dat verticaal scrolt en zet het script waar je wilt beginnen met lezen.";
+# EN: Open a vertically scrolling preview and position the script where you want to start reading.
+# DRAFT: Open een voorbeeld dat verticaal scrolt en zet het script waar je wilt beginnen met lezen.
+
+"tp.rec.saveTitle" = "Teleprompteropname bewaren";
+# EN: Save Teleprompter Recording
+# DRAFT: Teleprompteropname bewaren
+
+"tp.rec.saveMessage" = "Dit is de audio van de delen van het script die je hebt afgespeeld of hardop hebt gelezen.";
+# EN: This is the audio from the parts of the script you played or read aloud.
+# DRAFT: Dit is de audio van de delen van het script die je hebt afgespeeld of hardop hebt gelezen.
+
+"tp.rec.saveFailed" = "De opname kon daar niet worden bewaard. Hij staat nog op schijf.";
+# EN: Couldn't save the recording there. It is still on disk.
+# DRAFT: De opname kon daar niet worden bewaard. Hij staat nog op schijf.
+
+"tp.rec.saved" = "Opname bewaard.";
+# EN: Saved the recording.
+# DRAFT: Opname bewaard.
+
+"tp.rec.kept" = "Opname behouden.";
+# EN: Kept the recording.
+# DRAFT: Opname behouden.
+
+"tp.rec.choose" = "Kies";
+# EN: Choose
+# DRAFT: Kies
+
+"tp.rec.folderMessage" = "Marked bewaart teleprompteropnamen in deze map.";
+# EN: Marked saves teleprompter recordings in this folder.
+# DRAFT: Marked bewaart teleprompteropnamen in deze map.
+
+"tp.rec.mic" = "Microfoon";
+# EN: Microphone
+# DRAFT: Microfoon
+
+"tp.rec.startWith" = "Starten met";
+# EN: Start with
+# DRAFT: Starten met
+
+"tp.rec.countdown" = "Aftellen";
+# EN: Countdown
+# DRAFT: Aftellen
+
+"tp.rec.save" = "Opname bewaren";
+# EN: Save recording
+# DRAFT: Opname bewaren
+
+"tp.rec.systemDefault" = "Systeemstandaard";
+# EN: System Default
+# DRAFT: Systeemstandaard
+
+"tp.rec.autoscroll" = "Autoscroll";
+# EN: Autoscroll
+# DRAFT: Autoscroll
+
+"tp.rec.nothingElse" = "Niets anders";
+# EN: Nothing else
+# DRAFT: Niets anders
+
+"tp.rec.none" = "Geen";
+# EN: None
+# DRAFT: Geen
+
+"tp.rec.sec3" = "3 seconden";
+# EN: 3 seconds
+# DRAFT: 3 seconden
+
+"tp.rec.sec5" = "5 seconden";
+# EN: 5 seconds
+# DRAFT: 5 seconden
+
+"tp.rec.sec10" = "10 seconden";
+# EN: 10 seconds
+# DRAFT: 10 seconden
+
+"tp.rec.ask" = "Vragen als je klaar bent";
+# EN: Ask when finished
+# DRAFT: Vragen als je klaar bent
+
+"tp.rec.chosenFolder" = "Gekozen map";
+# EN: Chosen folder
+# DRAFT: Gekozen map
+
+"tp.rec.chooseEllipsis" = "Kies…";
+# EN: Choose…
+# DRAFT: Kies…
+
+"tp.rec.stopAtEnd" = "Opname stoppen aan het einde van het script";
+# EN: Stop recording at the end of the script
+# DRAFT: Opname stoppen aan het einde van het script
+
+"tp.rec.title" = "Opnemen";
+# EN: Record
+# DRAFT: Opnemen
+
+"tp.rec.explain" = "Kies hoe deze take moet starten. Daarna bedienen afspelen en pauzeren de opname.";
+# EN: Choose how this take should start. Play and pause control the recording after that.
+# DRAFT: Kies hoe deze take moet starten. Daarna bedienen afspelen en pauzeren de opname.
+
+"tp.rec.start" = "Start";
+# EN: Start
+# DRAFT: Start
+
+"tp.rec.cancel" = "Annuleer";
+# EN: Cancel
+# DRAFT: Annuleer
+
+"tp.rec.allowMic" = "Sta microfoontoegang voor Marked toe in Systeeminstellingen om op te nemen.";
+# EN: Allow microphone access for Marked in System Settings to record.
+# DRAFT: Sta microfoontoegang voor Marked toe in Systeeminstellingen om op te nemen.
+
+"tp.rec.couldntStart" = "Marked kon de opname niet starten.";
+# EN: Marked couldn't start the recording.
+# DRAFT: Marked kon de opname niet starten.
+
+"tp.rec.empty" = "Er is niets opgenomen.";
+# EN: Nothing was recorded.
+# DRAFT: Er is niets opgenomen.
+
+"tp.js.play" = "Afspelen";
+# EN: Play
+# DRAFT: Afspelen
+
+"tp.js.pause" = "Pauze";
+# EN: Pause
+# DRAFT: Pauze
+
+"tp.js.rewind" = "Terugspoelen";
+# EN: Rewind
+# DRAFT: Terugspoelen
+
+"tp.js.record" = "Opnemen";
+# EN: Record
+# DRAFT: Opnemen
+
+"tp.js.stopRecording" = "Opname stoppen";
+# EN: Stop Recording
+# DRAFT: Opname stoppen
+
+"tp.js.recordingPaused" = "Opname gepauzeerd";
+# EN: Recording Paused
+# DRAFT: Opname gepauzeerd
+
+"tp.js.exit" = "Sluiten";
+# EN: Exit
+# DRAFT: Sluiten
+
+"tp.js.slower" = "Langzamer";
+# EN: Slower
+# DRAFT: Langzamer
+
+"tp.js.faster" = "Sneller";
+# EN: Faster
+# DRAFT: Sneller
+
+"tp.js.elapsed" = "Verstreken";
+# EN: Elapsed
+# DRAFT: Verstreken
+
+=== END MarkdownDocument.strings ===
+
+=== BEGIN MainMenu.strings ===
+"MkTP-Pvw-Main.title" = "Teleprompter";
+# EN: Teleprompter
+# DRAFT: Teleprompter
+
+"MkTP-Pvw-MAS.title" = "Teleprompter";
+# EN: Teleprompter
+# DRAFT: Teleprompter
+
+"MkTP-Pvw-Set.title" = "Teleprompter";
+# EN: Teleprompter
+# DRAFT: Teleprompter
+
+=== END MainMenu.strings ===

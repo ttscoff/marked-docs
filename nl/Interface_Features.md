@@ -122,7 +122,7 @@ Als "Scroll naar eerste bewerking" is uitgeschakeld, kunt u in het voorbeeld nog
 
 ## Automatisch scrollen [autoscroll]
 
-Zie de speciale [Autoscroll](Autoscroll.html) pagina. Wanneer u Autoscroll als teleprompter gebruikt, [special syntax can insert pauses](Special_Syntax.html#pauses).
+Zie het onderwerp [Autoscroll](Autoscroll.html). [Teleprompter](Teleprompter.html) is een voorbeeldmodus met een eigen thema, [Stem volgen](Teleprompter.html#follow-voice) en [spraakopname](Teleprompter.html#recording). [Speciale syntaxis kan pauzes invoegen](Special_Syntax.html#pauses).
 
 ## Zoomoverzicht [zoom-overview]
 

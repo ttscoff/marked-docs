@@ -120,6 +120,16 @@ Mentre la modalità di lettura è attiva, `j`/`k` si spostano di un'unità di le
 |                  **c**/**C** | Scorre commenti e note                            |
 [Modalità di lettura]
 
+### Gobbo elettronico [teleprompter]
+
+Con il gobbo attivo, la barra spaziatrice avvia o mette in pausa lo scorrimento, Segui la voce e una registrazione insieme.
+
+| Scorciatoia | Funzione |
+| ---: | :--- |
+| **Space** | Avviare o mettere in pausa lo scorrimento, Segui la voce e una registrazione |
+| **{{esc}}** | Uscire dal gobbo |
+[Gobbo elettronico]
+
 ### Navigazione del sommario [TableofContentsNavigation]
 
 Quando il sommario è aperto, è possibile navigare tramite tastiera.

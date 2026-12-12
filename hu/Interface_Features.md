@@ -124,7 +124,7 @@ Ha a „Görgetés az első szerkesztéshez” funkció ki van kapcsolva, az el�
 
 ## Automatikus görgetés [autoscroll]
 
-Lásd a dedikált [Autoscroll](Autoscroll.html) oldalt. Ha az Autoscrollt teleprompterként használja, [a speciális szintaxis szüneteket szúrhat be](Special_Syntax.html#pauses).
+Lásd az [Automatikus görgetés](Autoscroll.html) témát. A [Teleprompter](Teleprompter.html) saját témájú előnézeti mód, [Hang követésével](Teleprompter.html#follow-voice) és [hangfelvétellel](Teleprompter.html#recording). [A speciális szintaxis szüneteket szúrhat be](Special_Syntax.html#pauses).
 
 ## Nagyítás áttekintése [zoom-overview]
 

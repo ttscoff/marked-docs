@@ -108,6 +108,16 @@ Nyomja meg a "?" bármikor megtekintheti a következő parancsikonokat az Előn�
 |        **{{shift}}{{cmd}}F** | Fókusz nézet |
 [Navigáció előnézete]
 
+### Teleprompter [teleprompter]
+
+Amíg a Teleprompter aktív, a szóköz együtt indítja vagy szünetelteti a görgetést, a Hang követését és a felvételt.
+
+| Billentyű | Funkció |
+| ---: | :--- |
+| **Space** | Görgetés, Hang követése és felvétel indítása vagy szüneteltetése |
+| **{{esc}}** | Kilépés a Teleprompterből |
+[Teleprompter]
+
 ### Tartalomjegyzék Navigáció [TableofContentsNavigation]
 
 Amikor a tartalomjegyzék meg van nyitva, a billentyűzet segítségével navigálhat.

@@ -289,6 +289,17 @@ Sections:
     wiki_keywords:
     - rolagem automática
     - rolagem com as mãos livres
+  - title: Teleprompter
+    file: Teleprompter
+    description: O teleprompter é um modo de pré-visualização com tema embutido em tipo grande, reproduzir e pausar, retroceder, Seguir a voz e gravação de voz.
+    keywords:
+    - teleprompter
+    - seguir a voz
+    - microfone
+    - gravação
+    wiki_keywords:
+    - teleprompter
+    - seguir a voz
   - title: Leitura rápida
     file: Speed_Reading
     description: Speed ​​Read é um modo de leitura no estilo RSVP que exibe uma palavra por vez em uma sobreposição focada.

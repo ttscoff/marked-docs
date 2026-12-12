@@ -124,7 +124,7 @@ Con "Desplazarse a la primera edición" desactivado, aún puedes presionar la te
 
 ## Desplazamiento automático [autoscroll]
 
-Consulte la página dedicada [Desplazamiento automático](Autoscroll.html). Cuando se utiliza el desplazamiento automático como teleprompter, [la sintaxis especial puede insertar pausas](Special_Syntax.html#pauses).
+Consulte el tema [Desplazamiento automático](Autoscroll.html). [Teleprónter](Teleprompter.html) es un modo de vista previa con su propio tema, [Seguir la voz](Teleprompter.html#follow-voice) y [grabación de voz](Teleprompter.html#recording). [La sintaxis especial puede insertar pausas](Special_Syntax.html#pauses).
 
 ## Descripción general de zoom [zoom-overview]
 

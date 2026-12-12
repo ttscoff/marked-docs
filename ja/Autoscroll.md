@@ -16,4 +16,4 @@
 
 自動スクロール モードを終了するには、もう一度 {% kbd s %} を押すか、Esc キーを押します。
 
-Marked をテレプロンプターのように使用する場合、Markdown ソースにスクリプトによる一時停止を追加できます。[Marked Special Syntax](Special_Syntax.html) の [Autoscroll Pauses](Special_Syntax.html#pauses) を参照してください。
+大きな文字、プレビュー上の操作、[音声に合わせる](Teleprompter.html#follow-voice)、[音声の録音](Teleprompter.html#recording) には [テレプロンプター](Teleprompter.html) を使います。Markdown ソースの時間指定の一時停止はそこでも使えます。[特別な構文](Special_Syntax.html) の [自動スクロールの一時停止](Special_Syntax.html#pauses) を見てください。

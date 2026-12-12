@@ -120,6 +120,16 @@ Mientras el modo de lectura está activo, `j`/`k` avanzan por unidad de lectura 
 |                  **c**/**C** | Recorrer comentarios y notas                      |
 [Modo de lectura]
 
+### Teleprónter [teleprompter]
+
+Mientras el teleprónter está activo, la barra espaciadora reproduce o pausa el desplazamiento, Seguir la voz y una grabación a la vez.
+
+| Atajo | Función |
+| ---: | :--- |
+| **Space** | Reproducir o pausar el desplazamiento, Seguir la voz y una grabación |
+| **{{esc}}** | Salir del teleprónter |
+[Teleprónter]
+
 ### Navegación por la tabla de contenidos [TableofContentsNavigation]
 
 Cuando la tabla de contenido está abierta, puede navegar mediante el teclado.

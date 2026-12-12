@@ -14,4 +14,4 @@ Return ({% kbd return %}) pauzeert of hervat het scrollen.
 
 Druk nogmaals op {% kbd s %} of op Escape om de autoscroll-modus te verlaten.
 
-Wanneer je Marked als een teleprompter gebruikt, kun je scriptpauzes toevoegen in de Markdown bron, zie [Autoscroll pauses](Special_Syntax.html#pauses) onder [Marked Special Syntax](Special_Syntax.html).
+Voor grote letters, knoppen op het voorbeeld, [Stem volgen](Teleprompter.html#follow-voice) en [spraakopname](Teleprompter.html#recording) gebruik je [Teleprompter](Teleprompter.html). Scriptpauzes in de Markdown-bron werken daar nog. Zie [Autoscroll-pauzes](Special_Syntax.html#pauses) onder [Marked Special Syntax](Special_Syntax.html).
