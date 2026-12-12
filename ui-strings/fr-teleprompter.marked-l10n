@@ -61,9 +61,9 @@
 # EN: Couldn't save the recording there. It is still on disk.
 # DRAFT: Impossible d'enregistrer le fichier à cet endroit. Il est toujours sur le disque.
 
-"tp.rec.saved" = "Enregistrement terminé.";
+"tp.rec.saved" = "Enregistrement sauvegardé.";
 # EN: Saved the recording.
-# DRAFT: Enregistrement terminé.
+# DRAFT: Enregistrement sauvegardé.
 
 "tp.rec.kept" = "Enregistrement conservé.";
 # EN: Kept the recording.
