@@ -167,7 +167,7 @@ Siehe das eigene Thema [Autoscroll](Autoscroll.html). [Teleprompter](Teleprompte
 
 === LOCATION 4 ===
 File: de/Keyboard_Shortcuts.md
-Insert after [Lesemodus] and before Inhaltsverzeichnis-Navigation.
+Replace the existing Teleprompter section after [Lesemodus] and before Inhaltsverzeichnis-Navigation.
 
 === ENGLISH TARGET ===
 ### Teleprompter [teleprompter]
