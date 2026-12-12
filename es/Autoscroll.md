@@ -16,4 +16,4 @@ Retorno ({% kbd return %}) pausa o reanuda el desplazamiento.
 
 Presione {% kbd s %} nuevamente o Escape para salir del modo de desplazamiento automático.
 
-Cuando utilice Marked como un teleprompter, puede agregar pausas programadas en la fuente de Markdown; consulte [Pausas de desplazamiento automático](Special_Syntax.html#pauses) en [Sintaxis especial de Marked](Special_Syntax.html).
+Para un tipo grande, controles en la vista previa, [Seguir la voz](Teleprompter.html#follow-voice) y [grabación de voz](Teleprompter.html#recording), use [Teleprónter](Teleprompter.html). Las pausas programadas en el Markdown siguen funcionando allí. Consulte [Pausas de desplazamiento automático](Special_Syntax.html#pauses) en [Sintaxis especial de Marked](Special_Syntax.html).

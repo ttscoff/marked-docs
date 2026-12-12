@@ -1,0 +1,223 @@
+# Marked Localization Update
+# Locale: it (Italian)
+# Feature: Teleprompter and Follow Voice
+# Generated: 2026-12-12
+# Machine translation. Correct the DRAFT lines and return this file.
+#
+# HOW TO TRANSLATE
+# ----------------
+# Fill in or correct the string on each line: "key" = "your translation";
+# Keep keys unchanged. Do not translate the product name Marked.
+#
+# Return this file with translations filled in (same filename).
+# We merge with: python3 scripts/merge_localization_updates.py <this-file>
+
+=== BEGIN MarkdownDocument.strings ===
+"tp.name" = "Gobbo elettronico";
+# EN: Teleprompter
+# DRAFT: Gobbo elettronico
+
+"tp.follow" = "Segui la voce";
+# EN: Follow Voice
+# DRAFT: Segui la voce
+
+"tp.follow.stop" = "Interrompi Segui la voce";
+# EN: Stop Follow Voice
+# DRAFT: Interrompi Segui la voce
+
+"tp.voice.noMic" = "Nessun ingresso microfono disponibile.";
+# EN: No microphone input is available.
+# DRAFT: Nessun ingresso microfono disponibile.
+
+"tp.voice.stopped" = "Il riconoscimento vocale si è interrotto. Avvia di nuovo Segui la voce per continuare.";
+# EN: Speech recognition stopped. Start Follow Voice again to resume.
+# DRAFT: Il riconoscimento vocale si è interrotto. Avvia di nuovo Segui la voce per continuare.
+
+"tp.voice.unavailable" = "Il riconoscimento vocale sul dispositivo non è disponibile per la lingua attuale.";
+# EN: On-device speech recognition is unavailable for your current language.
+# DRAFT: Il riconoscimento vocale sul dispositivo non è disponibile per la lingua attuale.
+
+"tp.voice.allowSpeech" = "Consenti il riconoscimento vocale a Marked in Impostazioni di Sistema per seguire la tua voce.";
+# EN: Allow speech recognition for Marked in System Settings to follow your voice.
+# DRAFT: Consenti il riconoscimento vocale a Marked in Impostazioni di Sistema per seguire la tua voce.
+
+"tp.voice.allowMic" = "Consenti l'accesso al microfono a Marked in Impostazioni di Sistema per seguire la tua voce.";
+# EN: Allow microphone access for Marked in System Settings to follow your voice.
+# DRAFT: Consenti l'accesso al microfono a Marked in Impostazioni di Sistema per seguire la tua voce.
+
+"tp.voice.needVertical" = "Apri un'anteprima con scorrimento verticale e posiziona il copione nel punto in cui vuoi iniziare a leggere.";
+# EN: Open a vertically scrolling preview and position the script where you want to start reading.
+# DRAFT: Apri un'anteprima con scorrimento verticale e posiziona il copione nel punto in cui vuoi iniziare a leggere.
+
+"tp.rec.saveTitle" = "Salva registrazione del gobbo";
+# EN: Save Teleprompter Recording
+# DRAFT: Salva registrazione del gobbo
+
+"tp.rec.saveMessage" = "Questo è l'audio delle parti del copione che hai riprodotto o letto ad alta voce.";
+# EN: This is the audio from the parts of the script you played or read aloud.
+# DRAFT: Questo è l'audio delle parti del copione che hai riprodotto o letto ad alta voce.
+
+"tp.rec.saveFailed" = "Impossibile salvare la registrazione in quella posizione. Il file è ancora sul disco.";
+# EN: Couldn't save the recording there. It is still on disk.
+# DRAFT: Impossibile salvare la registrazione in quella posizione. Il file è ancora sul disco.
+
+"tp.rec.saved" = "Registrazione salvata.";
+# EN: Saved the recording.
+# DRAFT: Registrazione salvata.
+
+"tp.rec.kept" = "Registrazione conservata.";
+# EN: Kept the recording.
+# DRAFT: Registrazione conservata.
+
+"tp.rec.choose" = "Scegli";
+# EN: Choose
+# DRAFT: Scegli
+
+"tp.rec.folderMessage" = "Marked salva le registrazioni del gobbo in questa cartella.";
+# EN: Marked saves teleprompter recordings in this folder.
+# DRAFT: Marked salva le registrazioni del gobbo in questa cartella.
+
+"tp.rec.mic" = "Microfono";
+# EN: Microphone
+# DRAFT: Microfono
+
+"tp.rec.startWith" = "Inizia con";
+# EN: Start with
+# DRAFT: Inizia con
+
+"tp.rec.countdown" = "Conto alla rovescia";
+# EN: Countdown
+# DRAFT: Conto alla rovescia
+
+"tp.rec.save" = "Salva registrazione";
+# EN: Save recording
+# DRAFT: Salva registrazione
+
+"tp.rec.systemDefault" = "Predefinito di sistema";
+# EN: System Default
+# DRAFT: Predefinito di sistema
+
+"tp.rec.autoscroll" = "Scorrimento automatico";
+# EN: Autoscroll
+# DRAFT: Scorrimento automatico
+
+"tp.rec.nothingElse" = "Nient'altro";
+# EN: Nothing else
+# DRAFT: Nient'altro
+
+"tp.rec.none" = "Nessuno";
+# EN: None
+# DRAFT: Nessuno
+
+"tp.rec.sec3" = "3 secondi";
+# EN: 3 seconds
+# DRAFT: 3 secondi
+
+"tp.rec.sec5" = "5 secondi";
+# EN: 5 seconds
+# DRAFT: 5 secondi
+
+"tp.rec.sec10" = "10 secondi";
+# EN: 10 seconds
+# DRAFT: 10 secondi
+
+"tp.rec.ask" = "Chiedi al termine";
+# EN: Ask when finished
+# DRAFT: Chiedi al termine
+
+"tp.rec.chosenFolder" = "Cartella scelta";
+# EN: Chosen folder
+# DRAFT: Cartella scelta
+
+"tp.rec.chooseEllipsis" = "Scegli…";
+# EN: Choose…
+# DRAFT: Scegli…
+
+"tp.rec.stopAtEnd" = "Interrompi la registrazione alla fine del copione";
+# EN: Stop recording at the end of the script
+# DRAFT: Interrompi la registrazione alla fine del copione
+
+"tp.rec.title" = "Registra";
+# EN: Record
+# DRAFT: Registra
+
+"tp.rec.explain" = "Scegli come deve iniziare questa take. Poi play e pausa controllano la registrazione.";
+# EN: Choose how this take should start. Play and pause control the recording after that.
+# DRAFT: Scegli come deve iniziare questa take. Poi play e pausa controllano la registrazione.
+
+"tp.rec.start" = "Avvia";
+# EN: Start
+# DRAFT: Avvia
+
+"tp.rec.cancel" = "Annulla";
+# EN: Cancel
+# DRAFT: Annulla
+
+"tp.rec.allowMic" = "Consenti l'accesso al microfono a Marked in Impostazioni di Sistema per registrare.";
+# EN: Allow microphone access for Marked in System Settings to record.
+# DRAFT: Consenti l'accesso al microfono a Marked in Impostazioni di Sistema per registrare.
+
+"tp.rec.couldntStart" = "Marked non è riuscito ad avviare la registrazione.";
+# EN: Marked couldn't start the recording.
+# DRAFT: Marked non è riuscito ad avviare la registrazione.
+
+"tp.rec.empty" = "Non è stato registrato nulla.";
+# EN: Nothing was recorded.
+# DRAFT: Non è stato registrato nulla.
+
+"tp.js.play" = "Play";
+# EN: Play
+# DRAFT: Play
+
+"tp.js.pause" = "Pausa";
+# EN: Pause
+# DRAFT: Pausa
+
+"tp.js.rewind" = "Riavvolgi";
+# EN: Rewind
+# DRAFT: Riavvolgi
+
+"tp.js.record" = "Registra";
+# EN: Record
+# DRAFT: Registra
+
+"tp.js.stopRecording" = "Interrompi registrazione";
+# EN: Stop Recording
+# DRAFT: Interrompi registrazione
+
+"tp.js.recordingPaused" = "Registrazione in pausa";
+# EN: Recording Paused
+# DRAFT: Registrazione in pausa
+
+"tp.js.exit" = "Esci";
+# EN: Exit
+# DRAFT: Esci
+
+"tp.js.slower" = "Più lento";
+# EN: Slower
+# DRAFT: Più lento
+
+"tp.js.faster" = "Più veloce";
+# EN: Faster
+# DRAFT: Più veloce
+
+"tp.js.elapsed" = "Trascorso";
+# EN: Elapsed
+# DRAFT: Trascorso
+
+=== END MarkdownDocument.strings ===
+
+=== BEGIN MainMenu.strings ===
+"MkTP-Pvw-Main.title" = "Gobbo elettronico";
+# EN: Teleprompter
+# DRAFT: Gobbo elettronico
+
+"MkTP-Pvw-MAS.title" = "Gobbo elettronico";
+# EN: Teleprompter
+# DRAFT: Gobbo elettronico
+
+"MkTP-Pvw-Set.title" = "Gobbo elettronico";
+# EN: Teleprompter
+# DRAFT: Gobbo elettronico
+
+=== END MainMenu.strings ===

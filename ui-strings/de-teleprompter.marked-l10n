@@ -1,0 +1,223 @@
+# Marked Localization Update
+# Locale: de (German)
+# Feature: Teleprompter and Follow Voice
+# Generated: 2026-12-12
+# Machine translation. Correct the DRAFT lines and return this file.
+#
+# HOW TO TRANSLATE
+# ----------------
+# Fill in or correct the string on each line: "key" = "your translation";
+# Keep keys unchanged. Do not translate the product name Marked.
+#
+# Return this file with translations filled in (same filename).
+# We merge with: python3 scripts/merge_localization_updates.py <this-file>
+
+=== BEGIN MarkdownDocument.strings ===
+"tp.name" = "Teleprompter";
+# EN: Teleprompter
+# DRAFT: Teleprompter
+
+"tp.follow" = "Stimme folgen";
+# EN: Follow Voice
+# DRAFT: Stimme folgen
+
+"tp.follow.stop" = "Stimme folgen beenden";
+# EN: Stop Follow Voice
+# DRAFT: Stimme folgen beenden
+
+"tp.voice.noMic" = "Es ist kein Mikrofoneingang verfügbar.";
+# EN: No microphone input is available.
+# DRAFT: Es ist kein Mikrofoneingang verfügbar.
+
+"tp.voice.stopped" = "Die Spracherkennung wurde beendet. Starten Sie Stimme folgen erneut, um fortzufahren.";
+# EN: Speech recognition stopped. Start Follow Voice again to resume.
+# DRAFT: Die Spracherkennung wurde beendet. Starten Sie Stimme folgen erneut, um fortzufahren.
+
+"tp.voice.unavailable" = "Die Spracherkennung auf dem Gerät ist für die aktuelle Sprache nicht verfügbar.";
+# EN: On-device speech recognition is unavailable for your current language.
+# DRAFT: Die Spracherkennung auf dem Gerät ist für die aktuelle Sprache nicht verfügbar.
+
+"tp.voice.allowSpeech" = "Erlauben Sie Marked in den Systemeinstellungen die Spracherkennung, damit Ihre Stimme verfolgt werden kann.";
+# EN: Allow speech recognition for Marked in System Settings to follow your voice.
+# DRAFT: Erlauben Sie Marked in den Systemeinstellungen die Spracherkennung, damit Ihre Stimme verfolgt werden kann.
+
+"tp.voice.allowMic" = "Erlauben Sie Marked in den Systemeinstellungen den Mikrofonzugriff, damit Ihre Stimme verfolgt werden kann.";
+# EN: Allow microphone access for Marked in System Settings to follow your voice.
+# DRAFT: Erlauben Sie Marked in den Systemeinstellungen den Mikrofonzugriff, damit Ihre Stimme verfolgt werden kann.
+
+"tp.voice.needVertical" = "Öffnen Sie eine vertikal scrollende Vorschau und setzen Sie das Skript an die Stelle, an der Sie zu lesen beginnen möchten.";
+# EN: Open a vertically scrolling preview and position the script where you want to start reading.
+# DRAFT: Öffnen Sie eine vertikal scrollende Vorschau und setzen Sie das Skript an die Stelle, an der Sie zu lesen beginnen möchten.
+
+"tp.rec.saveTitle" = "Teleprompter-Aufnahme sichern";
+# EN: Save Teleprompter Recording
+# DRAFT: Teleprompter-Aufnahme sichern
+
+"tp.rec.saveMessage" = "Das ist der Ton der Stellen, die Sie abgespielt oder laut gelesen haben.";
+# EN: This is the audio from the parts of the script you played or read aloud.
+# DRAFT: Das ist der Ton der Stellen, die Sie abgespielt oder laut gelesen haben.
+
+"tp.rec.saveFailed" = "Die Aufnahme konnte dort nicht gesichert werden. Sie liegt weiterhin auf dem Datenträger.";
+# EN: Couldn't save the recording there. It is still on disk.
+# DRAFT: Die Aufnahme konnte dort nicht gesichert werden. Sie liegt weiterhin auf dem Datenträger.
+
+"tp.rec.saved" = "Aufnahme gesichert.";
+# EN: Saved the recording.
+# DRAFT: Aufnahme gesichert.
+
+"tp.rec.kept" = "Aufnahme behalten.";
+# EN: Kept the recording.
+# DRAFT: Aufnahme behalten.
+
+"tp.rec.choose" = "Auswählen";
+# EN: Choose
+# DRAFT: Auswählen
+
+"tp.rec.folderMessage" = "Marked sichert Teleprompter-Aufnahmen in diesem Ordner.";
+# EN: Marked saves teleprompter recordings in this folder.
+# DRAFT: Marked sichert Teleprompter-Aufnahmen in diesem Ordner.
+
+"tp.rec.mic" = "Mikrofon";
+# EN: Microphone
+# DRAFT: Mikrofon
+
+"tp.rec.startWith" = "Starten mit";
+# EN: Start with
+# DRAFT: Starten mit
+
+"tp.rec.countdown" = "Countdown";
+# EN: Countdown
+# DRAFT: Countdown
+
+"tp.rec.save" = "Aufnahme sichern";
+# EN: Save recording
+# DRAFT: Aufnahme sichern
+
+"tp.rec.systemDefault" = "Systemstandard";
+# EN: System Default
+# DRAFT: Systemstandard
+
+"tp.rec.autoscroll" = "Autoscroll";
+# EN: Autoscroll
+# DRAFT: Autoscroll
+
+"tp.rec.nothingElse" = "Sonst nichts";
+# EN: Nothing else
+# DRAFT: Sonst nichts
+
+"tp.rec.none" = "Keiner";
+# EN: None
+# DRAFT: Keiner
+
+"tp.rec.sec3" = "3 Sekunden";
+# EN: 3 seconds
+# DRAFT: 3 Sekunden
+
+"tp.rec.sec5" = "5 Sekunden";
+# EN: 5 seconds
+# DRAFT: 5 Sekunden
+
+"tp.rec.sec10" = "10 Sekunden";
+# EN: 10 seconds
+# DRAFT: 10 Sekunden
+
+"tp.rec.ask" = "Beim Beenden fragen";
+# EN: Ask when finished
+# DRAFT: Beim Beenden fragen
+
+"tp.rec.chosenFolder" = "Gewählter Ordner";
+# EN: Chosen folder
+# DRAFT: Gewählter Ordner
+
+"tp.rec.chooseEllipsis" = "Auswählen…";
+# EN: Choose…
+# DRAFT: Auswählen…
+
+"tp.rec.stopAtEnd" = "Aufnahme am Ende des Skripts beenden";
+# EN: Stop recording at the end of the script
+# DRAFT: Aufnahme am Ende des Skripts beenden
+
+"tp.rec.title" = "Aufnehmen";
+# EN: Record
+# DRAFT: Aufnehmen
+
+"tp.rec.explain" = "Legen Sie fest, wie diese Aufnahme starten soll. Danach steuern Wiedergabe und Pause die Aufnahme.";
+# EN: Choose how this take should start. Play and pause control the recording after that.
+# DRAFT: Legen Sie fest, wie diese Aufnahme starten soll. Danach steuern Wiedergabe und Pause die Aufnahme.
+
+"tp.rec.start" = "Start";
+# EN: Start
+# DRAFT: Start
+
+"tp.rec.cancel" = "Abbrechen";
+# EN: Cancel
+# DRAFT: Abbrechen
+
+"tp.rec.allowMic" = "Erlauben Sie Marked in den Systemeinstellungen den Mikrofonzugriff, um aufzunehmen.";
+# EN: Allow microphone access for Marked in System Settings to record.
+# DRAFT: Erlauben Sie Marked in den Systemeinstellungen den Mikrofonzugriff, um aufzunehmen.
+
+"tp.rec.couldntStart" = "Marked konnte die Aufnahme nicht starten.";
+# EN: Marked couldn't start the recording.
+# DRAFT: Marked konnte die Aufnahme nicht starten.
+
+"tp.rec.empty" = "Es wurde nichts aufgenommen.";
+# EN: Nothing was recorded.
+# DRAFT: Es wurde nichts aufgenommen.
+
+"tp.js.play" = "Wiedergabe";
+# EN: Play
+# DRAFT: Wiedergabe
+
+"tp.js.pause" = "Pause";
+# EN: Pause
+# DRAFT: Pause
+
+"tp.js.rewind" = "Zurückspulen";
+# EN: Rewind
+# DRAFT: Zurückspulen
+
+"tp.js.record" = "Aufnehmen";
+# EN: Record
+# DRAFT: Aufnehmen
+
+"tp.js.stopRecording" = "Aufnahme beenden";
+# EN: Stop Recording
+# DRAFT: Aufnahme beenden
+
+"tp.js.recordingPaused" = "Aufnahme pausiert";
+# EN: Recording Paused
+# DRAFT: Aufnahme pausiert
+
+"tp.js.exit" = "Beenden";
+# EN: Exit
+# DRAFT: Beenden
+
+"tp.js.slower" = "Langsamer";
+# EN: Slower
+# DRAFT: Langsamer
+
+"tp.js.faster" = "Schneller";
+# EN: Faster
+# DRAFT: Schneller
+
+"tp.js.elapsed" = "Verstrichen";
+# EN: Elapsed
+# DRAFT: Verstrichen
+
+=== END MarkdownDocument.strings ===
+
+=== BEGIN MainMenu.strings ===
+"MkTP-Pvw-Main.title" = "Teleprompter";
+# EN: Teleprompter
+# DRAFT: Teleprompter
+
+"MkTP-Pvw-MAS.title" = "Teleprompter";
+# EN: Teleprompter
+# DRAFT: Teleprompter
+
+"MkTP-Pvw-Set.title" = "Teleprompter";
+# EN: Teleprompter
+# DRAFT: Teleprompter
+
+=== END MainMenu.strings ===

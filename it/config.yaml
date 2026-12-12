@@ -289,6 +289,17 @@ Sections:
     wiki_keywords:
     - scorrimento automatico
     - scorrimento a mani libere
+  - title: Gobbo elettronico
+    file: Teleprompter
+    description: Il gobbo elettronico è una modalità di anteprima con un tema integrato a caratteri grandi, play e pausa, riavvolgimento, Segui la voce e registrazione della voce.
+    keywords:
+    - gobbo elettronico
+    - segui la voce
+    - microfono
+    - registrazione
+    wiki_keywords:
+    - gobbo elettronico
+    - segui la voce
   - title: Lettura veloce
     file: Speed_Reading
     description: Speed ​​Read è una modalità di lettura in stile RSVP che visualizza una parola alla volta in una sovrapposizione focalizzata.

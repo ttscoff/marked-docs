@@ -1,0 +1,223 @@
+# Marked Localization Update
+# Locale: zh-Hant (Traditional Chinese)
+# Feature: Teleprompter and Follow Voice
+# Generated: 2026-12-12
+# Machine translation. Correct the DRAFT lines and return this file.
+#
+# HOW TO TRANSLATE
+# ----------------
+# Fill in or correct the string on each line: "key" = "your translation";
+# Keep keys unchanged. Do not translate the product name Marked.
+#
+# Return this file with translations filled in (same filename).
+# We merge with: python3 scripts/merge_localization_updates.py <this-file>
+
+=== BEGIN MarkdownDocument.strings ===
+"tp.name" = "提詞器";
+# EN: Teleprompter
+# DRAFT: 提詞器
+
+"tp.follow" = "跟隨語音";
+# EN: Follow Voice
+# DRAFT: 跟隨語音
+
+"tp.follow.stop" = "停止跟隨語音";
+# EN: Stop Follow Voice
+# DRAFT: 停止跟隨語音
+
+"tp.voice.noMic" = "沒有可用的麥克風輸入。";
+# EN: No microphone input is available.
+# DRAFT: 沒有可用的麥克風輸入。
+
+"tp.voice.stopped" = "語音辨識已停止。請再次開始跟隨語音以繼續。";
+# EN: Speech recognition stopped. Start Follow Voice again to resume.
+# DRAFT: 語音辨識已停止。請再次開始跟隨語音以繼續。
+
+"tp.voice.unavailable" = "目前的語言無法使用這台 Mac 上的語音辨識。";
+# EN: On-device speech recognition is unavailable for your current language.
+# DRAFT: 目前的語言無法使用這台 Mac 上的語音辨識。
+
+"tp.voice.allowSpeech" = "請在系統設定中允許 Marked 使用語音辨識，以便跟隨你的聲音。";
+# EN: Allow speech recognition for Marked in System Settings to follow your voice.
+# DRAFT: 請在系統設定中允許 Marked 使用語音辨識，以便跟隨你的聲音。
+
+"tp.voice.allowMic" = "請在系統設定中允許 Marked 使用麥克風，以便跟隨你的聲音。";
+# EN: Allow microphone access for Marked in System Settings to follow your voice.
+# DRAFT: 請在系統設定中允許 Marked 使用麥克風，以便跟隨你的聲音。
+
+"tp.voice.needVertical" = "請打開可垂直捲動的預覽，並把稿子定位到你要開始朗讀的位置。";
+# EN: Open a vertically scrolling preview and position the script where you want to start reading.
+# DRAFT: 請打開可垂直捲動的預覽，並把稿子定位到你要開始朗讀的位置。
+
+"tp.rec.saveTitle" = "儲存提詞器錄音";
+# EN: Save Teleprompter Recording
+# DRAFT: 儲存提詞器錄音
+
+"tp.rec.saveMessage" = "這是你播放或出聲朗讀過的那部分稿子的音訊。";
+# EN: This is the audio from the parts of the script you played or read aloud.
+# DRAFT: 這是你播放或出聲朗讀過的那部分稿子的音訊。
+
+"tp.rec.saveFailed" = "無法把錄音儲存到那裡。檔案仍在磁碟上。";
+# EN: Couldn't save the recording there. It is still on disk.
+# DRAFT: 無法把錄音儲存到那裡。檔案仍在磁碟上。
+
+"tp.rec.saved" = "已儲存錄音。";
+# EN: Saved the recording.
+# DRAFT: 已儲存錄音。
+
+"tp.rec.kept" = "已保留錄音。";
+# EN: Kept the recording.
+# DRAFT: 已保留錄音。
+
+"tp.rec.choose" = "選擇";
+# EN: Choose
+# DRAFT: 選擇
+
+"tp.rec.folderMessage" = "Marked 會把提詞器錄音儲存到這個檔案夾。";
+# EN: Marked saves teleprompter recordings in this folder.
+# DRAFT: Marked 會把提詞器錄音儲存到這個檔案夾。
+
+"tp.rec.mic" = "麥克風";
+# EN: Microphone
+# DRAFT: 麥克風
+
+"tp.rec.startWith" = "開始方式";
+# EN: Start with
+# DRAFT: 開始方式
+
+"tp.rec.countdown" = "倒數";
+# EN: Countdown
+# DRAFT: 倒數
+
+"tp.rec.save" = "儲存錄音";
+# EN: Save recording
+# DRAFT: 儲存錄音
+
+"tp.rec.systemDefault" = "系統預設";
+# EN: System Default
+# DRAFT: 系統預設
+
+"tp.rec.autoscroll" = "自動捲動";
+# EN: Autoscroll
+# DRAFT: 自動捲動
+
+"tp.rec.nothingElse" = "先不開始";
+# EN: Nothing else
+# DRAFT: 先不開始
+
+"tp.rec.none" = "無";
+# EN: None
+# DRAFT: 無
+
+"tp.rec.sec3" = "3 秒";
+# EN: 3 seconds
+# DRAFT: 3 秒
+
+"tp.rec.sec5" = "5 秒";
+# EN: 5 seconds
+# DRAFT: 5 秒
+
+"tp.rec.sec10" = "10 秒";
+# EN: 10 seconds
+# DRAFT: 10 秒
+
+"tp.rec.ask" = "結束時詢問";
+# EN: Ask when finished
+# DRAFT: 結束時詢問
+
+"tp.rec.chosenFolder" = "所選檔案夾";
+# EN: Chosen folder
+# DRAFT: 所選檔案夾
+
+"tp.rec.chooseEllipsis" = "選擇…";
+# EN: Choose…
+# DRAFT: 選擇…
+
+"tp.rec.stopAtEnd" = "在稿子結尾停止錄音";
+# EN: Stop recording at the end of the script
+# DRAFT: 在稿子結尾停止錄音
+
+"tp.rec.title" = "錄音";
+# EN: Record
+# DRAFT: 錄音
+
+"tp.rec.explain" = "選擇這一次如何開始。之後，播放和暫停也會控制錄音。";
+# EN: Choose how this take should start. Play and pause control the recording after that.
+# DRAFT: 選擇這一次如何開始。之後，播放和暫停也會控制錄音。
+
+"tp.rec.start" = "開始";
+# EN: Start
+# DRAFT: 開始
+
+"tp.rec.cancel" = "取消";
+# EN: Cancel
+# DRAFT: 取消
+
+"tp.rec.allowMic" = "請在系統設定中允許 Marked 使用麥克風，以便錄音。";
+# EN: Allow microphone access for Marked in System Settings to record.
+# DRAFT: 請在系統設定中允許 Marked 使用麥克風，以便錄音。
+
+"tp.rec.couldntStart" = "Marked 無法開始錄音。";
+# EN: Marked couldn't start the recording.
+# DRAFT: Marked 無法開始錄音。
+
+"tp.rec.empty" = "沒有錄到內容。";
+# EN: Nothing was recorded.
+# DRAFT: 沒有錄到內容。
+
+"tp.js.play" = "播放";
+# EN: Play
+# DRAFT: 播放
+
+"tp.js.pause" = "暫停";
+# EN: Pause
+# DRAFT: 暫停
+
+"tp.js.rewind" = "回到開頭";
+# EN: Rewind
+# DRAFT: 回到開頭
+
+"tp.js.record" = "錄音";
+# EN: Record
+# DRAFT: 錄音
+
+"tp.js.stopRecording" = "停止錄音";
+# EN: Stop Recording
+# DRAFT: 停止錄音
+
+"tp.js.recordingPaused" = "錄音已暫停";
+# EN: Recording Paused
+# DRAFT: 錄音已暫停
+
+"tp.js.exit" = "結束";
+# EN: Exit
+# DRAFT: 結束
+
+"tp.js.slower" = "更慢";
+# EN: Slower
+# DRAFT: 更慢
+
+"tp.js.faster" = "更快";
+# EN: Faster
+# DRAFT: 更快
+
+"tp.js.elapsed" = "已過時間";
+# EN: Elapsed
+# DRAFT: 已過時間
+
+=== END MarkdownDocument.strings ===
+
+=== BEGIN MainMenu.strings ===
+"MkTP-Pvw-Main.title" = "提詞器";
+# EN: Teleprompter
+# DRAFT: 提詞器
+
+"MkTP-Pvw-MAS.title" = "提詞器";
+# EN: Teleprompter
+# DRAFT: 提詞器
+
+"MkTP-Pvw-Set.title" = "提詞器";
+# EN: Teleprompter
+# DRAFT: 提詞器
+
+=== END MainMenu.strings ===

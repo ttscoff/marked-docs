@@ -124,7 +124,7 @@ Marked の「編集までスクロール」機能は、最新の更新と最後�
 
 ## 自動スクロール [autoscroll]
 
-専用の[自動スクロール](Autoscroll.html)ページを参照してください。自動スクロールをテレプロンプターとして使用する場合、[特別な構文で一時停止を挿入できます](Special_Syntax.html#pauses)。
+[自動スクロール](Autoscroll.html) のトピックを見てください。[テレプロンプター](Teleprompter.html) は独自のテーマを持つプレビューモードで、[音声に合わせる](Teleprompter.html#follow-voice) と [音声の録音](Teleprompter.html#recording) があります。[特別な構文で一時停止を挿入できます](Special_Syntax.html#pauses)。
 
 ## ズームの概要 [zoom-overview]
 

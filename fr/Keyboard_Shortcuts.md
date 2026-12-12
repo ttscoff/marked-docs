@@ -106,6 +106,16 @@ Appuyez sur "?" à tout moment pour afficher les raccourcis suivants dans la fen
 |        **{{shift}}{{cmd}}F** | Vue de mise au point |
 [Aperçu de la navigation]
 
+### Télésouffleur [teleprompter]
+
+Tant que le télésouffleur est actif, la barre d'espace lance ou met en pause le défilement, Suivre la voix et un enregistrement ensemble.
+
+| Raccourci | Fonction |
+| ---: | :--- |
+| **Space** | Lancer ou mettre en pause le défilement, Suivre la voix et un enregistrement |
+| **{{esc}}** | Quitter le télésouffleur |
+[Télésouffleur]
+
 ### Navigation dans la table des matières [TableofContentsNavigation]
 
 Lorsque la table des matières est ouverte, vous pouvez naviguer via le clavier.
