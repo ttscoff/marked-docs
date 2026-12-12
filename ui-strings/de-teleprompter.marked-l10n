@@ -212,12 +212,18 @@
 # EN: Teleprompter
 # DRAFT: Teleprompter
 
+=== END MainMenu.strings ===
+
+=== BEGIN MainMenuMAS.strings ===
 "MkTP-Pvw-MAS.title" = "Teleprompter";
 # EN: Teleprompter
 # DRAFT: Teleprompter
 
+=== END MainMenuMAS.strings ===
+
+=== BEGIN MainMenuSetapp.strings ===
 "MkTP-Pvw-Set.title" = "Teleprompter";
 # EN: Teleprompter
 # DRAFT: Teleprompter
 
-=== END MainMenu.strings ===
+=== END MainMenuSetapp.strings ===
