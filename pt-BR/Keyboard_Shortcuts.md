@@ -108,6 +108,16 @@ Pressione "?" a qualquer momento para visualizar os seguintes atalhos na janela 
 |        **{{shift}}{{cmd}}F** | Visualização de foco |
 [Visualizar navegação]
 
+### Teleprompter [teleprompter]
+
+Enquanto o teleprompter está ligado, a barra de espaço reproduz ou pausa a rolagem, Seguir a voz e uma gravação juntas.
+
+| Atalho | Função |
+| ---: | :--- |
+| **Space** | Reproduzir ou pausar a rolagem, Seguir a voz e uma gravação |
+| **{{esc}}** | Sair do teleprompter |
+[Teleprompter]
+
 ### Navegação no índice [TableofContentsNavigation]
 
 Quando o Índice estiver aberto, você poderá navegar pelo teclado.

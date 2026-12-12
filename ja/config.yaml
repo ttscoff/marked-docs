@@ -284,6 +284,17 @@ Sections:
     wiki_keywords:
     - 自動スクロール
     - ハンズフリースクロ​​ール
+  - title: テレプロンプター
+    file: Teleprompter
+    description: テレプロンプターは、大きな文字の組み込みテーマ、再生と一時停止、最初に戻す、音声に合わせる、音声の録音を備えたプレビューモードです。
+    keywords:
+    - テレプロンプター
+    - 音声に合わせる
+    - マイク
+    - 録音
+    wiki_keywords:
+    - テレプロンプター
+    - 音声に合わせる
   - title: 速読
     file: Speed_Reading
     description: Speed Read は、フォーカスされたオーバーレイに一度に 1 単語ずつ表示する RSVP スタイルの読書モードです。

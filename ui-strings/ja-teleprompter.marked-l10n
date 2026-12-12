@@ -1,0 +1,223 @@
+# Marked Localization Update
+# Locale: ja (Japanese)
+# Feature: Teleprompter and Follow Voice
+# Generated: 2026-12-12
+# Machine translation. Correct the DRAFT lines and return this file.
+#
+# HOW TO TRANSLATE
+# ----------------
+# Fill in or correct the string on each line: "key" = "your translation";
+# Keep keys unchanged. Do not translate the product name Marked.
+#
+# Return this file with translations filled in (same filename).
+# We merge with: python3 scripts/merge_localization_updates.py <this-file>
+
+=== BEGIN MarkdownDocument.strings ===
+"tp.name" = "テレプロンプター";
+# EN: Teleprompter
+# DRAFT: テレプロンプター
+
+"tp.follow" = "音声に合わせる";
+# EN: Follow Voice
+# DRAFT: 音声に合わせる
+
+"tp.follow.stop" = "音声追従を停止";
+# EN: Stop Follow Voice
+# DRAFT: 音声追従を停止
+
+"tp.voice.noMic" = "使えるマイク入力がありません。";
+# EN: No microphone input is available.
+# DRAFT: 使えるマイク入力がありません。
+
+"tp.voice.stopped" = "音声認識が停止しました。続けるには「音声に合わせる」をやり直してください。";
+# EN: Speech recognition stopped. Start Follow Voice again to resume.
+# DRAFT: 音声認識が停止しました。続けるには「音声に合わせる」をやり直してください。
+
+"tp.voice.unavailable" = "現在の言語では、このMac上の音声認識を使えません。";
+# EN: On-device speech recognition is unavailable for your current language.
+# DRAFT: 現在の言語では、このMac上の音声認識を使えません。
+
+"tp.voice.allowSpeech" = "声に合わせてスクロールするには、システム設定で Marked の音声認識を許可してください。";
+# EN: Allow speech recognition for Marked in System Settings to follow your voice.
+# DRAFT: 声に合わせてスクロールするには、システム設定で Marked の音声認識を許可してください。
+
+"tp.voice.allowMic" = "声に合わせてスクロールするには、システム設定で Marked のマイクへのアクセスを許可してください。";
+# EN: Allow microphone access for Marked in System Settings to follow your voice.
+# DRAFT: 声に合わせてスクロールするには、システム設定で Marked のマイクへのアクセスを許可してください。
+
+"tp.voice.needVertical" = "縦にスクロールするプレビューを開き、読み始める位置に原稿を合わせてください。";
+# EN: Open a vertically scrolling preview and position the script where you want to start reading.
+# DRAFT: 縦にスクロールするプレビューを開き、読み始める位置に原稿を合わせてください。
+
+"tp.rec.saveTitle" = "テレプロンプターの録音を保存";
+# EN: Save Teleprompter Recording
+# DRAFT: テレプロンプターの録音を保存
+
+"tp.rec.saveMessage" = "再生した部分、または声に出して読んだ部分の音声です。";
+# EN: This is the audio from the parts of the script you played or read aloud.
+# DRAFT: 再生した部分、または声に出して読んだ部分の音声です。
+
+"tp.rec.saveFailed" = "その場所には保存できませんでした。ファイルはディスク上に残っています。";
+# EN: Couldn't save the recording there. It is still on disk.
+# DRAFT: その場所には保存できませんでした。ファイルはディスク上に残っています。
+
+"tp.rec.saved" = "録音を保存しました。";
+# EN: Saved the recording.
+# DRAFT: 録音を保存しました。
+
+"tp.rec.kept" = "録音を残しました。";
+# EN: Kept the recording.
+# DRAFT: 録音を残しました。
+
+"tp.rec.choose" = "選択";
+# EN: Choose
+# DRAFT: 選択
+
+"tp.rec.folderMessage" = "Marked はこのフォルダにテレプロンプターの録音を保存します。";
+# EN: Marked saves teleprompter recordings in this folder.
+# DRAFT: Marked はこのフォルダにテレプロンプターの録音を保存します。
+
+"tp.rec.mic" = "マイク";
+# EN: Microphone
+# DRAFT: マイク
+
+"tp.rec.startWith" = "開始方法";
+# EN: Start with
+# DRAFT: 開始方法
+
+"tp.rec.countdown" = "カウントダウン";
+# EN: Countdown
+# DRAFT: カウントダウン
+
+"tp.rec.save" = "録音の保存";
+# EN: Save recording
+# DRAFT: 録音の保存
+
+"tp.rec.systemDefault" = "システムのデフォルト";
+# EN: System Default
+# DRAFT: システムのデフォルト
+
+"tp.rec.autoscroll" = "自動スクロール";
+# EN: Autoscroll
+# DRAFT: 自動スクロール
+
+"tp.rec.nothingElse" = "何も始めない";
+# EN: Nothing else
+# DRAFT: 何も始めない
+
+"tp.rec.none" = "なし";
+# EN: None
+# DRAFT: なし
+
+"tp.rec.sec3" = "3秒";
+# EN: 3 seconds
+# DRAFT: 3秒
+
+"tp.rec.sec5" = "5秒";
+# EN: 5 seconds
+# DRAFT: 5秒
+
+"tp.rec.sec10" = "10秒";
+# EN: 10 seconds
+# DRAFT: 10秒
+
+"tp.rec.ask" = "終了時に確認";
+# EN: Ask when finished
+# DRAFT: 終了時に確認
+
+"tp.rec.chosenFolder" = "選択したフォルダ";
+# EN: Chosen folder
+# DRAFT: 選択したフォルダ
+
+"tp.rec.chooseEllipsis" = "選択…";
+# EN: Choose…
+# DRAFT: 選択…
+
+"tp.rec.stopAtEnd" = "原稿の終わりで録音を停止";
+# EN: Stop recording at the end of the script
+# DRAFT: 原稿の終わりで録音を停止
+
+"tp.rec.title" = "録音";
+# EN: Record
+# DRAFT: 録音
+
+"tp.rec.explain" = "このテイクの始め方を選びます。その後は再生と一時停止が録音も制御します。";
+# EN: Choose how this take should start. Play and pause control the recording after that.
+# DRAFT: このテイクの始め方を選びます。その後は再生と一時停止が録音も制御します。
+
+"tp.rec.start" = "開始";
+# EN: Start
+# DRAFT: 開始
+
+"tp.rec.cancel" = "キャンセル";
+# EN: Cancel
+# DRAFT: キャンセル
+
+"tp.rec.allowMic" = "録音するには、システム設定で Marked のマイクへのアクセスを許可してください。";
+# EN: Allow microphone access for Marked in System Settings to record.
+# DRAFT: 録音するには、システム設定で Marked のマイクへのアクセスを許可してください。
+
+"tp.rec.couldntStart" = "Marked は録音を開始できませんでした。";
+# EN: Marked couldn't start the recording.
+# DRAFT: Marked は録音を開始できませんでした。
+
+"tp.rec.empty" = "何も録音されませんでした。";
+# EN: Nothing was recorded.
+# DRAFT: 何も録音されませんでした。
+
+"tp.js.play" = "再生";
+# EN: Play
+# DRAFT: 再生
+
+"tp.js.pause" = "一時停止";
+# EN: Pause
+# DRAFT: 一時停止
+
+"tp.js.rewind" = "最初に戻す";
+# EN: Rewind
+# DRAFT: 最初に戻す
+
+"tp.js.record" = "録音";
+# EN: Record
+# DRAFT: 録音
+
+"tp.js.stopRecording" = "録音を停止";
+# EN: Stop Recording
+# DRAFT: 録音を停止
+
+"tp.js.recordingPaused" = "録音は一時停止中";
+# EN: Recording Paused
+# DRAFT: 録音は一時停止中
+
+"tp.js.exit" = "終了";
+# EN: Exit
+# DRAFT: 終了
+
+"tp.js.slower" = "遅く";
+# EN: Slower
+# DRAFT: 遅く
+
+"tp.js.faster" = "速く";
+# EN: Faster
+# DRAFT: 速く
+
+"tp.js.elapsed" = "経過時間";
+# EN: Elapsed
+# DRAFT: 経過時間
+
+=== END MarkdownDocument.strings ===
+
+=== BEGIN MainMenu.strings ===
+"MkTP-Pvw-Main.title" = "テレプロンプター";
+# EN: Teleprompter
+# DRAFT: テレプロンプター
+
+"MkTP-Pvw-MAS.title" = "テレプロンプター";
+# EN: Teleprompter
+# DRAFT: テレプロンプター
+
+"MkTP-Pvw-Set.title" = "テレプロンプター";
+# EN: Teleprompter
+# DRAFT: テレプロンプター
+
+=== END MainMenu.strings ===

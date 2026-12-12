@@ -124,7 +124,7 @@ Com a opção "Rolar para a primeira edição" desativada, você ainda pode pres
 
 ## Rolagem automática [autoscroll]
 
-Veja a página dedicada [Autoscroll](Autoscroll.html). Ao usar Autoscroll como teleprompter, [sintaxe especial pode inserir pausas](Special_Syntax.html#pauses).
+Veja o tópico [Rolagem automática](Autoscroll.html). O [Teleprompter](Teleprompter.html) é um modo de pré-visualização com tema próprio, [Seguir a voz](Teleprompter.html#follow-voice) e [gravação de voz](Teleprompter.html#recording). [A sintaxe especial pode inserir pausas](Special_Syntax.html#pauses).
 
 ## Visão geral do zoom [zoom-overview]
 

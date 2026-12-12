@@ -289,6 +289,17 @@ Sections:
     wiki_keywords:
     - autoscroll
     - hands free scrolling
+  - title: 提詞器
+    file: Teleprompter
+    description: 提詞器是帶有內建大字主題的預覽模式，有播放和暫停、回到開頭、跟隨語音和語音錄音。
+    keywords:
+    - 提詞器
+    - 跟隨語音
+    - 麥克風
+    - 錄音
+    wiki_keywords:
+    - 提詞器
+    - 跟隨語音
   - title: Speed Reading
     file: Speed_Reading
     description: Speed Read is an RSVP-style reading mode that displays one word at a time in a focused overlay.

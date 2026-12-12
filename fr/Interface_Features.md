@@ -122,7 +122,7 @@ Avec « Faire défiler jusqu'à la première modification » désactivé, vous p
 
 ## Défilement automatique [autoscroll]
 
-Voir la page dédiée [Autoscroll](Autoscroll.html). Lorsque vous utilisez le défilement automatique comme téléprompteur, [une syntaxe spéciale peut insérer des pauses](Special_Syntax.html#pauses).
+Voir le sujet [Défilement automatique](Autoscroll.html). Le [Télésouffleur](Teleprompter.html) est un mode d'aperçu avec son propre thème, [Suivre la voix](Teleprompter.html#follow-voice) et [l'enregistrement de la voix](Teleprompter.html#recording). [Une syntaxe spéciale peut insérer des pauses](Special_Syntax.html#pauses).
 
 ## Aperçu du zoom [zoom-overview]
 

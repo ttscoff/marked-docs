@@ -1,0 +1,223 @@
+# Marked Localization Update
+# Locale: hu (Hungarian)
+# Feature: Teleprompter and Follow Voice
+# Generated: 2026-12-12
+# Machine translation. Correct the DRAFT lines and return this file.
+#
+# HOW TO TRANSLATE
+# ----------------
+# Fill in or correct the string on each line: "key" = "your translation";
+# Keep keys unchanged. Do not translate the product name Marked.
+#
+# Return this file with translations filled in (same filename).
+# We merge with: python3 scripts/merge_localization_updates.py <this-file>
+
+=== BEGIN MarkdownDocument.strings ===
+"tp.name" = "Teleprompter";
+# EN: Teleprompter
+# DRAFT: Teleprompter
+
+"tp.follow" = "Hang követése";
+# EN: Follow Voice
+# DRAFT: Hang követése
+
+"tp.follow.stop" = "Hang követésének leállítása";
+# EN: Stop Follow Voice
+# DRAFT: Hang követésének leállítása
+
+"tp.voice.noMic" = "Nincs elérhető mikrofonbemenet.";
+# EN: No microphone input is available.
+# DRAFT: Nincs elérhető mikrofonbemenet.
+
+"tp.voice.stopped" = "A beszédfelismerés leállt. Indítsa újra a Hang követését a folytatáshoz.";
+# EN: Speech recognition stopped. Start Follow Voice again to resume.
+# DRAFT: A beszédfelismerés leállt. Indítsa újra a Hang követését a folytatáshoz.
+
+"tp.voice.unavailable" = "Az eszközön futó beszédfelismerés nem érhető el a jelenlegi nyelvhez.";
+# EN: On-device speech recognition is unavailable for your current language.
+# DRAFT: Az eszközön futó beszédfelismerés nem érhető el a jelenlegi nyelvhez.
+
+"tp.voice.allowSpeech" = "Engedélyezze a Marked beszédfelismerését a Rendszerbeállításokban, hogy kövesse a hangját.";
+# EN: Allow speech recognition for Marked in System Settings to follow your voice.
+# DRAFT: Engedélyezze a Marked beszédfelismerését a Rendszerbeállításokban, hogy kövesse a hangját.
+
+"tp.voice.allowMic" = "Engedélyezze a Marked mikrofonhozzáférését a Rendszerbeállításokban, hogy kövesse a hangját.";
+# EN: Allow microphone access for Marked in System Settings to follow your voice.
+# DRAFT: Engedélyezze a Marked mikrofonhozzáférését a Rendszerbeállításokban, hogy kövesse a hangját.
+
+"tp.voice.needVertical" = "Nyisson függőlegesen görgethető előnézetet, és vigye a szöveget oda, ahonnan olvasni szeretne.";
+# EN: Open a vertically scrolling preview and position the script where you want to start reading.
+# DRAFT: Nyisson függőlegesen görgethető előnézetet, és vigye a szöveget oda, ahonnan olvasni szeretne.
+
+"tp.rec.saveTitle" = "Teleprompter-felvétel mentése";
+# EN: Save Teleprompter Recording
+# DRAFT: Teleprompter-felvétel mentése
+
+"tp.rec.saveMessage" = "Ez a hang a szöveg azon részeiből, amelyeket lejátszott vagy hangosan felolvasott.";
+# EN: This is the audio from the parts of the script you played or read aloud.
+# DRAFT: Ez a hang a szöveg azon részeiből, amelyeket lejátszott vagy hangosan felolvasott.
+
+"tp.rec.saveFailed" = "A felvételt nem sikerült oda menteni. Továbbra is a lemezen van.";
+# EN: Couldn't save the recording there. It is still on disk.
+# DRAFT: A felvételt nem sikerült oda menteni. Továbbra is a lemezen van.
+
+"tp.rec.saved" = "Felvétel mentve.";
+# EN: Saved the recording.
+# DRAFT: Felvétel mentve.
+
+"tp.rec.kept" = "Felvétel megőrizve.";
+# EN: Kept the recording.
+# DRAFT: Felvétel megőrizve.
+
+"tp.rec.choose" = "Kiválasztás";
+# EN: Choose
+# DRAFT: Kiválasztás
+
+"tp.rec.folderMessage" = "A Marked ebbe a mappába menti a teleprompter-felvételeket.";
+# EN: Marked saves teleprompter recordings in this folder.
+# DRAFT: A Marked ebbe a mappába menti a teleprompter-felvételeket.
+
+"tp.rec.mic" = "Mikrofon";
+# EN: Microphone
+# DRAFT: Mikrofon
+
+"tp.rec.startWith" = "Indítás ezzel";
+# EN: Start with
+# DRAFT: Indítás ezzel
+
+"tp.rec.countdown" = "Visszaszámlálás";
+# EN: Countdown
+# DRAFT: Visszaszámlálás
+
+"tp.rec.save" = "Felvétel mentése";
+# EN: Save recording
+# DRAFT: Felvétel mentése
+
+"tp.rec.systemDefault" = "Rendszer alapértelmezése";
+# EN: System Default
+# DRAFT: Rendszer alapértelmezése
+
+"tp.rec.autoscroll" = "Automatikus görgetés";
+# EN: Autoscroll
+# DRAFT: Automatikus görgetés
+
+"tp.rec.nothingElse" = "Semmi más";
+# EN: Nothing else
+# DRAFT: Semmi más
+
+"tp.rec.none" = "Nincs";
+# EN: None
+# DRAFT: Nincs
+
+"tp.rec.sec3" = "3 másodperc";
+# EN: 3 seconds
+# DRAFT: 3 másodperc
+
+"tp.rec.sec5" = "5 másodperc";
+# EN: 5 seconds
+# DRAFT: 5 másodperc
+
+"tp.rec.sec10" = "10 másodperc";
+# EN: 10 seconds
+# DRAFT: 10 másodperc
+
+"tp.rec.ask" = "Kérdés a befejezéskor";
+# EN: Ask when finished
+# DRAFT: Kérdés a befejezéskor
+
+"tp.rec.chosenFolder" = "Kiválasztott mappa";
+# EN: Chosen folder
+# DRAFT: Kiválasztott mappa
+
+"tp.rec.chooseEllipsis" = "Kiválasztás…";
+# EN: Choose…
+# DRAFT: Kiválasztás…
+
+"tp.rec.stopAtEnd" = "Felvétel leállítása a szöveg végén";
+# EN: Stop recording at the end of the script
+# DRAFT: Felvétel leállítása a szöveg végén
+
+"tp.rec.title" = "Felvétel";
+# EN: Record
+# DRAFT: Felvétel
+
+"tp.rec.explain" = "Válassza ki, hogyan induljon ez a felvétel. Utána a lejátszás és a szünet vezérli a felvételt.";
+# EN: Choose how this take should start. Play and pause control the recording after that.
+# DRAFT: Válassza ki, hogyan induljon ez a felvétel. Utána a lejátszás és a szünet vezérli a felvételt.
+
+"tp.rec.start" = "Indítás";
+# EN: Start
+# DRAFT: Indítás
+
+"tp.rec.cancel" = "Mégse";
+# EN: Cancel
+# DRAFT: Mégse
+
+"tp.rec.allowMic" = "Engedélyezze a Marked mikrofonhozzáférését a Rendszerbeállításokban a felvételhez.";
+# EN: Allow microphone access for Marked in System Settings to record.
+# DRAFT: Engedélyezze a Marked mikrofonhozzáférését a Rendszerbeállításokban a felvételhez.
+
+"tp.rec.couldntStart" = "A Marked nem tudta elindítani a felvételt.";
+# EN: Marked couldn't start the recording.
+# DRAFT: A Marked nem tudta elindítani a felvételt.
+
+"tp.rec.empty" = "Nem készült felvétel.";
+# EN: Nothing was recorded.
+# DRAFT: Nem készült felvétel.
+
+"tp.js.play" = "Lejátszás";
+# EN: Play
+# DRAFT: Lejátszás
+
+"tp.js.pause" = "Szünet";
+# EN: Pause
+# DRAFT: Szünet
+
+"tp.js.rewind" = "Visszatekerés";
+# EN: Rewind
+# DRAFT: Visszatekerés
+
+"tp.js.record" = "Felvétel";
+# EN: Record
+# DRAFT: Felvétel
+
+"tp.js.stopRecording" = "Felvétel leállítása";
+# EN: Stop Recording
+# DRAFT: Felvétel leállítása
+
+"tp.js.recordingPaused" = "Felvétel szünetel";
+# EN: Recording Paused
+# DRAFT: Felvétel szünetel
+
+"tp.js.exit" = "Kilépés";
+# EN: Exit
+# DRAFT: Kilépés
+
+"tp.js.slower" = "Lassabban";
+# EN: Slower
+# DRAFT: Lassabban
+
+"tp.js.faster" = "Gyorsabban";
+# EN: Faster
+# DRAFT: Gyorsabban
+
+"tp.js.elapsed" = "Eltelt idő";
+# EN: Elapsed
+# DRAFT: Eltelt idő
+
+=== END MarkdownDocument.strings ===
+
+=== BEGIN MainMenu.strings ===
+"MkTP-Pvw-Main.title" = "Teleprompter";
+# EN: Teleprompter
+# DRAFT: Teleprompter
+
+"MkTP-Pvw-MAS.title" = "Teleprompter";
+# EN: Teleprompter
+# DRAFT: Teleprompter
+
+"MkTP-Pvw-Set.title" = "Teleprompter";
+# EN: Teleprompter
+# DRAFT: Teleprompter
+
+=== END MainMenu.strings ===

@@ -14,4 +14,4 @@ Retour ({% kbd return %}) met en pause ou reprend le défilement.
 
 Appuyez à nouveau sur {% kbd s %} ou sur Échap pour quitter le mode de défilement automatique.
 
-Lorsque vous utilisez Marked comme un téléprompteur, vous pouvez ajouter des pauses scriptées dans la source Markdown : voir [Pauses de défilement automatique](Special_Syntax.html#pauses) dans [Syntaxe spéciale de Marked](Special_Syntax.html).
+Pour de grands caractères, des commandes sur l'aperçu, [Suivre la voix](Teleprompter.html#follow-voice) et [l'enregistrement de la voix](Teleprompter.html#recording), utilisez le [Télésouffleur](Teleprompter.html). Les pauses scriptées dans la source Markdown y fonctionnent encore. Voir [Pauses de défilement automatique](Special_Syntax.html#pauses) dans [Syntaxe spéciale de Marked](Special_Syntax.html).
