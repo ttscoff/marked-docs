@@ -57,7 +57,7 @@ Sections:
     - best markdown preview app
   - title: What's New
     file: Whats_New
-    description: "Recent Marked releases: new features, improvements, and fixes. See the full changelog for version history."
+    description: "给从 Marked 2 过来的人看的 Marked 3 最大变化。完整更新日志收录此后的每个版本。"
     keywords:
     - changelog
     wiki_keywords: []

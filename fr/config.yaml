@@ -57,7 +57,7 @@ Sections:
     - meilleure application de prévisualisation des points marquants
   - title: Quoi de neuf
     file: Whats_New
-    description: "Versions récentes de Marked : nouvelles fonctionnalités, améliorations et correctifs. Consultez le journal des modifications complet pour l’historique des versions."
+    description: "Les plus grands changements de Marked 3 pour qui vient de Marked 2. Le journal des modifications complet contient chaque version."
     keywords:
     - journal des modifications
     wiki_keywords: []

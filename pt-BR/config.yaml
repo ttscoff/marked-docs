@@ -57,7 +57,7 @@ Sections:
     - melhor aplicativo de visualização de markdown
   - title: O que há de novo
     file: Whats_New
-    description: 'Lançamentos recentes marcados: novos recursos, melhorias e correções. Veja o changelog completo para o histórico de versões.'
+    description: 'As maiores mudanças do Marked 3 para quem vem do Marked 2. O registro completo de alterações tem cada versão.'
     keywords:
     - registro de alterações
     wiki_keywords: []

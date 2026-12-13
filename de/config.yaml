@@ -57,7 +57,7 @@ Sections:
     - markdown-vorschau auf dem mac
   - title: Neuerungen
     file: Whats_New
-    description: "Die jüngsten Marked-Versionen: neue Funktionen, Verbesserungen und Fehlerbehebungen. Die vollständige Versionsgeschichte steht im Changelog."
+    description: "Die größten Änderungen in Marked 3 für alle, die von Marked 2 kommen. Jede Version steht im vollständigen Änderungsprotokoll."
     keywords:
     - changelog
     - neuerungen

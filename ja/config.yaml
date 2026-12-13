@@ -52,7 +52,7 @@ Sections:
     - 最高のマークダウンプレビューアプリ
   - title: 新着情報
     file: Whats_New
-    description: '最近のマークされたリリース: 新機能、改善、修正。バージョン履歴については、完全な変更ログを参照してください。'
+    description: 'Marked 2 から来た人のための、Marked 3 の大きな変更です。すべてのリリースは完全な変更ログにあります。'
     keywords:
     - 変更ログ
     wiki_keywords: []
