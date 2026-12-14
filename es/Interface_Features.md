@@ -122,6 +122,8 @@ La función "desplazarse para editar" en Marked realiza un seguimiento de las di
 
 Con "Desplazarse a la primera edición" desactivado, aún puedes presionar la tecla "e" en cualquier momento en la vista previa para ir al último punto de edición almacenado.
 
+En [Deck](Deck.html), «Desplazarse para editar» es una opción independiente. Está desactivada de forma predeterminada y se guarda con el documento. Cuando está activada, el deck salta a la diapositiva con la primera edición, y {% kbd e %} recorre las diapositivas que tienen ediciones.
+
 ## Desplazamiento automático [autoscroll]
 
 Consulte la página dedicada [Desplazamiento automático](Autoscroll.html). Cuando se utiliza el desplazamiento automático como teleprompter, [la sintaxis especial puede insertar pausas](Special_Syntax.html#pauses).

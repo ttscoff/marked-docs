@@ -15,7 +15,7 @@ et même [soumettre vos propres créations][6] pour
 qu'elles y figurent.
 
 Pour ajouter des feuilles de style personnalisées depuis votre disque local à Marked,
-utilisez {% prefspane Style %}. Les nouveaux styles seront ajoutés aux
+utilisez {% prefspane Style %}. Les fichiers CSS, SCSS et Sass indenté sont acceptés. Sass est compilé lorsque le style est appliqué, puis à nouveau lorsque le fichier change si la surveillance des styles est activée. Les nouveaux styles seront ajoutés aux
 menus déroulants dans les paramètres de fenêtre et sur chaque fenêtre,
 et seront nommés d'après le nom de base du fichier CSS
 ajouté. Conservez vos fichiers CSS personnalisés dans un emplacement sûr sur votre
@@ -27,7 +27,7 @@ Marked. Cela ne cassera rien si vous ne le faites pas, mais cela évite
 toute confusion.
 
 Ajoutez des styles personnalisés à l'aide du Gestionnaire de styles avec le bouton Ajouter, ou en
-faisant glisser un ou plusieurs fichiers CSS sur le panneau des Paramètres.
+faisant glisser un ou plusieurs fichiers CSS ou Sass sur le panneau des Paramètres.
 
 ## Gérer les styles avec le Gestionnaire de styles [managing-styles-with-the-style-manager]
 
@@ -182,10 +182,11 @@ comportement de l'aperçu et de l'export.
 ## Surveillance des modifications CSS [watching-css-changes]
 
 Vous pouvez cocher une case dans la section Styles personnalisés des {% prefspane Style %}
-pour que Marked surveille le fichier CSS actif
+pour que Marked surveille le fichier CSS ou Sass actif
 en plus du fichier Markdown que vous modifiez. Lorsque des
-modifications sont détectées sur l'un ou l'autre fichier, l'aperçu se
-met à jour. Ceci est utile pour modifier des styles personnalisés sans
+modifications sont détectées sur l'un ou l'autre fichier, Sass est
+compilé de nouveau et l'aperçu se
+met à jour. Les autres fichiers Sass du même dossier sont aussi surveillés, de sorte qu'un changement dans un partiel importé actualise l'aperçu. Ceci est utile pour modifier des styles personnalisés sans
 avoir à actualiser constamment, et peut aussi servir pour des tâches simples
 de développement web.
 

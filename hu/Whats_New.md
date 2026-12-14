@@ -14,6 +14,8 @@ Az [Olvasási mód](Reading_Mode.html) hosszú dokumentumhoz való. Megjegyzi a 
 
 A [Teleprompter](Teleprompter.html) hangos felolvasáshoz való. Nagy betűs témára és vezérlősávra vált, lejátszással, szünettel és visszatekeréssel. A [Hang követése](Teleprompter.html#follow-voice) görget, miközben Ön beszél, a [Felvétel](Teleprompter.html#recording) pedig M4A-ként menti a felvételt.
 
+[Deck](Deck.html) diákként jeleníti meg az előnézetet, előadói jegyzetekkel, listaépítéssel, átmenetekkel, hat témával, valamint Bemutatás funkcióval egy második kijelzőn. A diaáttekintő, amelyet a `#` címsoraid csoportosítanak, lehetővé teszi, hogy bárhová ugorj. A Görgessen a Szerkesztés lehetőséghez követni tudja a szerkesztéseidet a diasoron keresztül.
+
 ## Átadás [hand-it-off]
 
 A [Word](Working_With_DOCX.html)-támogatás újraírva. Nyisson meg egy DOCX-et, és a Marked tiszta Markdownná alakítja, a változáskövetést CriticMarkupként. Az export valódi Word-stílusokkal, élőfejjel és élőlábbal ír DOCX-et.

@@ -25,6 +25,31 @@ Marked の URL スキームは `x-marked` で、`x-marked://open?file=/Users/use
 
 プレビューウインドウは他のウインドウの前面に表示されます。キーボードフォーカスは、それまで使っていたアプリに残ります。`activate` を省略するか `activate=1` にすると、これまでどおり Marked がアクティブなアプリになります。
 
+### スクリプトから、notifyutil で [notifyutil]
+
+Darwin 通知を送ると、URL の処理を通りません。Marked は前面に出ません。通知が届くのは、Marked がすでに起動しているあいだだけです。Marked が終了していると、送信は無視されます。
+
+Darwin 通知はデータを持たないので、ファイルやテキストや他の引数が要らないコマンドに使います。パラメータが要るコマンドは、これまでどおり URL スキームを使います。
+
+	notifyutil -p com.brettterpstra.marked.refresh
+	notifyutil -p com.brettterpstra.marked.paste
+	notifyutil -p com.brettterpstra.marked.clipboard
+	notifyutil -p com.brettterpstra.marked.stream
+	notifyutil -p com.brettterpstra.marked.dingus
+	notifyutil -p com.brettterpstra.marked.help
+	notifyutil -p com.brettterpstra.marked.pref
+	notifyutil -p com.brettterpstra.marked.stylemanager
+	notifyutil -p com.brettterpstra.marked.stylegallery
+	notifyutil -p com.brettterpstra.marked.stylestealer
+	notifyutil -p com.brettterpstra.marked.steal
+	notifyutil -p com.brettterpstra.marked.importurl
+	notifyutil -p com.brettterpstra.marked.scrivenerfilter
+
+`refresh` は開いているプレビューをすべて更新します。`paste` と `clipboard` はクリップボードのプレビューを開きます。`stream` はストリーミングプレビューを開きます。残りは、パラメータのない URL コマンドと同じウインドウを開きます。Dingus、ヘルプ（目次）、設定（一般）、Style Manager、Style Gallery、Style Stealer（`stylestealer` と `steal`）、URL の読み込み、そして Scrivener 文書が開いているときの Scrivener フィルタです。
+
+別のアプリが前面にあるとき、キーボードフォーカスはそこに残ります。`paste`、`clipboard`、`stream` は、それでも自分のウインドウを他のアプリの上に出します。`refresh` は、どのウインドウが前面かを変えません。
+
+
 ## オプションのパラメータ [optional-parameters]
 
 ### ×-成功 [x-success]
@@ -280,9 +305,11 @@ URL ハンドラーでファイルのパスのみが呼び出された場合に�
 
 ## ペースト [paste]
 
-クリップボードの現在の内容から新しいドキュメントを作成します。
+クリップボードの現在の内容から新しいドキュメントを作成します。`clipboard` は `paste` の同義です。
 
 	xマーク://貼り付け
+
+	x-marked://clipboard
 
 ##### パラメータ: [parameters-10]
 

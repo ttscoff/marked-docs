@@ -39,6 +39,8 @@ Mostrar todos los marcadores de diferencias
 Orden de diferenciación inverso
 : Si esto está habilitado, las diferencias se marcarán en orden inverso (de abajo hacia arriba). Esto afecta la navegación, por lo que <kbd>e</kbd> navegará hacia arriba y {% kbd shift E %} navegará hacia abajo. La "edición más reciente" se convertirá en la última diferencia en el documento.
 
+Desplazarse para editar (desplazar para editar) se aplica a la vista previa normal. Mientras [Deck](Deck.html) está activado, la misma opción de menú es un ajuste independiente para el deck: viene desactivada por defecto y se guarda con el documento. Consulta [Desplazar para editar en un deck](Deck.html#deck-scroll-to-edit).
+
 ### Funciones adicionales [additional-features]
 
 La tabla de contenido rastrea la posición de desplazamiento
@@ -64,6 +66,14 @@ Convertir [[Enlaces Wiki]]
 
 Extensión predeterminada
 : La extensión de nombre de archivo que Marked utiliza al resolver enlaces wiki que no incluyen una extensión (por ejemplo, `md`).
+
+### Deck [deck]
+
+Default deck theme
+: El tema que [Deck](Deck.html) usa cuando un documento no elige ninguno. Standard, League, Night, Solarized, Paper o Dracula.
+
+Default deck appearance
+: Si Deck usa por defecto un aspecto claro u oscuro, o si sigue el de macOS (Automático). Los metadatos iniciales (front matter) de un documento o tu elección en el menú Deck tienen prioridad sobre este ajuste.
 
 ### Apariencia [appearance]
 

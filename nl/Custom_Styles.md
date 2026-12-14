@@ -14,7 +14,7 @@ actie bekijken, ze met één klik installeren en zelfs
 [je eigen creaties insturen][6] voor opname in de galerij.
 
 Om aangepaste stylesheets vanaf je lokale schijf aan Marked toe te
-voegen, gebruik je {% prefspane Style %}. Nieuwe stijlen worden toegevoegd aan de
+voegen, gebruik je {% prefspane Style %}. CSS-, SCSS- en ingesprongen Sass-bestanden worden geaccepteerd. Sass wordt gecompileerd wanneer de stijl wordt toegepast, en opnieuw wanneer het bestand wijzigt als het volgen van stijlen aan staat. Nieuwe stijlen worden toegevoegd aan de
 vervolgkeuzemenu's in de Vensterinstellingen en in elk venster, en
 krijgen een naam op basis van de bestandsnaam van het toegevoegde
 CSS-bestand. Bewaar je aangepaste CSS-bestanden op een veilige plek
@@ -26,7 +26,7 @@ door Marked wordt gebruikt, verwijdert of hernoemt. Als je dat niet
 doet, gaat er niets stuk, maar het voorkomt verwarring.
 
 Voeg Aangepaste stijlen toe via de Stijlbeheerder met de knop
-Toevoegen, of door een of meer CSS-bestanden naar het
+Toevoegen, of door een of meer CSS- of Sass-bestanden naar het
 instellingenvenster te slepen.
 
 ## Stijlen beheren met de Stijlbeheerder [managing-styles-with-the-style-manager]
@@ -203,9 +203,9 @@ doorgronden.
 
 Je kunt in het gedeelte Aangepaste stijlen van {% prefspane Style %} een
 selectievakje inschakelen zodat Marked, naast het Markdown-bestand
-dat je bewerkt, ook het actieve CSS-bestand in de gaten houdt. Zodra
+dat je bewerkt, ook het actieve CSS- of Sass-bestand in de gaten houdt. Zodra
 er wijzigingen in een van beide bestanden worden gedetecteerd, wordt
-het voorbeeld bijgewerkt. Dit is handig om aangepaste stijlen te
+Sass opnieuw gecompileerd en het voorbeeld bijgewerkt. Andere Sass-bestanden in dezelfde map worden ook gevolgd, zodat een wijziging in een geïmporteerde partial het voorbeeld ververst. Dit is handig om aangepaste stijlen te
 bewerken zonder steeds te hoeven verversen, en kan ook worden
 gebruikt voor eenvoudige webontwikkeltaken.
 

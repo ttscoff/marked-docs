@@ -312,6 +312,20 @@ Sections:
     - criticmarkup
     - 快捷鍵
     wiki_keywords: [閱讀模式, 閱讀醒目標示, 繼續閱讀]
+  - title: Deck
+    file: Deck
+    description: Deck 把 Markdown 文件顯示為投影片，帶有講者備註、清單逐項出現，以及在另一台顯示器上的 Present。
+    keywords:
+    - deck
+    - 投影片
+    - 簡報
+    - 講者備註
+    - 概覽
+    - 轉場
+    - 星形擦除
+    wiki_keywords:
+    - deck
+    - 投影片
   - title: Ask About Document
     file: AI_Ask_About_Document
     description: Ask About Document uses Apple Intelligence and the on-device language model built into recent versions of macOS to summarize your Markdown preview and...

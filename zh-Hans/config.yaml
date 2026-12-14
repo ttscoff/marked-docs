@@ -312,6 +312,20 @@ Sections:
     - criticmarkup
     - 快捷键
     wiki_keywords: [阅读模式, 阅读高亮, 继续阅读]
+  - title: Deck
+    file: Deck
+    description: Deck 把 Markdown 文档显示为幻灯片，带有演讲者备注、列表逐项出现，以及在另一台显示器上的 Present。
+    keywords:
+    - deck
+    - 幻灯片
+    - 演示
+    - 演讲者备注
+    - 概览
+    - 转场
+    - 星形擦除
+    wiki_keywords:
+    - deck
+    - 幻灯片
   - title: Ask About Document
     file: AI_Ask_About_Document
     description: Ask About Document uses Apple Intelligence and the on-device language model built into recent versions of macOS to summarize your Markdown preview and...

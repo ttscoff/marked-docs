@@ -39,6 +39,8 @@ Az összes különbségjelző megjelenítése
 Fordított különbségi sorrend
 : Ha ez engedélyezve van, a különbségek fordított sorrendben jelennek meg (alulról felfelé). Ez befolyásolja a navigációt, így az <kbd>e</kbd> felfelé, a {% kbd shift E %} pedig lefelé navigál. A „legutóbbi szerkesztés” lesz az utolsó különbség a dokumentumban.
 
+A Görgessen a Szerkesztés lehetőséghez a normál előnézetre vonatkozik. Amikor a [Deck](Deck.html) be van kapcsolva, ugyanez a menüelem a deckhez külön beállításként működik: alapértelmezetten ki van kapcsolva, és a dokumentummal együtt kerül mentésre. Lásd: [Görgessen a Szerkesztés lehetőséghez deck módban](Deck.html#deck-scroll-to-edit).
+
 ### További funkciók [additional-features]
 
 A tartalomjegyzék követi a görgetés pozícióját
@@ -64,6 +66,14 @@ Konvertálni [[Wiki linkek]]
 
 Alapértelmezett kiterjesztés
 : A Megjelölt fájlnév-kiterjesztés olyan wikihivatkozások feloldásakor használatos, amelyek nem tartalmaznak kiterjesztést (például `md`).
+
+### Deck [deck]
+
+Default deck theme
+: A téma, amelyet a [Deck](Deck.html) akkor használ, ha a dokumentum nem választ sajátot. Standard, League, Night, Solarized, Paper vagy Dracula.
+
+Default deck appearance
+: Azt határozza meg, hogy a Deck alapértelmezés szerint világos vagy sötét megjelenést használ-e, esetleg a macOS beállítását követi (Automatikus). A dokumentum front matter részében megadott érték, illetve a Deck menüből választott lehetőség felülbírálja ezt a beállítást.
 
 ### Megjelenés [appearance]
 

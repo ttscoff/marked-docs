@@ -108,6 +108,30 @@ Nyomja meg a "?" bármikor megtekintheti a következő parancsikonokat az Előn�
 |        **{{shift}}{{cmd}}F** | Fókusz nézet |
 [Navigáció előnézete]
 
+### Deck [deck]
+
+Amíg a Deck be van kapcsolva, és az előnézet az első válaszadó, ezekkel a billentyűkkel lehet lépkedni a diasoron. A forrásszerkesztőben a szokásos jelentésüket őrzik. A Present módban az Escape visszavisz a próbához, és nem lép ki a Deckből.
+
+|                                              Billentyűparancs | Funkció                                      |
+| ----------------------------------------------------: | :-------------------------------------------- |
+| **{{right}}** / **{{down}}** / **Szóköz** / **Page Down** | Következő lépés, majd a következő dia            |
+|           **{{left}}** / **{{up}}** / **Page Up** | Előző lépés, vagy az előző dia teljesen felépítve |
+|                                                 **O** | A diaáttekintő megnyitása vagy bezárása              |
+|                                  **E** / **Shift-E** | A következő vagy az előző szerkesztést tartalmazó dia, ha a Görgessen a Szerkesztés lehetőséghez be van kapcsolva a Deckhez |
+|                                           **{{esc}}** | Kilépés a Presentből és visszatérés a próbához, vagy az áttekintő bezárása |
+[Deck]
+
+Amíg a diaáttekintő meg van nyitva, ezek a billentyűk érvényesek helyette.
+
+|                                              Billentyűparancs | Funkció                                      |
+| ----------------------------------------------------: | :-------------------------------------------- |
+| **{{left}}** / **{{right}}** / **{{up}}** / **{{down}}** | A körvonal mozgatása a diák között            |
+|                                  **Home** / **End** | Első vagy utolsó dia                           |
+|                                  **[** / **]** | Előző vagy következő szakasz                      |
+|                                              **Return** / **Szóköz** | Ugrás a kijelölt diára                      |
+|                                      **O** / **{{esc}}** | Az áttekintő bezárása                            |
+[DeckOverview]
+
 ### Tartalomjegyzék Navigáció [TableofContentsNavigation]
 
 Amikor a tartalomjegyzék meg van nyitva, a billentyűzet segítségével navigálhat.

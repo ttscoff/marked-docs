@@ -15,7 +15,7 @@ botão, e até [enviar suas próprias criações][6] para
 inclusão.
 
 Para adicionar folhas de estilo personalizadas do seu disco local ao Marked,
-use o {% prefspane Style %}. Os novos estilos serão adicionados aos
+use o {% prefspane Style %}. Arquivos CSS, SCSS e Sass indentado são aceitos. O Sass é compilado quando o estilo é aplicado e de novo quando o arquivo muda, se a observação de estilos estiver ligada. Os novos estilos serão adicionados aos
 menus suspensos nas configurações de Janela e em cada janela,
 e serão nomeados com base no nome do arquivo CSS
 adicionado. Guarde seus arquivos CSS personalizados em um local seguro no
@@ -26,7 +26,7 @@ das Configurações antes de excluir ou renomear um arquivo CSS usado
 pelo Marked. Nada será quebrado se você não fizer isso, mas evita
 alguma confusão.
 
-Adicione Estilos Personalizados usando o Gerenciador de Estilos com o botão Adicionar, ou arrastando um ou mais arquivos CSS para o painel de Configurações.
+Adicione Estilos Personalizados usando o Gerenciador de Estilos com o botão Adicionar, ou arrastando um ou mais arquivos CSS ou Sass para o painel de Configurações.
 
 ## Gerenciando estilos com o Gerenciador de Estilos [managing-styles-with-the-style-manager]
 
@@ -181,10 +181,11 @@ mais fácil de entender.
 ## Observando alterações no CSS [watching-css-changes]
 
 Você pode marcar uma caixa na seção Estilos Personalizados do {% prefspane Style %}
-para que o Marked observe o arquivo CSS ativo,
+para que o Marked observe o arquivo CSS ou Sass ativo,
 além do arquivo Markdown que você está editando. Quando
-alterações forem detectadas em qualquer um dos arquivos, a pré-visualização será
-atualizada. Isso é útil para editar estilos personalizados sem
+alterações forem detectadas em qualquer um dos arquivos, o Sass é
+compilado de novo e a pré-visualização será
+atualizada. Os outros arquivos Sass da mesma pasta também são observados, então uma mudança em um partial importado atualiza a pré-visualização. Isso é útil para editar estilos personalizados sem
 precisar atualizar constantemente, e também pode ser usado para tarefas simples de
 desenvolvimento web.
 

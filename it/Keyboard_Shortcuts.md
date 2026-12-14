@@ -120,6 +120,30 @@ Mentre la modalità di lettura è attiva, `j`/`k` si spostano di un'unità di le
 |                  **c**/**C** | Scorre commenti e note                            |
 [Modalità di lettura]
 
+### Deck [deck]
+
+Quando Deck è attivo e l'anteprima è il first responder, questi tasti scorrono il deck. Nell'editor del sorgente mantengono il loro significato abituale. Premendo Esc durante Present si torna alla prova, senza uscire da Deck.
+
+|                                              Scorciatoia | Funzione                                      |
+| ----------------------------------------------------: | :-------------------------------------------- |
+| **{{right}}** / **{{down}}** / **Spazio** / **Pagina giù** | Passo successivo, poi la slide successiva |
+|           **{{left}}** / **{{up}}** / **Pagina su** | Passo precedente, oppure la slide precedente completamente costruita |
+|                                                 **O** | Apre o chiude la panoramica delle slide       |
+|                                  **E** / **Shift-E** | Slide successiva o precedente con una modifica, quando Scorri fino a Modifica è attivo per il deck |
+|                                           **{{esc}}** | Esce da Present e torna alla prova, oppure chiude la panoramica |
+[Deck]
+
+Quando la panoramica delle slide è aperta, si applicano invece questi tasti.
+
+|                                              Scorciatoia | Funzione                                      |
+| ----------------------------------------------------: | :-------------------------------------------- |
+| **{{left}}** / **{{right}}** / **{{up}}** / **{{down}}** | Sposta il contorno tra le slide            |
+|                                  **Home** / **Fine** | Prima o ultima slide                          |
+|                                  **[** / **]** | Sezione precedente o successiva               |
+|                              **Invio** / **Spazio** | Vai alla slide evidenziata                    |
+|                                      **O** / **{{esc}}** | Chiude la panoramica                          |
+[DeckOverview]
+
 ### Navigazione del sommario [TableofContentsNavigation]
 
 Quando il sommario è aperto, è possibile navigare tramite tastiera.

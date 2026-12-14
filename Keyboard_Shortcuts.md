@@ -140,12 +140,12 @@ While Deck is on and the preview is first responder, these keys step through the
 | ----------------------------------------------------: | :-------------------------------------------- |
 | **{{right}}** / **{{down}}** / **Space** / **Page Down** | Next step, then the next slide            |
 |           **{{left}}** / **{{up}}** / **Page Up** | Previous step, or the previous slide fully built |
-|                                                 **O** | Open or close the slide overview              |
+|                                                 **O** | Open or close the [slide overview](Deck.html#overview)              |
 |                                  **E** / **Shift-E** | Next or previous slide with an edit, when Scroll to Edit is on for the deck |
-|                                           **{{esc}}** | Leave Present and return to rehearsal, or close the overview |
+|                                           **{{esc}}** | Leave Present and return to rehearsal, or close the [overview](Deck.html#overview) |
 [Deck]
 
-While the slide overview is open, these keys apply instead.
+While the [slide overview](Deck.html#overview) is open, these keys apply instead.
 
 |                                              Shortcut | Function                                      |
 | ----------------------------------------------------: | :-------------------------------------------- |
@@ -153,7 +153,7 @@ While the slide overview is open, these keys apply instead.
 |                                  **Home** / **End** | First or last slide                           |
 |                                  **[** / **]** | Previous or next section                      |
 |                              **Return** / **Space** | Go to the outlined slide                      |
-|                                      **O** / **{{esc}}** | Close the overview                            |
+|                                      **O** / **{{esc}}** | Close the [overview](Deck.html#overview)                            |
 [DeckOverview]
 
 ### Table of Contents Navigation [TableofContentsNavigation]

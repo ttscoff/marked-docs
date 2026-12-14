@@ -122,7 +122,7 @@ Metti il token su una riga da sola e genererà markup che forzerà una nuova pag
 
 ## Lo scorrimento automatico fa una pausa [pauses]
 
-Marked può funzionare come teleprompter utilizzando la funzione [Autoscroll](Autoscroll.html) (dovresti aggiungere lo [stile teleprompter](https://markedapp.com/styles/preview?style=teleprompter)). In questo caso può essere utile includere delle pause nel documento. Fallo usando:
+Il [Gobbo elettronico](Teleprompter.html) fa scorrere l'anteprima per te. Quando lo usi, può essere utile includere delle pause nel documento. Fallo usando:
 
 ```html
 <!--PAUSE:X-->

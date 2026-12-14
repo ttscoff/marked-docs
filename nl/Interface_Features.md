@@ -120,6 +120,8 @@ De functie 'scrollen om te bewerken' in Marked houdt de verschillen bij tussen d
 
 Als "Scroll naar eerste bewerking" is uitgeschakeld, kunt u in het voorbeeld nog steeds op elk gewenst moment op de "e"-toets drukken om naar het laatst opgeslagen bewerkingspunt te gaan.
 
+In [Deck](Deck.html) is Scroll naar Bewerken een aparte optie. De optie staat standaard uit en wordt met het document bewaard. Als de optie aan staat, springt de deck naar de dia met de eerste bewerking en loop je met {% kbd e %} door de dia's met bewerkingen.
+
 ## Automatisch scrollen [autoscroll]
 
 Zie de speciale [Autoscroll](Autoscroll.html) pagina. Wanneer u Autoscroll als teleprompter gebruikt, [special syntax can insert pauses](Special_Syntax.html#pauses).

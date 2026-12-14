@@ -312,6 +312,20 @@ Sections:
     - criticmarkup
     - atalhos
     wiki_keywords: [modo de leitura, destaques de leitura, retomar leitura]
+  - title: Deck
+    file: Deck
+    description: Deck apresenta um documento Markdown como slides, com notas do apresentador, entrada de listas e Present em outra tela.
+    keywords:
+    - deck
+    - slides
+    - apresentar
+    - notas do apresentador
+    - visão geral
+    - transições
+    - cortina em estrela
+    wiki_keywords:
+    - deck
+    - slides
   - title: Pergunte sobre o documento
     file: AI_Ask_About_Document
     description: Ask About Document usa Apple Intelligence e o modelo de linguagem no dispositivo integrado em versões recentes do macOS para resumir sua visualização do Markdown e...

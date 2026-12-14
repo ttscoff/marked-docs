@@ -14,6 +14,8 @@ Marked 3 和 Marked 2 不是同一個應用程式。你仍然在別處寫作，M
 
 [提詞器](Teleprompter.html)用於大聲朗讀。它換成大字主題和控制列，可以播放、暫停和回到開頭。[跟隨語音](Teleprompter.html#follow-voice)在你說話時捲動，[錄音](Teleprompter.html#recording)把這一次存成 M4A。
 
+[Deck](Deck.html) 會將預覽以投影片形式呈現，並支援講者備忘稿、清單逐項顯示、轉場效果、六種主題，以及在第二個顯示器上進行「播放」。投影片總覽會依照你的 `#` 標題分組，讓你能快速跳到任何一張投影片。「捲動至編輯處」功能可讓整個投影片組跟隨你的編輯位置。
+
 ## 交出 [hand-it-off]
 
 [Word](Working_With_DOCX.html) 支援已重寫。開啟一份 DOCX，Marked 把它轉成乾淨的 Markdown，修訂記錄變為 CriticMarkup。匯出寫出帶真正 Word 樣式、頁首和頁尾的 DOCX。

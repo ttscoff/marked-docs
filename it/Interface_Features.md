@@ -122,6 +122,8 @@ La funzione "scorri per modificare" di Marked tiene traccia delle differenze tra
 
 Con "Scorri fino alla prima modifica" disattivato, puoi comunque premere il tasto "e" in qualsiasi momento nell'anteprima per andare all'ultimo punto di modifica memorizzato.
 
+In [Deck](Deck.html), Scorri fino a Modifica è un'opzione a sé stante. È disattivata per impostazione predefinita e viene salvata con il documento. Quando è attiva, la presentazione passa alla slide con la prima modifica e {% kbd e %} scorre le slide che contengono modifiche.
+
 ## Scorrimento automatico [autoscroll]
 
 Consulta la pagina dedicata [Autoscroll](Autoscroll.html). Quando si utilizza lo scorrimento automatico come teleprompter, [la sintassi speciale può inserire pause](Special_Syntax.html#pauses).

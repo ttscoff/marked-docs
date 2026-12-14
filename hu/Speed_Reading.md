@@ -14,7 +14,7 @@ A piros betű a szó vizuális rögzítési pontját jelöli, amelyet néha **op
 
 ## Nyitási sebesség olvasás [opening-speed-read]
 
-Használja az **Előnézet > Gyorsolvasás** elemet, a **Gyorsolvasás** elemet az előnézeti ablak Fogaskerék menüjében, vagy nyomja meg a {% kbd ctrl opt S %} gombot. A menüelem akkor érhető el, ha a Markdown előnézeti dokumentumablak aktív (a nyers HTML-előnézeteknél le van tiltva, és ha nincs megnyitott dokumentum).
+Használja az **Előnézet > Gyorsolvasás** menüpontot, kattintson a jobb gombbal az előnézetre és válassza a **Gyorsolvasást**, vagy az előnézeti ablak Fogaskerék menüjének **Gyorsolvasás** elemét, vagy nyomja meg a {% kbd ctrl opt S %} gombot. A menüelem akkor érhető el, ha a Markdown előnézeti dokumentumablak aktív (a nyers HTML-előnézeteknél le van tiltva, és ha nincs megnyitott dokumentum).
 
 Amikor a Gyorsolvasás megnyílik, szüneteltetve indul el, így a lejátszás megkezdése előtt tájékozódhat.
 

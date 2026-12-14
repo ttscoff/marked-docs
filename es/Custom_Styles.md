@@ -15,7 +15,7 @@ botón, e incluso [enviar sus propias creaciones][6] para
 que sean incluidas.
 
 Para agregar hojas de estilo personalizadas desde su disco local a Marked,
-use el {% prefspane Style %}. Los nuevos estilos se añadirán a
+use el {% prefspane Style %}. Se aceptan archivos CSS, SCSS y Sass con sangría. Sass se compila al aplicar el estilo y de nuevo cuando el archivo cambia, si la vigilancia de estilos está activa. Los nuevos estilos se añadirán a
 los menús desplegables en los ajustes de Ventana y en cada ventana,
 y se nombrarán según el nombre base del archivo CSS
 añadido. Guarde sus archivos CSS personalizados en un lugar seguro de su
@@ -26,7 +26,7 @@ de Ajustes antes de eliminar o renombrar un archivo CSS usado
 por Marked. No pasa nada grave si no lo hace, pero evita
 alguna que otra confusión.
 
-Agregue Estilos personalizados usando el Gestor de Estilos con el botón Añadir, o arrastrando uno o más archivos CSS al panel de
+Agregue Estilos personalizados usando el Gestor de Estilos con el botón Añadir, o arrastrando uno o más archivos CSS o Sass al panel de
 Ajustes.
 
 ## Gestión de estilos con el Gestor de Estilos [managing-styles-with-the-style-manager]
@@ -180,10 +180,11 @@ tanto de la vista previa como de la exportación.
 ## Vigilancia de cambios en el CSS [watching-css-changes]
 
 Puede marcar una casilla en la sección Estilos personalizados de {% prefspane Style %}
-para que Marked vigile el archivo CSS activo
+para que Marked vigile el archivo CSS o Sass activo
 además del archivo Markdown que está editando. Cuando
-se detectan cambios en cualquiera de los dos archivos, la vista previa se
-actualizará. Esto es útil para editar estilos personalizados sin
+se detectan cambios en cualquiera de los dos archivos, Sass se compila de
+nuevo y la vista previa se
+actualizará. Los demás archivos Sass de la misma carpeta también se vigilan, así que un cambio en un parcial importado actualiza la vista previa. Esto es útil para editar estilos personalizados sin
 tener que actualizar constantemente, y también puede usarse para tareas sencillas
 de desarrollo web.
 

@@ -106,6 +106,30 @@ Appuyez sur "?" à tout moment pour afficher les raccourcis suivants dans la fen
 |        **{{shift}}{{cmd}}F** | Vue de mise au point |
 [Aperçu de la navigation]
 
+### Deck [deck]
+
+Lorsque Deck est activé et que l'aperçu est le premier répondeur, ces touches font avancer le deck pas à pas. Dans l'éditeur de source, elles gardent leur fonction habituelle. La touche Échap pendant Présenter revient à la répétition et ne quitte pas Deck.
+
+|                                              Raccourci | Fonction                                      |
+| ----------------------------------------------------: | :-------------------------------------------- |
+| **{{right}}** / **{{down}}** / **Espace** / **Page suivante** | Étape suivante, puis diapositive suivante |
+|           **{{left}}** / **{{up}}** / **Page précédente** | Étape précédente, ou diapositive précédente entièrement construite |
+|                                                 **O** | Ouvrir ou fermer l'aperçu des diapositives |
+|                                  **E** / **Maj-E** | Diapositive suivante ou précédente comportant une modification, lorsque le Défiler jusqu'au point d'édition est activé pour le deck |
+|                                           **{{esc}}** | Quitter Présenter et revenir à la répétition, ou fermer l'aperçu |
+[Deck]
+
+Lorsque l'aperçu des diapositives est ouvert, ces touches s'appliquent à la place.
+
+|                                              Raccourci | Fonction                                      |
+| ----------------------------------------------------: | :-------------------------------------------- |
+| **{{left}}** / **{{right}}** / **{{up}}** / **{{down}}** | Déplacer le contour entre les diapositives |
+|                                  **Début** / **Fin** | Première ou dernière diapositive |
+|                                  **[** / **]** | Section précédente ou suivante |
+|                              **Retour** / **Espace** | Aller à la diapositive entourée |
+|                                      **O** / **{{esc}}** | Fermer l'aperçu |
+[DeckOverview]
+
 ### Navigation dans la table des matières [TableofContentsNavigation]
 
 Lorsque la table des matières est ouverte, vous pouvez naviguer via le clavier.

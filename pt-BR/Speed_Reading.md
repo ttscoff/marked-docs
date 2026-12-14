@@ -14,7 +14,7 @@ A letra vermelha marca o ponto de ancoragem visual da palavra, às vezes chamado
 
 ## Leitura da velocidade de abertura [opening-speed-read]
 
-Use **Preview > Speed Read**, o item **Speed Read** no menu Gear da janela de visualização, ou pressione {% kbd ctrl opt S %}. O item de menu está disponível quando uma janela de visualização do documento Markdown está ativa (está desabilitada para visualizações HTML brutas e quando nenhum documento está aberto).
+Use **Preview > Speed Read**, clique com o botão direito na visualização e escolha **Speed Read**, o item **Speed Read** no menu Gear da janela de visualização, ou pressione {% kbd ctrl opt S %}. O item de menu está disponível quando uma janela de visualização do documento Markdown está ativa (está desabilitada para visualizações HTML brutas e quando nenhum documento está aberto).
 
 Quando o Speed ​​Read é aberto, ele começa em um estado de pausa para que você possa se orientar antes do início da reprodução.
 

@@ -120,7 +120,7 @@ Placez ce jeton seul sur une ligne, et il générera un balisage forçant une no
 
 ## Pauses de défilement automatique [pauses]
 
-Marked peut fonctionner comme un télésouffleur grâce à la fonctionnalité [Défilement automatique](Autoscroll.html) (pensez à ajouter le [style Teleprompter](https://markedapp.com/styles/preview?style=teleprompter)). Dans ce cas, il peut être utile d'inclure des pauses dans le document. Pour cela, utilisez :
+Le [Télésouffleur](Teleprompter.html) fait défiler l'aperçu pour vous. Lorsque vous l'utilisez, il peut être utile d'inclure des pauses dans le document. Pour cela, utilisez :
 
 ```html
 <!--PAUSE:X-->

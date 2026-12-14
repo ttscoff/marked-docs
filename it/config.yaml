@@ -312,6 +312,20 @@ Sections:
     - criticmarkup
     - scorciatoie
     wiki_keywords: [modalità lettura, evidenziazioni di lettura, riprendi lettura]
+  - title: Deck
+    file: Deck
+    description: Deck presenta un documento Markdown come diapositive, con note del relatore, apparizione delle liste e Present su un altro schermo.
+    keywords:
+    - deck
+    - diapositive
+    - presentare
+    - note del relatore
+    - panoramica
+    - transizioni
+    - tendina a stella
+    wiki_keywords:
+    - deck
+    - diapositive
   - title: Chiedi informazioni sul documento
     file: AI_Ask_About_Document
     description: Chiedi informazioni sul documento utilizza Apple Intelligence e il modello linguistico integrato nel dispositivo integrato nelle versioni recenti di macOS per riepilogare l'anteprima Markdown e...

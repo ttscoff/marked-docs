@@ -14,6 +14,8 @@ Dit is de korte lijst. Het [volledige wijzigingslogboek](changelog.html) bevat e
 
 De [Teleprompter](Teleprompter.html) is om hardop te lezen. Hij schakelt over naar een thema met grote letters en een bedieningsbalk, met afspelen, pauzeren en terugspoelen. [Stem volgen](Teleprompter.html#follow-voice) scrolt terwijl u spreekt, en de [Opname](Teleprompter.html#recording) bewaart de take als M4A.
 
+[Deck](Deck.html) toont de preview als dia's, met sprekersnotities, opbouw van lijsten, overgangen, zes thema's en Presenteren op een tweede scherm. Een diaoverzicht, gegroepeerd op basis van je `#`-koppen, laat je naar elke plek springen. Met Scroll naar Bewerken kan de presentatie je bewerkingen volgen.
+
 ## Doorgeven [hand-it-off]
 
 De ondersteuning voor [Word](Working_With_DOCX.html) is opnieuw geschreven. Open een DOCX en Marked zet het om in schone Markdown, met wijzigingen bijhouden als CriticMarkup. De export schrijft een DOCX met echte Word-stijlen, kop- en voetteksten.

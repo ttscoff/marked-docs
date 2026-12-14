@@ -37,6 +37,8 @@ Afficher tous les marqueurs de différence
 Ordre inversé des différences
 : Si cette option est activée, les différences seront repérées dans l'ordre inverse (de bas en haut). Cela affecte la navigation : <kbd>e</kbd> naviguera vers le haut et {% kbd shift E %} naviguera vers le bas. La « modification la plus récente » deviendra alors la dernière différence du document.
 
+Le Défiler jusqu'au point d'édition s’applique à l’aperçu normal. Lorsque [Deck](Deck.html) est activé, le même élément de menu devient un choix distinct pour le deck : il est désactivé par défaut et enregistré avec le document. Voir [Défiler jusqu'au point d'édition dans un deck](Deck.html#deck-scroll-to-edit).
+
 ### Fonctionnalités supplémentaires [additional-features]
 
 La table des matières suit la position de défilement
@@ -62,6 +64,14 @@ Convertir les [[liens wiki]]
 
 Extension par défaut
 : L'extension de fichier que Marked utilise lors de la résolution des liens wiki qui n'en incluent pas (par exemple, `md`).
+
+### Deck [deck]
+
+Default deck theme
+: Le thème que [Deck](Deck.html) utilise lorsqu'un document n'en choisit pas. Standard, League, Night, Solarized, Paper ou Dracula.
+
+Default deck appearance
+: Indique si Deck utilise par défaut une apparence claire ou sombre, ou s'il suit macOS (Automatique). Le front matter d'un document ou votre choix dans le menu Deck prévaut sur ce réglage.
 
 ### Apparence [appearance]
 

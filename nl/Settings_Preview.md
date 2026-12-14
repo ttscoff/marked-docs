@@ -37,6 +37,8 @@ Toon alle diff-markeringen
 Omgekeerde diff-volgorde
 : Als dit is ingeschakeld, worden verschillen in omgekeerde volgorde gemarkeerd (van onder naar boven). Dit heeft invloed op de navigatie, dus <kbd>e</kbd> zal omhoog navigeren, en {% kbd shift E %} zal naar beneden navigeren. De "meest recente bewerking" wordt het laatste verschil in het document.
 
+«Scroll to edit» geldt voor de normale preview. Zolang [Deck](Deck.html) aan staat, is hetzelfde menu-item een aparte keuze voor het deck: standaard uit en bewaard met het document. Zie [Scroll naar Bewerken in a deck](Deck.html#deck-scroll-to-edit).
+
 ### Extra functies [additional-features]
 
 Inhoudsopgave scrollpositie van tracks
@@ -62,6 +64,14 @@ Converteer [[Wiki-links]]
 
 Standaardextensie
 : De bestandsnaamextensie Marked wordt gebruikt bij het omzetten van wiki-links die geen extensie bevatten (bijvoorbeeld `md`).
+
+### Deck [deck]
+
+Default deck theme
+: Het thema dat [Deck](Deck.html) gebruikt wanneer een document er zelf geen kiest. Standard, League, Night, Solarized, Paper of Dracula.
+
+Default deck appearance
+: Of Deck standaard een lichte of donkere weergave gebruikt, of macOS volgt (Automatisch). De front matter van een document of je keuze in het Deck-menu heeft voorrang op deze instelling.
 
 ### Verschijning [appearance]
 

@@ -23,6 +23,31 @@ open 'x-gemarkeerd://open?file=bestandsnaam.md'
 
 Het voorbeeldvenster verschijnt voor de andere vensters. De toetsenbordfocus blijft in de app die u gebruikte. Zonder `activate`, of met `activate=1`, wordt Marked zoals gebruikelijk de actieve app.
 
+### Vanuit een script, met notifyutil [notifyutil]
+
+Een Darwin-melding posten slaat de URL-afhandeling over. Marked komt niet naar voren. De melding wordt alleen bezorgd terwijl Marked al actief is. Is Marked afgesloten, dan wordt de post genegeerd.
+
+Een Darwin-melding draagt geen gegevens, dus dit werkt voor commando's die geen bestand, tekst of ander argument nodig hebben. Commando's die een parameter nodig hebben, gebruiken nog steeds het URL-schema.
+
+	notifyutil -p com.brettterpstra.marked.refresh
+	notifyutil -p com.brettterpstra.marked.paste
+	notifyutil -p com.brettterpstra.marked.clipboard
+	notifyutil -p com.brettterpstra.marked.stream
+	notifyutil -p com.brettterpstra.marked.dingus
+	notifyutil -p com.brettterpstra.marked.help
+	notifyutil -p com.brettterpstra.marked.pref
+	notifyutil -p com.brettterpstra.marked.stylemanager
+	notifyutil -p com.brettterpstra.marked.stylegallery
+	notifyutil -p com.brettterpstra.marked.stylestealer
+	notifyutil -p com.brettterpstra.marked.steal
+	notifyutil -p com.brettterpstra.marked.importurl
+	notifyutil -p com.brettterpstra.marked.scrivenerfilter
+
+`refresh` werkt elk open voorbeeld bij. `paste` en `clipboard` openen een klembordvoorbeeld. `stream` opent het streamingvoorbeeld. De andere openen hetzelfde venster als het URL-commando zonder parameters: Dingus, Help (de index), Instellingen (Algemeen), Style Manager, Style Gallery, Style Stealer (`stylestealer` en `steal`), URL importeren, en het Scrivener-filter wanneer een Scrivener-document open is.
+
+Staat een andere app vooraan, dan blijft de toetsenbordfocus daar. `paste`, `clipboard` en `stream` tonen hun venster toch boven andere apps. `refresh` verandert niet welk venster vooraan staat.
+
+
 ## Optionele parameters [optional-parameters]
 
 ### x-succes [x-success]
@@ -278,9 +303,11 @@ Marked zal ook bestanden openen als alleen het pad van een bestand wordt aangero
 
 ## plakken [paste]
 
-Maak een nieuw document van de huidige inhoud van het klembord.
+Maak een nieuw document van de huidige inhoud van het klembord. `clipboard` is een synoniem van `paste`.
 
 x-gemarkeerd: // plakken
+
+	x-marked://clipboard
 
 ##### Parameters: [parameters-10]
 

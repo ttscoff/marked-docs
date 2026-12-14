@@ -12,7 +12,7 @@ This is the short list. The [full changelog](changelog.html) has every release s
 
 [Teleprompter](Teleprompter.html) is for reading out loud. It switches to a large-type theme and a control bar, with play, pause, and rewind. [Follow Voice](Teleprompter.html#follow-voice) scrolls as you speak, and [recording](Teleprompter.html#recording) saves the take as an M4A.
 
-[Deck](Deck.html) presents the preview as slides, with speaker notes, list builds, transitions, six themes, and Present on a second display. A slide overview, grouped by your `#` headings, lets you jump anywhere. Scroll to Edit can follow your edits through the deck.
+[Deck](Deck.html) presents the preview as slides, with speaker notes, list builds, transitions, six themes, and Present on a second display. A [slide overview](Deck.html#overview), grouped by your `#` headings, lets you jump anywhere. Scroll to Edit can follow your edits through the deck.
 
 ## Hand it off [hand-it-off]
 
