@@ -44,7 +44,7 @@ The [overview](#overview) works in rehearsal and in the presenter view, which ha
 
 Choose **Scroll to Edit** from the preview's right-click menu or the menu bar while Deck is on to turn it on for the deck. After each save, the deck then jumps to the slide with the first edit, or the last edit if Settings reverses the diff order. Press {% kbd e %} to go to the next slide with an edit and {% kbd shift E %} to go back. Both wrap around at the ends. The slide you land on is shown fully built.
 
-The deck uses the same edit markers as the normal preview. Turn on **Show all diff markers** in {% prefspane Preview %} to have a marker, and so a stop for {% kbd e %}, on every slide that changed. This choice is separate from Scroll to Edit for the normal preview, and it is off by default. It is saved with the document, so it is still on when you open the file again. Edit markers are never drawn on a slide. In Present, the deck does not jump and {% kbd e %} does nothing.
+The deck uses the same edit markers as the normal preview. Turn on **Show all diff markers** in {% prefspane Preview %} to have a marker, and so a stop for {% kbd e %}, on every slide that changed. Scroll to Edit for the deck is separate from Scroll to Edit for the normal preview, and it is off by default. It is saved with the document, so it is still on when you open the file again. Edit markers are never drawn on a slide. In Present, the deck does not jump and {% kbd e %} does nothing.
 
 ## Present [present]
 
