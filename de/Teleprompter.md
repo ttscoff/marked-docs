@@ -1,64 +1,64 @@
 # <%= @title %>
 
-Teleprompter ist ein Vorschaumodus zum lauten Lesen eines Dokuments. Er lädt ein eingebautes Thema mit großer Schrift, hält die aktuelle Zeile in einem helleren Band in der Mitte und legt die Wiedergabe auf die Vorschau. Das Thema gehört zum Modus. Es erscheint nicht im Stilmenü, und ein eigener Stil, den Sie unter demselben Namen installiert haben, bleibt unberührt.
+Teleprompter ist ein Vorschaumodus, in dem Sie ein Dokument laut vorlesen. Er lädt einen eingebauten Stil mit großer Schrift, hebt die aktuelle Zeile mit einem helleren Band in der Bildschirmmitte hervor und blendet Bedienelemente für die Wiedergabe über der Vorschau ein. Der Stil gehört zum Modus. Er erscheint nicht im Stil-Menü, und ein eigener Stil, den Sie unter demselben Namen installiert haben, bleibt unberührt.
 
 ## Teleprompter starten [entering-teleprompter]
 
-Wählen Sie {% appmenu Vorschau, Teleprompter %}, oder klicken Sie mit der rechten Maustaste auf die Vorschau und wählen Sie **Teleprompter**. Marked wechselt zum Teleprompter-Thema und zeigt die Steuerleiste, pausiert an der Stelle, an der Sie bereits gelesen haben. Wiedergabe oder Stimme folgen setzt die Bewegung in Gang. Der Modus springt nicht an den Anfang und geht nicht in den Vollbildmodus.
+Wählen Sie {% appmenu Vorschau, Teleprompter %}, oder klicken Sie mit der rechten Maustaste in die Vorschau und wählen Sie **Teleprompter**. Marked wechselt zum Teleprompter-Stil und blendet die Steuerleiste ein. Die Vorschau bleibt angehalten an der Stelle, an der Sie gerade lesen. Erst Wiedergabe oder Stimme folgen setzt den Text in Bewegung. Beim Starten springt die Vorschau nicht an den Anfang, und Marked wechselt nicht in den Vollbildmodus.
 
-Wählen Sie Teleprompter erneut, klicken Sie auf das **X** in der Steuerleiste oder drücken Sie {% kbd esc %}, um den Modus zu verlassen. Wenn Sie in einem Textfeld tippen, bleibt {% kbd esc %} bei diesem Feld. Beim Verlassen stellt Marked den Stil wieder her, den Sie verwendet haben. Marked merkt sich Teleprompter nicht, nachdem Sie das Programm beenden.
+Zum Beenden wählen Sie Teleprompter erneut, klicken in der Steuerleiste auf das **X** oder drücken {% kbd esc %}. Tippen Sie gerade in einem Textfeld, wirkt {% kbd esc %} nur auf dieses Feld. Nach dem Beenden stellt Marked den Stil wieder her, den Sie vorher verwendet haben. Wenn Sie Marked beenden, startet es beim nächsten Mal nicht im Teleprompter.
 
-Teleprompter braucht eine Vorschau, die vertikal scrollt. Für HTML-Dokumente oder horizontale Layouts steht er nicht zur Verfügung.
+Teleprompter braucht eine Vorschau, die vertikal scrollt. Für HTML-Dokumente und horizontale Layouts steht er nicht zur Verfügung.
 
 ## Steuerung [controls]
 
-Die Leiste bleibt auf der Vorschau, auch wenn die Fenstersymbolleiste ausgeblendet ist.
+Die Steuerleiste bleibt über der Vorschau sichtbar, auch wenn die Symbolleiste des Fensters ausgeblendet ist.
 
-- **Wiedergabe / Pause** startet oder hält alles an, was gerade läuft: den Bildlauf, Stimme folgen und eine Aufnahme. {% kbd space %} macht dasselbe. Die Taste gedrückt halten schaltet nicht weiter um. Wiedergabe holt zurück, was vor der Pause lief. Wenn nichts lief, startet Wiedergabe den Bildlauf.
-- **Zurückspulen** pausiert Bildlauf, Stimme folgen und eine Aufnahme und springt dann an den Anfang. Die Aufnahme bleibt pausiert, damit Sie von vorn beginnen können. Sie bleiben im Teleprompter.
-- **Aufnehmen** nimmt Ihre Stimme als M4A auf. Siehe [Aufnahme](#recording).
-- **Stimme folgen** scrollt, während Sie lesen. Siehe [Stimme folgen](#follow-voice).
-- **−** und **+** verlangsamen oder beschleunigen den Bildlauf. Die Leiste zeigt die Geschwindigkeit in Wörtern pro Minute und eine Stoppuhr. Solange eine Aufnahme offen ist, folgt die Uhr der Aufnahme. Sonst folgt sie dem Bildlauf und Stimme folgen. Zurückspulen setzt die Uhr auf null, wenn Sie nicht aufnehmen. Die Tasten für [Autoscroll](Autoscroll.html) ändern dieselbe Geschwindigkeit.
-- **X** verlässt den Teleprompter.
+- **Wiedergabe / Pause** startet alles, was gerade aktiv ist, oder hält es an: den Bildlauf, Stimme folgen und eine laufende Aufnahme. {% kbd space %} macht dasselbe. Halten Sie die Taste gedrückt, schaltet sie nicht ständig hin und her. Wiedergabe setzt fort, was vor der Pause lief. Lief vorher nichts, startet Wiedergabe den Bildlauf.
+- **Zurückspulen** hält Bildlauf, Stimme folgen und eine Aufnahme an und springt an den Anfang. Die Aufnahme bleibt pausiert, sodass Sie den Durchgang von vorn beginnen können. Der Teleprompter bleibt aktiv.
+- **Aufnehmen** zeichnet Ihre Stimme als M4A-Datei auf. Siehe [Aufnahme](#recording).
+- **Stimme folgen** scrollt mit, während Sie lesen. Siehe [Stimme folgen](#follow-voice).
+- **−** und **+** machen den Bildlauf langsamer oder schneller. Die Leiste zeigt die Geschwindigkeit in Wörtern pro Minute und eine Stoppuhr. Solange eine Aufnahme läuft, misst die Uhr die Aufnahme, sonst den Bildlauf und Stimme folgen. Wenn Sie nicht aufnehmen, setzt Zurückspulen die Uhr auf null. Die Tasten für [Autoscroll](Autoscroll.html) ändern dieselbe Geschwindigkeit.
+- **X** beendet den Teleprompter.
 
 ## Stimme folgen [follow-voice]
 
-Stimme folgen scrollt die Vorschau, während Sie lesen. Die Funktion sitzt in der Teleprompter-Leiste. Klicken Sie auf das Mikrofon, und es wird rot, solange Marked zuhört. Lesen Sie schneller, und die Vorschau hält mit. Werden Sie langsamer, stocken Sie oder hören Sie auf, wartet sie.
+Mit Stimme folgen scrollt die Vorschau im Tempo Ihres Vorlesens. Die Funktion sitzt in der Steuerleiste des Teleprompters. Klicken Sie auf das Mikrofon. Es leuchtet rot, solange Marked zuhört. Lesen Sie schneller, zieht die Vorschau mit. Werden Sie langsamer, verhaspeln Sie sich oder hören Sie auf, wartet sie.
 
-Wiedergabe und Stimme folgen laufen nicht gleichzeitig. Das eine starten beendet das andere. Klicken Sie erneut auf das Mikrofon, um das Zuhören zu beenden. Das beendet keine Aufnahme. {% kbd space %} pausiert Bildlauf, Stimme folgen und eine Aufnahme gemeinsam.
+Wiedergabe und Stimme folgen laufen nicht gleichzeitig: Wenn Sie das eine starten, endet das andere. Ein zweiter Klick auf das Mikrofon beendet das Zuhören, eine laufende Aufnahme geht dabei weiter. {% kbd space %} hält Bildlauf, Stimme folgen und Aufnahme gemeinsam an.
 
-Beim ersten Mal fragt macOS nach Spracherkennung und Mikrofon. Die Erkennung bleibt auf diesem Mac. Wenn die Erkennung auf dem Gerät für die aktuelle Sprache nicht verfügbar ist oder kein Mikrofon angeschlossen ist, sagt Marked das und lässt Stimme folgen aus.
+Beim ersten Mal fragt macOS nach dem Zugriff auf Spracherkennung und Mikrofon. Die Spracherkennung läuft ausschließlich auf diesem Mac. Ist die Erkennung auf dem Gerät für die aktuelle Sprache nicht verfügbar oder ist kein Mikrofon angeschlossen, meldet Marked das und lässt Stimme folgen aus.
 
-Zeitgesteuerte Pausen in der Markdown-Quelle gelten für den gleichmäßigen Bildlauf. Stimme folgen verwendet sie nicht.
+Zeitgesteuerte Pausen in der Markdown-Quelle gelten nur für den gleichmäßigen Bildlauf. Stimme folgen beachtet sie nicht.
 
 ## Aufnahme [recording]
 
-Der Kreis neben Zurückspulen nimmt Ihre Stimme auf, während Sie lesen. Die Datei enthält nur Audio und wird als M4A gesichert.
+Mit dem Kreis neben Zurückspulen nehmen Sie Ihre Stimme auf, während Sie lesen. Die Datei enthält nur Ton und wird als M4A gesichert.
 
-Aufnehmen öffnet die Einstellungen, bevor die Aufnahme beginnt:
+Bevor die Aufnahme beginnt, öffnet **Aufnehmen** ein Fenster mit Einstellungen:
 
-- **Mikrofon** ist der Systemstandard oder eines, das Sie wählen.
-- **Starten mit** ist Autoscroll, Stimme folgen oder sonst nichts. Sonst nichts wartet, bis Sie Wiedergabe drücken oder Stimme folgen einschalten.
-- **Countdown** ist keiner, 3, 5 oder 10 Sekunden. Der Zähler erscheint auf der Vorschau, dann beginnt die Aufnahme.
-- **Aufnahme sichern** fragt am Ende, wohin die Datei soll, oder sichert in einen Ordner, den Sie wählen.
-- **Aufnahme am Ende des Skripts beenden** schließt die Aufnahme, wenn Bildlauf oder Stimme folgen das Ende erreichen. Die Option ist an, bis Sie sie ausschalten.
+- **Mikrofon**: der Systemstandard oder ein Mikrofon Ihrer Wahl.
+- **Starten mit**: Autoscroll, Stimme folgen oder **Sonst nichts**. Bei **Sonst nichts** wartet die Aufnahme, bis Sie Wiedergabe drücken oder Stimme folgen einschalten.
+- **Countdown**: keiner, 3, 5 oder 10 Sekunden. Der Countdown läuft in der Vorschau ab, danach beginnt die Aufnahme.
+- **Aufnahme sichern**: Marked fragt beim Beenden, wo die Datei gespeichert werden soll, oder sichert sie in einem Ordner, den Sie festlegen.
+- **Aufnahme am Ende des Skripts beenden** beendet die Aufnahme, sobald Bildlauf oder Stimme folgen das Ende erreichen. Die Option ist eingeschaltet, solange Sie sie nicht ausschalten.
 
-Während Audio geschrieben wird, ist die Taste ein rotes Quadrat. Bei Pause wird sie ein matter roter Kreis. Wiedergabe oder {% kbd space %} hält Bildlauf, Stimme folgen und die Aufnahme gemeinsam an und holt sie wieder zurück. Stimme folgen allein auszuschalten lässt die Aufnahme weiterlaufen. Zurückspulen pausiert die Aufnahme und springt an den Anfang, damit Sie erneut lesen können, ohne das Audio zu verwerfen.
+Während Ton aufgezeichnet wird, zeigt die Taste ein rotes Quadrat, in der Pause einen blassroten Kreis. Wiedergabe oder {% kbd space %} hält Bildlauf, Stimme folgen und Aufnahme gemeinsam an und setzt sie gemeinsam fort. Schalten Sie nur Stimme folgen aus, läuft die Aufnahme weiter. Zurückspulen pausiert die Aufnahme und springt an den Anfang. So können Sie die Stelle noch einmal lesen, ohne die bisherige Aufnahme zu verwerfen.
 
-Klicken Sie erneut auf die Aufnahmetaste, um zu beenden. Wenn Sie gefragt werden wollten, wählen Sie, wo die M4A gesichert wird. Brechen Sie das ab, behält Marked die Datei und zeigt sie im Finder. Eine Aufnahme ohne Audio wird verworfen, und Marked sagt, dass nichts aufgenommen wurde.
+Um die Aufnahme zu beenden, klicken Sie erneut auf die Aufnahmetaste. Haben Sie **Beim Beenden fragen** gewählt, legen Sie jetzt fest, wo die M4A-Datei gespeichert wird. Brechen Sie diesen Dialog ab, behält Marked die Datei trotzdem und zeigt sie im Finder. Eine Aufnahme ohne Ton verwirft Marked und meldet, dass nichts aufgenommen wurde.
 
-Die Stoppuhr folgt der Aufnahme, solange eine Aufnahme offen ist. Sie läuft nur, während Audio geschrieben wird, und Zurückspulen setzt sie nicht auf null. Wenn Sie nicht aufnehmen, folgt die Uhr dem Bildlauf und Stimme folgen, und Zurückspulen setzt sie auf null.
+Solange eine Aufnahme läuft, misst die Stoppuhr die Aufnahme. Sie zählt nur, während tatsächlich Ton aufgezeichnet wird, und Zurückspulen setzt sie nicht auf null. Ohne Aufnahme misst die Uhr Bildlauf und Stimme folgen, und Zurückspulen setzt sie auf null.
 
-Beim ersten Aufnehmen fragt macOS nach dem Mikrofon. Die Aufnahme braucht keine Spracherkennung. Die braucht Stimme folgen.
+Bei der ersten Aufnahme fragt macOS nach dem Zugriff auf das Mikrofon. Für die Aufnahme braucht Marked keine Spracherkennung, die ist nur für Stimme folgen nötig.
 
 ## Stil und andere Modi [style-and-other-modes]
 
-Das Stilmenü ist abgeblendet, solange Teleprompter an ist, und Stilwechsel werden ignoriert. Der gespeicherte Stil Ihres Dokuments bleibt unverändert, sodass der Export nach dem Verlassen wieder diesen Stil verwendet. Drucken bei aktivem Teleprompter verwendet das Teleprompter-Thema, weil das die Vorschau auf dem Bildschirm ist. Verlassen Sie den Modus zuerst, wenn der Ausdruck den gewohnten Stil verwenden soll.
+Solange der Teleprompter aktiv ist, ist das Stil-Menü abgeblendet, und Stilwechsel haben keine Wirkung. Der gespeicherte Stil Ihres Dokuments ändert sich nicht, Exporte verwenden ihn nach dem Beenden wieder. Drucken Sie bei aktivem Teleprompter, verwendet der Ausdruck den Teleprompter-Stil, weil das die Vorschau auf dem Bildschirm ist. Soll der Ausdruck den gewohnten Stil haben, beenden Sie den Modus vorher.
 
-Teleprompter starten schaltet Buchmodus, Lesemodus und Schnelllesen aus. Einen dieser Modi einzuschalten verlässt den Teleprompter.
+Wenn Sie den Teleprompter starten, schaltet Marked Buchmodus, Lesemodus und Schnelllesen aus. Umgekehrt beendet das Einschalten eines dieser Modi den Teleprompter.
 
-Wenn [CriticMarkup](CriticMarkup.html) aktiv ist, zeigt Teleprompter die bearbeitete Ansicht und blendet die Leiste für Markup, Original und Bearbeitet aus. Beim Verlassen stellt Marked die Ansicht wieder her, die Sie verwendet haben. Diese vorübergehende Wahl wird nicht als CriticMarkup-Einstellung gesichert.
+Ist [CriticMarkup](CriticMarkup.html) aktiviert, zeigt der Teleprompter die bearbeitete Fassung und blendet die Leiste mit Markup, Original und Bearbeitet aus. Nach dem Beenden stellt Marked die vorherige Ansicht wieder her. Diese vorübergehende Umstellung speichert Marked nicht als CriticMarkup-Einstellung.
 
 ## Pausen im Skript [pauses-in-the-script]
 
-Sie können weiterhin zeitgesteuerte Pausen in die Markdown-Quelle einfügen. Wenn dieser Punkt die Mitte des Bildschirms erreicht, wartet der Bildlauf die von Ihnen gesetzte Sekundenzahl. Siehe [Autoscroll-Pausen](Special_Syntax.html#pauses).
+Zeitgesteuerte Pausen in der Markdown-Quelle funktionieren auch im Teleprompter. Erreicht eine solche Stelle die Bildschirmmitte, hält der Bildlauf für die angegebene Anzahl Sekunden an. Siehe [Autoscroll-Pausen](Special_Syntax.html#pauses).

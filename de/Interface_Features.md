@@ -122,7 +122,7 @@ Ist „Zur ersten Bearbeitung scrollen“ deaktiviert, können Sie in der Vorsch
 
 ## Autoscroll [autoscroll]
 
-Siehe das eigene Thema [Autoscroll](Autoscroll.html). [Teleprompter](Teleprompter.html) ist ein Vorschaumodus mit eigenem Thema, [Stimme folgen](Teleprompter.html#follow-voice) und [Sprachaufnahme](Teleprompter.html#recording). [Spezielle Syntax kann Pausen einfügen](Special_Syntax.html#pauses).
+Ausführlich beschrieben unter [Autoscroll](Autoscroll.html). Der [Teleprompter](Teleprompter.html) ist ein Vorschaumodus mit eigenem Stil, [Stimme folgen](Teleprompter.html#follow-voice) und [Sprachaufnahme](Teleprompter.html#recording). [Spezielle Syntax kann Pausen einfügen](Special_Syntax.html#pauses).
 
 ## Zoom-Übersicht [zoom-overview]
 
