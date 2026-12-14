@@ -336,6 +336,21 @@ Sections:
     wiki_keywords:
     - teleprompter
     - follow voice
+  - title: Deck
+    file: Deck
+    description: Deck presents a Markdown document as slides, with speaker notes, list builds, and Present on another display.
+    keywords:
+    - deck
+    - slides
+    - present
+    - speaker notes
+    - slideshow
+    - slide overview
+    - transitions
+    - star wipe
+    wiki_keywords:
+    - deck
+    - slide deck
   - title: Ask About Document
     file: AI_Ask_About_Document
     description: Ask About Document uses Apple Intelligence and the on-device language model built into recent versions of macOS to summarize your Markdown preview and...

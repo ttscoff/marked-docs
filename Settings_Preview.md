@@ -37,6 +37,8 @@ Show all diff markers
 Reverse diff order
 : If this is enabled, diffs will be marked in reverse order (from bottom to top). This affects the navigation, so <kbd>e</kbd> will navigate up, and {% kbd shift E %} will navigate down. The "most recent edit" will become the last difference in the document.
 
+Scroll to edit applies to the normal preview. While [Deck](Deck.html) is on, the same menu item is a separate choice for the deck, off by default and saved with the document. See [Scroll to Edit in a deck](Deck.html#deck-scroll-to-edit).
+
 ### Additional features [additional-features]
 
 Table of Contents tracks scroll position
@@ -62,6 +64,14 @@ Convert [[Wiki Links]]
 
 Default Extension
 : The filename extension Marked uses when resolving wiki links that do not include an extension (for example, `md`).
+
+### Deck [deck]
+
+Default deck theme
+: The theme [Deck](Deck.html) uses when a document does not choose one. Standard, League, Night, Solarized, Paper, or Dracula.
+
+Default deck appearance
+: Whether Deck defaults to a light or dark look, or follows macOS (Automatic). A document's front matter or your pick from the Deck menu overrides this.
 
 ### Appearance [appearance]
 

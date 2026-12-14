@@ -33,6 +33,6 @@ Dragging on a page turns it, unless the drag starts on a link. Hold {% kbd cmd %
 
 ## Limitations [limitations]
 
-- Starting Reading Mode, Speed Read, Teleprompter, or Find leaves Book Mode, and turning Book Mode on ends Reading Mode, Speed Read, and Teleprompter and closes the Find bar.
+- Starting Reading Mode, Speed Read, Teleprompter, Deck, or Find leaves Book Mode, and turning Book Mode on ends Reading Mode, Speed Read, Teleprompter, and Deck and closes the Find bar.
 - Book Mode is not available for Fountain screenplays or HTML documents.
 - Very long documents can take a moment to lay out; Marked shows "Laying out pages" while it works.

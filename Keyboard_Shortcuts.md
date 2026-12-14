@@ -132,6 +132,30 @@ While Teleprompter is on, Space plays or pauses the scroll, Follow Voice, and a 
 | **{{esc}}** | Leave Teleprompter                           |
 [Teleprompter]
 
+### Deck [deck]
+
+While Deck is on and the preview is first responder, these keys step through the deck. In the source editor they keep their usual meaning. Escape during Present returns to rehearsal and does not leave Deck.
+
+|                                              Shortcut | Function                                      |
+| ----------------------------------------------------: | :-------------------------------------------- |
+| **{{right}}** / **{{down}}** / **Space** / **Page Down** | Next step, then the next slide            |
+|           **{{left}}** / **{{up}}** / **Page Up** | Previous step, or the previous slide fully built |
+|                                                 **O** | Open or close the slide overview              |
+|                                  **E** / **Shift-E** | Next or previous slide with an edit, when Scroll to Edit is on for the deck |
+|                                           **{{esc}}** | Leave Present and return to rehearsal, or close the overview |
+[Deck]
+
+While the slide overview is open, these keys apply instead.
+
+|                                              Shortcut | Function                                      |
+| ----------------------------------------------------: | :-------------------------------------------- |
+| **{{left}}** / **{{right}}** / **{{up}}** / **{{down}}** | Move the outline between slides            |
+|                                  **Home** / **End** | First or last slide                           |
+|                                  **[** / **]** | Previous or next section                      |
+|                              **Return** / **Space** | Go to the outlined slide                      |
+|                                      **O** / **{{esc}}** | Close the overview                            |
+[DeckOverview]
+
 ### Table of Contents Navigation [TableofContentsNavigation]
 
 When the Table of Contents is open, you can navigate via keyboard.

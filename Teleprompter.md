@@ -55,7 +55,7 @@ The first time you record, macOS asks for the microphone. Recording does not nee
 
 The style menu is dimmed while Teleprompter is on, and style changes are ignored. Your document's saved style is unchanged, so export uses that style again after you leave. Printing while Teleprompter is on uses the teleprompter theme, because that is the preview on screen. Leave the mode first when you want the usual style on the page.
 
-Starting Teleprompter turns off Book Mode, Reading Mode, and Speed Read. Turning any of those on leaves Teleprompter.
+Starting Teleprompter turns off Book Mode, Reading Mode, Speed Read, and Deck. Turning any of those on leaves Teleprompter.
 
 If [CriticMarkup](CriticMarkup.html) is enabled, Teleprompter shows the Edited view and hides the Markup, Original, and Edited bar. Leaving restores the view you were using. That temporary choice is not saved as your CriticMarkup setting.
 

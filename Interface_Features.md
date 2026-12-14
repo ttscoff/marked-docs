@@ -120,9 +120,11 @@ The "scroll to edit" feature in Marked keeps track of differences between the la
 
 With "Scroll to first edit" turned off, you can still press the "e" key at any time in the preview to go to the last stored edit point.
 
+In [Deck](Deck.html), Scroll to Edit is its own choice. It is off by default and saved with the document. When it is on, the deck jumps to the slide with the first edit, and {% kbd e %} steps through the slides with edits.
+
 ## Autoscroll [autoscroll]
 
-See the dedicated [Autoscroll](Autoscroll.html) topic. [Teleprompter](Teleprompter.html) is a preview mode with its own theme, [Follow Voice](Teleprompter.html#follow-voice), and [voice recording](Teleprompter.html#recording). [Special syntax can insert pauses](Special_Syntax.html#pauses).
+See the dedicated [Autoscroll](Autoscroll.html) topic. [Teleprompter](Teleprompter.html) is a preview mode with its own theme, [Follow Voice](Teleprompter.html#follow-voice), and [voice recording](Teleprompter.html#recording). [Deck](Deck.html) presents the preview as slides. [Special syntax can insert pauses](Special_Syntax.html#pauses).
 
 ## Zoom Overview [zoom-overview]
 
