@@ -136,6 +136,8 @@ La transition d'une diapositive est celle utilisée quand vous y arrivez. Le ret
 
 Les diapositives de type titre sont centrées : un titre, ou un titre plus un paragraphe de 240 caractères au maximum, une seule citation ou une seule image. Toutes les autres diapositives sont alignées en haut, avec les listes, le code et les tableaux alignés à gauche.
 
+Les images et les vidéos restent à l’intérieur de la diapositive. Une image ou un clip seul remplit le cadre sans être rogné, et celui placé sous un titre ou à côté d’une ligne de texte occupe l’espace restant. Utilisez une balise d’image Markdown pour une image. Une vidéo fonctionne de la même manière : lorsque le fichier est d’un type vidéo connu (`mp4`, `m4v`, `mov`, `webm` ou `ogv`), `![](clip.mp4)` devient un lecteur vidéo dans Deck, et votre Markdown reste tel quel. Une balise HTML `<video>` fonctionne aussi. Une vidéo constitue une étape de construction. Avancez une fois pour la lancer ; l’étape suivante l’arrête et passe à la suite, si bien que vous n’avez jamais besoin de cliquer sur le lecteur. Reculer rembobine le clip, et un clip s’arrête également lorsque vous quittez sa diapositive. Dans la vue présentateur, le clip est lu sans le son, et la zone de la diapositive suivante affiche « Lire la vidéo » avant son démarrage. Conservez les fichiers dans un dossier situé à côté du document et liez-les avec des chemins relatifs.
+
 Quand la construction de liste est activée, les éléments apparaissent dans l'ordre de la source. `notFirst` laisse le premier élément visible et construit le reste. Une pause `. . .` est une étape à part entière, et une liste placée après cette pause se construit toujours élément par élément.
 
 ## Autres modes [other-modes]

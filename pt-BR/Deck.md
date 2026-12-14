@@ -136,6 +136,8 @@ A transição de um slide é a usada quando você chega a ele. Voltar reproduz o
 
 Slides do tipo título são centralizados: um título, ou um título mais um parágrafo de até 240 caracteres, uma única citação em bloco ou uma única imagem. Todos os outros slides ficam alinhados ao topo, com listas, código e tabelas alinhados à esquerda.
 
+Imagens e vídeos ficam dentro do slide. Uma imagem ou um clipe sozinho preenche o quadro sem cortes, e um que apareça sob um título ou ao lado de uma linha de texto ocupa o espaço que sobrar. Use uma tag de imagem do Markdown para uma figura. Um vídeo funciona da mesma forma: quando o arquivo é de um tipo de vídeo conhecido (`mp4`, `m4v`, `mov`, `webm` ou `ogv`), `![](clip.mp4)` se torna um reprodutor de vídeo no Deck, e o seu Markdown continua como está. Uma tag `<video>` em HTML também funciona. Um vídeo é uma etapa de construção. Avance uma vez para reproduzi-lo, e o próximo avanço o interrompe e passa adiante, então você nunca precisa clicar no reprodutor. Voltar rebobina o clipe, e o clipe também para quando você sai do slide dele. Na visualização do apresentador, o clipe é reproduzido sem som, e a área do próximo slide mostra "Reproduzir vídeo" antes de ele começar. Mantenha os arquivos em uma pasta ao lado do documento e vincule-os com caminhos relativos.
+
 Quando a construção de listas está ativada, os itens aparecem na ordem do código-fonte. `notFirst` deixa o primeiro item visível e constrói o restante. Uma pausa `. . .` é uma etapa própria, e uma lista depois dessa pausa continua sendo construída item por item.
 
 ## Outros modos [other-modes]

@@ -134,6 +134,8 @@ A slide's transition is the one used when you arrive at it. Going back plays the
 
 Title-like slides are centered: one heading, or one heading plus one paragraph of 240 characters or fewer, a single blockquote, or a single image. Every other slide is top-aligned, with lists, code, and tables left-aligned.
 
+Pictures and video stay inside the slide. An image or a clip on its own fills the frame without cropping, and one under a heading or beside a line of text takes the room that is left. Use a Markdown image tag for a picture. A video works the same way: when the file is a known video type (`mp4`, `m4v`, `mov`, `webm`, or `ogv`), `![](clip.mp4)` becomes a video player in Deck, and your Markdown stays as it is. An HTML `<video>` tag works too. A video is a build step. Move forward once to play it, and the next forward step stops it and moves on, so you never have to click the player. Moving back rewinds the clip, and a clip also stops when you leave its slide. In the presenter view the clip plays muted, and the next-slide area reads "Play video" before it starts. Keep the files in a folder next to the document and link them with relative paths.
+
 When list building is on, items appear in source order. `notFirst` leaves the first item visible and builds the rest. A `. . .` pause is its own step, and a list after that pause still builds item by item.
 
 ## Other modes [other-modes]

@@ -136,6 +136,8 @@ Egy dia átmenete az, amelyet akkor használ a program, amikor megérkezik hozz�
 
 A címszerű diák középre igazítottak: egyetlen címsor, vagy egyetlen címsor egy legfeljebb 240 karakteres bekezdéssel, egyetlen idézetblokk, vagy egyetlen kép. Minden más dia felülre igazított, a listák, a kód és a táblázatok balra igazítva.
 
+A képek és a videók a dián belül maradnak. Az önmagában álló kép vagy klip vágás nélkül kitölti a keretet, a címsor alatt vagy egy szövegsor mellett álló pedig a megmaradt helyet foglalja el. Képhez használj Markdown képcímkét. A videó ugyanígy működik: ha a fájl ismert videótípus (`mp4`, `m4v`, `mov`, `webm` vagy `ogv`), a `![](clip.mp4)` videólejátszóvá válik a Deckben, a Markdown pedig változatlan marad. Egy HTML `<video>` címke is megfelel. A videó egy építési lépés (build step). Egyszer lépj előre a lejátszásához, a következő előre lépés leállítja, és továbblép, így sosem kell a lejátszóra kattintanod. Visszalépéskor a klip visszatekeredik, és a klip akkor is leáll, ha elhagyod a diáját. Az előadói nézetben a klip némítva játszik, a következő dia területén pedig a „Play video” felirat áll, mielőtt elindulna. A fájlokat a dokumentum melletti mappában tartsd, és relatív elérési utakkal hivatkozz rájuk.
+
 Ha a lista lépésenkénti felépítése be van kapcsolva, az elemek a forrás sorrendjében jelennek meg. A `notFirst` az első elemet láthatóan hagyja, a többit lépésenként építi fel. A `. . .` szünet önálló lépés, és az utána következő lista továbbra is elemenként épül fel.
 
 ## További módok [other-modes]

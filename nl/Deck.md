@@ -136,6 +136,8 @@ De overgang van een dia is de overgang die wordt gebruikt wanneer je erop aankom
 
 Titelachtige dia's worden gecentreerd: één kop, of één kop plus één alinea van maximaal 240 tekens, één blockquote of één afbeelding. Elke andere dia is naar boven uitgelijnd, met lijsten, code en tabellen links uitgelijnd.
 
+Afbeeldingen en video blijven binnen de dia. Een afbeelding of clip die alleen op de dia staat, vult het beeld zonder bij te snijden. Staat die onder een kop of naast een regel tekst, dan krijgt hij de ruimte die overblijft. Gebruik voor een afbeelding een Markdown-afbeeldingstag. Een video werkt op dezelfde manier: als het bestand een bekend videotype is (`mp4`, `m4v`, `mov`, `webm` of `ogv`), wordt `![](clip.mp4)` in Deck een videospeler en blijft je Markdown ongewijzigd. Een HTML-tag `<video>` werkt ook. Een video is een opbouwstap. Ga één keer vooruit om hem af te spelen. Met de volgende stap vooruit stopt hij en ga je door, dus je hoeft nooit op de speler te klikken. Teruggaan spoelt de clip terug, en een clip stopt ook zodra je de dia verlaat. In de presentatorweergave wordt de clip zonder geluid afgespeeld en staat in het gebied voor de volgende dia "Video afspelen" voordat hij begint. Bewaar de bestanden in een map naast het document en koppel ze met relatieve paden.
+
 Wanneer lijstopbouw aan staat, verschijnen items in de volgorde van de bron. `notFirst` laat het eerste item zichtbaar en bouwt de rest op. Een `. . .`-pauze is een eigen stap, en een lijst na die pauze wordt nog steeds item voor item opgebouwd.
 
 ## Andere modi [other-modes]
