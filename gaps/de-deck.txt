@@ -150,6 +150,8 @@ A slide's transition is the one used when you arrive at it. Going back plays the
 
 Title-like slides are centered: one heading, or one heading plus one paragraph of 240 characters or fewer, a single blockquote, or a single image. Every other slide is top-aligned, with lists, code, and tables left-aligned.
 
+Pictures and video stay inside the slide. An image or a clip on its own fills the frame without cropping, and one under a heading or beside a line of text takes the room that is left. Use a Markdown image tag for a picture. A video works the same way: when the file is a known video type (`mp4`, `m4v`, `mov`, `webm`, or `ogv`), `![](clip.mp4)` becomes a video player in Deck, and your Markdown stays as it is. An HTML `<video>` tag works too. A video is a build step. Move forward once to play it, and the next forward step stops it and moves on, so you never have to click the player. Moving back rewinds the clip, and a clip also stops when you leave its slide. In the presenter view the clip plays muted, and the next-slide area reads "Play video" before it starts. Keep the files in a folder next to the document and link them with relative paths.
+
 When list building is on, items appear in source order. `notFirst` leaves the first item visible and builds the rest. A `. . .` pause is its own step, and a list after that pause still builds item by item.
 
 ## Other modes [other-modes]
@@ -292,6 +294,8 @@ Der Übergang einer Folie ist der, der beim Erreichen dieser Folie verwendet wir
 ## Layout [layout]
 
 Titelähnliche Folien werden zentriert: eine Überschrift oder eine Überschrift mit einem Absatz von höchstens 240 Zeichen, ein einzelnes Blockzitat oder ein einzelnes Bild. Jede andere Folie ist oben ausgerichtet, mit linksbündigen Listen, Code und Tabellen.
+
+Bilder und Videos bleiben innerhalb der Folie. Ein einzelnes Bild oder ein einzelner Clip füllt den Bildausschnitt ohne Beschnitt, und ein Medium unter einer Überschrift oder neben einer Textzeile nimmt den verbleibenden Platz ein. Verwenden Sie für ein Bild ein Markdown-Bildtag. Ein Video funktioniert genauso: Handelt es sich bei der Datei um einen bekannten Videotyp (`mp4`, `m4v`, `mov`, `webm` oder `ogv`), wird `![](clip.mp4)` in Deck zu einem Videoplayer, und Ihr Markdown bleibt unverändert. Auch ein HTML-`<video>`-Tag funktioniert. Ein Video ist ein Aufbauschritt. Mit dem ersten Vorwärtsschritt starten Sie die Wiedergabe, und der nächste Vorwärtsschritt hält das Video an und geht weiter, sodass Sie nie auf den Player klicken müssen. Wenn Sie zurückgehen, wird der Clip zurückgespult, und ein Clip stoppt auch, wenn Sie die Folie verlassen. In der Moderatoransicht wird der Clip stummgeschaltet abgespielt, und im Bereich für die nächste Folie steht „Video abspielen“, bevor die Wiedergabe beginnt. Legen Sie die Dateien in einem Ordner neben dem Dokument ab, und verlinken Sie sie mit relativen Pfaden.
 
 Ist der Listenaufbau eingeschaltet, erscheinen die Einträge in der Reihenfolge der Quelle. `notFirst` lässt den ersten Eintrag sichtbar und baut die übrigen auf. Eine `. . .`-Pause ist ein eigener Schritt, und eine Liste nach dieser Pause wird weiterhin Eintrag für Eintrag aufgebaut.
 
@@ -456,8 +460,9 @@ Wenn Sie den Teleprompter starten, schaltet Marked Buchmodus, Lesemodus, Schnell
 === NOTES ===
 - Sie throughout.
 - Keep anchors byte-identical: [entering-deck], [rehearsal], [overview], [deck-scroll-to-edit], [present], [themes], [writing-slides], [transitions], [layout], [other-modes], [deck], [DeckOverview].
-- Keep {% kbd %}, {% appmenu %}, and {% prefspane %} tokens unchanged. The menu path in German help is {% appmenu Vorschau, Deck %}. The items Deck, Deck Theme, and Deck Appearance are not localized in the app yet, so they stay in English inside the path.
-- The labels Default deck theme and Default deck appearance, and the bar buttons Previous, Next, Overview, and Present, are English in the app today. Keep them in English, as the draft does, until the app strings are translated.
+- Keep {% kbd %}, {% appmenu %}, and {% prefspane %} tokens unchanged. The menu path in German help is {% appmenu Vorschau, Deck %}. The item names Deck Theme and Deck Appearance in the Preview menu are not localized in the app yet, so they stay in English inside the path.
+- The Deck control bar and the Deck settings are now localized in the app, so the draft's English button names should follow them: Zurück, Weiter, Übersicht, Präsentieren, Beenden, Deck-Theme, and Deck-Erscheinungsbild. The settings are Standard-Deck-Theme and Standard-Erscheinungsbild für Deck. The theme names are Standard, League, Nacht, Solarized, Papier, and Dracula. Please align the page with those wording choices (the app strings are in Marked/de.lproj/MarkdownDocument.strings under deck.js.* and in Settings.strings).
+- The new Pictures and video paragraph in Location 1 (Layout) is the latest addition to the page. Check it for Videoplayer, Aufbauschritt (a build step), and the quoted label Video abspielen, which matches the app string.
 - App wording used in the draft: Zur Bearbeitung scrollen (menu item), Alle Diff-Marker anzeigen (setting), Vorschau (menu). The existing finished pages call the setting Zum Bearbeiten scrollen, so please pick one wording for the setting and the menu item.
 - "Deck" is the name of the mode and stays untranslated. Please check Foliensatz, Folie, Übersicht, and Abschnitt (a section is a group of slides under a # heading) for consistency with Teleprompter and Buchmodus.
 - Star wipe is a joke transition named star (Sternwisch in the draft). The names none, fade, push, cover, zoom, and star are the literal values in [.transition: x] and must stay in English inside code.
