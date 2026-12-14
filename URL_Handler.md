@@ -23,6 +23,30 @@ Calling the url handler from the command line or a script can be done using the 
 
 The preview window is shown in front of other windows. Keyboard focus stays in the app you were using. Omit `activate`, or set `activate=1`, and Marked becomes the active app as usual.
 
+### From a script, with notifyutil [notifyutil]
+
+Posting a Darwin notification skips URL handling. Marked does not come forward. The notification is delivered only while Marked is already running. If Marked is quit, the post is ignored.
+
+A Darwin notification carries no data, so this works for commands that need no file, text, or other argument. Commands that need a parameter still use the URL scheme.
+
+	notifyutil -p com.brettterpstra.marked.refresh
+	notifyutil -p com.brettterpstra.marked.paste
+	notifyutil -p com.brettterpstra.marked.clipboard
+	notifyutil -p com.brettterpstra.marked.stream
+	notifyutil -p com.brettterpstra.marked.dingus
+	notifyutil -p com.brettterpstra.marked.help
+	notifyutil -p com.brettterpstra.marked.pref
+	notifyutil -p com.brettterpstra.marked.stylemanager
+	notifyutil -p com.brettterpstra.marked.stylegallery
+	notifyutil -p com.brettterpstra.marked.stylestealer
+	notifyutil -p com.brettterpstra.marked.steal
+	notifyutil -p com.brettterpstra.marked.importurl
+	notifyutil -p com.brettterpstra.marked.scrivenerfilter
+
+`refresh` updates every open preview. `paste` and `clipboard` open a clipboard preview. `stream` opens the streaming preview. The others open the same window as the URL command with no parameters: Dingus, Help (the index), Settings (General), Style Manager, Style Gallery, Style Stealer (`stylestealer` and `steal`), Import URL, and the Scrivener filter when a Scrivener document is open.
+
+When another app is in front, keyboard focus stays there. `paste`, `clipboard`, and `stream` still show their window above other apps. `refresh` does not change which window is in front.
+
 ## Optional parameters [optional-parameters]
 
 ### x-success [x-success]
@@ -276,11 +300,13 @@ If the file path provided doesn't exist or can't be opened, Marked will still co
 
 Marked will also open files if only the path of a file is called on the URL handler, e.g. `x-marked:///Users/username/Desktop/report.md`.
 
-## paste [paste]
+## paste / clipboard [paste]
 
-Create a new document from the current contents of the clipboard.
+Create a new document from the current contents of the clipboard. `clipboard` is a synonym of `paste`.
 
 	x-marked://paste
+
+	x-marked://clipboard
 
 ##### Parameters: [parameters-10]
 

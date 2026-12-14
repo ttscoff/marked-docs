@@ -15,7 +15,9 @@ button, and even [submit your own creations][6] for
 inclusion.
 
 To add custom stylesheets from your local drive to Marked,
-use the {% prefspane Style %}. New styles will be added to
+use the {% prefspane Style %}. CSS, SCSS, and indented Sass files
+are accepted. Sass is compiled when the style is applied, and again
+when the file changes if style watching is on. New styles will be added to
 the dropdown menus in Window settings and on each window,
 and will be named based on the base filename of the CSS file
 added. Store your custom CSS files in a safe place on your
@@ -26,7 +28,7 @@ from Settings before deleting or renaming a CSS file used by
 Marked. It won't break anything if you don't, but it saves
 some confusion.
 
-Add Custom Styles using the Style Manager with the Add Button, or by dragging one or more CSS files onto the Settings
+Add Custom Styles using the Style Manager with the Add Button, or by dragging one or more CSS or Sass files onto the Settings
 pane.
 
 ## Managing styles with the Style Manager [managing-styles-with-the-style-manager]
@@ -182,10 +184,12 @@ easier to reason about.
 ## Watching CSS changes [watching-css-changes]
 
 You can check a box in the Custom Styles section of the {% prefspane Style %}
-to have Marked watch the active CSS file
+to have Marked watch the active CSS or Sass file
 in addition to the Markdown file you're editing. When
 changes are detected on either file, the preview will
-update. This is useful for editing custom styles without
+update. Sass is compiled again before that update. Other Sass
+files in the same folder are watched as well, so a change to
+an imported partial refreshes the preview. This is useful for editing custom styles without
 constantly refreshing and can also be used for simple web
 development tasks.
 

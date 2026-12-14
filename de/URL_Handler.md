@@ -23,6 +23,30 @@ Den URL-Handler rufen Sie über die Befehlszeile oder ein Skript mit dem macOS-[
 
 Das Vorschaufenster erscheint vor den anderen Fenstern. Der Tastaturfokus bleibt in der App, die Sie gerade verwendet haben. Ohne `activate` oder mit `activate=1` wird Marked wie gewohnt zur aktiven App.
 
+### Aus einem Skript, mit notifyutil [notifyutil]
+
+Eine Darwin-Benachrichtigung umgeht die URL-Verarbeitung. Marked kommt dabei nicht nach vorne. Die Benachrichtigung kommt nur an, während Marked bereits läuft. Ist Marked beendet, wird der Aufruf ignoriert.
+
+Eine Darwin-Benachrichtigung transportiert keine Daten. Sie eignet sich deshalb für Befehle, die keine Datei, keinen Text und kein anderes Argument brauchen. Befehle mit Parameter verwenden weiterhin das URL-Schema.
+
+	notifyutil -p com.brettterpstra.marked.refresh
+	notifyutil -p com.brettterpstra.marked.paste
+	notifyutil -p com.brettterpstra.marked.clipboard
+	notifyutil -p com.brettterpstra.marked.stream
+	notifyutil -p com.brettterpstra.marked.dingus
+	notifyutil -p com.brettterpstra.marked.help
+	notifyutil -p com.brettterpstra.marked.pref
+	notifyutil -p com.brettterpstra.marked.stylemanager
+	notifyutil -p com.brettterpstra.marked.stylegallery
+	notifyutil -p com.brettterpstra.marked.stylestealer
+	notifyutil -p com.brettterpstra.marked.steal
+	notifyutil -p com.brettterpstra.marked.importurl
+	notifyutil -p com.brettterpstra.marked.scrivenerfilter
+
+`refresh` aktualisiert jede offene Vorschau. `paste` und `clipboard` öffnen eine Zwischenablage-Vorschau. `stream` öffnet die Streaming-Vorschau. Die übrigen öffnen dasselbe Fenster wie der URL-Befehl ohne Parameter: Dingus, Hilfe (Index), Einstellungen (Allgemein), Style Manager, Style Gallery, Style Stealer (`stylestealer` und `steal`), URL importieren und den Scrivener-Filter, wenn ein Scrivener-Dokument offen ist.
+
+Ist eine andere App vorne, bleibt der Tastaturfokus dort. `paste`, `clipboard` und `stream` zeigen ihr Fenster trotzdem über den anderen Apps. `refresh` ändert nicht, welches Fenster vorne liegt.
+
 ## Optionale Parameter [optional-parameters]
 
 ### x-success [x-success]
@@ -276,11 +300,13 @@ Existiert der angegebene Dateipfad nicht oder lässt er sich nicht öffnen, komm
 
 Marked öffnet Dateien auch, wenn dem URL-Handler nur der Pfad einer Datei übergeben wird, z. B. `x-marked:///Users/username/Desktop/report.md`.
 
-## paste [paste]
+## paste / clipboard [paste]
 
-Erstellt ein neues Dokument aus dem aktuellen Inhalt der Zwischenablage.
+Erstellt ein neues Dokument aus dem aktuellen Inhalt der Zwischenablage. `clipboard` ist ein Synonym für `paste`.
 
 	x-marked://paste
+
+	x-marked://clipboard
 
 ##### Parameter: [parameters-10]
 

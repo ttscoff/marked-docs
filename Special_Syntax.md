@@ -124,7 +124,7 @@ When **Convert // lines to comments** is enabled in the same settings section, a
 
 ## Autoscroll pauses [pauses]
 
-Marked can function as a Teleprompter using the [Autoscroll](Autoscroll.html) feature (you should add the [Teleprompter style](https://markedapp.com/styles/preview?style=teleprompter)). When doing so, it may be useful to include pauses in the document. Do this using:
+[Teleprompter](Teleprompter.html) scrolls the preview for you. When you use it, it may be useful to include pauses in the document. Do this using:
 
 ```html
 <!--PAUSE:X-->

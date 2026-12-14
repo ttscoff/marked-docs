@@ -12,7 +12,7 @@ The red letter marks the word's visual anchor point, sometimes called the **opti
 
 ## Opening Speed Read [opening-speed-read]
 
-Use **Preview > Speed Read**, the **Speed Read** item in the preview window Gear menu, or press {% kbd ctrl opt S %}. The menu item is available when a Markdown preview document window is active (it is disabled for raw HTML previews and when no document is open).
+Use **Preview > Speed Read**, right-click the preview and choose **Speed Read**, the **Speed Read** item in the preview window Gear menu, or press {% kbd ctrl opt S %}. The menu item is available when a Markdown preview document window is active (it is disabled for raw HTML previews and when no document is open).
 
 When Speed Read opens, it starts in a paused state so you can orient before playback begins.
 
