@@ -23,6 +23,31 @@ Il est possible d'appeler le gestionnaire d'URL depuis la ligne de commande ou u
 
 La fenêtre d'aperçu s'affiche devant les autres fenêtres. Le focus du clavier reste dans l'app que vous utilisiez. Sans `activate`, ou avec `activate=1`, Marked devient l'app active, comme d'habitude.
 
+### Depuis un script, avec notifyutil [notifyutil]
+
+Poster une notification Darwin court-circuite le traitement d'URL. Marked ne passe pas au premier plan. La notification n'est remise que si Marked est déjà lancé. Si Marked est quitté, l'envoi est ignoré.
+
+Une notification Darwin ne porte aucune donnée, donc cela convient aux commandes qui n'ont besoin ni d'un fichier, ni d'un texte, ni d'un autre argument. Les commandes qui ont besoin d'un paramètre utilisent encore le schéma d'URL.
+
+	notifyutil -p com.brettterpstra.marked.refresh
+	notifyutil -p com.brettterpstra.marked.paste
+	notifyutil -p com.brettterpstra.marked.clipboard
+	notifyutil -p com.brettterpstra.marked.stream
+	notifyutil -p com.brettterpstra.marked.dingus
+	notifyutil -p com.brettterpstra.marked.help
+	notifyutil -p com.brettterpstra.marked.pref
+	notifyutil -p com.brettterpstra.marked.stylemanager
+	notifyutil -p com.brettterpstra.marked.stylegallery
+	notifyutil -p com.brettterpstra.marked.stylestealer
+	notifyutil -p com.brettterpstra.marked.steal
+	notifyutil -p com.brettterpstra.marked.importurl
+	notifyutil -p com.brettterpstra.marked.scrivenerfilter
+
+`refresh` met à jour chaque aperçu ouvert. `paste` et `clipboard` ouvrent un aperçu du presse-papiers. `stream` ouvre l'aperçu en flux. Les autres ouvrent la même fenêtre que la commande URL sans paramètre : Dingus, Aide (l'index), Réglages (Général), Style Manager, Style Gallery, Style Stealer (`stylestealer` et `steal`), Importer une URL, et le filtre Scrivener lorsqu'un document Scrivener est ouvert.
+
+Lorsqu'une autre app est au premier plan, le focus du clavier y reste. `paste`, `clipboard` et `stream` montrent tout de même leur fenêtre au-dessus des autres apps. `refresh` ne change pas la fenêtre qui est devant.
+
+
 ## Paramètres facultatifs [optional-parameters]
 
 ### x-success [x-success]
@@ -278,9 +303,11 @@ Marked ouvrira également des fichiers si seul le chemin d'un fichier est appel�
 
 ## paste [paste]
 
-Crée un nouveau document à partir du contenu actuel du presse-papiers.
+Crée un nouveau document à partir du contenu actuel du presse-papiers. `clipboard` est un synonyme de `paste`.
 
 	x-marked://paste
+
+	x-marked://clipboard
 
 ##### Paramètres : [parameters-10]
 

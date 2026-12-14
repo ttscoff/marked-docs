@@ -12,7 +12,7 @@ De rode letter markeert het visuele ankerpunt van het woord, ook wel het **optim
 
 ## Openingssnelheid lezen [opening-speed-read]
 
-Gebruik **Voorbeeld > Snel lezen**, het item **Snel lezen** in het tandwielmenu van het voorbeeldvenster, of druk op {% kbd ctrl opt S %}. Het menu-item is beschikbaar wanneer een Markdown voorbeelddocumentvenster actief is (het is uitgeschakeld voor onbewerkte HTML voorbeelden en wanneer er geen document geopend is).
+Gebruik **Voorbeeld > Snel lezen**, klik met de rechtermuisknop in het voorbeeld en kies **Snel lezen**, het item **Snel lezen** in het tandwielmenu van het voorbeeldvenster, of druk op {% kbd ctrl opt S %}. Het menu-item is beschikbaar wanneer een Markdown voorbeelddocumentvenster actief is (het is uitgeschakeld voor onbewerkte HTML voorbeelden en wanneer er geen document geopend is).
 
 Wanneer Speed ​​Read wordt geopend, wordt het in een gepauzeerde toestand gestart, zodat u zich kunt oriënteren voordat het afspelen begint.
 

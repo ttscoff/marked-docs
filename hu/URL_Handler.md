@@ -25,6 +25,31 @@ Az `open -g` arra utasítja a Launch Services szolgáltatást, hogy ne aktiválj
 
 Az előnézeti ablak a többi ablak elé kerül. A billentyűzetfókusz abban az appban marad, amelyet éppen használt. Ha kihagyja az `activate` paramétert, vagy `activate=1` értéket ad meg, a Marked a szokott módon az aktív app lesz.
 
+### Szkriptből, notifyutil használatával [notifyutil]
+
+Egy Darwin-értesítés közzététele kihagyja az URL-kezelést. A Marked nem kerül előtérbe. Az értesítés csak akkor érkezik meg, ha a Marked már fut. Ha a Marked be van zárva, a küldés figyelmen kívül marad.
+
+A Darwin-értesítés nem hordoz adatot, ezért olyan parancsokhoz való, amelyeknek nincs szükségük fájlra, szövegre vagy más argumentumra. A paramétert igénylő parancsok továbbra is az URL-sémát használják.
+
+	notifyutil -p com.brettterpstra.marked.refresh
+	notifyutil -p com.brettterpstra.marked.paste
+	notifyutil -p com.brettterpstra.marked.clipboard
+	notifyutil -p com.brettterpstra.marked.stream
+	notifyutil -p com.brettterpstra.marked.dingus
+	notifyutil -p com.brettterpstra.marked.help
+	notifyutil -p com.brettterpstra.marked.pref
+	notifyutil -p com.brettterpstra.marked.stylemanager
+	notifyutil -p com.brettterpstra.marked.stylegallery
+	notifyutil -p com.brettterpstra.marked.stylestealer
+	notifyutil -p com.brettterpstra.marked.steal
+	notifyutil -p com.brettterpstra.marked.importurl
+	notifyutil -p com.brettterpstra.marked.scrivenerfilter
+
+A `refresh` minden nyitott előnézetet frissít. A `paste` és a `clipboard` vágólap-előnézetet nyit. A `stream` a streaming előnézetet nyitja meg. A többiek ugyanazt az ablakot nyitják, mint a paraméter nélküli URL-parancs: Dingus, Súgó (a tárgymutató), Beállítások (Általános), Style Manager, Style Gallery, Style Stealer (`stylestealer` és `steal`), URL importálása, és a Scrivener-szűrő, ha egy Scrivener-dokumentum nyitva van.
+
+Ha egy másik app van elöl, a billentyűfókusz ott marad. A `paste`, a `clipboard` és a `stream` ettől még a többi app fölé emeli az ablakát. A `refresh` nem változtatja meg, melyik ablak van elöl.
+
+
 ## Választható paraméterek [optional-parameters]
 
 ### x-siker [x-success]
@@ -280,9 +305,11 @@ A Marked akkor is megnyitja a fájlokat, ha csak a fájl elérési útját hívj
 
 ## paszta [paste]
 
-Hozzon létre egy új dokumentumot a vágólap jelenlegi tartalmából.
+Hozzon létre egy új dokumentumot a vágólap jelenlegi tartalmából. A `clipboard` a `paste` szinonimája.
 
 	x-jel:://paste
+
+	x-marked://clipboard
 
 ##### Paraméterek: [parameters-10]
 

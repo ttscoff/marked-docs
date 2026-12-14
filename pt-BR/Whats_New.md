@@ -14,6 +14,8 @@ O [Modo de leitura](Reading_Mode.html) é para um documento longo. Ele guarda o 
 
 O [Teleprompter](Teleprompter.html) é para ler em voz alta. Ele muda para um tema de letras grandes e uma barra de controle, com reproduzir, pausar e voltar ao início. [Seguir a voz](Teleprompter.html#follow-voice) rola enquanto você fala, e a [Gravação](Teleprompter.html#recording) salva a tomada como M4A.
 
+O [Deck](Deck.html) apresenta o preview como slides, com notas do apresentador, builds de lista, transições, seis temas e o modo Apresentar em uma segunda tela. Uma visão geral dos slides, agrupada pelos seus títulos `#`, permite ir a qualquer ponto. O Role para Editar pode acompanhar suas edições ao longo do deck.
+
 ## Entregar [hand-it-off]
 
 O suporte a [Word](Working_With_DOCX.html) foi reescrito. Abra um DOCX e o Marked o transforma em Markdown limpo, com o controle de alterações como CriticMarkup. A exportação grava um DOCX com estilos reais do Word, cabeçalhos e rodapés.

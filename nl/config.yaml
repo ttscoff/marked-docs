@@ -312,6 +312,20 @@ Sections:
     - criticmarkup
     - sneltoetsen
     wiki_keywords: [leesmodus, leesmarkeringen, lezen hervatten]
+  - title: Deck
+    file: Deck
+    description: Deck toont een Markdown-document als dia's, met sprekersnotities, lijstopbouw en Present op een ander scherm.
+    keywords:
+    - deck
+    - dia's
+    - presenteren
+    - sprekersnotities
+    - overzicht
+    - overgangen
+    - sterwisser
+    wiki_keywords:
+    - deck
+    - dia's
   - title: Ask About Document
     file: AI_Ask_About_Document
     description: Ask About Document uses Apple Intelligence and the on-device language model built into recent versions of macOS to summarize your Markdown preview and...

@@ -122,7 +122,7 @@ Helyezze a tokent önmagában egy sorra, és ez olyan jelölést generál, amely
 
 ## Az automatikus görgetés szünetel [szünet] [pauses]
 
-A Marked az [Autoscroll](Autoscroll.html) funkció használatával távközlőként működhet (hozzá kell adnia a [Teleprompter style](https://markedapp.com/styles/preview?style=teleprompter)) funkciót. Ilyenkor hasznos lehet szüneteket beiktatni a dokumentumba. Tegye ezt a következő használatával:
+A [Teleprompter](Teleprompter.html) görgeti Ön helyett az előnézetet. Használatakor hasznos lehet szüneteket beiktatni a dokumentumba. Tegye ezt a következő használatával:
 
 ```html
 <!--PAUSE:X-->

@@ -39,6 +39,8 @@ Mostrar todos os marcadores de comparação
 Ordem de diferença reversa
 : Se estiver habilitado, as diferenças serão marcadas na ordem inversa (de baixo para cima). Isso afeta a navegação, então <kbd>e</kbd> navegará para cima e {% kbd shift E %} navegará para baixo. A “edição mais recente” se tornará a última diferença no documento.
 
+O Rolar para Editar vale para a visualização normal. Enquanto o [Deck](Deck.html) está ativado, o mesmo item de menu passa a ser uma opção separada para o deck: vem desativada por padrão e é salva com o documento. Consulte [Rolar para Editar em um deck](Deck.html#deck-scroll-to-edit).
+
 ### Recursos adicionais [additional-features]
 
 O índice rastreia a posição de rolagem
@@ -64,6 +66,14 @@ Converter [[Links Wiki]]
 
 Extensão padrão
 : A extensão de nome de arquivo Marked é usada ao resolver links wiki que não incluem uma extensão (por exemplo, `md`).
+
+### Deck [deck]
+
+Default deck theme
+: O tema que o [Deck](Deck.html) usa quando um documento não escolhe um. Standard, League, Night, Solarized, Paper ou Dracula.
+
+Default deck appearance
+: Define se o Deck usa por padrão uma aparência clara ou escura, ou se acompanha o macOS (Automática). O front matter de um documento ou a opção escolhida no menu Deck tem prioridade sobre este ajuste.
 
 ### Aparência [appearance]
 

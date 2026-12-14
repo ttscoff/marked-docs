@@ -120,6 +120,30 @@ Mientras el modo de lectura está activo, `j`/`k` avanzan por unidad de lectura 
 |                  **c**/**C** | Recorrer comentarios y notas                      |
 [Modo de lectura]
 
+### Deck [deck]
+
+Mientras Deck está activado y la vista previa es el primer respondedor, estas teclas recorren el deck. En el editor de código fuente conservan su significado habitual. Escape durante Present vuelve al ensayo y no sale de Deck.
+
+|                                              Atajo | Función                                      |
+| ----------------------------------------------------: | :-------------------------------------------- |
+| **{{right}}** / **{{down}}** / **Espacio** / **Re Pág** | Paso siguiente y, después, la diapositiva siguiente |
+|           **{{left}}** / **{{up}}** / **Av Pág** | Paso anterior, o la diapositiva anterior completamente construida |
+|                                                 **O** | Abrir o cerrar la vista general de diapositivas |
+|                                  **E** / **Shift-E** | Diapositiva siguiente o anterior con una edición, cuando Desplazarse para editar está activado para el deck |
+|                                           **{{esc}}** | Salir de Present y volver al ensayo, o cerrar la vista general |
+[Deck]
+
+Mientras la vista general de diapositivas está abierta, se aplican estas otras teclas.
+
+|                                              Atajo | Función                                      |
+| ----------------------------------------------------: | :-------------------------------------------- |
+| **{{left}}** / **{{right}}** / **{{up}}** / **{{down}}** | Mover el contorno entre diapositivas            |
+|                                  **Inicio** / **Fin** | Primera o última diapositiva                           |
+|                                  **[** / **]** | Sección anterior o siguiente                      |
+|                              **Return** / **Espacio** | Ir a la diapositiva resaltada                      |
+|                                      **O** / **{{esc}}** | Cerrar la vista general                            |
+[DeckOverview]
+
 ### Navegación por la tabla de contenidos [TableofContentsNavigation]
 
 Cuando la tabla de contenido está abierta, puede navegar mediante el teclado.

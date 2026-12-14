@@ -120,6 +120,8 @@ La fonctionnalité « faire défiler pour modifier » dans Marked assure le suiv
 
 Avec « Faire défiler jusqu'à la première modification » désactivé, vous pouvez toujours appuyer sur la touche « e » à tout moment dans l'aperçu pour accéder au dernier point de modification stocké.
 
+Dans [Deck](Deck.html), le Défiler jusqu'au point d'édition est une option à part. Elle est désactivée par défaut et enregistrée avec le document. Lorsqu’elle est activée, le deck passe à la diapositive contenant la première modification, et {% kbd e %} permet de parcourir les diapositives modifiées.
+
 ## Défilement automatique [autoscroll]
 
 Voir la page dédiée [Autoscroll](Autoscroll.html). Lorsque vous utilisez le défilement automatique comme téléprompteur, [une syntaxe spéciale peut insérer des pauses](Special_Syntax.html#pauses).

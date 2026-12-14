@@ -12,7 +12,7 @@ La lettre rouge marque le point d'ancrage visuel du mot, parfois appelé le **po
 
 ## Ouvrir Lecture rapide [opening-speed-read]
 
-Utilisez **Aperçu > Lecture rapide**, l'élément **Lecture rapide** du menu Action de la fenêtre d'aperçu, ou appuyez sur {% kbd ctrl opt S %}. Cet élément de menu est disponible lorsqu'une fenêtre d'aperçu Markdown est active (il est désactivé pour les aperçus HTML bruts et lorsqu'aucun document n'est ouvert).
+Utilisez **Aperçu > Lecture rapide**, cliquez avec le bouton droit dans l'aperçu et choisissez **Lecture rapide**, l'élément **Lecture rapide** du menu Action de la fenêtre d'aperçu, ou appuyez sur {% kbd ctrl opt S %}. Cet élément de menu est disponible lorsqu'une fenêtre d'aperçu Markdown est active (il est désactivé pour les aperçus HTML bruts et lorsqu'aucun document n'est ouvert).
 
 À l'ouverture, Lecture rapide démarre en pause, afin que vous puissiez vous orienter avant le début de la lecture.
 

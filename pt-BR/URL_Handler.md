@@ -25,6 +25,31 @@ Chamar o manipulador de URL a partir da linha de comando ou de um script pode se
 
 A janela de visualização aparece à frente das outras janelas. O foco do teclado permanece no app que você estava usando. Sem `activate`, ou com `activate=1`, o Marked se torna o app ativo, como de costume.
 
+### De um script, com notifyutil [notifyutil]
+
+Publicar uma notificação Darwin ignora o tratamento de URL. O Marked não vem para a frente. A notificação só é entregue enquanto o Marked já está em execução. Se o Marked estiver encerrado, o envio é ignorado.
+
+Uma notificação Darwin não carrega dados, então serve para comandos que não precisam de arquivo, texto ou outro argumento. Comandos que precisam de um parâmetro continuam usando o esquema de URL.
+
+	notifyutil -p com.brettterpstra.marked.refresh
+	notifyutil -p com.brettterpstra.marked.paste
+	notifyutil -p com.brettterpstra.marked.clipboard
+	notifyutil -p com.brettterpstra.marked.stream
+	notifyutil -p com.brettterpstra.marked.dingus
+	notifyutil -p com.brettterpstra.marked.help
+	notifyutil -p com.brettterpstra.marked.pref
+	notifyutil -p com.brettterpstra.marked.stylemanager
+	notifyutil -p com.brettterpstra.marked.stylegallery
+	notifyutil -p com.brettterpstra.marked.stylestealer
+	notifyutil -p com.brettterpstra.marked.steal
+	notifyutil -p com.brettterpstra.marked.importurl
+	notifyutil -p com.brettterpstra.marked.scrivenerfilter
+
+`refresh` atualiza cada visualização aberta. `paste` e `clipboard` abrem uma visualização da área de transferência. `stream` abre a visualização em fluxo. Os demais abrem a mesma janela do comando de URL sem parâmetros: Dingus, Ajuda (o índice), Ajustes (Geral), Style Manager, Style Gallery, Style Stealer (`stylestealer` e `steal`), Importar URL e o filtro do Scrivener quando um documento do Scrivener está aberto.
+
+Quando outro app está na frente, o foco do teclado permanece lá. `paste`, `clipboard` e `stream` ainda mostram a janela acima dos outros apps. `refresh` não muda qual janela está na frente.
+
+
 ## Parâmetros opcionais [optional-parameters]
 
 ### x-sucesso [x-success]
@@ -280,9 +305,11 @@ Marcado também abrirá arquivos se apenas o caminho de um arquivo for chamado n
 
 ## colar [open]
 
-Crie um novo documento a partir do conteúdo atual da área de transferência.
+Crie um novo documento a partir do conteúdo atual da área de transferência. `clipboard` é um sinônimo de `paste`.
 
 	marcado com x: // colar
+
+	x-marked://clipboard
 
 ##### Parâmetros: [parameters-9]
 

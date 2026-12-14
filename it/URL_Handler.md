@@ -25,6 +25,31 @@ Puoi prendere di mira specificamente Marked 3 usando `x-marked-3` invece di `x-m
 
 La finestra di anteprima compare davanti alle altre finestre. Il focus della tastiera resta nell'app che stavi usando. Senza `activate`, oppure con `activate=1`, Marked diventa l'app attiva come di consueto.
 
+### Da uno script, con notifyutil [notifyutil]
+
+Pubblicare una notifica Darwin salta la gestione degli URL. Marked non viene in primo piano. La notifica arriva solo mentre Marked è già in esecuzione. Se Marked è stato chiuso, l'invio viene ignorato.
+
+Una notifica Darwin non porta dati, quindi serve per i comandi che non hanno bisogno di un file, di un testo o di un altro argomento. I comandi che hanno bisogno di un parametro usano ancora lo schema URL.
+
+	notifyutil -p com.brettterpstra.marked.refresh
+	notifyutil -p com.brettterpstra.marked.paste
+	notifyutil -p com.brettterpstra.marked.clipboard
+	notifyutil -p com.brettterpstra.marked.stream
+	notifyutil -p com.brettterpstra.marked.dingus
+	notifyutil -p com.brettterpstra.marked.help
+	notifyutil -p com.brettterpstra.marked.pref
+	notifyutil -p com.brettterpstra.marked.stylemanager
+	notifyutil -p com.brettterpstra.marked.stylegallery
+	notifyutil -p com.brettterpstra.marked.stylestealer
+	notifyutil -p com.brettterpstra.marked.steal
+	notifyutil -p com.brettterpstra.marked.importurl
+	notifyutil -p com.brettterpstra.marked.scrivenerfilter
+
+`refresh` aggiorna ogni anteprima aperta. `paste` e `clipboard` aprono un'anteprima degli appunti. `stream` apre l'anteprima in streaming. Gli altri aprono la stessa finestra del comando URL senza parametri: Dingus, Aiuto (l'indice), Impostazioni (Generali), Style Manager, Style Gallery, Style Stealer (`stylestealer` e `steal`), Importa URL e il filtro Scrivener quando è aperto un documento Scrivener.
+
+Quando un'altra app è davanti, il focus della tastiera resta lì. `paste`, `clipboard` e `stream` mostrano comunque la loro finestra sopra le altre app. `refresh` non cambia quale finestra è davanti.
+
+
 ## Parametri facoltativi [optional-parameters]
 
 ### x-successo [x-success]
@@ -280,9 +305,11 @@ Contrassegnato aprirà i file anche se sul gestore URL viene chiamato solo il pe
 
 ## incolla [paste]
 
-Crea un nuovo documento dal contenuto corrente degli appunti.
+Crea un nuovo documento dal contenuto corrente degli appunti. `clipboard` è un sinonimo di `paste`.
 
 	x-contrassegnato://paste
+
+	x-marked://clipboard
 
 ##### Parametri: [parameters-10]
 

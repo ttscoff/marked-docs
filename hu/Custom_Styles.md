@@ -15,7 +15,7 @@ sőt akár [beküldheti saját alkotásait][6] is, hogy bekerüljenek
 a gyűjteménybe.
 
 Ahhoz, hogy saját meghajtójáról egyéni stíluslapokat adjon a
-Markedhez, használja a {% prefspane Style %}. Az új stílusok bekerülnek a
+Markedhez, használja a {% prefspane Style %}. A CSS-, SCSS- és behúzott Sass-fájlok elfogadottak. A Sass akkor fordul le, amikor a stílust alkalmazza, és újra, amikor a fájl megváltozik, ha a stílusfigyelés be van kapcsolva. Az új stílusok bekerülnek a
 Window (Ablak) beállítások és az egyes ablakok legördülő
 menüibe, és a hozzáadott CSS-fájl alap fájlnevéről kapják a
 nevüket. A saját CSS-fájljait tárolja a meghajtó egy biztonságos
@@ -27,7 +27,7 @@ használt CSS-fájlt. Ha ezt elmulasztja, semmi nem törik el tőle,
 de elkerülhető vele némi zavar.
 
 Egyéni stílusokat a Stíluskezelőn keresztül, a Hozzáadás gombbal,
-vagy egy vagy több CSS-fájl Beállítások panelre húzásával adhat
+vagy egy vagy több CSS- vagy Sass-fájl Beállítások panelre húzásával adhat
 hozzá.
 
 ## Stílusok kezelése a Stíluskezelővel [managing-styles-with-the-style-manager]
@@ -206,9 +206,10 @@ viselkedése könnyebben átlátható marad.
 ## CSS-változások figyelése [watching-css-changes]
 
 A {% prefspane Style %} Egyéni stílusok részében bejelölhet egy jelölőnégyzetet,
-hogy a Marked figyelje az aktív CSS-fájlt a szerkesztett
-Markdown-fájl mellett. Amikor bármelyik fájlon változást észlel, az
-előnézet frissül. Ez hasznos egyéni stílusok szerkesztéséhez
+hogy a Marked figyelje az aktív CSS- vagy Sass-fájlt a szerkesztett
+Markdown-fájl mellett. Amikor bármelyik fájlon változást észlel, a Sass
+újra lefordul, és az
+előnézet frissül. Ugyanabban a mappában a többi Sass-fájlt is figyeli, így egy importált partial változása is frissíti az előnézetet. Ez hasznos egyéni stílusok szerkesztéséhez
 anélkül, hogy folyamatosan frissítenie kellene, és egyszerű
 webfejlesztési feladatokhoz is használható.
 

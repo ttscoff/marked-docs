@@ -122,6 +122,8 @@ O recurso “rolar para editar” no Marked monitora as diferenças entre a atua
 
 Com a opção "Rolar para a primeira edição" desativada, você ainda pode pressionar a tecla "e" a qualquer momento na visualização para ir para o último ponto de edição armazenado.
 
+No [Deck](Deck.html), Rolar para Editar é uma opção independente. Ela vem desativada por padrão e é salva com o documento. Quando está ativada, o deck pula para o slide com a primeira edição, e {% kbd e %} percorre os slides que têm edições.
+
 ## Rolagem automática [autoscroll]
 
 Veja a página dedicada [Autoscroll](Autoscroll.html). Ao usar Autoscroll como teleprompter, [sintaxe especial pode inserir pausas](Special_Syntax.html#pauses).

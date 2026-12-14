@@ -312,6 +312,20 @@ Sections:
     - criticmarkup
     - billentyűparancsok
     wiki_keywords: [olvasási mód, olvasási kiemelések, olvasás folytatása]
+  - title: Deck
+    file: Deck
+    description: A Deck egy Markdown-dokumentumot diákként mutat, előadói jegyzetekkel, listaépítéssel és Presenttel egy másik kijelzőn.
+    keywords:
+    - deck
+    - diák
+    - előadás
+    - előadói jegyzetek
+    - áttekintés
+    - átmenetek
+    - csillagos áttűnés
+    wiki_keywords:
+    - deck
+    - diák
   - title: Kérdezzen a dokumentumról
     file: AI_Ask_About_Document
     description: Az Ask About Document az Apple Intelligence-t és a macOS legújabb verzióiba beépített, az eszközön lévő nyelvi modellt használja a Markdown előnézetének összefoglalására és...

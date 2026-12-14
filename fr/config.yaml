@@ -312,6 +312,20 @@ Sections:
     - criticmarkup
     - raccourcis
     wiki_keywords: [mode lecture, surlignages de lecture, reprendre la lecture]
+  - title: Deck
+    file: Deck
+    description: Deck présente un document Markdown en diapositives, avec des notes d'orateur, l'apparition des listes et Present sur un autre écran.
+    keywords:
+    - deck
+    - diapositives
+    - présenter
+    - notes d'orateur
+    - aperçu
+    - transitions
+    - volet en étoile
+    wiki_keywords:
+    - deck
+    - diapositives
   - title: Renseignez-vous sur le document
     file: AI_Ask_About_Document
     description: Ask About Document utilise Apple Intelligence et le modèle de langage intégré aux versions récentes de macOS pour résumer votre aperçu Markdown et...

@@ -124,7 +124,7 @@ Ist **// Zeilen in Kommentare umwandeln** im selben Einstellungsabschnitt aktivi
 
 ## Autoscroll-Pausen [pauses]
 
-Marked kann mit der [Autoscroll](Autoscroll.html)-Funktion als Teleprompter dienen (fügen Sie dazu den [Teleprompter-Stil](https://markedapp.com/styles/preview?style=teleprompter) hinzu). Dabei kann es nützlich sein, Pausen ins Dokument einzubauen. Das geht so:
+[Teleprompter](Teleprompter.html) scrollt die Vorschau für Sie. Wenn Sie ihn verwenden, kann es nützlich sein, Pausen ins Dokument einzubauen. Das geht so:
 
 ```html
 <!--PAUSE:X-->

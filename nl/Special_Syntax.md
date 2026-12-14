@@ -120,7 +120,7 @@ Plaats het token op zichzelf op een regel en het genereert markeringen die op da
 
 ## Autoscroll pauzeert [pauses]
 
-Marked kan functioneren als een teleprompter met behulp van de [Autoscroll](Autoscroll.html) functie (u moet de [Teleprompter style](https://markedapp.com/styles/preview?style=teleprompter) toevoegen). Daarbij kan het handig zijn om pauzes in het document op te nemen. Doe dit met behulp van:
+De [Teleprompter](Teleprompter.html) scrollt het voorbeeld voor u. Wanneer u die gebruikt, kan het handig zijn om pauzes in het document op te nemen. Doe dit met behulp van:
 
 ```html
 <!--PAUSE:X-->

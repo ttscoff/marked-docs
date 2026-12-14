@@ -122,6 +122,8 @@ A Marked „görgessen a szerkesztéshez” funkciója nyomon követi a legutób
 
 Ha a „Görgetés az első szerkesztéshez” funkció ki van kapcsolva, az előnézetben bármikor megnyomhatja az „e” gombot, hogy az utoljára tárolt szerkesztési pontra lépjen.
 
+A [Deck](Deck.html) nézetben a Görgetés a szerkesztésig külön beállítás. Alapértelmezés szerint ki van kapcsolva, és a dokumentummal együtt mentődik. Bekapcsolt állapotban a Deck az első módosítást tartalmazó diára ugrik, a {% kbd e %} pedig végiglépked a módosításokat tartalmazó diákon.
+
 ## Automatikus görgetés [autoscroll]
 
 Lásd a dedikált [Autoscroll](Autoscroll.html) oldalt. Ha az Autoscrollt teleprompterként használja, [a speciális szintaxis szüneteket szúrhat be](Special_Syntax.html#pauses).

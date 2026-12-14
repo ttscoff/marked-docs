@@ -122,7 +122,7 @@ Coloque o token sozinho em uma linha e ele gerará uma marcação que forçará 
 
 ## A rolagem automática pausa [pauses]
 
-Marked pode funcionar como um Teleprompter usando o recurso [Autoscroll](Autoscroll.html) (você deve adicionar o [estilo Teleprompter](https://markedapp.com/styles/preview?style=teleprompter)). Ao fazer isso, pode ser útil incluir pausas no documento. Faça isso usando:
+O [Teleprompter](Teleprompter.html) rola a visualização para você. Quando você o usa, pode ser útil incluir pausas no documento. Faça isso usando:
 
 ```html
 <!--PAUSE:X-->

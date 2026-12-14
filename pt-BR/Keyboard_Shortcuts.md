@@ -108,6 +108,30 @@ Pressione "?" a qualquer momento para visualizar os seguintes atalhos na janela 
 |        **{{shift}}{{cmd}}F** | Visualização de foco |
 [Visualizar navegação]
 
+### Deck [deck]
+
+Enquanto o Deck estiver ativado e a prévia for o first responder, estas teclas percorrem o deck. No editor de código-fonte, elas mantêm o significado habitual. Esc durante o Present volta ao ensaio e não sai do Deck.
+
+|                                              Atalho | Função                                      |
+| ----------------------------------------------------: | :-------------------------------------------- |
+| **{{right}}** / **{{down}}** / **Espaço** / **Page Down** | Próxima etapa e, depois, o próximo slide            |
+|           **{{left}}** / **{{up}}** / **Page Up** | Etapa anterior ou slide anterior totalmente montado |
+|                                                 **O** | Abrir ou fechar a visão geral dos slides              |
+|                                  **E** / **Shift-E** | Próximo ou anterior slide com uma edição, quando Role para Editar está ativado para o deck |
+|                                           **{{esc}}** | Sair do Present e voltar ao ensaio, ou fechar a visão geral |
+[Deck]
+
+Enquanto a visão geral dos slides estiver aberta, estas teclas se aplicam no lugar das anteriores.
+
+|                                              Atalho | Função                                      |
+| ----------------------------------------------------: | :-------------------------------------------- |
+| **{{left}}** / **{{right}}** / **{{up}}** / **{{down}}** | Mover o destaque entre os slides            |
+|                                  **Home** / **End** | Primeiro ou último slide                           |
+|                                  **[** / **]** | Seção anterior ou próxima                      |
+|                              **Return** / **Espaço** | Ir para o slide destacado                      |
+|                                      **O** / **{{esc}}** | Fechar a visão geral                            |
+[DeckOverview]
+
 ### Navegação no índice [TableofContentsNavigation]
 
 Quando o Índice estiver aberto, você poderá navegar pelo teclado.

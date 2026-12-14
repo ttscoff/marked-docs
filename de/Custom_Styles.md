@@ -10,9 +10,9 @@ Sehen Sie Ihre Dokumente auf *Ihre* Art.
 
 Am einfachsten erkunden Sie Eigene Stile über die [Galerie für Eigene Stile][2]. Dort sehen Sie die verfügbaren Stile in Aktion, installieren sie per Klick und können sogar [eigene Kreationen einreichen][6].
 
-Um eigene Stylesheets von Ihrem lokalen Laufwerk zu Marked hinzuzufügen, nutzen Sie {% prefspane Style %}. Neue Stile erscheinen in den Dropdown-Menüs der Fenstereinstellungen und an jedem Fenster und werden nach dem Basisdateinamen der hinzugefügten CSS-Datei benannt. Bewahren Sie Ihre eigenen CSS-Dateien an einem sicheren Ort auf Ihrem Laufwerk auf. Verschieben Sie sie, werden sie aus Marked entfernt, bis Sie sie vom neuen Ort erneut hinzufügen. Schließen Sie geöffnete Dokumente und entfernen Sie den Stil in den Einstellungen, bevor Sie eine von Marked genutzte CSS-Datei löschen oder umbenennen. Es geht nichts kaputt, wenn Sie das nicht tun, aber es vermeidet Verwirrung.
+Um eigene Stylesheets von Ihrem lokalen Laufwerk zu Marked hinzuzufügen, nutzen Sie {% prefspane Style %}. CSS-, SCSS- und eingerückte Sass-Dateien werden akzeptiert. Sass wird kompiliert, wenn der Stil angewendet wird, und erneut, wenn sich die Datei ändert und die Stilüberwachung an ist. Neue Stile erscheinen in den Dropdown-Menüs der Fenstereinstellungen und an jedem Fenster und werden nach dem Basisdateinamen der hinzugefügten CSS-Datei benannt. Bewahren Sie Ihre eigenen CSS-Dateien an einem sicheren Ort auf Ihrem Laufwerk auf. Verschieben Sie sie, werden sie aus Marked entfernt, bis Sie sie vom neuen Ort erneut hinzufügen. Schließen Sie geöffnete Dokumente und entfernen Sie den Stil in den Einstellungen, bevor Sie eine von Marked genutzte CSS-Datei löschen oder umbenennen. Es geht nichts kaputt, wenn Sie das nicht tun, aber es vermeidet Verwirrung.
 
-Fügen Sie Eigene Stile über den Stil-Manager mit der Hinzufügen-Schaltfläche hinzu oder indem Sie eine oder mehrere CSS-Dateien auf den Einstellungsbereich ziehen.
+Fügen Sie Eigene Stile über den Stil-Manager mit der Hinzufügen-Schaltfläche hinzu oder indem Sie eine oder mehrere CSS- oder Sass-Dateien auf den Einstellungsbereich ziehen.
 
 ## Stile mit dem Stil-Manager verwalten [managing-styles-with-the-style-manager]
 
@@ -100,7 +100,7 @@ Regeln ohne `!important` können gegen spätere Regeln in `mkprintstyles` oder g
 
 ## CSS-Änderungen überwachen [watching-css-changes]
 
-Im Abschnitt „Eigene Stile“ unter {% prefspane Style %} können Sie ein Kontrollkästchen aktivieren, damit Marked zusätzlich zur bearbeiteten Markdown-Datei die aktive CSS-Datei überwacht. Werden an einer der beiden Dateien Änderungen erkannt, aktualisiert sich die Vorschau. Das ist praktisch, um eigene Stile zu bearbeiten, ohne ständig zu aktualisieren, und lässt sich auch für einfache Webentwicklung nutzen.
+Im Abschnitt „Eigene Stile“ unter {% prefspane Style %} können Sie ein Kontrollkästchen aktivieren, damit Marked zusätzlich zur bearbeiteten Markdown-Datei die aktive CSS- oder Sass-Datei überwacht. Werden an einer der beiden Dateien Änderungen erkannt, wird Sass vor der Aktualisierung erneut kompiliert, und die Vorschau aktualisiert sich. Weitere Sass-Dateien im selben Ordner werden ebenfalls überwacht, sodass eine Änderung an einem importierten Partial die Vorschau aktualisiert. Das ist praktisch, um eigene Stile zu bearbeiten, ohne ständig zu aktualisieren, und lässt sich auch für einfache Webentwicklung nutzen.
 
 Ebenso hilfreich ist es für grundlegende Webdesign-Arbeit und CSS-Experimente (etwa das Erstellen eigener Stile). Laden Sie eine Markdown-Datei mit allem Markup, das Sie gestalten wollen, erstellen Sie einen eigenen Stil und beobachten Sie die Vorschau, die sich beim Bearbeiten live ändert.
 

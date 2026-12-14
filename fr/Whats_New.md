@@ -14,6 +14,8 @@ Le [Mode lecture](Reading_Mode.html) est fait pour un long document. Il garde vo
 
 Le [Télésouffleur](Teleprompter.html) sert à lire à voix haute. Il passe à un thème en grands caractères et à une barre de commandes, avec lecture, pause et retour. [Suivre la voix](Teleprompter.html#follow-voice) fait défiler pendant que vous parlez, et l'[Enregistrement](Teleprompter.html#recording) garde la prise en M4A.
 
+[Deck](Deck.html) présente l'aperçu sous forme de diapositives, avec notes de l'orateur, builds de listes, transitions, six thèmes et mode Présentation sur un second écran. Une vue d'ensemble des diapositives, regroupées selon vos titres `#`, vous permet d'accéder directement à n'importe quelle diapositive. Le Défiler jusqu'au point d'édition peut suivre vos modifications à travers le diaporama.
+
 ## Transmettre [hand-it-off]
 
 La prise en charge de [Word](Working_With_DOCX.html) a été réécrite. Ouvrez un DOCX et Marked le transforme en Markdown propre, avec le suivi des modifications en CriticMarkup. L'exportation écrit un DOCX avec de vrais styles Word, des en-têtes et des pieds de page.

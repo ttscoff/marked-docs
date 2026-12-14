@@ -12,7 +12,7 @@ Der rote Buchstabe markiert den visuellen Ankerpunkt des Wortes, der manchmal au
 
 ## Speed Read öffnen [opening-speed-read]
 
-Verwenden Sie **Vorschau > Speed Read**, den Eintrag **Speed Read** im Zahnradmenü des Vorschaufensters, oder drücken Sie {% kbd ctrl opt S %}. Der Menüpunkt ist verfügbar, wenn ein Markdown-Vorschaufenster aktiv ist (er ist für Rohvorschauen von HTML deaktiviert und wenn kein Dokument geöffnet ist).
+Verwenden Sie **Vorschau > Speed Read**, klicken Sie mit der rechten Maustaste in die Vorschau und wählen Sie **Speed Read**, den Eintrag **Speed Read** im Zahnradmenü des Vorschaufensters, oder drücken Sie {% kbd ctrl opt S %}. Der Menüpunkt ist verfügbar, wenn ein Markdown-Vorschaufenster aktiv ist (er ist für Rohvorschauen von HTML deaktiviert und wenn kein Dokument geöffnet ist).
 
 Wenn Speed Read geöffnet wird, startet es im angehaltenen Zustand, sodass Sie sich vor Beginn der Wiedergabe orientieren können.
 

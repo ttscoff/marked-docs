@@ -39,6 +39,8 @@ Mostra tutti gli indicatori di differenza
 Ordine differenziale inverso
 : Se è abilitato, le differenze verranno contrassegnate in ordine inverso (dal basso verso l'alto). Ciò influisce sulla navigazione, quindi <kbd>e</kbd> navigherà verso l'alto e {% kbd shift E %} navigherà verso il basso. La "modifica più recente" diventerà l'ultima differenza nel documento.
 
+Scroll to edit si applica alla normale anteprima. Quando [Deck](Deck.html) è attivo, la stessa voce di menu diventa una scelta distinta per il deck: è disattivata per impostazione predefinita e viene salvata con il documento. Vedi [Scorri fino a Modifica in un deck](Deck.html#deck-scroll-to-edit).
+
 ### Funzionalità aggiuntive [additional-features]
 
 Il sommario tiene traccia della posizione di scorrimento
@@ -64,6 +66,14 @@ Converti [[Link Wiki]]
 
 Estensione predefinita
 : l'estensione del nome file che Marked utilizza quando si risolvono collegamenti wiki che non includono un'estensione (ad esempio, `md`).
+
+### Deck [deck]
+
+Default deck theme
+: Il tema che [Deck](Deck.html) usa quando un documento non ne sceglie uno. Standard, League, Night, Solarized, Paper o Dracula.
+
+Default deck appearance
+: Indica se Deck usa per impostazione predefinita un aspetto chiaro o scuro, oppure segue macOS (Automatico). Il front matter di un documento o la tua scelta dal menu Deck hanno la precedenza su questa impostazione.
 
 ### Aspetto [appearance]
 

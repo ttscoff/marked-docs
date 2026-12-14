@@ -14,7 +14,7 @@ La lettera rossa indica il punto di ancoraggio visivo della parola, a volte chia
 
 ## Velocità di apertura Lettura [opening-speed-read]
 
-Utilizza **Anteprima > Lettura veloce**, la voce **Lettura veloce** nel menu Gear della finestra di anteprima, oppure premi {% kbd ctrl opt S %}. La voce di menu è disponibile quando è attiva una finestra di anteprima del documento Markdown (è disabilitata per le anteprime HTML non elaborate e quando nessun documento è aperto).
+Utilizza **Anteprima > Lettura veloce**, fai clic con il pulsante destro sull'anteprima e scegli **Lettura veloce**, la voce **Lettura veloce** nel menu Gear della finestra di anteprima, oppure premi {% kbd ctrl opt S %}. La voce di menu è disponibile quando è attiva una finestra di anteprima del documento Markdown (è disabilitata per le anteprime HTML non elaborate e quando nessun documento è aperto).
 
 All'apertura di Speed ​​Read, viene avviato in uno stato di pausa in modo da poter orientarsi prima dell'inizio della riproduzione.
 

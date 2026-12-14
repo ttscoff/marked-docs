@@ -14,7 +14,7 @@ disponibili in azione, installarli con un clic e persino
 [inviare le tue creazioni][6] per l'inclusione.
 
 Per aggiungere fogli di stile personalizzati dal tuo disco locale a Marked,
-usa {% prefspane Style %}. I nuovi stili verranno aggiunti ai menu a discesa
+usa {% prefspane Style %}. Sono accettati file CSS, SCSS e Sass indentato. Sass viene compilato quando lo stile è applicato e di nuovo quando il file cambia, se il monitoraggio degli stili è attivo. I nuovi stili verranno aggiunti ai menu a discesa
 nelle impostazioni della finestra e su ogni finestra, e verranno nominati in
 base al nome del file CSS aggiunto. Conserva i tuoi file CSS personalizzati
 in un luogo sicuro sul disco. Se vengono spostati, verranno rimossi da
@@ -24,7 +24,7 @@ eliminare o rinominare un file CSS usato da Marked. Non succede nulla di
 grave se non lo fai, ma eviti un po' di confusione.
 
 Aggiungi Stili personalizzati utilizzando il Gestore Stili con il pulsante
-Aggiungi, oppure trascinando uno o più file CSS nel pannello Impostazioni.
+Aggiungi, oppure trascinando uno o più file CSS o Sass nel pannello Impostazioni.
 
 ## Gestire gli stili con il Gestore Stili [managing-styles-with-the-style-manager]
 
@@ -193,9 +193,9 @@ dell'anteprima e dell'esportazione.
 
 Puoi selezionare una casella nella sezione Stili Personalizzati di
 {% prefspane Style %}
-per far sì che Marked monitori il file CSS attivo, oltre al file Markdown
+per far sì che Marked monitori il file CSS o Sass attivo, oltre al file Markdown
 che stai modificando. Quando vengono rilevate modifiche in uno dei due
-file, l'anteprima si aggiorna. Questo è utile per modificare gli stili
+file, Sass viene compilato di nuovo e l'anteprima si aggiorna. Anche gli altri file Sass nella stessa cartella sono monitorati, così una modifica a un partial importato aggiorna l'anteprima. Questo è utile per modificare gli stili
 personalizzati senza dover aggiornare continuamente e può essere usato
 anche per semplici attività di sviluppo web.
 

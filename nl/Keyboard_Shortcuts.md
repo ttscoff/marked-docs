@@ -106,6 +106,30 @@ Druk op "?" om op elk gewenst moment de volgende snelkoppelingen in het voorbeel
 |        **{{shift}}{{cmd}}F** | Focusweergave |
 [Voorbeeldnavigatie]
 
+### Deck [deck]
+
+Zolang Deck is ingeschakeld en de preview de first responder is, bladeren deze toetsen door de deck. In de broneditor behouden ze hun gebruikelijke betekenis. Escape tijdens Present brengt je terug naar de repetitiemodus en verlaat Deck niet.
+
+|                                              Sneltoets | Functie                                      |
+| ----------------------------------------------------: | :-------------------------------------------- |
+| **{{right}}** / **{{down}}** / **Spatiebalk** / **Page Down** | Volgende stap, daarna de volgende dia            |
+|           **{{left}}** / **{{up}}** / **Page Up** | Vorige stap, of de vorige dia volledig opgebouwd |
+|                                                 **O** | Het diaoverzicht openen of sluiten              |
+|                                  **E** / **Shift-E** | Volgende of vorige dia met een wijziging, wanneer Scroll naar Bewerken is ingeschakeld voor de deck |
+|                                           **{{esc}}** | Present verlaten en terugkeren naar de repetitiemodus, of het overzicht sluiten |
+[Deck]
+
+Zolang het diaoverzicht geopend is, gelden in plaats daarvan deze toetsen.
+
+|                                              Sneltoets | Functie                                      |
+| ----------------------------------------------------: | :-------------------------------------------- |
+| **{{left}}** / **{{right}}** / **{{up}}** / **{{down}}** | De omlijning tussen dia's verplaatsen            |
+|                                  **Home** / **End** | Eerste of laatste dia                           |
+|                                  **[** / **]** | Vorige of volgende sectie                      |
+|                              **Return** / **Spatiebalk** | Naar de omlijnde dia gaan                      |
+|                                      **O** / **{{esc}}** | Het overzicht sluiten                          |
+[DeckOverview]
+
 ### Inhoudsopgave Navigatie [TableofContentsNavigation]
 
 Wanneer de inhoudsopgave geopend is, kunt u via het toetsenbord navigeren.

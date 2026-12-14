@@ -14,7 +14,7 @@ Choose **Deck** again, or click **Exit** on the band, to leave. If Present is ru
 
 ## Rehearsal [rehearsal]
 
-The preview shows one slide in a 16:9 frame, or 4:3 when the file says `ratio: 4:3`. The frame is letterboxed on a dark stage and scaled to fit. A band along the bottom shows **Deck**, the slide count (`3 / 12`), previous and next chevrons, an overview button, the theme and appearance menus, a play button for **Present**, and **Exit**. Hover over a button to see its name. Speaker notes for the current slide sit in that band and scroll. If the slide is taller than the frame, the band shows **Overflow**. The audience view does not.
+The preview shows one slide in a 16:9 frame, or 4:3 when the file says `ratio: 4:3`. The frame is letterboxed on a dark stage and scaled to fit. A band along the bottom shows **Deck**, the slide count (`3 / 12`), previous and next chevrons, an [overview](#overview) button, the theme and appearance menus, a play button for **Present**, and **Exit**. Hover over a button to see its name. Speaker notes for the current slide sit in that band and scroll. If the slide is taller than the frame, the band shows **Overflow**. The audience view does not.
 
 The style menu is dimmed while Deck is on, and style changes are ignored. Your document's saved style is unchanged.
 
@@ -34,11 +34,11 @@ A save during rehearsal rebuilds the deck and stays on the slide that contains t
 
 ### Slide overview [overview]
 
-Press {% kbd o %} or click the overview button on the band to see every slide as a tile, in the current theme and appearance. The slide you are on has its number highlighted. The arrow keys move the outline, {% kbd home %} and {% kbd end %} jump to the first and last tile, and {% kbd return %} or {% kbd space %} goes to the outlined slide. You can also click a tile. Press {% kbd o %} or {% kbd esc %}, or click outside the tiles, to close the overview without moving.
+Press {% kbd o %} or click the [overview](#overview) button on the band to see every slide as a tile, in the current theme and appearance. The slide you are on has its number highlighted. The arrow keys move the outline, {% kbd home %} and {% kbd end %} jump to the first and last tile, and {% kbd return %} or {% kbd space %} goes to the outlined slide. You can also click a tile. Press {% kbd o %} or {% kbd esc %}, or click outside the tiles, to close the [overview](#overview) without moving.
 
-If at least two slides start with a level-1 heading (`# Title`), the overview groups the tiles into sections. Each section has a header with its heading text and slide count, and starts on a new row. Slides before the first `# ` slide sit in an unlabeled group at the top. Click a header to go to that section's first slide. Press {% kbd [ %} or {% kbd ] %} to move the outline to the previous or next section, and the up and down arrows carry on into the neighboring section. To get useful sections, use a `#` heading on the slide that opens each part of your talk, and use `##` or smaller on the slides inside it. A deck that puts `#` on every slide gets a header for every slide.
+If at least two slides start with a level-1 heading (`# Title`), the [overview](#overview) groups the tiles into sections. Each section has a header with its heading text and slide count, and starts on a new row. Slides before the first `# ` slide sit in an unlabeled group at the top. Click a header to go to that section's first slide. Press {% kbd [ %} or {% kbd ] %} to move the outline to the previous or next section, and the up and down arrows carry on into the neighboring section. To get useful sections, use a `#` heading on the slide that opens each part of your talk, and use `##` or smaller on the slides inside it. A deck that puts `#` on every slide gets a header for every slide.
 
-The overview works in rehearsal and in the presenter view, which has its own overview button. In the presenter view, choosing a slide moves the audience screen too. The audience screen never shows it.
+The [overview](#overview) works in rehearsal and in the presenter view, which has its own [overview](#overview) button. In the presenter view, choosing a slide moves the audience screen too. The audience screen never shows it.
 
 ### Scroll to Edit in a deck [deck-scroll-to-edit]
 

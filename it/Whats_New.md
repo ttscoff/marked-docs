@@ -14,6 +14,8 @@ La [Modalità lettura](Reading_Mode.html) è per un documento lungo. Tiene il se
 
 Il [Gobbo elettronico](Teleprompter.html) serve per leggere ad alta voce. Passa a un tema a caratteri grandi e a una barra di controllo, con riproduzione, pausa e riavvolgimento. [Segui la voce](Teleprompter.html#follow-voice) scorre mentre si parla, e la [Registrazione](Teleprompter.html#recording) salva la presa come M4A.
 
+[Deck](Deck.html) presenta l'anteprima come diapositive, con note del relatore, build degli elenchi, transizioni, sei temi e la modalità Presenta su un secondo display. Una panoramica delle diapositive, raggruppata in base alle intestazioni `#`, permette di passare rapidamente a qualsiasi punto. Scorri fino a Modifica può seguire le tue modifiche attraverso la presentazione.
+
 ## Consegnare [hand-it-off]
 
 Il supporto per [Word](Working_With_DOCX.html) è stato riscritto. Si apre un DOCX e Marked lo trasforma in Markdown pulito, con le revisioni come CriticMarkup. L'esportazione scrive un DOCX con stili Word veri, intestazioni e piè di pagina.

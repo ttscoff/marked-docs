@@ -25,6 +25,31 @@ Se puede llamar al controlador de URL desde la línea de comando o desde un scri
 
 La ventana de vista previa aparece delante de las demás ventanas. El foco del teclado permanece en la app que estaba usando. Si omite `activate`, o lo define como `activate=1`, Marked se convierte en la app activa, como de costumbre.
 
+### Desde un script, con notifyutil [notifyutil]
+
+Publicar una notificación de Darwin omite el manejo de URL. Marked no pasa al frente. La notificación solo llega mientras Marked ya está en ejecución. Si Marked está cerrado, el envío se ignora.
+
+Una notificación de Darwin no lleva datos, así que sirve para comandos que no necesitan archivo, texto ni otro argumento. Los comandos que necesitan un parámetro siguen usando el esquema de URL.
+
+	notifyutil -p com.brettterpstra.marked.refresh
+	notifyutil -p com.brettterpstra.marked.paste
+	notifyutil -p com.brettterpstra.marked.clipboard
+	notifyutil -p com.brettterpstra.marked.stream
+	notifyutil -p com.brettterpstra.marked.dingus
+	notifyutil -p com.brettterpstra.marked.help
+	notifyutil -p com.brettterpstra.marked.pref
+	notifyutil -p com.brettterpstra.marked.stylemanager
+	notifyutil -p com.brettterpstra.marked.stylegallery
+	notifyutil -p com.brettterpstra.marked.stylestealer
+	notifyutil -p com.brettterpstra.marked.steal
+	notifyutil -p com.brettterpstra.marked.importurl
+	notifyutil -p com.brettterpstra.marked.scrivenerfilter
+
+`refresh` actualiza cada vista previa abierta. `paste` y `clipboard` abren una vista previa del portapapeles. `stream` abre la vista previa en flujo. Los demás abren la misma ventana que el comando URL sin parámetros: Dingus, Ayuda (el índice), Ajustes (General), Style Manager, Style Gallery, Style Stealer (`stylestealer` y `steal`), Importar URL y el filtro de Scrivener cuando hay un documento de Scrivener abierto.
+
+Cuando otra app está delante, el foco del teclado se queda allí. `paste`, `clipboard` y `stream` muestran igualmente su ventana por encima de las otras apps. `refresh` no cambia qué ventana está delante.
+
+
 ## Parámetros opcionales [optional-parameters]
 
 ### x-éxito [x-success]
@@ -280,9 +305,11 @@ Marked también abrirá archivos si solo se llama a la ruta de un archivo en el 
 
 ## pegar [paste]
 
-Cree un nuevo documento a partir del contenido actual del portapapeles.
+Cree un nuevo documento a partir del contenido actual del portapapeles. `clipboard` es un sinónimo de `paste`.
 
 	marcado con x://pegar
+
+	x-marked://clipboard
 
 ##### Parámetros: [parameters-10]
 

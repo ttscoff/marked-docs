@@ -122,7 +122,7 @@ Coloque el token en una línea por sí solo y generará un marcado que forzará 
 
 ## El desplazamiento automático se detiene [pauses]
 
-Marked puede funcionar como un Teleprompter usando la función [Desplazamiento automático](Autoscroll.html) (debe agregar el [Estilo de Teleprompter](https://markedapp.com/styles/preview?style=teleprompter)). Al hacerlo, puede resultar útil incluir pausas en el documento. Haz esto usando:
+El [Teleprónter](Teleprompter.html) desplaza la vista previa por usted. Cuando lo use, puede resultar útil incluir pausas en el documento. Hágalo así:
 
 ```html
 <!--PAUSE:X-->

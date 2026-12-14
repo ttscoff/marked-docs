@@ -14,7 +14,7 @@ La letra roja marca el punto de anclaje visual de la palabra, a veces llamado **
 
 ## Lectura de velocidad de apertura [opening-speed-read]
 
-Utilice **Vista previa > Lectura rápida**, el elemento **Lectura rápida** en el menú Engranaje de la ventana de vista previa, o presione {% kbd ctrl opt S %}. El elemento del menú está disponible cuando una ventana de documento de vista previa de Markdown está activa (está deshabilitada para vistas previas de HTML sin formato y cuando no hay ningún documento abierto).
+Utilice **Vista previa > Lectura rápida**, haga clic con el botón derecho en la vista previa y elija **Lectura rápida**, el elemento **Lectura rápida** en el menú Engranaje de la ventana de vista previa, o presione {% kbd ctrl opt S %}. El elemento del menú está disponible cuando una ventana de documento de vista previa de Markdown está activa (está deshabilitada para vistas previas de HTML sin formato y cuando no hay ningún documento abierto).
 
 Cuando se abre Speed ​​Read, comienza en un estado de pausa para que pueda orientarse antes de que comience la reproducción.
 
