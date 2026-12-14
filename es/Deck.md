@@ -136,6 +136,8 @@ La transición de una diapositiva es la que se usa al llegar a ella. Al retroced
 
 Las diapositivas de tipo título se centran: un encabezado, o un encabezado más un párrafo de 240 caracteres o menos, una sola cita en bloque o una sola imagen. Todas las demás diapositivas se alinean arriba, con listas, código y tablas alineados a la izquierda.
 
+Las imágenes y los vídeos se quedan dentro de la diapositiva. Una imagen o un clip solo ocupa todo el cuadro sin recortarse, y si va debajo de un encabezado o junto a una línea de texto, ocupa el espacio que queda. Usa una etiqueta de imagen de Markdown para una imagen. Un vídeo funciona igual: cuando el archivo es de un tipo de vídeo conocido (`mp4`, `m4v`, `mov`, `webm` o `ogv`), `![](clip.mp4)` se convierte en un reproductor de vídeo en Deck, y tu Markdown se queda tal cual. Una etiqueta `<video>` de HTML también sirve. Un vídeo es un paso de construcción. Avanza una vez para reproducirlo; el siguiente paso hacia delante lo detiene y sigue adelante, así que nunca tienes que hacer clic en el reproductor. Al retroceder, el clip se rebobina, y también se detiene cuando sales de su diapositiva. En la vista del presentador, el clip se reproduce sin sonido, y el área de la siguiente diapositiva muestra «Reproducir vídeo» antes de que empiece. Guarda los archivos en una carpeta junto al documento y enlázalos con rutas relativas.
+
 Cuando la construcción de listas está activada, los elementos aparecen en el orden del código fuente. `notFirst` deja visible el primer elemento y construye el resto. Una pausa `. . .` es un paso por sí sola, y una lista posterior a esa pausa sigue construyéndose elemento por elemento.
 
 ## Otros modos [other-modes]

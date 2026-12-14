@@ -136,6 +136,8 @@ La transizione di una diapositiva è quella usata quando ci arrivi. Tornando ind
 
 Le diapositive di tipo titolo sono centrate: un solo titolo, oppure un titolo più un paragrafo di 240 caratteri o meno, una singola citazione o una singola immagine. Ogni altra diapositiva è allineata in alto, con elenchi, codice e tabelle allineati a sinistra.
 
+Immagini e video restano all'interno della slide. Un'immagine o una clip da sola riempie l'inquadratura senza essere ritagliata, mentre una sotto un titolo o accanto a una riga di testo occupa lo spazio rimasto. Per un'immagine usa un tag immagine Markdown. Con i video funziona allo stesso modo: quando il file è di un tipo video noto (`mp4`, `m4v`, `mov`, `webm` o `ogv`), `![](clip.mp4)` diventa un lettore video in Deck e il tuo Markdown resta invariato. Funziona anche un tag HTML `<video>`. Un video è un passaggio di costruzione: avanza una volta per riprodurlo, e il passaggio successivo lo interrompe e va avanti, così non devi mai fare clic sul lettore. Se torni indietro, la clip si riavvolge; inoltre la clip si interrompe quando lasci la sua slide. Nella vista presentatore la clip viene riprodotta senza audio e, prima dell'avvio, l'area della slide successiva mostra «Play video». Tieni i file in una cartella accanto al documento e collegali con percorsi relativi.
+
 Quando la costruzione progressiva degli elenchi è attiva, le voci compaiono nell'ordine del sorgente. `notFirst` lascia visibile la prima voce e costruisce le altre. Una pausa `. . .` è un passo a sé, e un elenco dopo quella pausa continua a costruirsi voce per voce.
 
 ## Altre modalità [other-modes]
