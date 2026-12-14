@@ -12,6 +12,8 @@ Der [Lesemodus](Reading_Mode.html) ist für lange Dokumente gedacht. Er merkt si
 
 Der [Teleprompter](Teleprompter.html) ist zum Vorlesen gedacht. Er wechselt zu einem Stil mit großer Schrift und blendet eine Steuerleiste mit Wiedergabe, Pause und Zurückspulen ein. Mit [Stimme folgen](Teleprompter.html#follow-voice) scrollt die Vorschau, während Sie sprechen, und die [Aufnahme](Teleprompter.html#recording) sichert das Gelesene als M4A-Datei.
 
+[Deck](Deck.html) zeigt die Vorschau als Folien – mit Sprechernotizen, schrittweise eingeblendeten Listen, Übergängen, sechs Stilen und der Option „Präsentieren“ auf einem zweiten Bildschirm. Eine Folienübersicht, gruppiert nach Ihren `#`-Überschriften, lässt Sie an jede beliebige Stelle springen. „Zur Bearbeitung scrollen“ kann Ihren Änderungen im Foliensatz folgen.
+
 ## Weitergeben [hand-it-off]
 
 Die Unterstützung für [Word](Working_With_DOCX.html) ist neu geschrieben. Öffnen Sie eine DOCX-Datei, wandelt Marked sie in sauberes Markdown um und übernimmt nachverfolgte Änderungen als CriticMarkup. Beim Export entsteht eine DOCX-Datei mit echten Word-Formatvorlagen, Kopf- und Fußzeilen.

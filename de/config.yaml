@@ -346,6 +346,20 @@ Sections:
     wiki_keywords:
     - teleprompter
     - stimme folgen
+  - title: Deck
+    file: Deck
+    description: Deck zeigt ein Markdown-Dokument als Folien, mit Sprechernotizen, schrittweisen Listen und Präsentation auf einem zweiten Bildschirm.
+    keywords:
+    - deck
+    - folien
+    - präsentation
+    - sprechernotizen
+    - übersicht
+    - übergänge
+    - sternwisch
+    wiki_keywords:
+    - deck
+    - folien
   - title: Dokument befragen
     file: AI_Ask_About_Document
     description: Dokument befragen nutzt Apple Intelligence und das geräteinterne Sprachmodell neuerer macOS-Versionen, um Ihre Markdown-Vorschau zusammenzufassen und ...

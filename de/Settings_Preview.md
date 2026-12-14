@@ -37,6 +37,8 @@ Alle Diff-Marker anzeigen
 Diff-Reihenfolge umkehren
 : Ist dies aktiviert, werden Unterschiede in umgekehrter Reihenfolge (von unten nach oben) markiert. Das betrifft die Navigation: <kbd>e</kbd> navigiert nach oben, {% kbd shift E %} nach unten. Die „letzte Bearbeitung“ wird zum letzten Unterschied im Dokument.
 
+„Zur Bearbeitung scrollen“ gilt für die normale Vorschau. Wenn [Deck](Deck.html) aktiviert ist, ist derselbe Menüpunkt eine eigene Einstellung für das Deck: Sie ist standardmäßig deaktiviert und wird mit dem Dokument gespeichert. Siehe [Zur Bearbeitung scrollen in einem Deck](Deck.html#deck-scroll-to-edit).
+
 ### Zusätzliche Funktionen [additional-features]
 
 Das Inhaltsverzeichnis verfolgt die Scrollposition
@@ -62,6 +64,14 @@ URLs bei Aktualisierung automatisch validieren
 
 Standarderweiterung
 : Die Dateinamenserweiterung, die Marked beim Auflösen von Wiki-Links ohne Erweiterung verwendet (zum Beispiel `md`).
+
+### Deck [deck]
+
+Default deck theme
+: Der Stil, den [Deck](Deck.html) verwendet, wenn ein Dokument keinen eigenen wählt. Standard, League, Night, Solarized, Paper oder Dracula.
+
+Default deck appearance
+: Legt fest, ob Deck standardmäßig hell oder dunkel erscheint oder dem System (Automatisch) folgt. Das Front Matter eines Dokuments oder Ihre Auswahl im Deck-Menü hat Vorrang vor dieser Einstellung.
 
 ### Aussehen [appearance]
 

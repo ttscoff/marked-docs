@@ -33,6 +33,6 @@ Wenn Sie auf einer Seite ziehen, blättern Sie um, es sei denn, Sie beginnen auf
 
 ## Einschränkungen [limitations]
 
-- Wenn Sie den Lesemodus, das Schnelllesen oder die Suche starten, verlässt Marked den Buchmodus. Umgekehrt beendet das Einschalten des Buchmodus Lesemodus und Schnelllesen und schließt die Suchleiste.
+- Wenn Sie den Lesemodus, das Schnelllesen, den Teleprompter, Deck oder die Suche starten, verlässt Marked den Buchmodus. Umgekehrt beendet das Einschalten des Buchmodus Lesemodus, Schnelllesen, Teleprompter und Deck und schließt die Suchleiste.
 - Der Buchmodus steht für Fountain-Drehbücher und HTML-Dokumente nicht zur Verfügung.
 - Bei sehr langen Dokumenten dauert das Setzen der Seiten einen Moment. Marked zeigt währenddessen „Laying out pages“.

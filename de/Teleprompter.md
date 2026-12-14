@@ -55,7 +55,7 @@ Bei der ersten Aufnahme fragt macOS nach dem Zugriff auf das Mikrofon. Für die 
 
 Solange der Teleprompter aktiv ist, ist das Stil-Menü abgeblendet, und Stilwechsel haben keine Wirkung. Der gespeicherte Stil Ihres Dokuments ändert sich nicht, Exporte verwenden ihn nach dem Beenden wieder. Drucken Sie bei aktivem Teleprompter, verwendet der Ausdruck den Teleprompter-Stil, weil das die Vorschau auf dem Bildschirm ist. Soll der Ausdruck den gewohnten Stil haben, beenden Sie den Modus vorher.
 
-Wenn Sie den Teleprompter starten, schaltet Marked Buchmodus, Lesemodus und Schnelllesen aus. Umgekehrt beendet das Einschalten eines dieser Modi den Teleprompter.
+Wenn Sie den Teleprompter starten, schaltet Marked Buchmodus, Lesemodus, Schnelllesen und Deck aus. Umgekehrt beendet das Einschalten eines dieser Modi den Teleprompter.
 
 Ist [CriticMarkup](CriticMarkup.html) aktiviert, zeigt der Teleprompter die bearbeitete Fassung und blendet die Leiste mit Markup, Original und Bearbeitet aus. Nach dem Beenden stellt Marked die vorherige Ansicht wieder her. Diese vorübergehende Umstellung speichert Marked nicht als CriticMarkup-Einstellung.
 

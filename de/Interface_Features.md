@@ -120,9 +120,11 @@ Die Funktion „Zur Bearbeitung scrollen“ in Marked verfolgt die Unterschiede 
 
 Ist „Zur ersten Bearbeitung scrollen“ deaktiviert, können Sie in der Vorschau jederzeit die Taste „e“ drücken, um zum zuletzt gespeicherten Bearbeitungspunkt zu springen.
 
+In [Deck](Deck.html) ist „Zur Bearbeitung scrollen“ eine eigene Option. Sie ist standardmäßig deaktiviert und wird mit dem Dokument gespeichert. Ist sie aktiviert, springt das Deck zur Folie mit der ersten Änderung, und {% kbd e %} durchläuft die Folien mit Änderungen.
+
 ## Autoscroll [autoscroll]
 
-Ausführlich beschrieben unter [Autoscroll](Autoscroll.html). Der [Teleprompter](Teleprompter.html) ist ein Vorschaumodus mit eigenem Stil, [Stimme folgen](Teleprompter.html#follow-voice) und [Sprachaufnahme](Teleprompter.html#recording). [Spezielle Syntax kann Pausen einfügen](Special_Syntax.html#pauses).
+Ausführlich beschrieben unter [Autoscroll](Autoscroll.html). Der [Teleprompter](Teleprompter.html) ist ein Vorschaumodus mit eigenem Stil, [Stimme folgen](Teleprompter.html#follow-voice) und [Sprachaufnahme](Teleprompter.html#recording). [Deck](Deck.html) zeigt die Vorschau als Folien. [Spezielle Syntax kann Pausen einfügen](Special_Syntax.html#pauses).
 
 ## Zoom-Übersicht [zoom-overview]
 

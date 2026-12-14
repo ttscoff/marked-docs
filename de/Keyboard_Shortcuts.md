@@ -132,6 +132,30 @@ Solange Teleprompter aktiv ist, startet oder pausiert die Leertaste Bildlauf, St
 | **{{esc}}** | Teleprompter verlassen |
 [Teleprompter]
 
+### Deck [deck]
+
+Solange Deck aktiv ist und die Vorschau den Fokus hat, schalten diese Tasten durch das Deck. Im Quelltext-Editor behalten sie ihre übliche Bedeutung. Mit Esc im Präsentationsmodus kehren Sie zur Probe zurück, ohne Deck zu verlassen.
+
+|                                              Tastenkombination | Funktion                                      |
+| ----------------------------------------------------: | :-------------------------------------------- |
+| **{{right}}** / **{{down}}** / **Leertaste** / **Bild ab** | Nächster Schritt, danach die nächste Folie            |
+|           **{{left}}** / **{{up}}** / **Bild auf** | Vorheriger Schritt oder die vorherige Folie vollständig aufgebaut |
+|                                                 **O** | Folienübersicht öffnen oder schließen              |
+|                                  **E** / **Umschalt-E** | Nächste oder vorherige Folie mit einer Änderung, wenn „Zur Bearbeitung scrollen“ für das Deck aktiviert ist |
+|                                           **{{esc}}** | Präsentationsmodus verlassen und zur Probe zurückkehren oder die Übersicht schließen |
+[Deck]
+
+Solange die Folienübersicht geöffnet ist, gelten stattdessen diese Tasten.
+
+|                                              Tastenkombination | Funktion                                      |
+| ----------------------------------------------------: | :-------------------------------------------- |
+| **{{left}}** / **{{right}}** / **{{up}}** / **{{down}}** | Markierung zwischen den Folien bewegen            |
+|                                  **Pos1** / **Ende** | Erste oder letzte Folie                           |
+|                                  **[** / **]** | Vorheriger oder nächster Abschnitt                      |
+|                              **Return** / **Leertaste** | Zur markierten Folie wechseln                      |
+|                                      **O** / **{{esc}}** | Übersicht schließen                            |
+[DeckOverview]
+
 ### Inhaltsverzeichnis-Navigation [TableofContentsNavigation]
 
 Wenn das Inhaltsverzeichnis geöffnet ist, können Sie per Tastatur navigieren.
