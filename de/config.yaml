@@ -333,7 +333,7 @@ Sections:
     - buchmodus
   - title: Teleprompter
     file: Teleprompter
-    description: Teleprompter ist ein Vorschaumodus mit eingebautem Thema in großer Schrift, Wiedergabe und Pause, Zurückspulen, Stimme folgen und Sprachaufnahme.
+    description: Teleprompter ist ein Vorschaumodus zum Vorlesen, mit eingebautem Stil in großer Schrift, Wiedergabe und Pause, Zurückspulen, Stimme folgen und Sprachaufnahme.
     keywords:
     - teleprompter
     - stimme folgen
@@ -342,6 +342,7 @@ Sections:
     - aufnahme
     - autoscroll
     - lesen
+    - vorlesen
     wiki_keywords:
     - teleprompter
     - stimme folgen

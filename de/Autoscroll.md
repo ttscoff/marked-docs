@@ -14,4 +14,4 @@ Return ({% kbd return %}) pausiert den Bildlauf oder setzt ihn fort.
 
 Drücken Sie erneut {% kbd s %} oder Escape, um den Autoscroll-Modus zu verlassen.
 
-Für große Schrift, Steuerelemente auf der Vorschau, [Stimme folgen](Teleprompter.html#follow-voice) und [Sprachaufnahme](Teleprompter.html#recording) verwenden Sie [Teleprompter](Teleprompter.html). Skriptgesteuerte Pausen in der Markdown-Quelle funktionieren dort weiterhin. Siehe [Autoscroll-Pausen](Special_Syntax.html#pauses) unter [Spezielle Marked-Syntax](Special_Syntax.html).
+Große Schrift, Bedienelemente über der Vorschau, [Stimme folgen](Teleprompter.html#follow-voice) und [Sprachaufnahme](Teleprompter.html#recording) bietet der [Teleprompter](Teleprompter.html). Zeitgesteuerte Pausen in der Markdown-Quelle funktionieren dort ebenfalls. Siehe [Autoscroll-Pausen](Special_Syntax.html#pauses) unter [Spezielle Marked-Syntax](Special_Syntax.html).
