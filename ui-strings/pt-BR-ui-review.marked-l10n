@@ -998,7 +998,7 @@
 "Pw1-80-b4C.title" = "Estatísticas";
 # EN: Statistics
 
-"QeI-12-7pN.ibShadowedToolTip" = "Coloque Markdown parágrafos na coluna especificada para facilitar a leitura.";
+"QeI-12-7pN.ibShadowedToolTip" = "Quebre os parágrafos do Markdown na coluna especificada para facilitar a leitura.";
 # EN: Wrap Markdown paragraphs at the specified column for readability.
 
 "QgI-3G-QpD.title" = "Título:";
@@ -1006,19 +1006,19 @@
 
 "QzI-5H-8Hn.title" = "GitHub";
 
-"ReS-iL-lMC.ibShadowedToolTip" = "O índice Gunning-Fog é uma medida de legibilidade do texto. Representa a idade aproximada necessária para a compreensão.";
+"ReS-iL-lMC.ibShadowedToolTip" = "O índice Gunning-Fog mede a legibilidade de textos em inglês. Ele estima os anos de educação formal necessários para compreender o texto na primeira leitura.";
 # EN: Gunning fog index: measures the readability of English writing. The index estimates the years of formal education needed to understand the text on a first reading
 
 "RsF-Ts-opS.ibShadowedIsNilPlaceholder" = "...";
 
-"Rzc-wD-mJY.title" = "Edited";
+"Rzc-wD-mJY.title" = "Editado";
 
 "S4h-4d-RQw.title" = "Mostrar erros ortográficos";
 # EN: Show Spelling Errors
 
 "SPR-o7-rEL.ibShadowedIsNilPlaceholder" = "...";
 
-"SR4-qe-TGs.title" = "Links escuros";
+"SR4-qe-TGs.title" = "Escurecer Links";
 # EN: Dim Links
 
 "T4C-QS-lVr.ibShadowedToolTip" = "Veja os blocos de código como poesia";
@@ -1029,7 +1029,7 @@
 "T8N-PV-OjM.title" = "Filtrar documentos Scrivener";
 # EN: Filter Scrivener Documents
 
-"TTB-If-1rr.title" = "Salvar visualização da área de transferência";
+"TTB-If-1rr.title" = "Salvar Pré-visualização da Área de Transferência";
 # EN: Save Clipboard Preview
 
 "TXt-8Q-xvo.ibShadowedToolTip" = "Verifique a validade do XHTML gerado ao exportar um EPUB.";
@@ -1050,7 +1050,7 @@
 
 "VPx-Ei-Qh9.title" = "Decimal";
 
-"VYl-fm-uKG.ibShadowedToolTip" = "Inclua um link para a instalação do KaTeX CDN no arquivo de saída.";
+"VYl-fm-uKG.ibShadowedToolTip" = "Inclua um link para a instalação do KaTeX via CDN no arquivo de saída.";
 # EN: Include a link to the KaTeX CDN install in the output file.
 
 "W0d-0E-dj0.ibShadowedIsNilPlaceholder" = "...";
@@ -1064,7 +1064,7 @@
 "WSS-hA-Vi9.title" = "Copiar HTML";
 # EN: Copy HTML
 
-"XGv-4J-tjb.ibShadowedToolTip" = "Inclua um link para a instalação do KaTeX CDN no arquivo de saída.";
+"XGv-4J-tjb.ibShadowedToolTip" = "Inclua um link para a instalação do KaTeX via CDN no arquivo de saída.";
 # EN: Include a link to the KaTeX CDN install in the output file.
 
 "XwI-JW-MXm.ibShadowedToolTip" = "Arraste uma imagem de capa aqui ou clique para selecionar uma imagem do disco.";
@@ -1088,25 +1088,25 @@
 "ZJm-Jh-o6F.title" = "Palavras";
 # EN: Words
 
-"Zak-3k-Htw.ibExternalAccessibilityDescription" = "Localize a próxima voz passiva";
+"Zak-3k-Htw.ibExternalAccessibilityDescription" = "Localizar a Próxima Ocorrência de Voz Passiva";
 # EN: Locate the next passive voice
 
-"Zak-3k-Htw.ibShadowedToolTip" = "Localize o próximo (segure Shift para o anterior)";
+"Zak-3k-Htw.ibShadowedToolTip" = "Localizar a próxima (segure Shift para a anterior)";
 # EN: Locate next (Hold Shift for previous)
 
-"ZjP-IW-Ftq.title" = "Copiar Rich Text";
+"ZjP-IW-Ftq.title" = "Copiar Texto Formatado";
 # EN: Copy Rich Text
 
-"aIp-FM-sUR.title" = "Visualize a repetição de palavras";
+"aIp-FM-sUR.title" = "Visualizar Repetição de Palavras";
 # EN: Visualize Word Repetition
 
-"aZf-qA-8lD.ibShadowedToolTip" = "Nível de escolaridade é um número que corresponde à nota que uma pessoa precisa ter alcançado para entendê-lo.";
+"aZf-qA-8lD.ibShadowedToolTip" = "O nível de escolaridade corresponde ao ano escolar que a pessoa precisa ter concluído para compreender o texto.";
 # EN: Grade Level is a number that corresponds to the grade a person will need to have reached to understand it.
 
 "aiN-s6-4Vf.title" = "Parágrafos";
 # EN: Paragraphs
 
-"apP-pN-1Qk.title" = "Sempre use esta opção";
+"apP-pN-1Qk.title" = "Sempre usar esta opção";
 # EN: Always use this choice
 
 "bDB-0N-ZKm.title" = "Estatísticas detalhadas";
@@ -1129,11 +1129,11 @@
 "chm-yQ-eUe.title" = "Data:";
 # EN: Date:
 
-"csg-tQ-4Sl.ibShadowedLabels[0]" = "Document";
+"csg-tQ-4Sl.ibShadowedLabels[0]" = "Documento";
 
-"csg-tQ-4Sl.ibShadowedLabels[1]" = "Paragraph";
+"csg-tQ-4Sl.ibShadowedLabels[1]" = "Parágrafo";
 
-"csg-tQ-4Sl.ibShadowedLabels[2]" = "Sentence";
+"csg-tQ-4Sl.ibShadowedLabels[2]" = "Frase";
 
 "csg-tQ-4Sl.ibShadowedToolTips[0]" = "Palavras repetidas em qualquer lugar do documento";
 # EN: Words repeated anywhere in the document
@@ -1144,13 +1144,13 @@
 "csg-tQ-4Sl.ibShadowedToolTips[2]" = "Palavras repetidas na mesma frase";
 # EN: Words repeated within the same sentence
 
-"cxg-iB-jjm.title" = "Média Palavras/frase:";
+"cxg-iB-jjm.title" = "Média de Palavras por Frase:";
 # EN: Avg. Words/Sentence:
 
-"dBz-0V-Bos.ibExternalAccessibilityDescription" = "Exportar Paginado PDF";
+"dBz-0V-Bos.ibExternalAccessibilityDescription" = "Exportar PDF Paginado";
 # EN: Export Paginated PDF
 
-"dBz-0V-Bos.ibShadowedToolTip" = "Exportar Paginado PDF";
+"dBz-0V-Bos.ibShadowedToolTip" = "Exportar PDF Paginado";
 # EN: Export Paginated PDF
 
 "dcT-xo-yiE.title" = "100%";
@@ -1164,19 +1164,19 @@
 "dpf-0Y-KHM.title" = "Facilidade de leitura:";
 # EN: Reading Ease:
 
-"eGo-9u-atE.ibShadowedToolTip" = "Use a largura atual da visualização para determinar a largura do PDF";
+"eGo-9u-atE.ibShadowedToolTip" = "Use a largura atual da pré-visualização para determinar a largura do PDF";
 # EN: Use the current width of the Preview to determine the width of the PDF
 
-"eMt-Zz-avB.ibExternalAccessibilityDescription" = "Localize a próxima alternativa preferida";
+"eMt-Zz-avB.ibExternalAccessibilityDescription" = "Localizar a Próxima Alternativa Preferida";
 # EN: Locate the next prefer alternate
 
-"eMt-Zz-avB.ibShadowedToolTip" = "Localize o próximo (segure Shift para o anterior)";
+"eMt-Zz-avB.ibShadowedToolTip" = "Localizar a próxima (segure Shift para a anterior)";
 # EN: Locate next (Hold Shift for previous)
 
 "ehg-F8-fqB.ibShadowedToolTip" = "Revele o arquivo exportado no Finder após a conclusão do salvamento";
 # EN: Reveal the exported file in Finder after the save completes
 
-"etQ-EA-55l.ibShadowedToolTip" = "Tempo de leitura baseado em uma velocidade média de leitura de 200 palavras por minuto. Ajuste em Configurações-> Revisão";
+"etQ-EA-55l.ibShadowedToolTip" = "Tempo de leitura baseado em uma velocidade média de 200 palavras por minuto. Ajuste em Ajustes > Revisão";
 # EN: Reading time based on an average reading speed of 200 words per minute. Adjust in Settings->Proofreading
 
 "f5d-TZ-5hQ.ibShadowedIsNilPlaceholder" = "...";
@@ -1187,26 +1187,26 @@
 
 "fF1-K9-Cob.title" = "10000000";
 
-"fbb-hR-9IM.ibShadowedToolTip" = "Alternar processador Custom";
+"fbb-hR-9IM.ibShadowedToolTip" = "Alternar Processador Personalizado";
 # EN: Toggle Custom Processor
 
-"fbk-I5-dxu.ibShadowedToolTip" = "Tempo de leitura baseado em uma velocidade média de leitura de 200 palavras por minuto. Ajuste em Configurações-> Revisão";
+"fbk-I5-dxu.ibShadowedToolTip" = "Tempo de leitura baseado em uma velocidade média de 200 palavras por minuto. Ajuste em Ajustes > Revisão";
 # EN: Reading time based on an average reading speed of 200 words per minute. Adjust in Settings->Proofreading
 
-"fi2-Ay-Out.ibShadowedToolTip" = "Se marcadas, as imagens locais serão codificadas com base64 e incorporadas no arquivo HTML. Isso pode resultar em arquivos grandes, mas são facilmente compartilháveis ​​em qualquer serviço de hospedagem.";
+"fi2-Ay-Out.ibShadowedToolTip" = "Se esta opção estiver marcada, as imagens locais serão codificadas em base64 e incorporadas ao arquivo HTML. Isso pode gerar arquivos grandes, mas fáceis de compartilhar em qualquer serviço de hospedagem.";
 # EN: If chekced, local images will be encoded with base64 and embedded in the HTML file. This can result in large files, but they are easily shareable on any hosting service.
 
 "g5O-Xa-5B8.ibShadowedIsNilPlaceholder" = "...";
 
 "gAW-1t-xG4.title" = "800";
 
-"gDB-Dz-IEz.title" = "Hora de leitura às";
+"gDB-Dz-IEz.title" = "Tempo de Leitura a ";
 # EN: Reading Time at 
 
 "gFw-Tm-9Mr.ibShadowedToolTip" = "Título do e-book. Isso se aplicará aos metadados no EPUB salvo.";
 # EN: Title of the ebook. This will apply to the metadata in the saved EPUB.
 
-"geV-98-h0f.title" = "Incluir link CDN KaTeX";
+"geV-98-h0f.title" = "Incluir Link do CDN do KaTeX";
 # EN: Include KaTeX CDN link
 
 "glM-Vj-sKd.title" = "Editar palavras-chave";
@@ -1227,10 +1227,10 @@
 "iG6-Do-TdC.title" = "Nenhum";
 # EN: None
 
-"iiQ-M5-hqn.title" = "Modo de contorno";
+"iiQ-M5-hqn.title" = "Modo de Estrutura";
 # EN: Outline Mode
 
-"iox-Tw-e9h.title" = "Use a largura atual da janela";
+"iox-Tw-e9h.title" = "Usar a largura atual da janela";
 # EN: Use Current Window Width
 
 "izv-tT-h2Y.ibShadowedToolTip" = "Se CriticMarkup for usado no documento, você poderá selecionar qual visualização dele será exportada.";
@@ -1274,16 +1274,16 @@
 "kp8-lt-Cl9.title" = "Perguntar sobre o documento";
 # EN: Ask About Document
 
-"kxZ-ks-bdx.ibExternalAccessibilityDescription" = "Exportar Contínuo PDF";
+"kxZ-ks-bdx.ibExternalAccessibilityDescription" = "Exportar PDF Contínuo";
 # EN: Export Continuous PDF
 
-"kxZ-ks-bdx.ibShadowedToolTip" = "Exportar Contínuo PDF";
+"kxZ-ks-bdx.ibShadowedToolTip" = "Exportar PDF Contínuo";
 # EN: Export Continuous PDF
 
-"l3i-mR-eEE.ibExternalAccessibilityDescription" = "Localize a próxima palavra a evitar";
+"l3i-mR-eEE.ibExternalAccessibilityDescription" = "Localizar a Próxima Palavra a Evitar";
 # EN: Locate the next avoid word
 
-"l3i-mR-eEE.ibShadowedToolTip" = "Localize o próximo (segure Shift para o anterior)";
+"l3i-mR-eEE.ibShadowedToolTip" = "Localizar a próxima (segure Shift para a anterior)";
 # EN: Locate next (Hold Shift for previous)
 
 "lBn-SG-GPg.title" = "600";
@@ -1308,14 +1308,14 @@
 
 "o0q-Kh-GnZ.title" = "12.55";
 
-"o3w-bo-bB3.ibShadowedToolTip" = "Um número que corresponde à nota que uma pessoa precisará ter alcançado para entendê-lo.";
+"o3w-bo-bB3.ibShadowedToolTip" = "Um número que corresponde ao ano escolar que a pessoa precisa ter concluído para compreender o texto.";
 # EN: A number that corresponds to the grade a person will need to have reached to understand it.
 
 "oAk-Lm-2v5.ibShadowedIsNilPlaceholder" = "...";
 
 "oMN-eL-kXX.ibShadowedIsNilPlaceholder" = "...";
 
-"pAV-yu-UqF.title" = "DOCX Estilo:";
+"pAV-yu-UqF.title" = "Estilo do DOCX:";
 # EN: DOCX Style:
 
 "pFP-vP-qg0.title" = "Revelar no Finder após salvar";
@@ -1326,13 +1326,13 @@
 
 "q8E-Zh-uWx.title" = "60";
 
-"qKm-qj-Msf.title" = "Índice de nevoeiro:";
+"qKm-qj-Msf.title" = "Índice Gunning-Fog:";
 # EN: Fog Index:
 
 "qY5-ol-5HF.title" = "Salvar EPUB";
 # EN: Save EPUB
 
-"qjI-4e-t9Y.ibShadowedToolTip" = "O índice Gunning-Fog é uma medida de legibilidade do texto. Representa a idade aproximada necessária para a compreensão.";
+"qjI-4e-t9Y.ibShadowedToolTip" = "O índice Gunning-Fog mede a legibilidade de textos em inglês. Ele estima os anos de educação formal necessários para compreender o texto na primeira leitura.";
 # EN: Gunning fog index: measures the readability of English writing. The index estimates the years of formal education needed to understand the text on a first reading
 
 "qsm-Yj-h2V.title" = "Palavras complexas:";
@@ -1347,30 +1347,30 @@
 
 "sXS-g2-Vpx.ibShadowedIsNilPlaceholder" = "...";
 
-"sYi-U4-B9y.title" = "Processo CriticMarkup";
+"sYi-U4-B9y.title" = "Processar CriticMarkup";
 # EN: Process CriticMarkup
 
-"sfw-LR-MtU.title" = "Índice de nevoeiro:";
+"sfw-LR-MtU.title" = "Índice Gunning-Fog:";
 # EN: Fog Index:
 
 "swg-pX-tDk.title" = "Parágrafos:";
 # EN: Paragraphs:
 
-"sxc-7y-sC5.ibShadowedToolTip" = "Tempo de leitura baseado em uma velocidade média de leitura de 200 palavras por minuto. Ajuste em Configurações-> Revisão";
+"sxc-7y-sC5.ibShadowedToolTip" = "Tempo de leitura baseado em uma velocidade média de 200 palavras por minuto. Ajuste em Ajustes > Revisão";
 # EN: Reading time based on an average reading speed of 200 words per minute. Adjust in Settings->Proofreading
 
 "syW-Ae-1VZ.title" = "Compactar para TextPack";
 # EN: Compress to TextPack
 
-"tAL-6K-05I.ibExternalAccessibilityDescription" = "Localize a próxima palavra-chave personalizada";
+"tAL-6K-05I.ibExternalAccessibilityDescription" = "Localizar a Próxima Palavra-chave Personalizada";
 # EN: Locate the next custom keyword
 
-"tAL-6K-05I.ibShadowedToolTip" = "Localize o próximo (segure Shift para o anterior)";
+"tAL-6K-05I.ibShadowedToolTip" = "Localizar a próxima (segure Shift para a anterior)";
 # EN: Locate next (Hold Shift for previous)
 
 "tAa-Rc-y4V.ibShadowedIsNilPlaceholder" = "...";
 
-"tFZ-qU-DCH.title" = "Personagens:";
+"tFZ-qU-DCH.title" = "Caracteres:";
 # EN: Characters:
 
 "tcZ-ep-Y5v.title" = "100.00";
@@ -1395,10 +1395,10 @@
 "wcA-w9-0Fc.title" = "Facilidade de leitura:";
 # EN: Reading Ease:
 
-"wer-k2-CyG.title" = "Baixe ativos remotos";
+"wer-k2-CyG.title" = "Baixar ativos remotos";
 # EN: Download remote assets
 
-"wpx-15-POL.title" = "WPM:";
+"wpx-15-POL.title" = "PPM:";
 
 "wxP-dZ-F6g.title" = "Swiss";
 
@@ -1413,7 +1413,7 @@
 "yzZ-G8-1mv.title" = "Mostrar gramática com ortografia";
 # EN: Show Grammar with Spelling
 
-"z47-eD-ash.ibShadowedToolTip" = "Manter janela no topo";
+"z47-eD-ash.ibShadowedToolTip" = "Manter Janela Sempre Visível";
 # EN: Keep Window on Top
 
 "zCR-9D-qeF.ibShadowedToolTip" = "Se CriticMarkup for usado no documento, você poderá selecionar qual visualização dele será exportada.";
@@ -1432,7 +1432,7 @@
 "zls-1N-o9P.title" = "Fechar";
 # EN: Close
 
-"zul-qv-D5i.title" = "Corrija erros automaticamente";
+"zul-qv-D5i.title" = "Corrigir erros automaticamente";
 # EN: Fix errors automatically
 
 
