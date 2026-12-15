@@ -46,7 +46,7 @@
 "125.title" = "Abrir recentes";
 # EN: Open Recent
 
-"126.title" = "Apagar menu";
+"126.title" = "Limpar Menu";
 # EN: Clear Menu
 
 "129.title" = "Ajustes…";
@@ -61,10 +61,10 @@
 "134.title" = "Ocultar Marked";
 # EN: Hide Marked
 
-"136.title" = "Sair de Marked";
+"136.title" = "Encerrar o Marked";
 # EN: Quit Marked
 
-"145.title" = "Ocultar outras";
+"145.title" = "Ocultar Outros";
 # EN: Hide Others
 
 "150.title" = "Mostrar tudo";
@@ -73,10 +73,10 @@
 "19.title" = "Janela";
 # EN: Window
 
-"195.title" = "Parar fala";
+"195.title" = "Parar de Falar";
 # EN: Stop Speaking
 
-"196.title" = "Iniciar fala";
+"196.title" = "Começar a Falar";
 # EN: Start Speaking
 
 "197.title" = "Copiar";
@@ -106,10 +106,10 @@
 "207.title" = "Desfazer";
 # EN: Undo
 
-"211.title" = "Discurso";
+"211.title" = "Fala";
 # EN: Speech
 
-"212.title" = "Discurso";
+"212.title" = "Fala";
 # EN: Speech
 
 "215.title" = "Refazer";
@@ -121,7 +121,7 @@
 "23.title" = "Minimizar";
 # EN: Minimize
 
-"239.title" = "Janela de zoom";
+"239.title" = "Ampliar Janela";
 # EN: Zoom Window
 
 "24.title" = "Janela";
@@ -141,13 +141,13 @@
 "2b4-iW-Kkq.title" = "Validar links externos";
 # EN: Validate External Links
 
-"3JZ-gc-2WZ.title" = "Gaveta de palavras-chave";
+"3JZ-gc-2WZ.title" = "Painel de Palavras-chave";
 # EN: Keyword Drawer
 
 "3va-8G-noL.title" = "Abrir no Editor";
 # EN: Open in Editor
 
-"47i-id-uZs.title" = "Visualização de streaming";
+"47i-id-uZs.title" = "Pré-visualização em Streaming";
 # EN: Streaming Preview
 
 "491.title" = "Ajuda";
@@ -159,7 +159,7 @@
 "493.title" = "Ajuda do Marked";
 # EN: Marked Help
 
-"5.title" = "Traga tudo para a frente";
+"5.title" = "Trazer Tudo para a Frente";
 # EN: Bring All to Front
 
 "56.title" = "Marked";
@@ -206,7 +206,7 @@
 "650.title" = "Site do Marked";
 # EN: Marked Website
 
-"653.title" = "Informar um problema";
+"653.title" = "Relatar um Problema";
 # EN: Report an Issue
 
 "664.title" = "Visão geral rápida";
@@ -215,7 +215,7 @@
 "672.title" = "Tela cheia";
 # EN: Full Screen
 
-"705.title" = "Verifique se há atualizações…";
+"705.title" = "Buscar Atualizações…";
 # EN: Check for Updates…
 
 "72.title" = "Abrir…";
@@ -236,7 +236,7 @@
 "748.title" = "Atalhos de teclado";
 # EN: Keyboard Shortcuts
 
-"752.title" = "Markdown Referência";
+"752.title" = "Referência de Markdown";
 # EN: Markdown Reference
 
 "78.title" = "Imprimir…";
@@ -248,7 +248,7 @@
 "804.title" = "Recolher todas as seções";
 # EN: Collapse All Sections
 
-"809.title" = "Expanda todas as seções";
+"809.title" = "Expandir Todas as Seções";
 # EN: Expand All Sections
 
 "81.title" = "Arquivo";
@@ -269,13 +269,13 @@
 "862.title" = "Buscar";
 # EN: Search
 
-"863.title" = "Encontrar na visualização";
+"863.title" = "Localizar na Pré-visualização";
 # EN: Find in Preview
 
-"864.title" = "Buscar anterior";
+"864.title" = "Localizar Anterior";
 # EN: Find Previous
 
-"865.title" = "Buscar seguinte";
+"865.title" = "Localizar Seguinte";
 # EN: Find Next
 
 "866.title" = "Exportar como";
@@ -296,13 +296,13 @@
 "880.title" = "Salvar ODT";
 # EN: Save ODT
 
-"891.title" = "Manter janela no topo";
+"891.title" = "Manter Janela Sempre Visível";
 # EN: Keep Window on Top
 
-"895.title" = "Alternar visualização de origem";
+"895.title" = "Alternar Visualização do Código-Fonte";
 # EN: Toggle Source View
 
-"927.title" = "Cadastro";
+"927.title" = "Registro";
 # EN: Registration
 
 "936.title" = "Comprar agora";
@@ -314,43 +314,43 @@
 "BXl-6w-6Wq.title" = "Estatísticas";
 # EN: Statistics
 
-"CIg-C0-cyi.title" = "Salvar visualização transitória";
+"CIg-C0-cyi.title" = "Salvar Pré-visualização Temporária";
 # EN: Save Transient Preview
 
-"CN7-Sb-D7R.title" = "História";
+"CN7-Sb-D7R.title" = "Histórico";
 # EN: History
 
 "DIf-TG-OVh.title" = "Guia Anterior";
 # EN: Previous Tab
 
-"DJl-cP-TQ7.title" = "IDs nas manchetes";
+"DJl-cP-TQ7.title" = "IDs nos Títulos";
 # EN: IDs on Headlines
 
-"ETD-cp-9aR.title" = "Custom Galeria de estilos";
+"ETD-cp-9aR.title" = "Galeria de Estilos Personalizados";
 # EN: Custom Style Gallery
 
 "GM7-yN-MML.title" = "Salvar OPML";
 # EN: Save OPML
 
-"H7d-wy-m4y.title" = "Compartilhe um estilo Custom";
+"H7d-wy-m4y.title" = "Compartilhar um Estilo Personalizado";
 # EN: Share a Custom Style
 
 "IrK-Ww-b88.title" = "Avançar";
 # EN: Forward
 
-"J8T-vp-R4V.title" = "Visualização da área de transferência";
+"J8T-vp-R4V.title" = "Pré-visualização da Área de Transferência";
 # EN: Clipboard Preview
 
 "KEL-uP-OUf.title" = "Voltar";
 # EN: Back
 
-"KSt-Nd-YfH.title" = "Role para Editar";
+"KSt-Nd-YfH.title" = "Rolar para Editar";
 # EN: Scroll to Edit
 
-"KSx-g2-ZbD.title" = "Alternações rápidas";
+"KSx-g2-ZbD.title" = "Opções Rápidas";
 # EN: Quick Toggles
 
-"LQM-ZA-NNG.title" = "Abertura rápida";
+"LQM-ZA-NNG.title" = "Abertura Rápida";
 # EN: Quick Open
 
 "MkF-AI-Ask-Doc.title" = "Perguntar sobre o documento…";
@@ -359,7 +359,7 @@
 "MkF-Scriv-Filter.title" = "Filtrar documentos Scrivener";
 # EN: Filter Scrivener Documents
 
-"MkP-ddl-reset.title" = "Redefinir estado de compra do remo";
+"MkP-ddl-reset.title" = "Redefinir Estado da Compra (Paddle)";
 # EN: Reset Paddle Purchase State
 
 "MkQA-Direct-File.title" = "Ações rápidas…";
@@ -385,7 +385,7 @@
 "QRD-Ua-2p5.title" = "Editar palavras-chave";
 # EN: Edit Keywords
 
-"Qu4-zo-UZD.title" = "CriticMarkup Sempre";
+"Qu4-zo-UZD.title" = "CriticMarkup: Sempre";
 # EN: CriticMarkup Always
 
 "RNo-hM-GDD.title" = "Destacar palavras-chave";
@@ -397,31 +397,31 @@
 "U1Z-Qd-4vA.title" = "Gerenciar estilos";
 # EN: Manage Styles
 
-"UZu-Dm-vBa.title" = "Redefinir teste";
+"UZu-Dm-vBa.title" = "Redefinir Período de Teste";
 # EN: Reset Trial
 
-"UaE-ot-pay.title" = "Editar regras de Custom";
+"UaE-ot-pay.title" = "Editar Regras Personalizadas";
 # EN: Edit Custom Rules
 
 "UyV-DY-t88.title" = "Salvar RTF";
 # EN: Save RTF
 
-"W6E-8x-C5a.title" = "Extensões de navegador";
+"W6E-8x-C5a.title" = "Extensões do Navegador";
 # EN: Browser Extensions
 
-"Wvp-Ur-n4w.title" = "Markdownificar URL";
+"Wvp-Ur-n4w.title" = "Converter URL para Markdown";
 # EN: Markdownify URL
 
-"XFm-VF-DYu.title" = "Usar seleção para localizar";
+"XFm-VF-DYu.title" = "Usar Seleção para Busca";
 # EN: Use Selection for Find
 
 "XFp-PM-jld.title" = "Nível de depuração";
 # EN: Debug Level
 
-"YH9-Y0-j4I.title" = "Desligado";
+"YH9-Y0-j4I.title" = "Desativado";
 # EN: Off
 
-"YaF-0Z-jJf.title" = "Tira YAML";
+"YaF-0Z-jJf.title" = "Remover YAML";
 # EN: Strip YAML
 
 "Z7o-lz-0ji.title" = "Tipografia Inteligente";
@@ -439,7 +439,7 @@
 "cIb-71-34e.title" = "Instalar ferramenta de linha de comando";
 # EN: Install Command Line Tool
 
-"dingus-bold-menu-item.title" = "Audacioso";
+"dingus-bold-menu-item.title" = "Negrito";
 # EN: Bold
 
 "dingus-italic-menu-item.title" = "itálico";
@@ -448,10 +448,10 @@
 "dingus-load-menu-item.title" = "Abrir no Dingus…";
 # EN: Open in Dingus…
 
-"dingus-menu.title" = "Abra Markdown Dingus";
+"dingus-menu.title" = "Abrir o Markdown Dingus";
 # EN: Open Markdown Dingus
 
-"dingus-open-marked-menu-item.title" = "Abra Dingus em Marked";
+"dingus-open-marked-menu-item.title" = "Abrir o Dingus no Marked";
 # EN: Open Dingus in Marked
 
 "dingus-open-preview-item.title" = "Abrir no Dingus";
@@ -472,10 +472,10 @@
 "gfe-v6-IFX.title" = "Salvar Markdown";
 # EN: Save Markdown
 
-"hGc-gR-14i.title" = "Compra Marked";
+"hGc-gR-14i.title" = "Comprar o Marked";
 # EN: Purchase Marked
 
-"hUe-f3-nB2.title" = "Reter quebras de linha";
+"hUe-f3-nB2.title" = "Manter Quebras de Linha";
 # EN: Retain Line Breaks
 
 "hca-gd-V9H.title" = "Estatísticas de legibilidade";
@@ -487,7 +487,7 @@
 "jI6-wd-hfF.title" = "Todos";
 # EN: All
 
-"jjj-3j-jUJ.title" = "Retirar metadados MMD";
+"jjj-3j-jUJ.title" = "Remover Metadados do MMD";
 # EN: Strip MMD Metadata
 
 "jv3-4R-YOE.title" = "Próxima guia";
@@ -496,22 +496,22 @@
 "kB9-oI-spA.title" = "Abrir log de depuração";
 # EN: Open Debug Log
 
-"kFq-f8-ekM.title" = "Processo dentro de HTML";
+"kFq-f8-ekM.title" = "Processar Dentro do HTML";
 # EN: Process Inside HTML
 
 "lWh-w8-GrU.title" = "Itens do histórico";
 # EN: History Items
 
-"lxk-ec-TjD.title" = "Verifique se há anúncios";
+"lxk-ec-TjD.title" = "Verificar Anúncios";
 # EN: Check for Announcements
 
 "mr4-ef-aIa.title" = "Mostrar barras de título";
 # EN: Show Title Bars
 
-"n87-en-SY7.title" = "Expirar teste";
+"n87-en-SY7.title" = "Encerrar Período de Teste";
 # EN: Expire Trial
 
-"nv5-HG-J2p.title" = "Alternações rápidas";
+"nv5-HG-J2p.title" = "Opções Rápidas";
 # EN: Quick Toggles
 
 "oBb-8s-bX0.title" = "Apenas erros";
@@ -520,13 +520,13 @@
 "oD0-8T-u89.title" = "Estatísticas Flutuantes";
 # EN: Floating Statistics
 
-"sOc-94-QWP.title" = "MarsEdit Visualização";
+"sOc-94-QWP.title" = "Pré-visualização do MarsEdit";
 # EN: MarsEdit Preview
 
 "sVD-Bj-a6R.title" = "Salvar EPUB";
 # EN: Save EPUB
 
-"tdq-3e-Ms3.title" = "História";
+"tdq-3e-Ms3.title" = "Histórico";
 # EN: History
 
 "tjV-qJ-Brk.title" = "Destacar erros de marcação";
@@ -535,7 +535,7 @@
 "u12-AJ-wpP.title" = "Novo";
 # EN: New
 
-"vaQ-aQ-WkJ.title" = "Mostrar registro de regras Custom";
+"vaQ-aQ-WkJ.title" = "Mostrar Registro das Regras Personalizadas";
 # EN: Show Custom Rules Log
 
 "vbr-U8-Zji.title" = "Fechar tudo";
@@ -550,13 +550,13 @@
 "wg9-ft-A8i.title" = "Ladrão de estilo";
 # EN: Style Stealer
 
-"wia-bV-1X2.title" = "Gere um estilo Custom";
+"wia-bV-1X2.title" = "Gerar um Estilo Personalizado";
 # EN: Generate a Custom Style
 
 "xGZ-Bs-Msb.title" = "Erros e avisos";
 # EN: Errors and Warnings
 
-"xKs-gY-d0h.title" = "Visualize a repetição de palavras";
+"xKs-gY-d0h.title" = "Visualizar Repetição de Palavras";
 # EN: Visualize Word Repetition
 
 
@@ -567,10 +567,10 @@
 # Strings in this section: 323
 # Pre-filled from Marked/pt-BR.lproj. Edit values to fix inconsistencies; unchanged entries are left as-is on merge.
 
-"0Bh-Jn-V4B.title" = "Personagens:";
+"0Bh-Jn-V4B.title" = "Caracteres:";
 # EN: Characters:
 
-"0ML-KK-awS.title" = "Links embutidos";
+"0ML-KK-awS.title" = "Links no Texto";
 # EN: Inline links
 
 "0TO-ti-aKy.title" = "10000000";
@@ -578,7 +578,7 @@
 "0dl-5E-EfZ.ibShadowedToolTip" = "Compactar a saída TextBundle em um arquivo TextPack";
 # EN: Compress the TextBundle output to a TextPack file
 
-"0fH-I7-rrv.ibShadowedToolTip" = "A pontuação Flesch-Kincaid Reading Ease. Quanto maior for esse número, mais fácil será a leitura do texto.";
+"0fH-I7-rrv.ibShadowedToolTip" = "A pontuação de facilidade de leitura Flesch. Quanto maior o número, mais fácil a leitura.";
 # EN: The Flesch Reading Ease score. The higher that number is, the easier the text is to read.
 
 "100021.title" = "Marked";
@@ -589,13 +589,13 @@
 "100024.ibShadowedToolTip" = "Clique: Estatísticas do documento ⌥-Clique: Legibilidade ⌥⌘-Clique: Estatísticas detalhadas";
 # EN: Click: Document statistics ⌥-Click: Readability ⌥⌘-Click: Detailed statistics
 
-"100025.ibShadowedToolTip" = "Manter janela no topo";
+"100025.ibShadowedToolTip" = "Manter Janela Sempre Visível";
 # EN: Keep Window on Top
 
 "100026.ibShadowedToolTip" = "Funções adicionais (⌘/)";
 # EN: Additional functions (⌘/)
 
-"100031.label" = "Fonte";
+"100031.label" = "Código-fonte";
 # EN: Source
 
 "100032.label" = "Pré-visualização";
@@ -608,7 +608,7 @@
 "100045.title" = "Fechar janela";
 # EN: Close Window
 
-"100046.title" = "Manter janela no topo";
+"100046.title" = "Manter Janela Sempre Visível";
 # EN: Keep Window on Top
 
 "100049.title" = "Extras";
@@ -632,15 +632,15 @@
 
 "100060.title" = "Antique";
 
-"100061.title" = "Multicoluna";
+"100061.title" = "Várias Colunas";
 # EN: Multi-column
 
 "100062.title" = "Swiss";
 
-"100115.title" = "Copiado HTML";
+"100115.title" = "HTML Copiado";
 # EN: Copied HTML
 
-"100129.title" = "Alternar visualização de origem";
+"100129.title" = "Alternar Visualização do Código-Fonte";
 # EN: Toggle Source View
 
 "100176.title" = "Buscar";
@@ -649,25 +649,25 @@
 "100177.title" = "Buscar";
 # EN: Search
 
-"100178.title" = "Buscar seguinte";
+"100178.title" = "Localizar Seguinte";
 # EN: Find Next
 
-"100179.title" = "Encontrar na visualização";
+"100179.title" = "Localizar na Pré-visualização";
 # EN: Find in Preview
 
-"100182.title" = "Buscar anterior";
+"100182.title" = "Localizar Anterior";
 # EN: Find Previous
 
-"100238.title" = "Usar processador Custom";
+"100238.title" = "Usar Processador Personalizado";
 # EN: Use Custom Processor
 
-"100301.ibExternalAccessibilityDescription" = "Índice";
+"100301.ibExternalAccessibilityDescription" = "Sumário";
 # EN: Table of Contents
 
 "100301.ibExternalAccessibilityHelp" = "Abra o índice deste documento";
 # EN: Open the table of contents for this document
 
-"100301.ibShadowedToolTip" = "Índice (⌘T)";
+"100301.ibShadowedToolTip" = "Sumário (⌘T)";
 # EN: Table of Contents (⌘T)
 
 "100327.title" = "Revisão";
@@ -700,9 +700,9 @@
 "100373.title" = "Salvar PDF";
 # EN: Save PDF
 
-"100394.ibExternalAccessibilityDescription" = "Export";
+"100394.ibExternalAccessibilityDescription" = "Exportar";
 
-"100394.ibShadowedToolTip" = "Gaveta de exportação (⌘⇧E)";
+"100394.ibShadowedToolTip" = "Painel de Exportação (⌘⇧E)";
 # EN: Export Drawer (⌘⇧E)
 
 "100513.ibShadowedToolTip" = "Edite palavras-chave temporárias para destaque. Use \"/expressão/\" para regex.";
@@ -722,10 +722,10 @@
 "100571.ibShadowedToolTip" = "Alternar para evitar destaques de palavras";
 # EN: Toggle Avoid Word Highlights
 
-"100573.ibShadowedToolTip" = "Alternar destaques de palavras alternativas";
+"100573.ibShadowedToolTip" = "Alternar Destaques Alternativos de Palavras";
 # EN: Toggle Alternate Word Highlights
 
-"100575.ibShadowedToolTip" = "Alternar destaques de palavras Custom";
+"100575.ibShadowedToolTip" = "Alternar Destaques Personalizados de Palavras";
 # EN: Toggle Custom Word Highlights
 
 "100577.ibShadowedToolTip" = "Alternar destaques de palavras temporárias";
@@ -734,19 +734,19 @@
 "100587.ibShadowedToolTip" = "Alternar todos os destaques";
 # EN: Toggle All Highlights
 
-"100598.ibExternalAccessibilityDescription" = "Gaveta de palavras-chave";
+"100598.ibExternalAccessibilityDescription" = "Painel de Palavras-chave";
 # EN: Keyword Drawer
 
 "100598.ibExternalAccessibilityHelp" = "Abra a gaveta de palavras-chave";
 # EN: Open the keyword drawer
 
-"100598.ibShadowedToolTip" = "Gaveta de destaque de palavras-chave (⌘⇧K)";
+"100598.ibShadowedToolTip" = "Painel de Destaque de Palavras-chave (⌘⇧K)";
 # EN: Keyword Highlight Drawer (⌘⇧K)
 
 "100619.title" = "Estatísticas detalhadas";
 # EN: Detailed Statistics
 
-"100628.title" = "Visualizar somente arquivos HTML";
+"100628.title" = "Pré-visualizar Somente Arquivos HTML";
 # EN: Preview HTML Files Only
 
 "100703.ibShadowedToolTip" = "Incluir Javascript de realce de sintaxe incorporado";
@@ -764,7 +764,7 @@
 "100736.title" = "Recolher todas as seções";
 # EN: Collapse All Sections
 
-"100737.title" = "Expanda todas as seções";
+"100737.title" = "Expandir Todas as Seções";
 # EN: Expand All Sections
 
 "100778.ibShadowedToolTip" = "Inclua um link para a instalação do MathJax CDN no arquivo de saída.";
@@ -773,12 +773,12 @@
 "100779.title" = "Incluir link CDN MathJax";
 # EN: Include MathJax CDN link
 
-"100798.title" = "Use o pré-processador Custom";
+"100798.title" = "Usar Pré-processador Personalizado";
 # EN: Use Custom Preprocessor
 
-"100807.alternateTitle" = "BUY NOW";
+"100807.alternateTitle" = "COMPRAR AGORA";
 
-"100807.title" = "UNREGISTERED";
+"100807.title" = "NÃO REGISTRADO";
 
 "15N-ja-7ha.title" = "100000000";
 
@@ -803,7 +803,7 @@
 
 "3P0-If-w9z.title" = "Original";
 
-"449-Uj-t8Q.ibShadowedToolTip" = "Coloque Markdown parágrafos na coluna especificada para facilitar a leitura.";
+"449-Uj-t8Q.ibShadowedToolTip" = "Quebre os parágrafos do Markdown na coluna especificada para facilitar a leitura.";
 # EN: Wrap Markdown paragraphs at the specified column for readability.
 
 "5RB-rA-kQ1.title" = "Alternar minimapa";
@@ -828,7 +828,7 @@
 
 "7dn-D4-dfz.title" = "120.55";
 
-"7g8-dw-mfo.title" = "PDF Largura:";
+"7g8-dw-mfo.title" = "Largura do PDF:";
 # EN: PDF Width:
 
 "7m7-JV-Ka1.title" = "100.00";
@@ -838,10 +838,10 @@
 
 "8a9-2A-6kM.title" = "1000000000";
 
-"94e-Ua-AAZ.title" = "Gaveta de palavras-chave";
+"94e-Ua-AAZ.title" = "Painel de Palavras-chave";
 # EN: Keyword Drawer
 
-"9J9-p8-aYO.title" = "Modo de contorno";
+"9J9-p8-aYO.title" = "Modo de Estrutura";
 # EN: Outline Mode
 
 "9vZ-9u-CeH.title" = "CriticMarkup:";
@@ -851,12 +851,12 @@
 
 "A7G-cn-jiu.title" = "100.00%";
 
-"ACj-ef-aPG.title" = "Expand";
+"ACj-ef-aPG.title" = "Expandir";
 
 "AG4-xD-Xom.ibShadowedToolTip" = "Selecione o estilo a ser usado se incluir o modelo de visualização na saída";
 # EN: Select the style to use if including preview template in output
 
-"AG8-ZJ-lXS.ibShadowedToolTip" = "Arraste uma imagem de capa para o poço ou clique nela para selecionar uma imagem do disco.";
+"AG8-ZJ-lXS.ibShadowedToolTip" = "Arraste uma imagem de capa para a área indicada ou clique para selecionar uma imagem do disco.";
 # EN: Drag a cover image to the well, or click it to select an image from disk.
 
 "ARV-No-qWH.title" = "Palavras-chave temporárias, 1 por linha";
@@ -869,12 +869,12 @@
 
 "COR-Zc-NfU.ibShadowedIsNilPlaceholder" = "...";
 
-"D1Q-1o-6zS.ibShadowedToolTip" = "Nível de escolaridade é um número que corresponde à nota que uma pessoa precisa ter alcançado para entendê-lo.";
+"D1Q-1o-6zS.ibShadowedToolTip" = "O nível de escolaridade corresponde ao ano escolar que a pessoa precisa ter concluído para compreender o texto.";
 # EN: Grade Level is a number that corresponds to the grade a person will need to have reached to understand it.
 
 "D1X-dq-wgT.title" = "120.55";
 
-"DBW-CS-wNl.ibShadowedToolTip" = "Alternar pré-processador Custom";
+"DBW-CS-wNl.ibShadowedToolTip" = "Alternar Pré-processador Personalizado";
 # EN: Toggle Custom Preprocessor
 
 "DFb-Py-eXF.title" = "100000000000";
@@ -882,7 +882,7 @@
 "DJP-n1-t0P.title" = "Validar XHTML";
 # EN: Validate XHTML
 
-"DKQ-NR-XF4.title" = "Média Sílabas/Palavra:";
+"DKQ-NR-XF4.title" = "Média de Sílabas por Palavra:";
 # EN: Avg. Syllables/Word:
 
 "DNQ-SQ-rhF.ibExternalAccessibilityDescription" = "Exportar arquivo OpenDocument";
@@ -914,7 +914,7 @@
 "Fju-Kp-sJh.ibShadowedToolTip" = "Exportar arquivo RTF";
 # EN: Export RTF file
 
-"Gfg-25-iR7.ibShadowedToolTip" = "Tempo de leitura baseado em uma velocidade média de leitura de 200 palavras por minuto. Ajuste em Configurações-> Revisão";
+"Gfg-25-iR7.ibShadowedToolTip" = "Tempo de leitura baseado em uma velocidade média de leitura de 200 palavras por minuto. Ajuste em Ajustes > Revisão";
 # EN: Reading time based on an average reading speed of 200 words per minute. Adjust in Settings->Proofreading
 
 "HNo-Sq-xd9.title" = "Salvar RTF";
@@ -935,13 +935,13 @@
 "K7I-cp-X6z.title" = "Mostrar comentários e notas de rodapé";
 # EN: Show Comments and Footnotes
 
-"KHc-p8-5br.ibShadowedToolTip" = "A pontuação Flesch-Kincaid Reading Ease. Quanto maior for esse número, mais fácil será a leitura do texto.";
+"KHc-p8-5br.ibShadowedToolTip" = "A pontuação de facilidade de leitura Flesch. Quanto maior o número, mais fácil a leitura.";
 # EN: The Flesch Reading Ease score. The higher that number is, the easier the text is to read.
 
-"KMQ-y4-mBB.ibShadowedToolTip" = "Imprimir cabeçalhos e rodapés definidos em Preferências de impressão";
+"KMQ-y4-mBB.ibShadowedToolTip" = "Imprimir cabeçalhos e rodapés definidos nos Ajustes de Impressão";
 # EN: Print headers and footers defined in Print Preferences
 
-"KZg-aK-H06.title" = "Processo como Fonte";
+"KZg-aK-H06.title" = "Processar como Fountain";
 # EN: Process as Fountain
 
 "Kad-dr-VgH.title" = "Palavras/frase:";
@@ -950,7 +950,7 @@
 "Khq-Ep-7bF.ibShadowedToolTip" = "A pontuação Flesch-Kincaid Reading Ease. Quanto maior for esse número, mais fácil será a leitura do texto.";
 # EN: The Flesch-Kincaid Reading Ease score. The higher that number is, the easier the text is to read.
 
-"LUC-kY-WNE.title" = "Mostrar caixa de diálogo aberta quando nenhum arquivo estiver aberto";
+"LUC-kY-WNE.title" = "Mostrar Caixa de Diálogo de Abertura Quando Nenhum Arquivo Estiver Aberto";
 # EN: Show open dialog when no files are open
 
 "LXH-bi-oUD.ibShadowedToolTip" = "Se marcada, incluirá o modelo de visualização atual e os estilos na saída.";
@@ -960,7 +960,7 @@
 
 "Lang-Cell-Value.title" = "EN";
 
-"Lang-Label-2.ibShadowedToolTip" = "Linguagem detectada ou alternativa usada para cálculos de legibilidade.";
+"Lang-Label-2.ibShadowedToolTip" = "Idioma detectado ou alternativo usado nos cálculos de legibilidade.";
 # EN: Detected or fallback language used for readability calculations.
 
 "Lni-gb-2Ry.ibShadowedIsNilPlaceholder" = "...";
@@ -973,7 +973,7 @@
 "MJM-gk-9IQ.ibShadowedToolTip" = "Tente corrigir quaisquer erros no XHTML gerado automaticamente";
 # EN: Attempt to fix any errors in the generated XHTML automatically
 
-"NeX-ZS-Byd.title" = "Multicoluna";
+"NeX-ZS-Byd.title" = "Várias Colunas";
 # EN: Multi-column
 
 "ONC-aU-oH8.title" = "Salvar TextBundle";
@@ -987,7 +987,7 @@
 "PK1-qr-vFd.title" = "Estatísticas";
 # EN: Statistics
 
-"Pdg-PG-FjB.title" = "Envolva Markdown na largura:";
+"Pdg-PG-FjB.title" = "Quebrar Linhas do Markdown na Largura:";
 # EN: Wrap Markdown at width:
 
 "PhN-NU-uBW.title" = "Box";
