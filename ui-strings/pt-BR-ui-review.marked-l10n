@@ -4983,7 +4983,7 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "73.title" = "Fechar";
 # EN: Close
 
-"738.ibShadowedToolTip" = "Copie os dados de RTF para a área de transferência";
+"738.ibShadowedToolTip" = "Copiar os dados RTF para a área de transferência";
 # EN: Copy RTF data to the clipboard
 
 "738.title" = "Copiar Rich Text";
@@ -4992,7 +4992,7 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "748.title" = "Atalhos de teclado";
 # EN: Keyboard Shortcuts
 
-"752.title" = "Markdown Referência";
+"752.title" = "Referência de Markdown";
 # EN: Markdown Reference
 
 "78.title" = "Imprimir…";
@@ -5004,7 +5004,7 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "804.title" = "Recolher todas as seções";
 # EN: Collapse All Sections
 
-"809.title" = "Expanda todas as seções";
+"809.title" = "Expandir todas as seções";
 # EN: Expand All Sections
 
 "81.title" = "Arquivo";
@@ -5022,13 +5022,13 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "862.title" = "Buscar";
 # EN: Search
 
-"863.title" = "Encontrar na visualização";
+"863.title" = "Localizar na pré-visualização";
 # EN: Find in Preview
 
-"864.title" = "Buscar anterior";
+"864.title" = "Localizar o anterior";
 # EN: Find Previous
 
-"865.title" = "Buscar seguinte";
+"865.title" = "Localizar o próximo";
 # EN: Find Next
 
 "866.title" = "Exportar como";
@@ -5049,10 +5049,10 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "880.title" = "Salvar ODT";
 # EN: Save ODT
 
-"891.title" = "Manter janela no topo";
+"891.title" = "Manter Janela Sempre Visível";
 # EN: Keep Window on Top
 
-"895.title" = "Alternar visualização de origem";
+"895.title" = "Alternar a visualização do código-fonte";
 # EN: Toggle Source View
 
 "AXd-Ii-niP.title" = "Destacar erros de marcação";
@@ -5061,19 +5061,19 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "AqK-WG-cNa.title" = "Exportar…";
 # EN: Export…
 
-"CIg-C0-cyi.title" = "Salvar visualização transitória";
+"CIg-C0-cyi.title" = "Salvar pré-visualização temporária";
 # EN: Save Transient Preview
 
 "Cn0-Bw-QJL.title" = "Abertura rápida";
 # EN: Quick Open
 
-"DJl-cP-TQ7.title" = "IDs nas manchetes";
+"DJl-cP-TQ7.title" = "IDs nos títulos";
 # EN: IDs on Headlines
 
 "DYj-2k-Sye.title" = "Estatísticas detalhadas";
 # EN: Detailed Statistics
 
-"E34-rK-hez.title" = "Custom Galeria de estilos";
+"E34-rK-hez.title" = "Galeria de estilos personalizados";
 # EN: Custom Style Gallery
 
 "GM7-yN-MML.title" = "Salvar OPML";
@@ -5085,13 +5085,13 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "IZT-Cp-EH0.title" = "Estilo";
 # EN: Style
 
-"KMF-gA-n9I.title" = "Compartilhe um estilo Custom";
+"KMF-gA-n9I.title" = "Compartilhar um estilo personalizado";
 # EN: Share a Custom Style
 
-"KSt-Nd-YfH.title" = "Role para Editar";
+"KSt-Nd-YfH.title" = "Rolar para editar";
 # EN: Scroll to Edit
 
-"KSx-g2-ZbD.title" = "Alternações rápidas";
+"KSx-g2-ZbD.title" = "Opções Rápidas";
 # EN: Quick Toggles
 
 "MkF-AI-Ask-Setapp.title" = "Perguntar sobre o documento…";
@@ -5103,7 +5103,7 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "MkQA-Setapp-File.title" = "Ações rápidas…";
 # EN: Quick Actions…
 
-"MkSR-Pvw-Set.title" = "Leitura rápida";
+"MkSR-Pvw-Set.title" = "Leitura Rápida";
 # EN: Speed Read
 
 "N0p-Q6-UEB.title" = "Mostrar barras de status";
@@ -5124,21 +5124,21 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "QHB-Gq-RDg.title" = "Próxima guia";
 # EN: Next Tab
 
-"QdZ-hc-zCC.title" = "Show Release Notes";
+"QdZ-hc-zCC.title" = "Mostrar notas de lançamento";
 
-"Qu4-zo-UZD.title" = "CriticMarkup Sempre";
+"Qu4-zo-UZD.title" = "CriticMarkup sempre";
 # EN: CriticMarkup Always
 
 "RVy-6r-EcY.title" = "Editar palavras-chave";
 # EN: Edit Keywords
 
-"SET-browser-extensions-menu.title" = "Extensões de navegador";
+"SET-browser-extensions-menu.title" = "Extensões do Navegador";
 # EN: Browser Extensions
 
 "U3u-Hv-G60.title" = "Estatísticas";
 # EN: Statistics
 
-"Ulo-Rz-mJo.title" = "Editar regras de Custom";
+"Ulo-Rz-mJo.title" = "Editar regras personalizadas";
 # EN: Edit Custom Rules
 
 "UyV-DY-t88.title" = "Salvar RTF";
@@ -5150,19 +5150,19 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "WEB-nV-sC8.title" = "Novo";
 # EN: New
 
-"XFm-VF-DYu.title" = "Usar seleção para localizar";
+"XFm-VF-DYu.title" = "Usar a seleção para localizar";
 # EN: Use Selection for Find
 
-"XIm-9A-I0A.title" = "MarsEdit Visualização";
+"XIm-9A-I0A.title" = "Pré-visualização do MarsEdit";
 # EN: MarsEdit Preview
 
-"Xte-Pb-2gT.title" = "Gere um estilo Custom";
+"Xte-Pb-2gT.title" = "Gerar um estilo personalizado";
 # EN: Generate a Custom Style
 
 "XuF-Aa-LOa.title" = "Destacar palavras-chave";
 # EN: Highlight Keywords
 
-"YaF-0Z-jJf.title" = "Tira YAML";
+"YaF-0Z-jJf.title" = "Remover YAML";
 # EN: Strip YAML
 
 "Z7o-lz-0ji.title" = "Tipografia Inteligente";
@@ -5174,7 +5174,7 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "bHz-de-bPE.title" = "Estatísticas de legibilidade";
 # EN: Readability Statistics
 
-"bIf-Vt-nGj.title" = "Gaveta de palavras-chave";
+"bIf-Vt-nGj.title" = "Painel de Palavras-chave";
 # EN: Keyword Drawer
 
 "bQe-fm-O0c.title" = "Gerenciar estilos";
@@ -5189,10 +5189,10 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "dingus-load-menu-item-setapp.title" = "Abrir no Dingus…";
 # EN: Open in Dingus…
 
-"dingus-menu-setapp.title" = "Abra Markdown Dingus";
+"dingus-menu-setapp.title" = "Abrir o Markdown Dingus";
 # EN: Open Markdown Dingus
 
-"dingus-open-marked-menu-item-setapp.title" = "Abra Dingus em Marked";
+"dingus-open-marked-menu-item-setapp.title" = "Abrir o Dingus no Marked";
 # EN: Open Dingus in Marked
 
 "dingus-open-preview-item-setapp.title" = "Abrir no Dingus";
@@ -5204,7 +5204,7 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "dingus-save-menu-item-setapp.title" = "Salvar Dingus";
 # EN: Save Dingus
 
-"duo-g5-cHJ.title" = "Visualização da área de transferência";
+"duo-g5-cHJ.title" = "Pré-visualização da área de transferência";
 # EN: Clipboard Preview
 
 "gfe-v6-IFX.title" = "Salvar Markdown";
@@ -5213,16 +5213,16 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "hRA-Fs-2fE.title" = "Validar links externos";
 # EN: Validate External Links
 
-"hUe-f3-nB2.title" = "Reter quebras de linha";
+"hUe-f3-nB2.title" = "Manter as quebras de linha";
 # EN: Retain Line Breaks
 
-"jjj-3j-jUJ.title" = "Retirar metadados MMD";
+"jjj-3j-jUJ.title" = "Remover metadados MMD";
 # EN: Strip MMD Metadata
 
 "kB9-oI-spA.title" = "Abrir log de depuração";
 # EN: Open Debug Log
 
-"kFq-f8-ekM.title" = "Processo dentro de HTML";
+"kFq-f8-ekM.title" = "Processar dentro do HTML";
 # EN: Process Inside HTML
 
 "ktI-Uv-CKg.title" = "Mostrar comentários e notas de rodapé";
@@ -5231,7 +5231,7 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "mwo-tR-O7Z.title" = "Mostrar barras de título";
 # EN: Show Title Bars
 
-"nv5-HG-J2p.title" = "Alternações rápidas";
+"nv5-HG-J2p.title" = "Opções Rápidas";
 # EN: Quick Toggles
 
 "oWJ-Vb-y1f.title" = "Revisão";
@@ -5243,31 +5243,31 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "rIc-Cp-XEF.title" = "Novo arquivo Markdown";
 # EN: New Markdown File
 
-"rlb-Ms-WcB.title" = "História";
+"rlb-Ms-WcB.title" = "Histórico";
 # EN: History
 
 "usc-No-WBQ.title" = "Salvar EPUB";
 # EN: Save EPUB
 
-"vOL-4b-0Qf.title" = "Visualização de streaming";
+"vOL-4b-0Qf.title" = "Pré-visualização em Streaming";
 # EN: Streaming Preview
 
-"vaQ-aQ-WkJ.title" = "Mostrar registro de regras Custom";
+"vaQ-aQ-WkJ.title" = "Mostrar registro das regras personalizadas";
 # EN: Show Custom Rules Log
 
 "vbr-U8-Zji.title" = "Fechar tudo";
 # EN: Close All
 
-"wPb-ZE-BKP.title" = "História";
+"wPb-ZE-BKP.title" = "Histórico";
 # EN: History
 
-"yDp-Rg-IuT.title" = "Visualize a repetição de palavras";
+"yDp-Rg-IuT.title" = "Visualizar a repetição de palavras";
 # EN: Visualize Word Repetition
 
 "yIt-dA-sXK.title" = "Guia Anterior";
 # EN: Previous Tab
 
-"yff-uw-J2O.title" = "Markdownificar URL";
+"yff-uw-J2O.title" = "Converter URL para Markdown";
 # EN: Markdownify URL
 
 "zpz-Nh-jcm.title" = "Avançar";
@@ -5281,184 +5281,184 @@ Write all responses in %@." = "You help someone review a document open in Marked
 # Strings in this section: 89
 # Pre-filled from Marked/pt-BR.lproj/Settings.strings. These keys are still English in the app — translate in place.
 
-"search.placeholder" = "Search";
+"search.placeholder" = "Buscar";
 
-"search.result.section" = "Section";
+"search.result.section" = "Seção";
 
-"setting.additionalMathJaxConfig" = "Advanced MathJax configuration (JSON)";
+"setting.additionalMathJaxConfig" = "Configuração avançada do MathJax (JSON)";
 
-"setting.alphaLevel" = "Window opacity";
+"setting.alphaLevel" = "Opacidade da janela";
 
-"setting.appsEditorNote" = "App picker";
+"setting.appsEditorNote" = "Seletor de aplicativos";
 
-"setting.appsEditorNote.body" = "Use Choose App buttons in legacy Apps preferences (⌥⌘,) to select external editors.";
+"setting.appsEditorNote.body" = "Use os botões Escolher aplicativo nas preferências legadas de Aplicativos (⌥⌘,) para selecionar editores externos.";
 
-"setting.bottomPrintMargin" = "Bottom margin";
+"setting.bottomPrintMargin" = "Margem inferior";
 
-"setting.customRules.tooltip" = "Edit Custom Rules to configure processors, preprocessors, and conditional CSS.";
+"setting.customRules.tooltip" = "Edite as Regras Personalizadas para configurar processadores, pré-processadores e CSS condicional.";
 
-"setting.fullDiskAccess.tooltip" = "Grant full disk access to Marked. This can help with running custom processors and allow functioning of Wiki Links and image loading without having to request permissions.";
+"setting.fullDiskAccess.tooltip" = "Conceda acesso total ao disco ao Marked. Isso pode ajudar na execução de processadores personalizados e permitir o funcionamento dos Wiki Links e o carregamento de imagens sem solicitar permissões.";
 
-"setting.convertTrackChanges" = "Convert change tracking ↔ CriticMarkup";
+"setting.convertTrackChanges" = "Converter controle de alterações ↔ CriticMarkup";
 
-"setting.customMarkdownProcessor" = "Custom processor path";
+"setting.customMarkdownProcessor" = "Caminho do processador personalizado";
 
-"setting.customPreprocessor" = "Custom preprocessor path";
+"setting.customPreprocessor" = "Caminho do pré-processador personalizado";
 
-"setting.customPreprocessor.placeholder" = "Path to script";
+"setting.customPreprocessor.placeholder" = "Caminho para o script";
 
-"setting.customPreprocessorDefault" = "Use custom preprocessor for new documents";
+"setting.customPreprocessorDefault" = "Usar pré-processador personalizado para novos documentos";
 
-"setting.customProcessor.placeholder" = "Path to script";
+"setting.customProcessor.placeholder" = "Caminho para o script";
 
-"setting.customProcessorDefault" = "Use custom processor for new documents";
+"setting.customProcessorDefault" = "Usar processador personalizado para novos documentos";
 
-"setting.debugHint.body" = "Help > Open Debug Log to view activity.";
+"setting.debugHint.body" = "Ajuda > Abrir log de depuração para visualizar a atividade.";
 
-"setting.debugLevel" = "Debug output level";
+"setting.debugLevel" = "Nível de saída de depuração";
 
-"setting.defaultPreviewStyle.tooltip" = "The style selected here will be loaded for all new windows, unless a document-specific style is indicated in metadata (e.g. \\\\\"Marked Style: Grump\\\\\").";
+"setting.defaultPreviewStyle.tooltip" = "O estilo selecionado aqui será carregado em todas as novas janelas, a menos que um estilo específico do documento seja indicado nos metadados (por exemplo, \\\\\"Marked Style: Grump\\\\\").";
 # EN: The style selected here will be loaded for all new windows, unless a document-specific style is indicated in metadata (e.g. \\"Marked Style: Grump\\").
 
-"setting.moreThemes.tooltip" = "Explore the Style Gallery, where you can download or install Custom Styles";
+"setting.moreThemes.tooltip" = "Explorar a Galeria de Estilos, onde você pode baixar ou instalar estilos personalizados";
 
-"setting.documentTabbingMode.automatic" = "Follow system";
+"setting.documentTabbingMode.automatic" = "Seguir o sistema";
 
-"setting.documentTabbingMode.tabs" = "Tab in current window";
+"setting.documentTabbingMode.tabs" = "Guia na janela atual";
 
-"setting.documentTabbingMode.windows" = "Separate windows";
+"setting.documentTabbingMode.windows" = "Janelas separadas";
 
-"setting.embediThoughtsAsMermaid" = "Mind maps (iThoughts)";
+"setting.embediThoughtsAsMermaid" = "Mapas mentais (iThoughts)";
 
-"help.button.tooltip" = "Show help for this setting";
+"help.button.tooltip" = "Mostrar ajuda para este ajuste";
 
-"setting.exportProfile" = "Export profile";
+"setting.exportProfile" = "Perfil de exportação";
 
-"tooltip.exportProfile" = "Select an Export Profile to load presets. The current profile is updated when settings change.";
+"tooltip.exportProfile" = "Selecione um perfil de exportação para carregar predefinições. O perfil atual é atualizado quando os ajustes mudam.";
 
-"setting.folderPreviewExtensions" = "Folder preview extensions";
+"setting.folderPreviewExtensions" = "Extensões de pré-visualização de pastas";
 
-"setting.headerFooterFontSize" = "Header/footer font size";
+"setting.headerFooterFontSize" = "Tamanho da fonte do cabeçalho/rodapé";
 
-"setting.leftPrintMargin" = "Left margin";
+"setting.leftPrintMargin" = "Margem esquerda";
 
-"setting.limitTextWidthPixels" = "Maximum text width (pixels)";
+"setting.limitTextWidthPixels" = "Largura máxima do texto (pixels)";
 
-"setting.mathJaxSource" = "MathJax source";
+"setting.mathJaxSource" = "Fonte do MathJax";
 
-"setting.mathNumberEquations" = "Number equations";
+"setting.mathNumberEquations" = "Numerar equações";
 
-"setting.mathNumberEquationsSide.left" = "Left";
+"setting.mathNumberEquationsSide.left" = "Esquerda";
 
-"setting.mathNumberEquationsSide.right" = "Right";
+"setting.mathNumberEquationsSide.right" = "Direita";
 
-"setting.printBorderAboveFooter" = "Border above footer";
+"setting.printBorderAboveFooter" = "Borda acima do rodapé";
 
-"setting.printBorderBelowHeader" = "Border below header";
+"setting.printBorderBelowHeader" = "Borda abaixo do cabeçalho";
 
-"setting.printFooterFirstPage" = "Footer on first page";
+"setting.printFooterFirstPage" = "Rodapé na primeira página";
 
-"setting.printHeaderBottomCenter" = "Header bottom center";
+"setting.printHeaderBottomCenter" = "Cabeçalho inferior central";
 
-"setting.printHeaderBottomLeft" = "Header bottom left";
+"setting.printHeaderBottomLeft" = "Cabeçalho inferior esquerdo";
 
-"setting.printHeaderBottomRight" = "Header bottom right";
+"setting.printHeaderBottomRight" = "Cabeçalho inferior direito";
 
-"setting.printHeaderFirstPage" = "Header on first page";
+"setting.printHeaderFirstPage" = "Cabeçalho na primeira página";
 
-"setting.printHeaderTopCenter" = "Header top center";
+"setting.printHeaderTopCenter" = "Cabeçalho superior central";
 
-"setting.printHeaderTopLeft" = "Header top left";
+"setting.printHeaderTopLeft" = "Cabeçalho superior esquerdo";
 
-"setting.printHeaderTopRight" = "Header top right";
+"setting.printHeaderTopRight" = "Cabeçalho superior direito";
 
-"setting.resetAlerts.button" = "Reset";
+"setting.resetAlerts.button" = "Redefinir";
 
-"setting.rightPrintMargin" = "Right margin";
+"setting.rightPrintMargin" = "Margem direita";
 
-"setting.scrivenerCompileMetadata" = "Add compile metadata when missing";
+"setting.scrivenerCompileMetadata" = "Adicionar metadados de compilação quando ausentes";
 
-"setting.settingsBackup" = "Import and export";
+"setting.settingsBackup" = "Importar e exportar";
 
-"tooltip.settingsBackup" = "Back up or restore Marked preferences as a .markedprefs file.";
+"tooltip.settingsBackup" = "Fazer backup ou restaurar as preferências do Marked como um arquivo .markedprefs.";
 
-"tooltip.settingsBackup.export" = "Export all preferences as a JSON file that can be imported later.";
+"tooltip.settingsBackup.export" = "Exportar todas as preferências como um arquivo JSON que pode ser importado depois.";
 
-"setting.showPageBreaksInPreview" = "Show page breaks in preview";
+"setting.showPageBreaksInPreview" = "Mostrar quebras de página na pré-visualização";
 
-"setting.swapCommandEHint" = "Editor shortcut";
+"setting.swapCommandEHint" = "Atalho do editor";
 
-"setting.defaultSyntaxStyle" = "Syntax theme";
+"setting.defaultSyntaxStyle" = "Tema de sintaxe";
 
-"setting.toctype1" = "TOC level H1 marker";
+"setting.toctype1" = "Marcador do nível H1 do sumário";
 
-"setting.toctype2" = "TOC level H2 marker";
+"setting.toctype2" = "Marcador do nível H2 do sumário";
 
-"setting.toctype3" = "TOC level H3 marker";
+"setting.toctype3" = "Marcador do nível H3 do sumário";
 
-"setting.toctype4" = "TOC level H4 marker";
+"setting.toctype4" = "Marcador do nível H4 do sumário";
 
-"setting.toctype5" = "TOC level H5 marker";
+"setting.toctype5" = "Marcador do nível H5 do sumário";
 
-"setting.toctype6" = "TOC level H6 marker";
+"setting.toctype6" = "Marcador do nível H6 do sumário";
 
-"setting.topPrintMargin" = "Top margin";
+"setting.topPrintMargin" = "Margem superior";
 
-"subsection.backup" = "Settings Backup";
+"subsection.backup" = "Backup dos ajustes";
 
-"subsection.debug" = "Debug";
+"subsection.debug" = "Depuração";
 
-"subsection.editors" = "External Editors";
+"subsection.editors" = "Editores externos";
 
-"subsection.exportProfiles" = "Export Profiles";
+"subsection.exportProfiles" = "Perfis de exportação";
 
-"subsection.metadata" = "YAML and Metadata";
+"subsection.metadata" = "YAML e metadados";
 
-"subsection.options" = "Proofing Options";
+"subsection.options" = "Opções de revisão";
 
-"subsection.print" = "Print and PDF";
+"subsection.print" = "Impressão e PDF";
 
-"subsection.scripts" = "Math and Code";
+"subsection.scripts" = "Matemática e código";
 
-"tooltip.yamlHandling" = "Determine how to handle YAML front matter. Ignore will leave it in place for the processor to handle, or you can convert it to MMD metadata or remove it entirely.";
+"tooltip.yamlHandling" = "Determine como tratar o front matter YAML. Ignorar o manterá no lugar para o processador tratar, ou você pode convertê-lo em metadados MMD ou removê-lo por completo.";
 
-"window.title" = "Settings";
+"window.title" = "Ajustes";
 
-"tooltip.additionalMathJaxConfig" = "Advanced MathJax configuration as JSON (for expert users).";
+"tooltip.additionalMathJaxConfig" = "Configuração avançada do MathJax como JSON (para usuários especialistas).";
 
-"tooltip.bottomPrintMargin" = "Bottom print margin (specified in points).";
+"tooltip.bottomPrintMargin" = "Margem inferior de impressão (especificada em pontos).";
 
-"tooltip.codeCanWrap" = "If checked, themes are allowed to cause wrapping within pre>code blocks. If a theme doesn't provide wrapping, overflowing text will scroll horizontally.";
+"tooltip.codeCanWrap" = "Se marcada, os temas podem causar quebra de linha dentro de blocos pre>code. Se um tema não oferecer quebra de linha, o texto excedente rolará horizontalmente.";
 
-"tooltip.defaultPrintFontSize" = "Point size used when Custom font size for export/print is enabled.";
+"tooltip.defaultPrintFontSize" = "Tamanho em pontos usado quando o tamanho de fonte personalizado para exportação/impressão está ativado.";
 
-"tooltip.globalActionPaletteKey" = "Click the shortcut field to record a hotkey for opening the Quick Action palette when Marked is the active application.";
+"tooltip.globalActionPaletteKey" = "Clique no campo de atalho para gravar uma tecla de atalho para abrir a paleta de Ações Rápidas quando o Marked for o aplicativo ativo.";
 
-"tooltip.headerFooterFontSize" = "Font size for print headers and footers.";
+"tooltip.headerFooterFontSize" = "Tamanho da fonte dos cabeçalhos e rodapés de impressão.";
 
-"tooltip.leftPrintMargin" = "Left print margin (specified in points).";
+"tooltip.leftPrintMargin" = "Margem esquerda de impressão (especificada em pontos).";
 
-"tooltip.mathJaxSource" = "Choose whether to load MathJax from the CDN or from a local copy bundled with Marked.";
+"tooltip.mathJaxSource" = "Escolha se deseja carregar o MathJax do CDN ou de uma cópia local incluída no Marked.";
 
-"tooltip.mathNumberEquationsSide" = "Choose which side equation numbers appear on.";
+"tooltip.mathNumberEquationsSide" = "Escolha em qual lado os números das equações aparecem.";
 
-"tooltip.minimumRepeats" = "Minimum number of consecutive repeated words before highlighting.";
+"tooltip.minimumRepeats" = "Número mínimo de palavras repetidas consecutivas antes do destaque.";
 
-"tooltip.noLabels" = "Generate header IDs based on contents of h1-h6 tags.";
+"tooltip.noLabels" = "Gerar IDs de cabeçalho com base no conteúdo das tags h1-h6.";
 
-"tooltip.noSmartyPants" = "Disable SmartyPants-style punctuation transforms when using MultiMarkdown.";
+"tooltip.noSmartyPants" = "Desativar as transformações de pontuação no estilo SmartyPants ao usar o MultiMarkdown.";
 
-"tooltip.outlineModeExtensions" = "File extensions that trigger outline mode (comma-separated).";
+"tooltip.outlineModeExtensions" = "Extensões de arquivo que ativam o modo de estrutura (separadas por vírgula).";
 
-"tooltip.panZoomMermaid" = "Add panning (drag) and zooming (⌘-scroll) to Mermaid diagrams.";
+"tooltip.panZoomMermaid" = "Adicionar movimento panorâmico (arrastar) e zoom (⌘-rolar) aos diagramas Mermaid.";
 
-"tooltip.requireCmdToCollapse" = "Require that the command key be held when clicking a headline to collapse/expand.";
+"tooltip.requireCmdToCollapse" = "Exigir que a tecla Command seja mantida pressionada ao clicar em um título para recolher/expandir.";
 
-"tooltip.rightPrintMargin" = "Right print margin (specified in points).";
+"tooltip.rightPrintMargin" = "Margem direita de impressão (especificada em pontos).";
 
-"tooltip.showEditMarker" = "Show a marker at the most recent edit point (first or last diff, depending on \"Reverse diff order\" setting).";
+"tooltip.showEditMarker" = "Mostrar um marcador no ponto de edição mais recente (primeiro ou último diff, dependendo do ajuste \"Ordem inversa do diff\").";
 
-"tooltip.topPrintMargin" = "Define print margins (specified in points).";
+"tooltip.topPrintMargin" = "Definir margens de impressão (especificadas em pontos).";
 
 
 === END Settings.strings (gaps) ===
