@@ -1987,20 +1987,20 @@ Write all responses in %@." = "You help someone review a document open in Marked
 
 "1442.title" = "α.";
 
-"1443.title" = "um.";
+"1443.title" = "a.";
 # EN: a.
 
-"1444.title" = "UM.";
+"1444.title" = "A.";
 # EN: A.
 
 "1445.title" = "01.";
 
 "1446.title" = "1.";
 
-"1447.title" = "eu.";
+"1447.title" = "i.";
 # EN: i.
 
-"1448.title" = "EU.";
+"1448.title" = "I.";
 # EN: I.
 
 "1449.ibShadowedToolTip" = "Escolha o tipo de marcador para o terceiro nível de recuo.";
@@ -2016,20 +2016,20 @@ Write all responses in %@." = "You help someone review a document open in Marked
 
 "1455.title" = "α.";
 
-"1456.title" = "um.";
+"1456.title" = "a.";
 # EN: a.
 
-"1457.title" = "UM.";
+"1457.title" = "A.";
 # EN: A.
 
 "1458.title" = "01.";
 
 "1459.title" = "1.";
 
-"1460.title" = "eu.";
+"1460.title" = "i.";
 # EN: i.
 
-"1461.title" = "EU.";
+"1461.title" = "I.";
 # EN: I.
 
 "1462.ibShadowedToolTip" = "Escolha o tipo de marcador para o quarto nível de recuo.";
@@ -2045,23 +2045,23 @@ Write all responses in %@." = "You help someone review a document open in Marked
 
 "1468.title" = "α.";
 
-"1469.title" = "um.";
+"1469.title" = "a.";
 # EN: a.
 
-"1470.title" = "UM.";
+"1470.title" = "A.";
 # EN: A.
 
 "1471.title" = "01.";
 
 "1472.title" = "1.";
 
-"1473.title" = "eu.";
+"1473.title" = "i.";
 # EN: i.
 
-"1474.title" = "EU.";
+"1474.title" = "I.";
 # EN: I.
 
-"1475.ibShadowedToolTip" = "Escolha o tipo de marcador para o quinto nível de recuo. Níveis de recuo adicionais serão padronizados para esta configuração.";
+"1475.ibShadowedToolTip" = "Escolha o tipo de marcador para o quinto nível de recuo. Níveis de recuo adicionais usarão esta configuração como padrão.";
 # EN: Choose the type of bullet for fifth indentation level. Additional indentation levels will default to this setting.
 
 "1477.title" = "OtherViews";
@@ -2074,20 +2074,20 @@ Write all responses in %@." = "You help someone review a document open in Marked
 
 "1481.title" = "α.";
 
-"1482.title" = "um.";
+"1482.title" = "a.";
 # EN: a.
 
-"1483.title" = "UM.";
+"1483.title" = "A.";
 # EN: A.
 
 "1484.title" = "01.";
 
 "1485.title" = "1.";
 
-"1486.title" = "eu.";
+"1486.title" = "i.";
 # EN: i.
 
-"1487.title" = "EU.";
+"1487.title" = "I.";
 # EN: I.
 
 "1512.title" = "Nenhum";
@@ -2111,19 +2111,19 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "199-YT-EsR.title" = "Canto superior esquerdo";
 # EN: Top Left
 
-"1Gh-xv-5H5.title" = "uma nova janela Marked";
+"1Gh-xv-5H5.title" = "uma nova janela do Marked";
 # EN: a new Marked window
 
 "1Lu-iY-qzQ.ibShadowedToolTip" = "Imprima uma linha horizontal abaixo do cabeçalho e/ou acima do rodapé";
 # EN: Print a horizontal line below the header and/or above the footer
 
-"1SM-eh-7o2.ibShadowedToolTip" = "Se nenhum metadado do título for fornecido, use o primeiro cabeçalho H1 como título para imprimir/salvar em visualizações transitórias.";
+"1SM-eh-7o2.ibShadowedToolTip" = "Se nenhum metadado de título for fornecido, use o primeiro título H1 como título de impressão/salvamento nas pré-visualizações transitórias.";
 # EN: If no title metadata is provided, use the first H1 header as the print/save title on transient previews.
 
 "1eU-OY-EjJ.ibShadowedToolTip" = "Habilite o processamento de CriticMarkup automaticamente quando a sintaxe apropriada for detectada.";
 # EN: Enable CriticMarkup processing automatically when appropriate syntax is detected.
 
-"1hb-Ih-LRV.title" = "Marca Comum (GFM)";
+"1hb-Ih-LRV.title" = "CommonMark (GFM)";
 # EN: CommonMark (GFM)
 
 "1lQ-6n-ZAi.title" = "Perfil de exportação:";
@@ -2135,10 +2135,10 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "1tt-Ka-Puc.ibShadowedToolTip" = "Forçar o modo escuro em todas as janelas";
 # EN: Force Dark Mode in all windows
 
-"1zn-0P-IC1.ibExternalAccessibilityHelp" = "Mostre pequenos marcadores de medianiz para destacar locais de edição detectados.";
+"1zn-0P-IC1.ibExternalAccessibilityHelp" = "Mostrar pequenos marcadores na margem para destacar locais de edição detectados.";
 # EN: Show small gutter markers to highlight detected edit locations.
 
-"1zn-0P-IC1.ibShadowedToolTip" = "Mostre pequenos marcadores de medianiz para destacar locais de edição detectados.";
+"1zn-0P-IC1.ibShadowedToolTip" = "Mostrar pequenos marcadores na margem para destacar locais de edição detectados.";
 # EN: Show small gutter markers to highlight detected edit locations.
 
 "21s-Tu-UhY.title" = "Formato de hora";
@@ -2147,34 +2147,34 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "27J-dC-nHz.ibExternalAccessibilityDescription" = "Converter links Wiki";
 # EN: Convert Wiki Links
 
-"27J-dC-nHz.ibExternalAccessibilityHelp" = "Converta links de estilo [[link wiki]]. Somente links que correspondam aos nomes de arquivos existentes serão convertidos.";
+"27J-dC-nHz.ibExternalAccessibilityHelp" = "Converter links no estilo [[link wiki]]. Somente links que correspondam aos nomes de arquivos existentes serão convertidos.";
 # EN: Convert [[wiki link]] style links. Only links that match existing filenames will be converted.
 
-"27J-dC-nHz.ibShadowedToolTip" = "Converta links de estilo [[link wiki]]. Somente links que correspondam aos nomes de arquivos existentes serão convertidos.";
+"27J-dC-nHz.ibShadowedToolTip" = "Converter links no estilo [[link wiki]]. Somente links que correspondam aos nomes de arquivos existentes serão convertidos.";
 # EN: Convert [[wiki link]] style links. Only links that match existing filenames will be converted.
 
-"2NR-Pg-rVO.ibShadowedToolTip" = "Renderizar - [] e - [x] para criar caixas de seleção. As caixas de seleção são renderizadas para visualização, mas não funcionam em Marked.";
+"2NR-Pg-rVO.ibShadowedToolTip" = "Renderizar - [ ] e - [x] para criar caixas de seleção. As caixas de seleção são renderizadas para a pré-visualização, mas não são funcionais no Marked.";
 # EN: Render - [ ] and - [x] for creating checkboxes. Checkboxes are rendered for preview but not functional within Marked.
 
-"2Sb-Zo-zN8.ibShadowedToolTip" = "Use contornos de estilo APA em vez do formato decimal padrão";
+"2Sb-Zo-zN8.ibShadowedToolTip" = "Usar estruturas no estilo APA em vez do formato decimal padrão";
 # EN: Use APA style outlines instead of the default Decimal format
 
 "2UY-1L-378.title" = "Conceder";
 # EN: Grant
 
-"2Wz-uH-Rha.title" = "Edite novos arquivos automaticamente";
+"2Wz-uH-Rha.title" = "Editar novos arquivos automaticamente";
 # EN: Edit new files automatically
 
-"2bS-qi-EZL.title" = "Desativar links/destaques para PDF/Print";
+"2bS-qi-EZL.title" = "Desativar links/destaques para PDF/Impressão";
 # EN: Disable links/highlights for PDF/Print
 
 "2xe-JO-xwk.title" = "Editor de imagens:";
 # EN: Image editor:
 
-"2yD-dI-tT9.ibShadowedToolTip" = "Se a opção de cabeçalho e/ou rodapé estiver desmarcada, a primeira página não imprimirá o tipo especificado.";
+"2yD-dI-tT9.ibShadowedToolTip" = "Se as opções de cabeçalho e/ou rodapé estiverem desmarcadas, a primeira página não imprimirá o tipo especificado.";
 # EN: If the option for header and/or footer are unchecked, the first page will not print the specified type.
 
-"3Bp-76-Wma.ibShadowedToolTip" = "Se marcada, as anotações feitas nos documentos Scrivener aparecerão destacadas na visualização. Desmarque para ocultar completamente.";
+"3Bp-76-Wma.ibShadowedToolTip" = "Se marcada, as anotações feitas nos documentos Scrivener aparecerão destacadas na pré-visualização. Desmarque para ocultá-las completamente.";
 # EN: If checked, annotations made in Scrivener documents will show up highlighted in the preview. Uncheck to hide completely.
 
 "3T3-Yr-oY8.title" = "Citações em bloco";
@@ -2185,7 +2185,7 @@ Write all responses in %@." = "You help someone review a document open in Marked
 
 "3kz-yn-eUL.title" = "4";
 
-"44F-fD-bAO.ibShadowedToolTip" = "O assunto inicial de YAML pode ser ignorado, convertido em metadados MMD para processamento ou removido completamente.";
+"44F-fD-bAO.ibShadowedToolTip" = "O front matter YAML pode ser ignorado, convertido em metadados MMD para processamento ou removido completamente.";
 # EN: YAML front matter can be ignored, converted to MMD metadata for processing, or stripped completely.
 
 "46.title" = "Barra de status:";
@@ -2194,7 +2194,7 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "49.title" = "Janela:";
 # EN: Window:
 
-"4Jc-c6-qDm.title" = "Validar URLs automaticamente na atualização";
+"4Jc-c6-qDm.title" = "Validar URLs automaticamente ao atualizar";
 # EN: Automatically validate URLs on update
 
 "4NB-os-uNa.ibShadowedToolTip" = "Fonte a ser usada para cabeçalho e rodapé.";
@@ -2206,22 +2206,22 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "4Tq-ex-j8N.title" = "Editor de texto:";
 # EN: Text editor:
 
-"4ZA-zY-xwY.ibShadowedToolTip" = "Use SmartyPants para citações inteligentes, conversão de reticências e outros recursos de tipografia.";
+"4ZA-zY-xwY.ibShadowedToolTip" = "Use SmartyPants para aspas inteligentes, conversão de reticências e outros recursos de tipografia.";
 # EN: Use SmartyPants for smart quotes, ellipses conversion, and other typography features.
 
-"4bM-vg-xuR.ibShadowedToolTip" = "Use cabeçalhos de nível 2 como divisores de seção, sempre iniciando-os em uma nova página.";
+"4bM-vg-xuR.ibShadowedToolTip" = "Use títulos de nível 2 como divisores de seção, sempre iniciando cada um em uma nova página.";
 # EN: Use level 2 headers as section dividers, always starting them on a new page.
 
-"4g5-9T-SlB.ibShadowedToolTip" = "Remove metadados MultiMarkdown da parte superior do documento. Isso é útil se você não estiver usando MultiMarkdown, mas quiser usar metadados de cabeçalho sem que eles apareçam em seu documento. Os metadados são lidos antes que isso aconteça, então você ainda pode usar instruções de metadados específicas de Marked e outras variáveis ​​estão disponíveis.";
+"4g5-9T-SlB.ibShadowedToolTip" = "Remove metadados MultiMarkdown da parte superior do documento. Isso é útil se você não estiver usando MultiMarkdown, mas quiser usar metadados de cabeçalho sem que eles apareçam em seu documento. Os metadados são lidos antes que isso aconteça, então você ainda pode usar instruções de metadados específicas do Marked e outras variáveis estão disponíveis.";
 # EN: Removes MultiMarkdown metadata from the top of the document. This is useful if you're not using MultiMarkdown, but want to make use of header metadata without it appearing in your document.Metadata is read in before this happens, so you can still use Marked-specific metadata instructions and other variables are availble.
 
-"4tm-Oq-PB1.ibShadowedToolTip" = "Ao abrir uma pasta, Marked procurará o documento alterado mais recentemente, padronizando as extensões \"md\", \"mmd\" e \"html\". As configurações aqui substituem o padrão.";
+"4tm-Oq-PB1.ibShadowedToolTip" = "Ao abrir uma pasta, o Marked procurará o documento alterado mais recentemente, usando por padrão as extensões \"md\", \"mmd\" e \"html\". Os ajustes definidos aqui substituem o padrão.";
 # EN: When opening a folder, Marked will look for the most recently changed document, defaulting to the extensions "md," "mmd," and "html." Settings here override the default.
 
 "59s-N5-pBb.ibShadowedToolTip" = "Formatação para o lado direito do cabeçalho.";
 # EN: Formatting for the right side of the header.
 
-"5DG-gr-YHR.ibShadowedToolTip" = "Remova o logotipo do cabeçalho";
+"5DG-gr-YHR.ibShadowedToolTip" = "Remover o logotipo do cabeçalho";
 # EN: Remove the header logo
 
 "5Tg-ch-D2N.title" = "Mostrar seletor de estilo";
@@ -2229,25 +2229,25 @@ Write all responses in %@." = "You help someone review a document open in Marked
 
 "5dI-aN-lDE.title" = "5";
 
-"5dR-ru-CgB.ibShadowedToolTip" = "CSS adicionado aqui será incluído após a folha de estilo normal com todos os temas. Entre outras coisas, você pode usá-lo para substituir configurações gerais sem editar estilos internos. Observe que você também pode usar Custom Regras nas configurações do processador para aplicar CSS personalizado com base nas correspondências de regras.";
+"5dR-ru-CgB.ibShadowedToolTip" = "O CSS adicionado aqui será incluído após a folha de estilo padrão em todos os temas. Entre outras coisas, você pode usá-lo para substituir ajustes em geral sem editar estilos internos. Observe que você também pode usar as Regras Personalizadas nos ajustes do processador para aplicar CSS personalizado com base nas correspondências de regras.";
 # EN: CSS added here will be included after the normal stylesheet with all themes. Among other things, you can use it to override settings across the board without editing internal styles. Note that you can also use Custom Rules in Processor Settings to apply custom CSS based on rule matches.
 
 "5kr-qf-ruU.ibShadowedToolTip" = "Formato de hora usando formatação strftime.";
 # EN: Time format using strftime formatting.
 
-"5xX-bk-GW2.ibShadowedToolTip" = "Ativar o registro";
+"5xX-bk-GW2.ibShadowedToolTip" = "Ativar o registro em log";
 # EN: Turn on logging
 
-"5zt-WW-4HK.ibShadowedToolTip" = "Clique no campo de atalho para gravar uma tecla de atalho para mudar para Marked de qualquer aplicativo";
+"5zt-WW-4HK.ibShadowedToolTip" = "Clique no campo de atalho para gravar um atalho de teclado para alternar para o Marked a partir de qualquer aplicativo";
 # EN: Click the shortcut field to record a hotkey for switching to Marked from any application
 
 "684.ibShadowedToolTip" = "Defina automaticamente novas janelas para \"flutuar\" acima de outros aplicativos.";
 # EN: Automatically set new windows to "float" above other applications.
 
-"687.title" = "Mantenha as novas janelas no topo";
+"687.title" = "Manter as novas janelas no topo";
 # EN: Keep new windows on top
 
-"699.ibShadowedToolTip" = "Inclui índice automático em impressão/pdf.";
+"699.ibShadowedToolTip" = "Inclui sumário automático na impressão/PDF.";
 # EN: Include automatic table of contents in print/pdf.
 
 "6BY-fF-uhl.ibShadowedToolTip" = "Selecione uma imagem de logotipo do disco";
@@ -2259,55 +2259,55 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "6CB-xj-2CC.title" = "Lado Direito";
 # EN: Right Side
 
-"6DH-bD-fSO.ibShadowedToolTip" = "Mostra um menu pop-up quando links externos são clicados e mantidos pressionados antes de serem liberados.";
+"6DH-bD-fSO.ibShadowedToolTip" = "Exibe um menu pop-up quando links externos são clicados e mantidos pressionados antes de serem soltos.";
 # EN: Show a popup menu when external links are clicked and held before releasing.
 
-"6Jn-ZY-hjQ.ibShadowedToolTip" = "Se marcada, use a formatação padrão MultiMarkdown para marcadores de notas de rodapé ([1]). Desmarque para retirar os colchetes.";
+"6Jn-ZY-hjQ.ibShadowedToolTip" = "Se selecionado, usa a formatação padrão do MultiMarkdown para marcadores de notas de rodapé ([1]). Desmarque para remover os colchetes.";
 # EN: If checked, use the default MultiMarkdown formatting for footnote markers ([1]). Uncheck to strip square brackets.
 
 "6Tu-DY-ZuH.title" = "Mapas mentais";
 # EN: Mind maps
 
-"6UV-QY-m2l.title" = "Antes do H2";
+"6UV-QY-m2l.title" = "Antes dos H2";
 # EN: Before H2s
 
 "6Wi-LR-aSB.ibExternalAccessibilityDescription" = "Mostrar marcador de edição mais recente";
 # EN: Show most recent edit marker
 
-"6Wi-LR-aSB.ibExternalAccessibilityHelp" = "Mostra um marcador no ponto de edição mais recente (primeiro do último diff, dependendo da configuração \"Reverse diff order\").";
+"6Wi-LR-aSB.ibExternalAccessibilityHelp" = "Mostra um marcador no ponto de edição mais recente (o primeiro do último diff, dependendo do ajuste \"Ordem inversa do diff\").";
 # EN: Show a marker at the most recnt edit point (first of last diff, depending on "Reverse diff order" setting).
 
-"6Wi-LR-aSB.ibShadowedToolTip" = "Mostra um marcador no ponto de edição mais recente (primeiro do último diff, dependendo da configuração \"Reverse diff order\").";
+"6Wi-LR-aSB.ibShadowedToolTip" = "Mostra um marcador no ponto de edição mais recente (o primeiro do último diff, dependendo do ajuste \"Ordem inversa do diff\").";
 # EN: Show a marker at the most recnt edit point (first of last diff, depending on "Reverse diff order" setting).
 
-"6cZ-wJ-eUc.ibShadowedToolTip" = "Detecte o idioma por elemento no documento e estilize da direita para a esquerda de acordo";
+"6cZ-wJ-eUc.ibShadowedToolTip" = "Detectar o idioma por elemento no documento e aplicar o estilo da direita para a esquerda conforme o caso";
 # EN: Detect langauge per element in document and style Right To Left accordingly
 
-"6iu-Hv-rnF.title" = "Desative recursos que consomem muita memória em documentos grandes";
+"6iu-Hv-rnF.title" = "Desativar recursos que consomem muita memória em documentos grandes";
 # EN: Disable memory-intensive features on large documents
 
 "6jZ-PG-IiX.title" = "Renderizar caixas de seleção GitHub";
 # EN: Render GitHub checkboxes
 
-"6zx-Ta-74D.ibShadowedToolTip" = "Abra o Gerenciador de estilos";
+"6zx-Ta-74D.ibShadowedToolTip" = "Abrir o Gerenciador de estilos";
 # EN: Open the Style Manager
 
-"700.title" = "Imprimir índice";
+"700.title" = "Imprimir sumário";
 # EN: Print table of contents
 
-"771.title" = "Incluir roteiros:";
+"771.title" = "Incluir scripts:";
 # EN: Include scripts:
 
-"77z-6i-hcu.title" = "Configurações específicas do aplicativo:";
+"77z-6i-hcu.title" = "Ajustes específicos do aplicativo:";
 # EN: Application-specific settings:
 
-"7HE-R3-mYR.ibShadowedToolTip" = "Ao abrir uma pasta, Marked procurará o documento alterado mais recentemente, padronizando as extensões \"md\", \"mmd\" e \"html\". As configurações aqui substituem o padrão.";
+"7HE-R3-mYR.ibShadowedToolTip" = "Ao abrir uma pasta, o Marked procurará o documento alterado mais recentemente, usando por padrão as extensões \"md\", \"mmd\" e \"html\". Os ajustes definidos aqui substituem o padrão.";
 # EN: When opening a folder, Marked will look for the most recently changed document, defaulting to the extensions "md," "mmd," and "html." Settings here override the default.
 
-"7Jg-MC-eJc.title" = "Contornos de bicicleta";
+"7Jg-MC-eJc.title" = "Estruturas do Bike";
 # EN: Bike outlines
 
-"7Q4-GR-OcM.ibShadowedToolTip" = "Se definido, todo o texto será dimensionado com base na configuração de ponto selecionada. O padrão é uma base de 10 pontos.";
+"7Q4-GR-OcM.ibShadowedToolTip" = "Se definido, todo o texto será dimensionado com base no tamanho em pontos selecionado. O padrão é uma base de 10 pontos.";
 # EN: If set, all text will be scaled based on the point setting selected. Defaults to a base of 10 points.
 
 "7UG-xf-faf.title" = "Destacar erros de sintaxe Markdown";
@@ -2318,25 +2318,25 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "7yZ-lB-6aI.title" = "Incluir URL como anotação de texto";
 # EN: Include URL as text annotation
 
-"8RH-UB-6WZ.title" = "Incorporar como mapas mentais da sereia:";
+"8RH-UB-6WZ.title" = "Incorporar como mapas mentais do Mermaid:";
 # EN: Embed as Mermaid mind maps:
 
-"8af-LK-6C0.ibShadowedToolTip" = "Incorporar contornos de bicicleta (.bike) como mapas mentais da sereia. Se desativado, os arquivos de bicicleta incluídos serão renderizados como listas Markdown (sem título do documento).";
+"8af-LK-6C0.ibShadowedToolTip" = "Incorporar estruturas do Bike (.bike) como mapas mentais do Mermaid. Se desativado, os arquivos do Bike incluídos serão renderizados como listas Markdown (sem título do documento).";
 # EN: Embed Bike (.bike) outlines as Mermaid mind maps. If disabled, included Bike files will be rendered as Markdown lists (no document title).
 
 "8eu-5U-k7Q.ibShadowedToolTip" = "Velocidade de leitura para cálculo do tempo de leitura (palavras por minuto)";
 # EN: Reading speed for reading time calculation (words per minute)
 
-"8jU-97-dbv.ibShadowedToolTip" = "O estilo selecionado aqui será carregado para todas as novas janelas, a menos que um estilo específico do documento seja indicado nos metadados (por exemplo, \"Marked Estilo: Grump\")";
+"8jU-97-dbv.ibShadowedToolTip" = "O estilo selecionado aqui será carregado para todas as novas janelas, a menos que um estilo específico do documento seja indicado nos metadados (por exemplo, \"Marked Style: Grump\")";
 # EN: The style selected here will be loaded for all new windows, unless a document-specific style is indicated in metadata (e.g. "Marked Style: Grump")
 
-"8t8-km-W9F.title" = "Diagramas de panorâmica e zoom";
+"8t8-km-W9F.title" = "Panorâmica e zoom nos diagramas";
 # EN: Pan and zoom diagrams
 
-"8yt-gU-k63.ibShadowedToolTip" = "Permitir que as palavras sejam quebradas com hifenização automaticamente.";
+"8yt-gU-k63.ibShadowedToolTip" = "Permitir a quebra automática de palavras com hifenização.";
 # EN: Allow words to break with hyphenation automatically.
 
-"981.title" = "Use o campo abaixo para criar uma lista de palavras ou frases – uma por linha – que você gostaria de evitar ao escrever. Isso é mais comumente usado para capturar termos usados ​​em demasia. Somente correspondências completas (sem distinção entre maiúsculas e minúsculas) serão destacadas.";
+"981.title" = "Use o campo abaixo para criar uma lista de palavras ou frases – uma por linha – que você gostaria de evitar ao escrever. Isso é mais comumente usado para identificar termos excessivamente usados. Somente correspondências exatas (sem distinção entre maiúsculas e minúsculas) serão destacadas.";
 # EN: Use the field below to create a list of words or phrases—one per line—that you'd like to avoid in your writing. This is most commonly used to catch overused terms. Only complete (case insensitive) matches will be highlighted.
 
 "985.label" = "Evitar";
@@ -2345,13 +2345,13 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "990.title" = "Restaurar frases padrão";
 # EN: Restore Default Phrases
 
-"9Cx-rV-3Ib.title" = "Role para editar:";
+"9Cx-rV-3Ib.title" = "Rolar para editar:";
 # EN: Scroll to edit:
 
-"9Yl-2p-W4T.title" = "Converter em metadados MultiMarkdown";
+"9Yl-2p-W4T.title" = "Converter para metadados MultiMarkdown";
 # EN: Convert to MultiMarkdown Metadata
 
-"9ny-nM-7Ku.ibShadowedToolTip" = "Renderize ==text== como uma tag <mark>. Também renderiza ~~tachado~~ e ~sublinhado~.";
+"9ny-nM-7Ku.ibShadowedToolTip" = "Renderizar ==text== como uma tag <mark>. Também renderiza ~~tachado~~ e ~sublinhado~.";
 # EN: Render ==text== as a <mark> tag. Also renders ~~strikethrough~~ and ~underline~.
 
 "9sl-AY-z4F.placeholderString" = "900";
@@ -2360,16 +2360,16 @@ Write all responses in %@." = "You help someone review a document open in Marked
 
 "A1f-j4-BDw.title" = "OtherViews";
 
-"AEI-oa-8kh.ibShadowedToolTip" = "Adicione opções de configuração no formato JSON";
+"AEI-oa-8kh.ibShadowedToolTip" = "Adicionar opções de configuração no formato JSON";
 # EN: Add JSON-formatted configuration options
 
-"AWu-BS-7M8.ibShadowedToolTip" = "Use o título da postagem selecionada como cabeçalho Markdown.";
+"AWu-BS-7M8.ibShadowedToolTip" = "Use o título da postagem selecionada como título Markdown.";
 # EN: Use the title of the selected post as a Markdown header.
 
-"Ae8-Hs-Xgr.ibShadowedToolTip" = "Se desativado, ⌘E abrirá o Editor padrão. Se estiver habilitado, ⌘E invocará \"Localizar com Seleção\" e iniciará uma pesquisa e ⌘⌥E abrirá o editor.";
+"Ae8-Hs-Xgr.ibShadowedToolTip" = "Se desativado, ⌘E abrirá o Editor padrão. Se estiver habilitado, ⌘E acionará \"Localizar com Seleção\" e iniciará uma busca e ⌘⌥E abrirá o editor.";
 # EN: If disabled, ⌘E will open the default Editor. If this is enabled, ⌘E will invoke "Find with Selection" and begin a search and ⌘⌥E will open the editor.
 
-"Afs-Wz-5DI.ibShadowedToolTip" = "Explore a Galeria Stlye, onde você pode baixar ou instalar Custom Styles";
+"Afs-Wz-5DI.ibShadowedToolTip" = "Explorar a Galeria de Estilos, onde você pode baixar ou instalar Estilos Personalizados";
 # EN: Explore the Stlye Gallery, where you can download or install Custom Styles
 
 "AgC-KM-ZS1.title" = "Converter [[Links Wiki]]";
@@ -2378,7 +2378,7 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "Agf-Nf-uzQ.title" = "Imprimir cores e imagens de fundo";
 # EN: Print background colors and images
 
-"ApR-bQ-bzl.ibShadowedToolTip" = "O estilo selecionado aqui será carregado para todas as novas janelas, a menos que um estilo específico do documento seja indicado nos metadados (por exemplo, \"Marked Estilo: Grump\")";
+"ApR-bQ-bzl.ibShadowedToolTip" = "O estilo selecionado aqui será carregado para todas as novas janelas, a menos que um estilo específico do documento seja indicado nos metadados (por exemplo, \"Marked Style: Grump\")";
 # EN: The style selected here will be loaded for all new windows, unless a document-specific style is indicated in metadata (e.g. "Marked Style: Grump")
 
 "Ark-2L-TuI.title" = "(MultiMarkdown)";
@@ -2386,49 +2386,49 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "B0V-OS-ffz.title" = "Manter quebras de linha em parágrafos";
 # EN: Retain line breaks in paragraphs
 
-"BKc-0V-UHA.ibShadowedToolTip" = "CSS adicionado aqui será incluído após a folha de estilo normal com todos os temas. Entre outras coisas, você pode usá-lo para substituir configurações gerais sem editar estilos internos. Observe que você também pode usar Custom Regras nas configurações do processador para aplicar CSS personalizado com base nas correspondências de regras.";
+"BKc-0V-UHA.ibShadowedToolTip" = "O CSS adicionado aqui será incluído após a folha de estilo padrão em todos os temas. Entre outras coisas, você pode usá-lo para substituir ajustes em geral sem editar estilos internos. Observe que você também pode usar as Regras Personalizadas nos ajustes do processador para aplicar CSS personalizado com base nas correspondências de regras.";
 # EN: CSS added here will be included after the normal stylesheet with all themes. Among other things, you can use it to override settings across the board without editing internal styles. Note that you can also use Custom Rules in Processor Settings to apply custom CSS based on rule matches.
 
-"BNz-Av-4gu.title" = "Ordem de diferença reversa";
+"BNz-Av-4gu.title" = "Ordem inversa do diff";
 # EN: Reverse diff order
 
 "BcD-Yq-kf9.title" = "CSS adicional";
 # EN: Additional CSS
 
-"Bmr-cH-bWd.ibShadowedToolTip" = "Respeite a configuração do sistema para abertura de novos documentos";
+"Bmr-cH-bWd.ibShadowedToolTip" = "Respeitar o ajuste do sistema para abertura de novos documentos";
 # EN: Respect system setting for opening new documents
 
 "Bmr-cH-bWd.title" = "automático";
 # EN: automatic
 
-"BoV-EI-c7B.ibShadowedToolTip" = "Quebrar automaticamente para uma nova página após um índice inserido";
+"BoV-EI-c7B.ibShadowedToolTip" = "Inserir automaticamente uma quebra de página após um sumário inserido";
 # EN: Automatically break to a new page after an inserted Table of Contents
 
 "BqM-Ck-d9z.title" = "CSS adicional:";
 # EN: Additional CSS:
 
-"C0w-j3-n7E.ibShadowedToolTip" = "Crie um novo perfil de exportação. As alterações no perfil atual são salvas automaticamente quando as configurações são alteradas.";
+"C0w-j3-n7E.ibShadowedToolTip" = "Criar um novo perfil de exportação. As alterações no perfil atual são salvas automaticamente quando os ajustes são alterados.";
 # EN: Create a new Export Profile. Changes to the current profile are automatically saved when settings change.
 
-"C16-Vu-yVf.title" = "Exportar perfil";
+"C16-Vu-yVf.title" = "Perfil de Exportação";
 # EN: Export Profile
 
-"CHF-fL-i3f.title" = "Rastreie alterações de CSS";
+"CHF-fL-i3f.title" = "Rastrear alterações de CSS";
 # EN: Track CSS changes
 
-"D2D-Cz-EdL.title" = "Artigo 3";
+"D2D-Cz-EdL.title" = "Item 3";
 # EN: Item 3
 
 "DCs-BY-jED.ibExternalAccessibilityDescription" = "Títulos recolhíveis";
 # EN: Collapsible Headlines
 
-"DCs-BY-jED.ibExternalAccessibilityHelp" = "Clicar em um elemento do título recolhe a seção entre ele e o próximo título.";
+"DCs-BY-jED.ibExternalAccessibilityHelp" = "Clicar em um elemento de título recolhe a seção entre ele e o título seguinte.";
 # EN: Clicking a headline element collapses the section between it and the next headline.
 
-"DCs-BY-jED.ibShadowedToolTip" = "Clicar em um elemento do título recolhe a seção entre ele e o próximo título.";
+"DCs-BY-jED.ibShadowedToolTip" = "Clicar em um elemento de título recolhe a seção entre ele e o título seguinte.";
 # EN: Clicking a headline element collapses the section between it and the next headline.
 
-"DN1-tH-Aj0.title" = "Vinculação Wiki:";
+"DN1-tH-Aj0.title" = "Links Wiki:";
 # EN: Wiki Linking:
 
 "Ds3-B9-viR.ibShadowedToolTip" = "Coloque as notas de rodapé na parte inferior da página em que aparecem, e não no final do documento.";
@@ -2439,13 +2439,13 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "E4H-pN-SH5.title" = "Atualizar";
 # EN: Refresh
 
-"E5N-05-NLH.ibShadowedToolTip" = "Habilitar automaticamente o pré-processador Custom para novas janelas/guias";
+"E5N-05-NLH.ibShadowedToolTip" = "Habilitar automaticamente o pré-processador personalizado para novas janelas/guias";
 # EN: Automatically enable Custom Preprocessor for new windows/tabs
 
-"E87-Bs-laZ.title" = "__TERMO_0__:";
+"E87-Bs-laZ.title" = "Scrivener:";
 # EN: Scrivener:
 
-"EKT-Mz-0qd.title" = "Helvética";
+"EKT-Mz-0qd.title" = "Helvetica";
 # EN: Helvetica
 
 "EKa-2z-nmh.title" = "Exportar configurações";
