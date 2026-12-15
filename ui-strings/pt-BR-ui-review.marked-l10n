@@ -4460,13 +4460,13 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "640.title" = "Ampliar";
 # EN: Zoom In
 
-"647.title" = "Revelar no Finder";
+"647.title" = "Mostrar no Finder";
 # EN: Reveal in Finder
 
 "650.title" = "Site do Marked";
 # EN: Marked Website
 
-"653.title" = "Informar um problema";
+"653.title" = "Relatar um problema";
 # EN: Report an Issue
 
 "655.title" = "Abrir no Editor";
@@ -4481,13 +4481,13 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "72.title" = "Abrir…";
 # EN: Open…
 
-"720.title" = "Modo escuro";
+"720.title" = "Modo Escuro";
 # EN: Dark Mode
 
 "73.title" = "Fechar";
 # EN: Close
 
-"738.ibShadowedToolTip" = "Copie os dados de RTF para a área de transferência";
+"738.ibShadowedToolTip" = "Copiar os dados RTF para a área de transferência";
 # EN: Copy RTF data to the clipboard
 
 "738.title" = "Copiar Rich Text";
@@ -4496,7 +4496,7 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "748.title" = "Atalhos de teclado";
 # EN: Keyboard Shortcuts
 
-"752.title" = "Markdown Referência";
+"752.title" = "Referência de Markdown";
 # EN: Markdown Reference
 
 "78.title" = "Imprimir…";
@@ -4508,7 +4508,7 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "804.title" = "Recolher todas as seções";
 # EN: Collapse All Sections
 
-"809.title" = "Expanda todas as seções";
+"809.title" = "Expandir todas as seções";
 # EN: Expand All Sections
 
 "81.title" = "Arquivo";
@@ -4526,13 +4526,13 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "862.title" = "Buscar";
 # EN: Search
 
-"863.title" = "Encontrar na visualização";
+"863.title" = "Localizar na pré-visualização";
 # EN: Find in Preview
 
-"864.title" = "Buscar anterior";
+"864.title" = "Localizar o anterior";
 # EN: Find Previous
 
-"865.title" = "Buscar seguinte";
+"865.title" = "Localizar o próximo";
 # EN: Find Next
 
 "866.title" = "Exportar como";
@@ -4553,10 +4553,10 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "880.title" = "Salvar ODT";
 # EN: Save ODT
 
-"891.title" = "Manter janela no topo";
+"891.title" = "Manter Janela Sempre Visível";
 # EN: Keep Window on Top
 
-"895.title" = "Alternar visualização de origem";
+"895.title" = "Alternar a visualização do código-fonte";
 # EN: Toggle Source View
 
 "8I4-lW-Kgn.title" = "Itens do histórico";
@@ -4565,21 +4565,21 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "9Jf-cv-ReI.title" = "Estatísticas detalhadas";
 # EN: Detailed Statistics
 
-"CIg-C0-cyi.ibShadowedToolTip" = "Save a clipboard or content extractor preview as a Markdown file";
+"CIg-C0-cyi.ibShadowedToolTip" = "Salvar uma pré-visualização da área de transferência ou do extrator de conteúdo como arquivo Markdown";
 
-"CIg-C0-cyi.title" = "Salvar visualização transitória";
+"CIg-C0-cyi.title" = "Salvar pré-visualização temporária";
 # EN: Save Transient Preview
 
-"DJl-cP-TQ7.title" = "IDs nas manchetes";
+"DJl-cP-TQ7.title" = "IDs nos títulos";
 # EN: IDs on Headlines
 
-"DNB-2m-lXI.title" = "História";
+"DNB-2m-lXI.title" = "Histórico";
 # EN: History
 
-"Epb-cz-6CZ.title" = "Mostrar registro de regras Custom";
+"Epb-cz-6CZ.title" = "Mostrar registro das regras personalizadas";
 # EN: Show Custom Rules Log
 
-"F2g-OQ-AX1.title" = "Process Markdown inside of HTML";
+"F2g-OQ-AX1.title" = "Processar Markdown dentro de HTML";
 
 "Flf-Pm-yT3.title" = "Salvar OPML";
 # EN: Save OPML
@@ -4593,13 +4593,13 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "JZK-Ml-vtI.title" = "Avançar";
 # EN: Forward
 
-"KSt-Nd-YfH.title" = "Role para Editar";
+"KSt-Nd-YfH.title" = "Rolar para editar";
 # EN: Scroll to Edit
 
-"KSx-g2-ZbD.title" = "Alternações rápidas";
+"KSx-g2-ZbD.title" = "Opções Rápidas";
 # EN: Quick Toggles
 
-"L4k-JR-PBl.title" = "Visualize a repetição de palavras";
+"L4k-JR-PBl.title" = "Visualizar a repetição de palavras";
 # EN: Visualize Word Repetition
 
 "LB1-ov-Lpp.title" = "Novo";
@@ -4608,17 +4608,17 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "M6W-jT-4iT.title" = "Salvar TextBundle";
 # EN: Save TextBundle
 
-"MAS-browser-extensions-menu.title" = "Extensões de navegador";
+"MAS-browser-extensions-menu.title" = "Extensões do Navegador";
 # EN: Browser Extensions
 
-"MAS-expire-trial.title" = "Expirar teste";
+"MAS-expire-trial.title" = "Encerrar Período de Teste";
 # EN: Expire Trial
 
-"MAS-reset-review-prompt.title" = "Reset Review Prompt";
+"MAS-reset-review-prompt.title" = "Redefinir solicitação de avaliação";
 
-"MAS-reset-trial.title" = "Restart Trial";
+"MAS-reset-trial.title" = "Reiniciar período de teste";
 
-"MAS-show-review-prompt.title" = "Show Review Prompt Now";
+"MAS-show-review-prompt.title" = "Mostrar solicitação de avaliação agora";
 
 "MkF-AI-Ask-MAS.title" = "Perguntar sobre o documento…";
 # EN: Ask About Document…
@@ -4629,10 +4629,10 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "MkQA-MAS-File.title" = "Ações rápidas…";
 # EN: Quick Actions…
 
-"MkSR-Pvw-MAS.title" = "Leitura rápida";
+"MkSR-Pvw-MAS.title" = "Leitura Rápida";
 # EN: Speed Read
 
-"NMN-Qd-rWR.title" = "MarsEdit Visualização";
+"NMN-Qd-rWR.title" = "Pré-visualização do MarsEdit";
 # EN: MarsEdit Preview
 
 "OF5-3M-soB.title" = "Fechar tudo";
@@ -4650,7 +4650,7 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "Prs-jS-AkN.title" = "Suporte do Marked";
 # EN: Marked Support
 
-"Qu4-zo-UZD.title" = "CriticMarkup Sempre";
+"Qu4-zo-UZD.title" = "CriticMarkup sempre";
 # EN: CriticMarkup Always
 
 "UOd-D2-aXd.title" = "Revisão";
@@ -4668,22 +4668,22 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "Xas-RR-kHk.title" = "Voltar";
 # EN: Back
 
-"XoP-n3-kF7.title" = "Gaveta de palavras-chave";
+"XoP-n3-kF7.title" = "Painel de Palavras-chave";
 # EN: Keyword Drawer
 
-"YP4-qu-5WE.title" = "Markdownificar URL";
+"YP4-qu-5WE.title" = "Converter URL para Markdown";
 # EN: Markdownify URL
 
-"YaF-0Z-jJf.title" = "Tira YAML";
+"YaF-0Z-jJf.title" = "Remover YAML";
 # EN: Strip YAML
 
-"Yiv-ef-LJF.title" = "Gere um estilo Custom";
+"Yiv-ef-LJF.title" = "Gerar um estilo personalizado";
 # EN: Generate a Custom Style
 
 "Z7o-lz-0ji.title" = "Tipografia Inteligente";
 # EN: Smart Typography
 
-"aIN-4X-d3H.title" = "Compartilhe um estilo Custom";
+"aIN-4X-d3H.title" = "Compartilhar um estilo personalizado";
 # EN: Share a Custom Style
 
 "blG-O8-4HT.title" = "Instalar ferramenta de linha de comando";
@@ -4701,16 +4701,16 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "deL-6h-ucY.title" = "Revisão";
 # EN: Proofing
 
-"did-pK-b6r.title" = "Visualização da área de transferência";
+"did-pK-b6r.title" = "Pré-visualização da área de transferência";
 # EN: Clipboard Preview
 
 "dingus-load-menu-item-mas.title" = "Abrir no Dingus…";
 # EN: Open in Dingus…
 
-"dingus-menu-mas.title" = "Abra Markdown Dingus";
+"dingus-menu-mas.title" = "Abrir o Markdown Dingus";
 # EN: Open Markdown Dingus
 
-"dingus-open-marked-menu-item-mas.title" = "Abra Dingus em Marked";
+"dingus-open-marked-menu-item-mas.title" = "Abrir o Dingus no Marked";
 # EN: Open Dingus in Marked
 
 "dingus-open-preview-item-mas.title" = "Abrir no Dingus";
@@ -4722,10 +4722,10 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "dingus-save-menu-item-mas.title" = "Salvar Dingus";
 # EN: Save Dingus
 
-"f5U-Si-SjO.title" = "Usar seleção para localizar";
+"f5U-Si-SjO.title" = "Usar a seleção para localizar";
 # EN: Use Selection for Find
 
-"hUe-f3-nB2.title" = "Reter quebras de linha";
+"hUe-f3-nB2.title" = "Manter as quebras de linha";
 # EN: Retain Line Breaks
 
 "i7k-4X-HtN.title" = "Mostrar marcadores de diferença";
@@ -4734,16 +4734,16 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "jCt-nW-lX6.title" = "Mostrar comentários e notas de rodapé";
 # EN: Show Comments and Footnotes
 
-"jjj-3j-jUJ.title" = "Retirar metadados MMD";
+"jjj-3j-jUJ.title" = "Remover metadados MMD";
 # EN: Strip MMD Metadata
 
-"jtI-Qw-PKI.title" = "Verifique se há anúncios";
+"jtI-Qw-PKI.title" = "Verificar anúncios";
 # EN: Check for Announcements
 
 "kAQ-wr-phn.title" = "Validar links externos";
 # EN: Validate External Links
 
-"kFq-f8-ekM.title" = "Processo dentro de HTML";
+"kFq-f8-ekM.title" = "Processar dentro do HTML";
 # EN: Process Inside HTML
 
 "kWm-bU-qOg.title" = "Editar palavras-chave";
@@ -4752,22 +4752,22 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "l0p-f0-KCw.title" = "Itens do histórico";
 # EN: History Items
 
-"lSX-4a-rct.title" = "Review Marked";
+"lSX-4a-rct.title" = "Avaliar o Marked";
 
 "lh4-s4-1r0.title" = "Crossgrade";
 
-"mvT-hU-P08.title" = "Generate IDs on Headlines";
+"mvT-hU-P08.title" = "Gerar IDs nos títulos";
 
-"n5s-cy-b48.title" = "Compra Marked";
+"n5s-cy-b48.title" = "Comprar o Marked";
 # EN: Purchase Marked
 
 "naw-b7-sD3.title" = "Novo";
 # EN: New
 
-"nv5-HG-J2p.title" = "Alternações rápidas";
+"nv5-HG-J2p.title" = "Opções Rápidas";
 # EN: Quick Toggles
 
-"o9g-Z2-SNy.title" = "História";
+"o9g-Z2-SNy.title" = "Histórico";
 # EN: History
 
 "ohY-fz-OyI.title" = "Novo arquivo Markdown";
@@ -4808,13 +4808,13 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "0KX-4L-z6e.title" = "Itens do histórico";
 # EN: History Items
 
-"124.title" = "Abrir recentes";
+"124.title" = "Abrir Recentes";
 # EN: Open Recent
 
-"125.title" = "Abrir recentes";
+"125.title" = "Abrir Recentes";
 # EN: Open Recent
 
-"126.title" = "Apagar menu";
+"126.title" = "Limpar menu";
 # EN: Clear Menu
 
 "129.title" = "Ajustes…";
@@ -4829,10 +4829,10 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "134.title" = "Ocultar Marked";
 # EN: Hide Marked
 
-"136.title" = "Sair de Marked";
+"136.title" = "Encerrar o Marked";
 # EN: Quit Marked
 
-"145.title" = "Ocultar outras";
+"145.title" = "Ocultar outros";
 # EN: Hide Others
 
 "150.title" = "Mostrar tudo";
@@ -4841,10 +4841,10 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "19.title" = "Janela";
 # EN: Window
 
-"195.title" = "Parar fala";
+"195.title" = "Parar de falar";
 # EN: Stop Speaking
 
-"196.title" = "Iniciar fala";
+"196.title" = "Começar a falar";
 # EN: Start Speaking
 
 "197.title" = "Copiar";
@@ -4865,10 +4865,10 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "207.title" = "Desfazer";
 # EN: Undo
 
-"211.title" = "Discurso";
+"211.title" = "Fala";
 # EN: Speech
 
-"212.title" = "Discurso";
+"212.title" = "Fala";
 # EN: Speech
 
 "215.title" = "Refazer";
@@ -4880,7 +4880,7 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "23.title" = "Minimizar";
 # EN: Minimize
 
-"239.title" = "Janela de zoom";
+"239.title" = "Ampliar Janela";
 # EN: Zoom Window
 
 "24.title" = "Janela";
@@ -4915,7 +4915,7 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "4cN-Ef-M7q.title" = "Novo";
 # EN: New
 
-"5.title" = "Traga tudo para a frente";
+"5.title" = "Trazer tudo para a frente";
 # EN: Bring All to Front
 
 "56.title" = "Marked";
@@ -4928,16 +4928,16 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "610.title" = "Reabrir o último arquivo";
 # EN: Reopen Last File
 
-"MkC-Ed-001.ibShadowedToolTip" = "Copie a fonte Markdown para a área de transferência";
+"MkC-Ed-001.ibShadowedToolTip" = "Copiar o código-fonte Markdown para a área de transferência";
 # EN: Copy Markdown source to the clipboard
 
 "MkC-Ed-001.title" = "Copiar Markdown";
 # EN: Copy Markdown
 
-"625.ibShadowedToolTip" = "Copie a fonte HTML para a área de transferência";
+"625.ibShadowedToolTip" = "Copiar o código-fonte HTML para a área de transferência";
 # EN: Copy HTML source to the clipboard
 
-"625.title" = "Copiar fonte HTML";
+"625.title" = "Copiar código-fonte HTML";
 # EN: Copy HTML Source
 
 "636.title" = "Zoom";
@@ -4953,13 +4953,13 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "640.title" = "Ampliar";
 # EN: Zoom In
 
-"647.title" = "Revelar no Finder";
+"647.title" = "Mostrar no Finder";
 # EN: Reveal in Finder
 
 "650.title" = "Site do Marked";
 # EN: Marked Website
 
-"653.title" = "Informar um problema";
+"653.title" = "Relatar um problema";
 # EN: Report an Issue
 
 "664.title" = "Visão geral rápida";
@@ -4968,7 +4968,7 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "672.title" = "Tela cheia";
 # EN: Full Screen
 
-"6Qj-Ma-gTl.title" = "Verifique se há anúncios";
+"6Qj-Ma-gTl.title" = "Verificar anúncios";
 # EN: Check for Announcements
 
 "6TE-1X-Beu.title" = "Instalar ferramenta de linha de comando";
@@ -4977,7 +4977,7 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "72.title" = "Abrir…";
 # EN: Open…
 
-"720.title" = "Modo escuro";
+"720.title" = "Modo Escuro";
 # EN: Dark Mode
 
 "73.title" = "Fechar";
