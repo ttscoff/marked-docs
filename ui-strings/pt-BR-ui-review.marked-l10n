@@ -3449,7 +3449,7 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "vda-v3-Xx6.title" = "Atualizar";
 # EN: Refresh
 
-"vo9-JH-ze6.title" = "Estatísticas pop-up para seleção de texto";
+"vo9-JH-ze6.title" = "Estatísticas em pop-up para seleção de texto";
 # EN: Popup stats for text selection
 
 "voM-LV-KIa.title" = "Palavra:";
@@ -3458,41 +3458,41 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "wSC-Yu-2MP.title" = "Tags de estilo";
 # EN: Style tags
 
-"x61-dn-VlC.title" = "Artigo 1";
+"x61-dn-VlC.title" = "Item 1";
 # EN: Item 1
 
 "x6M-HE-xmK.title" = "Atualizar";
 # EN: Refresh
 
-"x7a-1t-d1y.ibShadowedToolTip" = "Ative o modo de visualização de estrutura de tópicos para arquivos com extensões listadas.";
+"x7a-1t-d1y.ibShadowedToolTip" = "Ativar o modo de visualização em estrutura de tópicos para arquivos com as extensões listadas.";
 # EN: Turn on Outline view mode for files with listed extensions.
 
 "x7j-MM-FWA.title" = "Redefinir alertas";
 # EN: Reset Alerts
 
-"x8A-em-R2B.title" = "Escolha o aplicativo";
+"x8A-em-R2B.title" = "Escolher aplicativo";
 # EN: Choose App
 
-"xC2-nA-NrV.title" = "Levante a primeira janela:";
+"xC2-nA-NrV.title" = "Trazer a primeira janela para a frente:";
 # EN: Raise first window:
 
 "xOz-LD-8sy.title" = "KaTeX";
 
-"xUP-DD-fxh.title" = "Evite manchetes órfãs";
+"xUP-DD-fxh.title" = "Evitar títulos órfãos";
 # EN: Prevent orphaned headlines
 
 "y3G-eL-BMV.title" = "MultiMarkdown";
 
-"yE8-wi-t88.title" = "Resolva URLs hook:// em imagens/links";
+"yE8-wi-t88.title" = "Resolver URLs hook:// em imagens/links";
 # EN: Resolve hook:// urls in images/links
 
-"yEj-Gr-Evm.ibShadowedToolTip" = "Destaque blocos de código com destaque.js.";
+"yEj-Gr-Evm.ibShadowedToolTip" = "Destacar blocos de código com highlight.js.";
 # EN: Highlight code blocks with highlight.js.
 
 "yaf-cg-saC.title" = "Mais temas";
 # EN: More Themes
 
-"yoG-j6-vbx.ibShadowedToolTip" = "Importe um arquivo .markedprefs para atualizar preferências";
+"yoG-j6-vbx.ibShadowedToolTip" = "Importar um arquivo .markedprefs para atualizar as preferências";
 # EN: Import a .markedprefs file to update preferences
 
 "z2V-nL-4sl.title" = "Layout e tipografia:";
@@ -3507,7 +3507,7 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "zga-hN-HSv.title" = "pré-processador";
 # EN: preprocessor
 
-"zky-Tf-Zjn.ibShadowedToolTip" = "Renderizar ==destacar== e ~~delete~~ como CriticMarkup";
+"zky-Tf-Zjn.ibShadowedToolTip" = "Renderizar ==highlight== e ~~delete~~ como CriticMarkup";
 # EN: Render ==highlight== and ~~delete~~ as CriticMarkup
 
 "zm8-V2-fa1.ibShadowedToolTip" = "Velocidade de leitura para cálculo do tempo de leitura (palavras por minuto)";
@@ -3554,7 +3554,7 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "menu.ignoreWordTemporarily" = "Ignorar palavra temporariamente";
 # EN: Ignore word temporarily
 
-"menu.learnWord" = "Aprender %@";
+"menu.learnWord" = "Aprender a ortografia de %@";
 # EN: Learn %@
 
 "menu.markdownifyURL" = "Converter URL para Markdown";
@@ -3575,10 +3575,10 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "menu.revealInFinder" = "Mostrar no Finder";
 # EN: Reveal in Finder
 
-"menu.selectAnnotationEditor" = "Escolher editor de anotações";
+"menu.selectAnnotationEditor" = "Selecionar editor de anotações";
 # EN: Select Annotation Editor
 
-"menu.selectImageEditor" = "Escolher editor de imagens";
+"menu.selectImageEditor" = "Selecionar editor de imagens";
 # EN: Select Image Editor
 
 "menu.showComments" = "Mostrar comentários";
@@ -3599,7 +3599,7 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "menu.validateAllLinks" = "Validar todos os links";
 # EN: Validate All Links
 
-"menu.newViewIntoCurrentFile" = "Nova visualização no arquivo atual";
+"menu.newViewIntoCurrentFile" = "Nova visualização do arquivo atual";
 # EN: New View into Current File
 
 "menu.enableCustomRule" = "Ativar regra personalizada";
@@ -3629,7 +3629,7 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "stats.drawer.placeholder" = "Palavras:    Linhas:    Caracteres:";
 # EN: Words:    Lines:    Characters:
 
-"stats.drawer.readability" = "Facilidade de leitura: %@    Nível escolar: %@    Índice de neblina: %@";
+"stats.drawer.readability" = "Facilidade de leitura: %@    Nível escolar: %@    Índice Fog: %@";
 # EN: Reading Ease: %@    Grade Level: %@    Fog Index: %@
 
 "stats.drawer.summary" = "Parágrafos: %@     Frases: %@    Caracteres: %@";
@@ -3697,13 +3697,13 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "stats.tooltip.gulpeaseBand.1" = "0–39: Difícil (mesmo para leitores experientes)";
 # EN: 0–39: Difficult (even for experienced readers)
 
-"stats.tooltip.gulpeaseBand.2" = "40–59: Bastante difícil (ensino médio final)";
+"stats.tooltip.gulpeaseBand.2" = "40–59: Bastante difícil (ensino médio)";
 # EN: 40–59: Fairly difficult (upper secondary)
 
-"stats.tooltip.gulpeaseBand.3" = "60–79: Dificuldade média (ensino médio inicial)";
+"stats.tooltip.gulpeaseBand.3" = "60–79: Dificuldade média (anos finais do ensino fundamental)";
 # EN: 60–79: Medium difficulty (lower secondary)
 
-"stats.tooltip.gulpeaseBand.4" = "80–100: Muito fácil (ensino fundamental)";
+"stats.tooltip.gulpeaseBand.4" = "80–100: Muito fácil (anos iniciais do ensino fundamental)";
 # EN: 80–100: Very easy (primary school)
 
 "stats.tooltip.gulpeaseBandDefault" = "Faixa Gulpease (1–4), derivada da pontuação Gulpease.";
@@ -3729,7 +3729,7 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "tip.bookmarkNumber" = "Marcador %@";
 # EN: Bookmark %@
 
-"tip.commentMarker" = "Comentário %1$@ de %2$@. Navegue com C/⇧C.";
+"tip.commentMarker" = "Comentário %1$@ de %2$@. Navegar com C/⇧C.";
 # EN: Comment %1$@ of %2$@. Navigate with C/⇧C.
 
 "tip.commentsHidden" = "Comentários ocultos";
@@ -3741,13 +3741,13 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "tip.converting" = "Convertendo";
 # EN: Converting
 
-"tip.enableMiniMapInSettings" = "Ative o minimapa em Ajustes > Visualização";
+"tip.enableMiniMapInSettings" = "Ativar o minimapa em Ajustes > Pré-visualização";
 # EN: Enable Mini Map in Settings > Preview pane
 
-"tip.focused" = "Focado";
+"tip.focused" = "Em foco";
 # EN: Focused
 
-"tip.includeMarkersPending" = "Marcadores de inclusão encontrados, mas limites ainda não renderizados; atualize a visualização";
+"tip.includeMarkersPending" = "Marcadores de inclusão encontrados, mas limites ainda não renderizados; atualize a pré-visualização";
 # EN: Include markers found but boundaries are not rendered yet; refresh preview
 
 "tip.invalidBookmarkNumber" = "Número de marcador inválido: %@";
@@ -3762,7 +3762,7 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "tip.miniMapDisabled" = "Minimapa desativado";
 # EN: MiniMap disabled
 
-"tip.miniMapDisabledLargeDoc" = "Minimapa desativado para documentos grandes";
+"tip.miniMapDisabledLargeDoc" = "Minimapa desativado no modo de processamento de documentos grandes";
 # EN: Mini Map disabled for large document processing mode
 
 "tip.miniMapDisabledShortDoc" = "Minimapa desativado em documentos curtos";
@@ -3780,7 +3780,7 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "tip.noBookmarksOrMinimap" = "Nenhum marcador ou minimapa disponível";
 # EN: No bookmarks or minimap available
 
-"tip.noCommentMarkers" = "Nenhum comentário disponível";
+"tip.noCommentMarkers" = "Nenhum marcador de comentário disponível";
 # EN: No comments available
 
 "tip.noEditMarkers" = "Nenhum marcador de edição disponível";
@@ -3789,13 +3789,13 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "tip.noIncludeBoundaries" = "Nenhum limite de arquivo incluído encontrado neste documento";
 # EN: No included-file boundaries found in this document
 
-"tip.recentEditMarker" = "Marcador de edição recente %1$@ de %2$@. Navegue com E/⇧E.";
+"tip.recentEditMarker" = "Marcador de edição recente %1$@ de %2$@. Navegar com E/⇧E.";
 # EN: Recent edit marker %1$@ of %2$@. Navigate with E/⇧E.
 
 "tip.syntaxHighlightDisabledSize" = "Destaque de sintaxe desativado devido ao tamanho do arquivo";
 # EN: Syntax highlighting disabled due to file size
 
-"tip.zoomedOut" = "Reduzido";
+"tip.zoomedOut" = "Zoom reduzido";
 # EN: Zoomed out
 
 
@@ -3806,7 +3806,7 @@ Write all responses in %@." = "You help someone review a document open in Marked
 # Strings in this section: 200
 # Pre-filled from Marked/pt-BR.lproj. Edit values to fix inconsistencies; unchanged entries are left as-is on merge.
 
-"kbs.action.clipboardPreview" = "Visualização da área de transferência";
+"kbs.action.clipboardPreview" = "Pré-visualização da Área de Transferência";
 # EN: Clipboard Preview
 
 "kbs.action.close" = "Fechar";
@@ -3833,87 +3833,87 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "kbs.action.cut" = "Recortar";
 # EN: Cut
 
-"kbs.action.darkMode" = "Modo escuro";
+"kbs.action.darkMode" = "Modo Escuro";
 # EN: Dark Mode
 
-"kbs.action.decreaseTextSize" = "Decrease Text Size";
+"kbs.action.decreaseTextSize" = "Diminuir o tamanho do texto";
 
 "kbs.action.detailedStatistics" = "Estatísticas detalhadas";
 # EN: Detailed Statistics
 
-"kbs.action.dingus.bold" = "Bold: wrap selection in ** or insert with cursor between";
+"kbs.action.dingus.bold" = "Negrito: envolver a seleção em ** ou inserir com o cursor entre os marcadores";
 
-"kbs.action.dingus.contractSelection" = "Contract selection";
+"kbs.action.dingus.contractSelection" = "Contrair a seleção";
 
-"kbs.action.dingus.cycleListMarker" = "Cycle list marker (unordered ↔ ordered)";
+"kbs.action.dingus.cycleListMarker" = "Alternar o marcador de lista (não ordenada ↔ ordenada)";
 
-"kbs.action.dingus.expandSelection" = "Expand selection (word → delimiters → sentence → paragraph → block → document)";
+"kbs.action.dingus.expandSelection" = "Expandir a seleção (palavra → delimitadores → frase → parágrafo → bloco → documento)";
 
-"kbs.action.dingus.findNext" = "Find next (when find bar is visible)";
+"kbs.action.dingus.findNext" = "Localizar o próximo (quando a barra de busca estiver visível)";
 
-"kbs.action.dingus.findPrevious" = "Find previous (when find bar is visible)";
+"kbs.action.dingus.findPrevious" = "Localizar o anterior (quando a barra de busca estiver visível)";
 
-"kbs.action.dingus.indent" = "Indent line or list item";
+"kbs.action.dingus.indent" = "Aumentar o recuo da linha ou do item de lista";
 
-"kbs.action.dingus.indentTab" = "Indent line or list item (same as Tab)";
+"kbs.action.dingus.indentTab" = "Aumentar o recuo da linha ou do item de lista (o mesmo que Tab)";
 
-"kbs.action.dingus.insertLink" = "Insert or wrap Markdown link";
+"kbs.action.dingus.insertLink" = "Inserir um link em Markdown ou envolver a seleção com um link";
 
-"kbs.action.dingus.italic" = "Italic: wrap selection in _ or insert with cursor between";
+"kbs.action.dingus.italic" = "Itálico: envolver a seleção em _ ou inserir com o cursor entre os marcadores";
 
-"kbs.action.dingus.moveParagraphDown" = "Move paragraph down";
+"kbs.action.dingus.moveParagraphDown" = "Mover o parágrafo para baixo";
 
-"kbs.action.dingus.moveParagraphUp" = "Move paragraph up";
+"kbs.action.dingus.moveParagraphUp" = "Mover o parágrafo para cima";
 
 "kbs.action.dingus.open" = "Abrir no Dingus";
 # EN: Open in Dingus
 
-"kbs.action.dingus.openInMarked" = "Abra Dingus em Marked";
+"kbs.action.dingus.openInMarked" = "Abrir o Dingus no Marked";
 # EN: Open Dingus in Marked
 
-"kbs.action.dingus.outdent" = "Outdent line or list item";
+"kbs.action.dingus.outdent" = "Diminuir o recuo da linha ou do item de lista";
 
-"kbs.action.dingus.outdentShiftTab" = "Outdent line or list item (same as Shift+Tab)";
+"kbs.action.dingus.outdentShiftTab" = "Diminuir o recuo da linha ou do item de lista (o mesmo que Shift+Tab)";
 
-"kbs.action.dingus.save" = "Salvar Dingus";
+"kbs.action.dingus.save" = "Salvar o Dingus";
 # EN: Save Dingus
 
-"kbs.action.dingus.saveAs" = "Salvar Dingus como…";
+"kbs.action.dingus.saveAs" = "Salvar o Dingus como…";
 # EN: Save Dingus As…
 
-"kbs.action.dingus.showFindBar" = "Show or hide find bar in Markdown Input pane";
+"kbs.action.dingus.showFindBar" = "Mostrar ou ocultar a barra de busca no painel de entrada em Markdown";
 
-"kbs.action.dingus.toggleOutputPane" = "Toggle output pane (Source/Preview)";
+"kbs.action.dingus.toggleOutputPane" = "Alternar o painel de saída (Código-fonte/Pré-visualização)";
 
-"kbs.action.documentStatistics" = "Document Statistics";
+"kbs.action.documentStatistics" = "Estatísticas do documento";
 
-"kbs.action.expandAllSections" = "Expanda todas as seções";
+"kbs.action.expandAllSections" = "Expandir todas as seções";
 # EN: Expand all sections
 
-"kbs.action.export" = "Exportar como";
+"kbs.action.export" = "Exportar";
 # EN: Export
 
-"kbs.action.extractFromURL" = "Extract from URL";
+"kbs.action.extractFromURL" = "Extrair de uma URL";
 
 "kbs.action.filterScrivenerDocuments" = "Filtrar documentos Scrivener";
 # EN: Filter Scrivener Documents
 
-"kbs.action.findInPreview" = "Encontrar na visualização";
+"kbs.action.findInPreview" = "Localizar na pré-visualização";
 # EN: Find in Preview
 
-"kbs.action.findNext" = "Buscar seguinte";
+"kbs.action.findNext" = "Localizar o próximo";
 # EN: Find Next
 
-"kbs.action.findPrevious" = "Buscar anterior";
+"kbs.action.findPrevious" = "Localizar o anterior";
 # EN: Find Previous
 
-"kbs.action.floatingStatistics" = "Estatísticas Flutuantes";
+"kbs.action.floatingStatistics" = "Estatísticas flutuantes";
 # EN: Floating Statistics
 
 "kbs.action.fullScreen" = "Tela cheia";
 # EN: Full Screen
 
-"kbs.action.gearMenu" = "Gear Menu";
+"kbs.action.gearMenu" = "Menu de engrenagem";
 
 "kbs.action.highlightKeywords" = "Destacar palavras-chave";
 # EN: Highlight Keywords
@@ -3921,16 +3921,16 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "kbs.action.highlightMarkupErrors" = "Destacar erros de marcação";
 # EN: Highlight Markup Errors
 
-"kbs.action.historyBack" = "History Back";
+"kbs.action.historyBack" = "Voltar no histórico";
 
-"kbs.action.historyForward" = "History Forward";
+"kbs.action.historyForward" = "Avançar no histórico";
 
-"kbs.action.increaseTextSize" = "Increase Text Size";
+"kbs.action.increaseTextSize" = "Aumentar o tamanho do texto";
 
-"kbs.action.keepOnTop" = "Manter janela no topo";
+"kbs.action.keepOnTop" = "Manter a janela no topo";
 # EN: Keep on Top
 
-"kbs.action.keywordDrawer" = "Gaveta de palavras-chave";
+"kbs.action.keywordDrawer" = "Painel de Palavras-chave";
 # EN: Keyword Drawer
 
 "kbs.action.manageStyles" = "Gerenciar estilos";
@@ -3939,7 +3939,7 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "kbs.action.minimize" = "Minimizar";
 # EN: Minimize
 
-"kbs.action.newFile" = "New File";
+"kbs.action.newFile" = "Novo arquivo";
 
 "kbs.action.nextTab" = "Próxima guia";
 # EN: Next Tab
@@ -3953,33 +3953,33 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "kbs.action.paste" = "Colar";
 # EN: Paste
 
-"kbs.action.previewClipboard" = "Preview Clipboard";
+"kbs.action.previewClipboard" = "Pré-visualizar a área de transferência";
 
-"kbs.action.previewNav.addNextBookmark" = "Adicionar marcador";
+"kbs.action.previewNav.addNextBookmark" = "Adicionar o próximo marcador";
 # EN: Add next bookmark
 
 "kbs.action.previewNav.autoscroll" = "Rolagem automática";
 # EN: Auto-scroll
 
-"kbs.action.previewNav.bookmarkNearestHeadline" = "Bookmark nearest headline";
+"kbs.action.previewNav.bookmarkNearestHeadline" = "Adicionar marcador ao título mais próximo";
 
-"kbs.action.previewNav.bookmarkScrollPosition" = "Bookmark scroll position";
+"kbs.action.previewNav.bookmarkScrollPosition" = "Adicionar marcador à posição de rolagem";
 
-"kbs.action.previewNav.closeOverlayDeselect" = "Close overlay/Deselect text";
+"kbs.action.previewNav.closeOverlayDeselect" = "Fechar a sobreposição / desmarcar o texto";
 
-"kbs.action.previewNav.criticMarkupNextPrev" = "CriticMarkup next/prev";
+"kbs.action.previewNav.criticMarkupNextPrev" = "CriticMarkup: próximo/anterior";
 
-"kbs.action.previewNav.cycleCommentsFootnotes" = "Cycle comments and footnotes";
+"kbs.action.previewNav.cycleCommentsFootnotes" = "Alternar entre comentários e notas de rodapé";
 
-"kbs.action.previewNav.cycleEditMarkers" = "Próximo marcador de edição";
+"kbs.action.previewNav.cycleEditMarkers" = "Alternar entre marcadores de edição e alterações do CriticMarkup";
 # EN: Cycle edit markers and CriticMarkup changes
 
-"kbs.action.previewNav.displayIncludedFilename" = "Display current included filename";
+"kbs.action.previewNav.displayIncludedFilename" = "Mostrar o nome do arquivo incluído atual";
 
 "kbs.action.previewNav.displayMiniMap" = "Exibir minimapa";
 # EN: Display Mini Map
 
-"kbs.action.previewNav.focusVisibleSection" = "Focus visible section";
+"kbs.action.previewNav.focusVisibleSection" = "Dar foco à seção visível";
 
 "kbs.action.previewNav.historyBackForward" = "History back/forward";
 
