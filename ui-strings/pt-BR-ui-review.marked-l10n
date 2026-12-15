@@ -5283,15 +5283,15 @@ Write all responses in %@." = "You help someone review a document open in Marked
 
 "search.placeholder" = "Search";
 
-"search.result.section" = "Section";
+"search.result.section"" = ""Seção"";
 
-"setting.additionalMathJaxConfig" = "Advanced MathJax configuration (JSON)";
+"setting.additionalMathJaxConfig" = "Configuração avançada do MathJax (JSON)";
 
-"setting.alphaLevel" = "Window opacity";
+"setting.alphaLevel"" = ""Opacidade da janela"";
 
-"setting.appsEditorNote" = "App picker";
+"setting.appsEditorNote" = "Seletor de aplicativos";
 
-"setting.appsEditorNote.body" = "Use Choose App buttons in legacy Apps preferences (⌥⌘,) to select external editors.";
+"setting.appsEditorNote.body" = "Use os botões Escolher App nas preferências legadas de Apps (⌥⌘,) para selecionar editores externos.";
 
 "setting.bottomPrintMargin" = "Bottom margin";
 
