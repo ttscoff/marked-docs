@@ -3981,49 +3981,49 @@ Write all responses in %@." = "You help someone review a document open in Marked
 
 "kbs.action.previewNav.focusVisibleSection" = "Dar foco à seção visível";
 
-"kbs.action.previewNav.historyBackForward" = "History back/forward";
+"kbs.action.previewNav.historyBackForward" = "Voltar/avançar no histórico";
 
-"kbs.action.previewNav.jumpToBottom" = "Ir para o fundo";
+"kbs.action.previewNav.jumpToBottom" = "Ir para o final";
 # EN: Jump to Bottom
 
 "kbs.action.previewNav.jumpToTop" = "Ir para o topo";
 # EN: Jump to Top
 
-"kbs.action.previewNav.navigateAllHeaders" = "Próximo cabeçalho";
+"kbs.action.previewNav.navigateAllHeaders" = "Navegar por todos os títulos";
 # EN: Navigate all headers
 
-"kbs.action.previewNav.navigateAllHighlights" = "Navigate all highlights";
+"kbs.action.previewNav.navigateAllHighlights" = "Navegar por todos os destaques";
 
-"kbs.action.previewNav.navigateH1H2Headers" = "Próximo cabeçalho H1/H2";
+"kbs.action.previewNav.navigateH1H2Headers" = "Navegar pelos títulos H1/H2";
 # EN: Navigate H1/H2 headers
 
-"kbs.action.previewNav.navigateTargetHighlights" = "Navigate target highlights";
+"kbs.action.previewNav.navigateTargetHighlights" = "Navegar pelos destaques alvo";
 
-"kbs.action.previewNav.nextPrevBookmarkNumeric" = "Próximo marcador (numérico)";
+"kbs.action.previewNav.nextPrevBookmarkNumeric" = "Marcador próximo/anterior (numérico)";
 # EN: Next/Prev bookmark (numeric)
 
-"kbs.action.previewNav.nextPrevBookmarkPageOrder" = "Próximo marcador (ordem das páginas)";
+"kbs.action.previewNav.nextPrevBookmarkPageOrder" = "Marcador próximo/anterior (ordem da página)";
 # EN: Next/Prev bookmark (page order)
 
-"kbs.action.previewNav.openFastSwitcher" = "Abra o switcher rápido";
+"kbs.action.previewNav.openFastSwitcher" = "Abrir o Alternador Rápido";
 # EN: Open fast switcher
 
-"kbs.action.previewNav.reverseAutoscroll" = "Rolagem automática reversa";
+"kbs.action.previewNav.reverseAutoscroll" = "Inverter a rolagem automática";
 # EN: Reverse auto-scroll
 
-"kbs.action.previewNav.scrollDownUp" = "Role para baixo";
+"kbs.action.previewNav.scrollDownUp" = "Rolar para baixo/para cima";
 # EN: Scroll down/up
 
-"kbs.action.previewNav.scrollFaster" = "Scroll faster";
+"kbs.action.previewNav.scrollFaster" = "Rolar mais rápido";
 
-"kbs.action.previewNav.scrollToBookmark" = "Scroll to bookmark";
+"kbs.action.previewNav.scrollToBookmark" = "Rolar até o marcador";
 
-"kbs.action.previewNav.showHideHelpHUD" = "Mostrar/ocultar ajuda HUD";
+"kbs.action.previewNav.showHideHelpHUD" = "Mostrar/ocultar o HUD de ajuda";
 # EN: Show/Hide Help HUD
 
-"kbs.action.previewNav.slowSpeedAutoscroll" = "Slow down/Speed up auto-scroll";
+"kbs.action.previewNav.slowSpeedAutoscroll" = "Diminuir/aumentar a velocidade da rolagem automática";
 
-"kbs.action.previewNav.zoomOverviewToggle" = "Zoom overview toggle";
+"kbs.action.previewNav.zoomOverviewToggle" = "Alternar a visão geral do zoom";
 
 "kbs.action.previousTab" = "Guia Anterior";
 # EN: Previous Tab
@@ -4034,30 +4034,30 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "kbs.action.quickOpen" = "Abertura rápida";
 # EN: Quick Open
 
-"kbs.action.quickToggles.criticMarkupAlways" = "CriticMarkup Sempre";
+"kbs.action.quickToggles.criticMarkupAlways" = "CriticMarkup sempre";
 # EN: CriticMarkup Always
 
-"kbs.action.quickToggles.idsOnHeadlines" = "IDs nas manchetes";
+"kbs.action.quickToggles.idsOnHeadlines" = "IDs nos títulos";
 # EN: IDs on Headlines
 
-"kbs.action.quickToggles.processInsideHTML" = "Processo dentro de HTML";
+"kbs.action.quickToggles.processInsideHTML" = "Processar dentro do HTML";
 # EN: Process Inside HTML
 
-"kbs.action.quickToggles.retainLineBreaks" = "Reter quebras de linha";
+"kbs.action.quickToggles.retainLineBreaks" = "Manter as quebras de linha";
 # EN: Retain Line Breaks
 
-"kbs.action.quickToggles.scrollToFirstEdit" = "Scroll to First Edit";
+"kbs.action.quickToggles.scrollToFirstEdit" = "Rolar até a primeira edição";
 
 "kbs.action.quickToggles.showDiffMarkers" = "Mostrar marcadores de diferença";
 # EN: Show Diff Markers
 
-"kbs.action.quickToggles.smartTypography" = "Tipografia Inteligente";
+"kbs.action.quickToggles.smartTypography" = "Tipografia inteligente";
 # EN: Smart Typography
 
-"kbs.action.quickToggles.stripMMDMetadata" = "Retirar metadados MMD";
+"kbs.action.quickToggles.stripMMDMetadata" = "Remover metadados MMD";
 # EN: Strip MMD Metadata
 
-"kbs.action.quickToggles.stripYAML" = "Tira YAML";
+"kbs.action.quickToggles.stripYAML" = "Remover YAML";
 # EN: Strip YAML
 
 "kbs.action.readabilityStatistics" = "Estatísticas de legibilidade";
@@ -4066,17 +4066,17 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "kbs.action.redo" = "Refazer";
 # EN: Redo
 
-"kbs.action.reloadPreview" = "Atualizar";
+"kbs.action.reloadPreview" = "Atualizar a pré-visualização";
 # EN: Reload Preview
 
-"kbs.action.reopenLast" = "Re-open Last";
+"kbs.action.reopenLast" = "Reabrir o último";
 
-"kbs.action.resetTextSize" = "Reset Text Size";
+"kbs.action.resetTextSize" = "Redefinir o tamanho do texto";
 
-"kbs.action.revealInFinder" = "Revelar no Finder";
+"kbs.action.revealInFinder" = "Mostrar no Finder";
 # EN: Reveal in Finder
 
-"kbs.action.saveClipboardPreview" = "Save Clipboard Preview";
+"kbs.action.saveClipboardPreview" = "Salvar a pré-visualização da área de transferência";
 
 "kbs.action.saveDOCX" = "Salvar DOCX";
 # EN: Save DOCX
@@ -4096,9 +4096,9 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "kbs.action.selectAll" = "Selecionar tudo";
 # EN: Select All
 
-"kbs.action.selectBuiltinStyle" = "Select Built-in Style";
+"kbs.action.selectBuiltinStyle" = "Selecionar estilo integrado";
 
-"kbs.action.selectCustomStyle" = "Select Custom Style";
+"kbs.action.selectCustomStyle" = "Selecionar estilo personalizado";
 
 "kbs.action.settings" = "Ajustes…";
 # EN: Settings
@@ -4106,11 +4106,11 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "kbs.action.showCommentsAndFootnotes" = "Mostrar comentários e notas de rodapé";
 # EN: Show Comments and Footnotes
 
-"kbs.action.showIncludedFileBoundaries" = "Show Boundaries of Included Files";
+"kbs.action.showIncludedFileBoundaries" = "Mostrar os limites dos arquivos incluídos";
 
-"kbs.action.showKeyboardShortcuts" = "Show Keyboard Shortcuts";
+"kbs.action.showKeyboardShortcuts" = "Mostrar atalhos de teclado";
 
-"kbs.action.showMarkdownReference" = "Show Markdown Reference";
+"kbs.action.showMarkdownReference" = "Mostrar a referência de Markdown";
 
 "kbs.action.showStatusBars" = "Mostrar barras de status";
 # EN: Show Status Bars
@@ -4121,179 +4121,179 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "kbs.action.styleStealer" = "Ladrão de estilo";
 # EN: Style Stealer
 
-"kbs.action.tocNav.clearSearchDismissTOC" = "Clear search/Dismiss TOC";
+"kbs.action.tocNav.clearSearchDismissTOC" = "Limpar a busca / fechar o sumário";
 
-"kbs.action.tocNav.openTOC" = "Open TOC";
+"kbs.action.tocNav.openTOC" = "Abrir o sumário";
 
-"kbs.action.tocNav.openTOCQuickSearch" = "Open TOC quick-search";
+"kbs.action.tocNav.openTOCQuickSearch" = "Abrir a busca rápida do sumário";
 
-"kbs.action.tocNav.openTOCSearchFocused" = "Open TOC with search focused";
+"kbs.action.tocNav.openTOCSearchFocused" = "Abrir o sumário com a busca em foco";
 
-"kbs.action.tocNav.scrollToSelection" = "Scroll to selection";
+"kbs.action.tocNav.scrollToSelection" = "Rolar até a seleção";
 
-"kbs.action.tocNav.selectFirstNextItem" = "Select first/next item";
+"kbs.action.tocNav.selectFirstNextItem" = "Selecionar o primeiro/próximo item";
 
-"kbs.action.tocNav.selectFirstSearchResult" = "Select first search result";
+"kbs.action.tocNav.selectFirstSearchResult" = "Selecionar o primeiro resultado da busca";
 
-"kbs.action.tocNav.selectPreviousItem" = "Select previous item";
+"kbs.action.tocNav.selectPreviousItem" = "Selecionar o item anterior";
 
-"kbs.action.toggleCustomProcessor" = "Toggle Custom Processor";
+"kbs.action.toggleCustomProcessor" = "Alternar o processador personalizado";
 
-"kbs.action.toggleFountainScrivenerComments" = "Toggle Fountain/Scrivener Comments";
+"kbs.action.toggleFountainScrivenerComments" = "Alternar comentários do Fountain/Scrivener";
 
-"kbs.action.toggleSourceView" = "Alternar visualização de origem";
+"kbs.action.toggleSourceView" = "Alternar a visualização do código-fonte";
 # EN: Toggle Source View
 
-"kbs.action.toggleTOC" = "Toggle Table of Contents";
+"kbs.action.toggleTOC" = "Alternar o sumário";
 
 "kbs.action.undo" = "Desfazer";
 # EN: Undo
 
-"kbs.action.useSelectionForFind" = "Usar seleção para localizar";
+"kbs.action.useSelectionForFind" = "Usar a seleção para localizar";
 # EN: Use Selection for Find
 
-"kbs.action.validateURLs" = "Validate URLs";
+"kbs.action.validateURLs" = "Validar URLs";
 
-"kbs.action.visualizeWordRepetition" = "Visualize a repetição de palavras";
+"kbs.action.visualizeWordRepetition" = "Visualizar a repetição de palavras";
 # EN: Visualize Word Repetition
 
 "kbs.caption.autoscroll" = "Rolagem automática";
 # EN: Autoscroll
 
-"kbs.caption.bookmarking" = "Marcador";
+"kbs.caption.bookmarking" = "Marcadores";
 # EN: Bookmarking
 
-"kbs.caption.misc" = "Misc";
+"kbs.caption.misc" = "Diversos";
 
 "kbs.caption.navigation" = "Navegação";
 # EN: Navigation
 
-"kbs.caption.proofreading" = "Proofreading";
+"kbs.caption.proofreading" = "Revisão";
 
-"kbs.caption.search" = "Buscar";
+"kbs.caption.search" = "Busca";
 # EN: Search
 
-"kbs.caption.tableOfContents" = "Índice";
+"kbs.caption.tableOfContents" = "Sumário";
 # EN: Table of Contents
 
-"kbs.header.function" = "Function";
+"kbs.header.function" = "Função";
 
-"kbs.header.shortcut" = "Shortcut";
+"kbs.header.shortcut" = "Atalho";
 
 "kbs.hud.addBookmark" = "Adicionar marcador";
 # EN: Add Bookmark
 
-"kbs.hud.addNumberedBookmark" = "Add Numbered Bookmark";
+"kbs.hud.addNumberedBookmark" = "Adicionar marcador numerado";
 
-"kbs.hud.advancedStatisticsFloating" = "Advanced Statistics Floating Panel";
+"kbs.hud.advancedStatisticsFloating" = "Painel flutuante de estatísticas avançadas";
 
-"kbs.hud.advancedStatisticsOverlay" = "Advanced Statistics Overlay";
+"kbs.hud.advancedStatisticsOverlay" = "Sobreposição de estatísticas avançadas";
 
 "kbs.hud.autoscroll" = "Rolagem automática";
 # EN: Autoscroll
 
-"kbs.hud.basicStatisticsDrawer" = "Basic Statistics (Drawer)";
+"kbs.hud.basicStatisticsDrawer" = "Estatísticas básicas (painel)";
 
-"kbs.hud.bookmarkNearestHeadline" = "Bookmark Nearest Headline";
+"kbs.hud.bookmarkNearestHeadline" = "Adicionar marcador ao título mais próximo";
 
-"kbs.hud.clearAllBookmarks" = "Limpar todos os favoritos";
+"kbs.hud.clearAllBookmarks" = "Limpar todos os marcadores";
 # EN: Clear All Bookmarks
 
-"kbs.hud.clearFocusedBookmark" = "Limpar marcador focado";
+"kbs.hud.clearFocusedBookmark" = "Limpar o marcador em foco";
 # EN: Clear Focused Bookmark
 
-"kbs.hud.closeOverlayDeselect" = "Close Overlay/Deselect Text";
+"kbs.hud.closeOverlayDeselect" = "Fechar a sobreposição / desmarcar o texto";
 
-"kbs.hud.cssElementSearch" = "Search For CSS Element";
+"kbs.hud.cssElementSearch" = "Buscar elemento CSS";
 
-"kbs.hud.cycleEditMarkers" = "Cycle Edit Markers Forward/Backward";
+"kbs.hud.cycleEditMarkers" = "Alternar entre marcadores de edição (avançar/voltar)";
 
-"kbs.hud.editCurrentFile" = "Edit Current File";
+"kbs.hud.editCurrentFile" = "Editar o arquivo atual";
 
-"kbs.hud.editVisibleIncludedFile" = "Edit Visible Included File";
+"kbs.hud.editVisibleIncludedFile" = "Editar o arquivo incluído visível";
 
-"kbs.hud.goToNextError" = "Go to Next Error";
+"kbs.hud.goToNextError" = "Ir para o próximo erro";
 
-"kbs.hud.goToPreviousError" = "Go to Previous Error";
+"kbs.hud.goToPreviousError" = "Ir para o erro anterior";
 
-"kbs.hud.navigateAllHeaders" = "Navigate All Headers";
+"kbs.hud.navigateAllHeaders" = "Navegar por todos os títulos";
 
-"kbs.hud.navigateAllHighlights" = "Navigate all highlights";
+"kbs.hud.navigateAllHighlights" = "Navegar por todos os destaques";
 
-"kbs.hud.navigateH1H2Headers" = "Navigate H1/H2 Headers";
+"kbs.hud.navigateH1H2Headers" = "Navegar pelos títulos H1/H2";
 
-"kbs.hud.navigateTargetHighlights" = "Navigate target highlights";
+"kbs.hud.navigateTargetHighlights" = "Navegar pelos destaques alvo";
 
-"kbs.hud.nextPrevBookmarkNumeric" = "Next/Prev Bookmark Numerically";
+"kbs.hud.nextPrevBookmarkNumeric" = "Marcador próximo/anterior (ordem numérica)";
 
-"kbs.hud.nextPrevBookmarkPageOrder" = "Next/Prev Bookmark in Page Order";
+"kbs.hud.nextPrevBookmarkPageOrder" = "Marcador próximo/anterior (ordem da página)";
 
-"kbs.hud.openFastSwitcher" = "Open \"Fast Switcher\"";
+"kbs.hud.openFastSwitcher" = "Abrir o \"Alternador Rápido\"";
 
-"kbs.hud.openGearMenu" = "Open Gear Menu";
+"kbs.hud.openGearMenu" = "Abrir o menu de engrenagem";
 
 "kbs.hud.playPauseAutoscroll" = "Reproduzir/pausar rolagem automática";
 # EN: Play/Pause Autoscroll
 
-"kbs.hud.quickActionsPalette" = "Quick Actions Palette";
+"kbs.hud.quickActionsPalette" = "Paleta de ações rápidas";
 
-"kbs.hud.readabilityStatisticsDrawer" = "Readability Statistics (Drawer)";
+"kbs.hud.readabilityStatisticsDrawer" = "Estatísticas de legibilidade (painel)";
 
-"kbs.hud.regexSearch" = "Regular Expression Search";
+"kbs.hud.regexSearch" = "Busca por expressão regular";
 
-"kbs.hud.revealCurrentFile" = "Reveal Current File in Finder";
+"kbs.hud.revealCurrentFile" = "Mostrar o arquivo atual no Finder";
 
-"kbs.hud.reverseAutoscroll" = "Rolagem automática reversa";
+"kbs.hud.reverseAutoscroll" = "Inverter a rolagem automática";
 # EN: Reverse Autoscroll
 
-"kbs.hud.scrollDownUp" = "Scroll Up/Down";
+"kbs.hud.scrollDownUp" = "Rolar para cima/para baixo";
 
-"kbs.hud.scrollFaster" = "Scroll Up/Down Faster";
+"kbs.hud.scrollFaster" = "Rolar para cima/para baixo mais rápido";
 
 "kbs.hud.search" = "Buscar";
 # EN: Search
 
-"kbs.hud.searchNextPrevious" = "Next/Previous Search Result";
+"kbs.hud.searchNextPrevious" = "Resultado da busca próximo/anterior";
 
-"kbs.hud.showCommentsSidebar" = "Show Comments Sidebar";
+"kbs.hud.showCommentsSidebar" = "Mostrar a barra lateral de comentários";
 
-"kbs.hud.showGrammarWithSpelling" = "Show Grammar with Spelling";
+"kbs.hud.showGrammarWithSpelling" = "Mostrar gramática com ortografia";
 
-"kbs.hud.showHideComments" = "Show/Hide Comments";
+"kbs.hud.showHideComments" = "Mostrar/ocultar comentários";
 
-"kbs.hud.showSpellingErrors" = "Show Spelling Errors";
+"kbs.hud.showSpellingErrors" = "Mostrar erros de ortografia";
 
-"kbs.hud.showStyleManager" = "Show Style Manager";
+"kbs.hud.showStyleManager" = "Mostrar o gerenciador de estilos";
 
-"kbs.hud.showStyleStealer" = "Show Style Stealer";
+"kbs.hud.showStyleStealer" = "Mostrar o Ladrão de estilo";
 
-"kbs.hud.slowSpeedAutoscroll" = "Speed up/Slow Down Autoscroll";
+"kbs.hud.slowSpeedAutoscroll" = "Aumentar/diminuir a velocidade da rolagem automática";
 
-"kbs.hud.tocOpenQuickSearch" = "Open TOC Quick-search";
+"kbs.hud.tocOpenQuickSearch" = "Abrir a busca rápida do sumário";
 
-"kbs.hud.tocScrollToSelection" = "Scroll To Selection";
+"kbs.hud.tocScrollToSelection" = "Rolar até a seleção";
 
-"kbs.hud.tocSelectFirstNext" = "Select First/next Item";
+"kbs.hud.tocSelectFirstNext" = "Selecionar o primeiro/próximo item";
 
-"kbs.hud.tocSelectFirstSearch" = "Select First Search Result";
+"kbs.hud.tocSelectFirstSearch" = "Selecionar o primeiro resultado da busca";
 
-"kbs.hud.toggleDiffMarkers" = "Toggle Diff Markers";
+"kbs.hud.toggleDiffMarkers" = "Alternar marcadores de diff";
 
-"kbs.hud.toggleSpeedRead" = "Toggle Speed Read";
+"kbs.hud.toggleSpeedRead" = "Alternar a Leitura Rápida";
 
 "kbs.hud.validateExternalLinks" = "Validar links externos";
 # EN: Validate External Links
 
-"kbs.nav.application" = "Application";
+"kbs.nav.application" = "Aplicativo";
 
-"kbs.nav.dingusEditor" = "Dingus Editor";
+"kbs.nav.dingusEditor" = "Editor do Dingus";
 
-"kbs.nav.previewNav" = "Preview Nav";
+"kbs.nav.previewNav" = "Navegação da pré-visualização";
 
-"kbs.nav.quickToggles" = "Alternações rápidas";
+"kbs.nav.quickToggles" = "Alternâncias rápidas";
 # EN: Quick Toggles
 
-"kbs.nav.tocNav" = "TOC Nav";
+"kbs.nav.tocNav" = "Navegação do sumário";
 
 "kbs.panelTitle" = "Atalhos de teclado";
 # EN: Keyboard Shortcuts
@@ -4309,13 +4309,13 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "0iO-Jd-3vX.title" = "Gerenciar estilos";
 # EN: Manage Styles
 
-"124.title" = "Abrir recentes";
+"124.title" = "Abrir Recentes";
 # EN: Open Recent
 
-"125.title" = "Abrir recentes";
+"125.title" = "Abrir Recentes";
 # EN: Open Recent
 
-"126.title" = "Apagar menu";
+"126.title" = "Limpar menu";
 # EN: Clear Menu
 
 "129.title" = "Ajustes…";
@@ -4333,7 +4333,7 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "136.title" = "Sair de Marked";
 # EN: Quit Marked
 
-"145.title" = "Ocultar outras";
+"145.title" = "Ocultar outros";
 # EN: Hide Others
 
 "150.title" = "Mostrar tudo";
@@ -4342,10 +4342,10 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "19.title" = "Janela";
 # EN: Window
 
-"195.title" = "Parar fala";
+"195.title" = "Parar de falar";
 # EN: Stop Speaking
 
-"196.title" = "Iniciar fala";
+"196.title" = "Começar a falar";
 # EN: Start Speaking
 
 "197.title" = "Copiar";
@@ -4360,7 +4360,7 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "1L3-bl-pki.title" = "Mostrar barras de título";
 # EN: Show Title Bars
 
-"1rJ-o9-D4P.title" = "Editar regras de Custom";
+"1rJ-o9-D4P.title" = "Editar regras personalizadas";
 # EN: Edit Custom Rules
 
 "203.title" = "Colar";
@@ -4375,10 +4375,10 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "20V-is-JeR.title" = "Próxima guia";
 # EN: Next Tab
 
-"211.title" = "Discurso";
+"211.title" = "Fala";
 # EN: Speech
 
-"212.title" = "Discurso";
+"212.title" = "Fala";
 # EN: Speech
 
 "215.title" = "Refazer";
@@ -4387,7 +4387,7 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "217.title" = "Editar";
 # EN: Edit
 
-"239.title" = "Janela de zoom";
+"239.title" = "Ampliar Janela";
 # EN: Zoom Window
 
 "24.title" = "Janela";
@@ -4416,7 +4416,7 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "493.title" = "Ajuda do Marked";
 # EN: Marked Help
 
-"5.title" = "Traga tudo para a frente";
+"5.title" = "Trazer tudo para a frente";
 # EN: Bring All to Front
 
 "56.title" = "Marked";
@@ -4426,25 +4426,25 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "58.title" = "Sobre o Marked";
 # EN: About Marked
 
-"5TI-U8-WHR.title" = "Custom Galeria de estilos";
+"5TI-U8-WHR.title" = "Galeria de estilos personalizados";
 # EN: Custom Style Gallery
 
-"5VQ-XV-9lF.title" = "Visualização de streaming";
+"5VQ-XV-9lF.title" = "Pré-visualização em Streaming";
 # EN: Streaming Preview
 
 "610.title" = "Reabrir o último arquivo";
 # EN: Reopen Last File
 
-"MkC-Ed-001.ibShadowedToolTip" = "Copie a fonte Markdown para a área de transferência";
+"MkC-Ed-001.ibShadowedToolTip" = "Copiar o código-fonte Markdown para a área de transferência";
 # EN: Copy Markdown source to the clipboard
 
 "MkC-Ed-001.title" = "Copiar Markdown";
 # EN: Copy Markdown
 
-"625.ibShadowedToolTip" = "Copie a fonte HTML para a área de transferência";
+"625.ibShadowedToolTip" = "Copiar o código-fonte HTML para a área de transferência";
 # EN: Copy HTML source to the clipboard
 
-"625.title" = "Copiar fonte HTML";
+"625.title" = "Copiar código-fonte HTML";
 # EN: Copy HTML Source
 
 "636.title" = "Zoom";
