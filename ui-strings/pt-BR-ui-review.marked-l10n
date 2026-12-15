@@ -1449,16 +1449,16 @@
 "Autoscroll" = "Rolagem automática";
 # EN: Autoscroll
 
-"Bookmarking" = "Marcador";
+"Bookmarking" = "Marcadores";
 # EN: Bookmarking
 
-"Clear All Bookmarks" = "Limpar todos os favoritos";
+"Clear All Bookmarks" = "Limpar todos os marcadores";
 # EN: Clear All Bookmarks
 
-"Clear Focused Bookmark" = "Limpar marcador focado";
+"Clear Focused Bookmark" = "Limpar marcador em foco";
 # EN: Clear Focused Bookmark
 
-"Display Current Included Filename" = "Exibir o nome do arquivo incluído no momento";
+"Display Current Included Filename" = "Exibir o nome do arquivo incluído atual";
 # EN: Display Current Included Filename
 
 "Display Mini Map" = "Exibir minimapa";
@@ -1467,10 +1467,10 @@
 "Focus Visible Section" = "Focar seção visível";
 # EN: Focus Visible Section
 
-"Jump to Bottom" = "Ir para o fundo";
+"Jump to Bottom" = "Ir para o final";
 # EN: Jump to Bottom
 
-"Jump to Top" = "Ir para o topo";
+"Jump to Top" = "Ir para o início";
 # EN: Jump to Top
 
 "Navigation" = "Navegação";
@@ -1482,16 +1482,16 @@
 "Next Bookmark (Page Order)" = "Próximo marcador (ordem das páginas)";
 # EN: Next Bookmark (Page Order)
 
-"Next CriticMarkup Change" = "Próxima alteração CriticMarkup";
+"Next CriticMarkup Change" = "Próxima alteração do CriticMarkup";
 # EN: Next CriticMarkup Change
 
 "Next Edit Marker" = "Próximo marcador de edição";
 # EN: Next Edit Marker
 
-"Next H1/H2 Header" = "Próximo cabeçalho H1/H2";
+"Next H1/H2 Header" = "Próximo título H1/H2";
 # EN: Next H1/H2 Header
 
-"Next Header" = "Próximo cabeçalho";
+"Next Header" = "Próximo título";
 # EN: Next Header
 
 "Next Highlight (All Types)" = "Próximo destaque (todos os tipos)";
@@ -1500,13 +1500,13 @@
 "Next Highlight Target" = "Próximo alvo de destaque";
 # EN: Next Highlight Target
 
-"Open Fast Switcher" = "Abra o switcher rápido";
+"Open Fast Switcher" = "Abrir o Alternador Rápido";
 # EN: Open Fast Switcher
 
-"Open Other…" = "Abra outro…";
+"Open Other…" = "Abrir Outro…";
 # EN: Open Other…
 
-"Open a file or folder" = "Abra um arquivo ou pasta";
+"Open a file or folder" = "Abrir um arquivo ou pasta";
 # EN: Open a file or folder
 
 "Play/Pause Autoscroll" = "Reproduzir/pausar rolagem automática";
@@ -1515,7 +1515,7 @@
 "Preview" = "Pré-visualização";
 # EN: Preview
 
-"Preview › %@" = "Visualização › %@";
+"Preview › %@" = "Pré-visualização › %@";
 # EN: Preview › %@
 
 "Previous Bookmark (Numeric)" = "Marcador anterior (numérico)";
@@ -1524,16 +1524,16 @@
 "Previous Bookmark (Page Order)" = "Marcador anterior (ordem das páginas)";
 # EN: Previous Bookmark (Page Order)
 
-"Previous CriticMarkup Change" = "Alteração anterior de CriticMarkup";
+"Previous CriticMarkup Change" = "Alteração anterior do CriticMarkup";
 # EN: Previous CriticMarkup Change
 
 "Previous Edit Marker" = "Marcador de edição anterior";
 # EN: Previous Edit Marker
 
-"Previous H1/H2 Header" = "Cabeçalho H1/H2 anterior";
+"Previous H1/H2 Header" = "Título H1/H2 anterior";
 # EN: Previous H1/H2 Header
 
-"Previous Header" = "Cabeçalho anterior";
+"Previous Header" = "Título anterior";
 # EN: Previous Header
 
 "Previous Highlight (All Types)" = "Destaque anterior (todos os tipos)";
@@ -1548,43 +1548,43 @@
 "Recent Documents" = "Documentos recentes";
 # EN: Recent Documents
 
-"Reverse Autoscroll" = "Rolagem automática reversa";
+"Reverse Autoscroll" = "Inverter rolagem automática";
 # EN: Reverse Autoscroll
 
-"Scroll Down" = "Role para baixo";
+"Scroll Down" = "Rolar para baixo";
 # EN: Scroll Down
 
-"Scroll Down Faster" = "Role para baixo mais rápido";
+"Scroll Down Faster" = "Rolar para baixo mais rápido";
 # EN: Scroll Down Faster
 
 "Scroll Up" = "Rolar para cima";
 # EN: Scroll Up
 
-"Scroll Up Faster" = "Role para cima mais rápido";
+"Scroll Up Faster" = "Rolar para cima mais rápido";
 # EN: Scroll Up Faster
 
 "Search" = "Buscar";
 # EN: Search
 
-"Search actions…" = "Ações de pesquisa…";
+"Search actions…" = "Buscar ações…";
 # EN: Search actions…
 
-"Search in Preview" = "Pesquisar na visualização";
+"Search in Preview" = "Buscar na pré-visualização";
 # EN: Search in Preview
 
-"Search open documents…" = "Pesquisar documentos abertos…";
+"Search open documents…" = "Buscar documentos abertos…";
 # EN: Search open documents…
 
-"Show/Hide Help HUD" = "Mostrar/ocultar ajuda HUD";
+"Show/Hide Help HUD" = "Mostrar/ocultar ajuda do HUD";
 # EN: Show/Hide Help HUD
 
 "Slow Down Autoscroll" = "Desacelerar a rolagem automática";
 # EN: Slow Down Autoscroll
 
-"Speed Up Autoscroll" = "Acelere a rolagem automática";
+"Speed Up Autoscroll" = "Acelerar a rolagem automática";
 # EN: Speed Up Autoscroll
 
-"Table of Contents" = "Índice";
+"Table of Contents" = "Sumário";
 # EN: Table of Contents
 
 "Toggle Pagination" = "Alternar paginação";
@@ -1599,7 +1599,7 @@
 "Window" = "Janela";
 # EN: Window
 
-"Window with %lu tabs" = "Janela com guias %lu";
+"Window with %lu tabs" = "Janela com %lu guias";
 # EN: Window with %lu tabs
 
 
@@ -1610,7 +1610,7 @@
 # Strings in this section: 59
 # Pre-filled from Marked/pt-BR.lproj. Edit values to fix inconsistencies; unchanged entries are left as-is on merge.
 
-"%@ section %ld of %ld…" = "%1$@ seção %2$ld de %3$ld…";
+"%@ section %ld of %ld…" = "%1$@, seção %2$ld de %3$ld…";
 # EN: %1$@ section %2$ld of %3$ld…
 
 "Analyzing" = "Analisando";
@@ -1625,7 +1625,7 @@
 "Apple Intelligence is not available right now." = "Apple Intelligence não está disponível no momento.";
 # EN: Apple Intelligence is not available right now.
 
-"Apple Intelligence is still preparing on this Mac. Try again shortly." = "Apple Intelligence ainda está se preparando neste Mac. Tente novamente em breve.";
+"Apple Intelligence is still preparing on this Mac. Try again shortly." = "Apple Intelligence ainda está em preparação neste Mac. Tente novamente em breve.";
 # EN: Apple Intelligence is still preparing on this Mac. Try again shortly.
 
 "Apple Intelligence requires macOS Tahoe or later." = "Apple Intelligence requer macOS Tahoe ou posterior.";
@@ -1637,7 +1637,7 @@
 "Ask About Document" = "Perguntar sobre o documento";
 # EN: Ask About Document
 
-"Building outline…" = "Esboço do edifício…";
+"Building outline…" = "Criando estrutura…";
 # EN: Building outline…
 
 "Cancel" = "Cancelar";
@@ -1646,10 +1646,10 @@
 "Cancelled." = "Cancelado.";
 # EN: Cancelled.
 
-"Copied Markdown." = "Copiado Markdown.";
+"Copied Markdown." = "Markdown copiado.";
 # EN: Copied Markdown.
 
-"Copied RTF." = "Copiado RTF.";
+"Copied RTF." = "RTF copiado.";
 # EN: Copied RTF.
 
 "Copied response." = "Resposta copiada.";
@@ -1661,10 +1661,10 @@
 "Copy response" = "Copiar resposta";
 # EN: Copy response
 
-"Copy response as Markdown" = "Copie a resposta como Markdown";
+"Copy response as Markdown" = "Copiar resposta como Markdown";
 # EN: Copy response as Markdown
 
-"Copy response as RTF" = "Copie a resposta como RTF";
+"Copy response as RTF" = "Copiar resposta como RTF";
 # EN: Copy response as RTF
 
 "Could not complete the request. %@" = "Não foi possível concluir a solicitação. %@";
@@ -1687,13 +1687,13 @@ Respond in the same language as the Question." = "Document text:\\n---\\n%1$@\\n
 "Done." = "Feito.";
 # EN: Done.
 
-"Enter a question first." = "Insira uma pergunta primeiro.";
+"Enter a question first." = "Digite uma pergunta primeiro.";
 # EN: Enter a question first.
 
 "Extracting key points…" = "Extraindo pontos-chave…";
 # EN: Extracting key points…
 
-"Finishing…" = "Acabamento…";
+"Finishing…" = "Finalizando…";
 # EN: Finishing…
 
 "Formatted" = "Formatado";
@@ -1710,16 +1710,16 @@ Respond in the same language as the Question." = "Document text:\\n---\\n%1$@\\n
 "No document text to analyze." = "Nenhum texto do documento para analisar.";
 # EN: No document text to analyze.
 
-"Outline" = "Contorno";
+"Outline" = "Estrutura";
 # EN: Outline
 
-"Outlining" = "Delineando";
+"Outlining" = "Criando estrutura";
 # EN: Outlining
 
 "Preparing" = "Preparando";
 # EN: Preparing
 
-"Produce a hierarchical outline of the document using Markdown headings and bullet points." = "Produza um esboço hierárquico do documento usando títulos Markdown e marcadores.";
+"Produce a hierarchical outline of the document using Markdown headings and bullet points." = "Produza uma estrutura hierárquica do documento usando títulos e itens com marcadores do Markdown.";
 # EN: Produce a hierarchical outline of the document using Markdown headings and bullet points.
 
 "Question: %@
@@ -1737,13 +1737,13 @@ Document text:
 %@" = "Section summaries:\\n\\n%@";
 # EN: Section summaries:\n\n%@
 
-"Select text in the preview first, or use Summarize Document." = "Selecione primeiro o texto na visualização ou use Resumir documento.";
+"Select text in the preview first, or use Summarize Document." = "Selecione primeiro o texto na pré-visualização ou use Resumir documento.";
 # EN: Select text in the preview first, or use Summarize Document.
 
-"Select text in the preview first." = "Selecione primeiro o texto na visualização.";
+"Select text in the preview first." = "Selecione primeiro o texto na pré-visualização.";
 # EN: Select text in the preview first.
 
-"Starting…" = "Começando…";
+"Starting…" = "Iniciando…";
 # EN: Starting…
 
 "Summaries and answers appear here, just above your question." = "Resumos e respostas aparecem aqui, logo acima da sua pergunta.";
@@ -1770,28 +1770,28 @@ Document text:
 "Summarizing selection…" = "Resumindo a seleção…";
 # EN: Summarizing selection…
 
-"Thinking…" = "Pensamento…";
+"Thinking…" = "Pensando…";
 # EN: Thinking…
 
-"This Mac does not support Apple Intelligence." = "Este Mac não oferece suporte a Apple Intelligence.";
+"This Mac does not support Apple Intelligence." = "Este Mac não é compatível com o Apple Intelligence.";
 # EN: This Mac does not support Apple Intelligence.
 
-"This document has no text to analyze." = "Este documento não possui texto para análise.";
+"This document has no text to analyze." = "Este documento não tem texto para analisar.";
 # EN: This document has no text to analyze.
 
-"This document is too large for a single request. Try selecting a smaller passage or ask a narrower question." = "Este documento é muito grande para uma única solicitação. Tente selecionar uma passagem menor ou faça uma pergunta mais restrita.";
+"This document is too large for a single request. Try selecting a smaller passage or ask a narrower question." = "Este documento é muito grande para uma única solicitação. Tente selecionar um trecho menor ou faça uma pergunta mais específica.";
 # EN: This document is too large for a single request. Try selecting a smaller passage or ask a narrower question.
 
-"Turn on Apple Intelligence in System Settings to use Ask About Document." = "Ative Apple Intelligence nas configurações do sistema para usar o Ask About Document.";
+"Turn on Apple Intelligence in System Settings to use Ask About Document." = "Ative o Apple Intelligence nos Ajustes do Sistema para usar Perguntar sobre o documento.";
 # EN: Turn on Apple Intelligence in System Settings to use Ask About Document.
 
-"Turn on Apple Intelligence in System Settings to use this feature." = "Ative Apple Intelligence nas configurações do sistema para usar este recurso.";
+"Turn on Apple Intelligence in System Settings to use this feature." = "Ative o Apple Intelligence nos Ajustes do Sistema para usar este recurso.";
 # EN: Turn on Apple Intelligence in System Settings to use this feature.
 
-"Uses on-device Apple Intelligence." = "Usa Apple Intelligence no dispositivo.";
+"Uses on-device Apple Intelligence." = "Usa o Apple Intelligence no dispositivo.";
 # EN: Uses on-device Apple Intelligence.
 
-"What's on your mind?" = "O que está em sua mente?";
+"What's on your mind?" = "Qual é a sua pergunta?";
 # EN: What's on your mind?
 
 "Write a cohesive summary of the full document in four to eight sentences." = "Escreva um resumo coeso do documento completo em quatro a oito frases.";
@@ -1849,7 +1849,7 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "0KC-Ac-0Sw.title" = "Desconto";
 # EN: Discount
 
-"0TU-06-h83.ibShadowedToolTip" = "Editar regras de Custom";
+"0TU-06-h83.ibShadowedToolTip" = "Editar Regras Personalizadas";
 # EN: Edit Custom Rules
 
 "0aN-Jh-IRH.title" = "Fonte:";
@@ -1857,7 +1857,7 @@ Write all responses in %@." = "You help someone review a document open in Marked
 
 "0ay-mp-wPl.title" = "12";
 
-"0do-zT-NUL.ibShadowedToolTip" = "Adicione a numeração da equação no lado esquerdo ou direito ou na equação";
+"0do-zT-NUL.ibShadowedToolTip" = "Adicionar numeração de equações à esquerda, à direita ou na equação";
 # EN: Add equation numbering on the left or right side or the equation
 
 "0rd-5d-52X.title" = "Atualizar";
@@ -1872,25 +1872,25 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "1017.title" = "Restaurar frases padrão";
 # EN: Restore Default Phrases
 
-"1018.title" = "Use o campo abaixo para criar uma lista de palavras ou frases – uma por linha – onde você poderia ter usado uma alternativa. Isso é comumente usado para capturar termos desatualizados. Somente correspondências completas (sem distinção entre maiúsculas e minúsculas) serão destacadas.";
+"1018.title" = "Use o campo abaixo para criar uma lista de palavras ou frases, uma por linha, para as quais você poderia ter usado uma alternativa. Isso costuma ser usado para identificar termos desatualizados. Somente correspondências exatas (sem distinção entre maiúsculas e minúsculas) serão destacadas.";
 # EN: Use the field below to create a list of words or phrases—one per line—where you could have used an alternative. This is commonly used to catch outdated terms. Only complete (case insensitive) matches will be highlighted.
 
-"1028.title" = "Use o campo abaixo para criar uma lista de palavras ou frases – uma por linha – que você gostaria de destacar por qualquer outro motivo. Somente correspondências completas (sem distinção entre maiúsculas e minúsculas) serão destacadas. Cercar com / para regex.";
+"1028.title" = "Use o campo abaixo para criar uma lista de palavras ou frases, uma por linha, que você queira destacar por qualquer outro motivo. Somente correspondências exatas (sem distinção entre maiúsculas e minúsculas) serão destacadas. Coloque entre barras (/) para usar regex.";
 # EN: Use the field below to create a list of words or phrases—one per line—that you'd like to highlight for any other reason. Only complete (case insensitive) matches will be highlighted. Surround with / for regex.
 
-"1119.title" = "Processe Markdown com:";
+"1119.title" = "Processar Markdown com:";
 # EN: Process Markdown with:
 
 "1172.title" = "Atualizar";
 # EN: Refresh
 
-"1193.title" = "Consulte Ajuda→Markdown Referência para obter informações sobre diferenças de sintaxe.";
+"1193.title" = "Consulte Ajuda → Referência de Markdown para informações sobre diferenças de sintaxe.";
 # EN: See Help→Markdown Reference for information on syntax differences.
 
-"1197.ibShadowedToolTip" = "Quando uma alteração for detectada, a janela desse documento ficará acima das outras janelas da sua área de trabalho sem ativar Marked. Não se aplica quando \"Trazer documento atualizado para frente\" trata apenas da visibilidade; ambos podem ser usados ​​juntos.";
+"1197.ibShadowedToolTip" = "Quando uma alteração for detectada, a janela desse documento ficará acima das outras janelas da área de trabalho sem ativar o Marked. Não se aplica quando \"Trazer documento atualizado para a frente\" cuida apenas da visibilidade; as duas opções podem ser usadas juntas.";
 # EN: When a change is detected, the window for that document will rise above other windows on your Desktop without activating Marked. Does not apply when "Bring updated document to front" handles visibility alone; both can be used together.
 
-"1198.title" = "Aumentar janela na atualização";
+"1198.title" = "Trazer janela para a frente ao atualizar";
 # EN: Raise window on update
 
 "1214.placeholderString" = "70";
@@ -1907,34 +1907,34 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "1223.title" = "Margens";
 # EN: Margins
 
-"1376.title" = "Índice";
+"1376.title" = "Sumário";
 # EN: Table of Contents
 
-"1377.ibShadowedToolTip" = "Use os menus suspensos para definir o marcador de item da lista para cada nível de recuo em um sumário";
+"1377.ibShadowedToolTip" = "Use os menus suspensos para definir o marcador dos itens da lista em cada nível de recuo do sumário.";
 # EN: Use the dropdowns to set the list item marker for each level of indentation in a table of contents
 
-"1378.title" = "Marcadores de nível do índice";
+"1378.title" = "Marcadores de nível do sumário";
 # EN: Table of contents level markers
 
-"1380.ibShadowedToolTip" = "Escolha o tipo de marcador para o nível de recuo raiz.";
+"1380.ibShadowedToolTip" = "Escolha o tipo de marcador para o nível de recuo principal.";
 # EN: Choose the type of bullet for root indentation level.
 
 "1382.title" = "OtherViews";
 
-"1383.title" = "EU.";
+"1383.title" = "I.";
 # EN: I.
 
-"1384.title" = "eu.";
+"1384.title" = "i.";
 # EN: i.
 
 "1385.title" = "1.";
 
 "1416.title" = "01.";
 
-"1417.title" = "UM.";
+"1417.title" = "A.";
 # EN: A.
 
-"1418.title" = "um.";
+"1418.title" = "a.";
 # EN: a.
 
 "1419.title" = "α.";
@@ -1958,20 +1958,20 @@ Write all responses in %@." = "You help someone review a document open in Marked
 
 "1429.title" = "α.";
 
-"1430.title" = "um.";
+"1430.title" = "a.";
 # EN: a.
 
-"1431.title" = "UM.";
+"1431.title" = "A.";
 # EN: A.
 
 "1432.title" = "01.";
 
 "1433.title" = "1.";
 
-"1434.title" = "eu.";
+"1434.title" = "i.";
 # EN: i.
 
-"1435.title" = "EU.";
+"1435.title" = "I.";
 # EN: I.
 
 "1436.ibShadowedToolTip" = "Escolha o tipo de marcador para o segundo nível de recuo.";
