@@ -2448,19 +2448,19 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "EKT-Mz-0qd.title" = "Helvetica";
 # EN: Helvetica
 
-"EKa-2z-nmh.title" = "Exportar configurações";
+"EKa-2z-nmh.title" = "Exportar Ajustes";
 # EN: Export Settings
 
-"Ed2-GZ-CNO.title" = "Use o campo abaixo para criar uma lista de palavras - uma por linha - que você gostaria de ignorar universalmente ao usar \"Visualizar repetição de palavras\".";
+"Ed2-GZ-CNO.title" = "Use o campo abaixo para criar uma lista de palavras, uma por linha, que você deseja ignorar universalmente ao usar \"Visualizar Repetição de Palavras\".";
 # EN: Use the field below to create a list of words—one per line—that you'd like universally ignore when using "Visualize Word Repetition."
 
-"EiQ-Gt-GvH.title" = "#Text é tag";
+"EiQ-Gt-GvH.title" = "#Text é uma tag";
 # EN: #Text is tag
 
-"Ejq-px-WuN.ibShadowedToolTip" = "Por padrão, as imagens hospedadas não são armazenadas em cache para permitir que as alterações sejam exibidas. Se estiver usando um host estático onde as imagens nunca serão alteradas, habilitar o cache ajudará a acelerar as atualizações da página.";
+"Ejq-px-WuN.ibShadowedToolTip" = "Por padrão, imagens hospedadas não são armazenadas em cache para que as alterações apareçam. Se você usa um host estático em que as imagens nunca mudam, ativar o cache acelera a atualização da página.";
 # EN: By default, hosted images are not cached to allow changes to show up. If using a static host where the images will never change, enabling caching will help speed up page refreshes.
 
-"Esj-1Y-RPS.title" = "Substitua regras horizontais por quebras de página";
+"Esj-1Y-RPS.title" = "Substituir linhas horizontais por quebras de página";
 # EN: Replace horizontal rules with page breaks
 
 "Ey6-97-BZ4.ibShadowedIsNilPlaceholder" = "Escolha o aplicativo";
@@ -2469,21 +2469,21 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "FH9-Kd-LRS.ibExternalAccessibilityDescription" = "Ativar minimapa";
 # EN: Enable mini map
 
-"FH9-Kd-LRS.ibExternalAccessibilityHelp" = "Gere um mapa visual do documento que aparece quando \"0\" é pressionado. Pode causar pequenos atrasos ao renderizar documentos grandes.";
+"FH9-Kd-LRS.ibExternalAccessibilityHelp" = "Gera um mapa visual do documento, exibido quando a tecla \"0\" é pressionada. Pode causar pequenos atrasos ao renderizar documentos grandes.";
 # EN: Generate a visual map of the document which shows up when "0" is pressed. May cause short delays when rendering large documents.
 
-"FH9-Kd-LRS.ibShadowedToolTip" = "Gere um mapa visual do documento que aparece quando \"0\" é pressionado. Pode causar pequenos atrasos ao renderizar documentos grandes.";
+"FH9-Kd-LRS.ibShadowedToolTip" = "Gera um mapa visual do documento, exibido quando a tecla \"0\" é pressionada. Pode causar pequenos atrasos ao renderizar documentos grandes.";
 # EN: Generate a visual map of the document which shows up when "0" is pressed. May cause short delays when rendering large documents.
 
 "Fat-NX-b5p.title" = "Item 2";
 
-"Ffw-Od-r8t.ibShadowedToolTip" = "Gere IDs de cabeçalho com base no conteúdo da tag h1-h6.";
+"Ffw-Od-r8t.ibShadowedToolTip" = "Gera IDs de título com base no conteúdo das tags h1-h6.";
 # EN: Generate header IDs based on contents of h1-h6 tag.
 
 "FiV-I8-zx2.ibShadowedIsNilPlaceholder" = "Escolha o aplicativo";
 # EN: Choose Application
 
-"Fk3-QS-gxA.title" = "MathJax Configuração";
+"Fk3-QS-gxA.title" = "Configuração do MathJax";
 # EN: MathJax Config
 
 "FpN-Rk-Lmh.title" = "Escolha o aplicativo";
@@ -2491,106 +2491,106 @@ Write all responses in %@." = "You help someone review a document open in Marked
 
 "GD3-4P-38f.title" = "MathJax";
 
-"GIa-J7-BXT.title" = "Sempre quebrar o código";
+"GIa-J7-BXT.title" = "Sempre quebrar linhas de código";
 # EN: Always wrap code
 
-"GxK-mf-f1J.title" = "Ajuda > Abra o log de depuração para visualizar a atividade";
+"GxK-mf-f1J.title" = "Ajuda > Abrir log de depuração para visualizar a atividade\n\n";
 # EN: Help > Open Debug Log to view activity\n\n
 
 "H0h-si-KPK.title" = "revelar no Finder";
 # EN: reveal in Finder
 
-"H5g-RT-nrc.ibShadowedToolTip" = "Por padrão, Marked carrega o último texto de pesquisa usado em qualquer outro aplicativo. Desmarque esta opção para ignorar esse texto.";
+"H5g-RT-nrc.ibShadowedToolTip" = "Por padrão, o Marked carrega o último texto de busca usado em qualquer outro aplicativo. Desmarque esta opção para ignorar esse texto.";
 # EN: By default, Marked loads the last search text used in any other application. Uncheck this to ignore that text.
 
-"H7Y-VM-OwA.ibShadowedToolTip" = "Adicione uma imagem ao cabeçalho. Coloque uma imagem neste poço para definir o logotipo. Isto é o que será usado se %logo aparecer nas strings de formato abaixo.";
+"H7Y-VM-OwA.ibShadowedToolTip" = "Adicione uma imagem ao cabeçalho. Arraste uma imagem para esta área para definir o logotipo. Ele será usado se %logo aparecer nas strings de formato abaixo.";
 # EN: Add an image to the header. Drop an image in this well to define the logo. This is what will be used if %logo appears in the format strings below.
 
-"HFr-db-GQM.ibExternalAccessibilityDescription" = "Exigir chave de comando";
+"HFr-db-GQM.ibExternalAccessibilityDescription" = "Exigir tecla Command";
 # EN: Require Command Key
 
-"HFr-db-GQM.ibExternalAccessibilityHelp" = "Exigir que a tecla de comando seja mantida pressionada ao clicar em um título para recolher/expandir";
+"HFr-db-GQM.ibExternalAccessibilityHelp" = "Exigir que a tecla Command seja mantida pressionada ao clicar em um título para recolher/expandir";
 # EN: Require that the command key be held when clicking a headline to collapse/expand
 
 "HFr-db-GQM.ibShadowedToolTip" = "Se esta opção estiver marcada, os títulos só serão recolhidos/expandidos quando clicados com a tecla Command pressionada.";
 # EN: If this is checked, headlines will only collapse/expand when clicked with the Command key held.
 
-"Hbd-2g-ruY.ibShadowedToolTip" = "Selecione um aplicativo para abrir quando uma imagem local for clicada com o botão direito e \"Editar imagem\" for selecionado.";
+"Hbd-2g-ruY.ibShadowedToolTip" = "Selecione um aplicativo para abrir quando uma imagem local for clicada com o botão direito do mouse e a opção \"Editar imagem\" for selecionada.";
 # EN: Select an application to open when a local image is right clicked and "Edit image" is selected.
 
-"HqO-s8-yX7.ibShadowedToolTip" = "Clique no campo de atalho para gravar uma tecla de atalho para abrir a paleta de ações";
+"HqO-s8-yX7.ibShadowedToolTip" = "Clique no campo de atalho para gravar um atalho de teclado para abrir a paleta de ações";
 # EN: Click the shortcut field to record a hotkey for opening the actions palette
 
-"I30-g4-XjK.ibShadowedToolTip" = "Ignorar bloquear texto citado na contagem de palavras";
+"I30-g4-XjK.ibShadowedToolTip" = "Ignorar texto de citação em bloco na contagem de palavras";
 # EN: Ignore block quoted text in word count
 
-"I4p-yl-edz.title" = "Comportamento de visualização:";
+"I4p-yl-edz.title" = "Comportamento da pré-visualização:";
 # EN: Preview behavior:
 
-"I5o-BY-DxZ.ibShadowedToolTip" = "Exibir metadados como palavras-chave e categorias como uma tabela na parte superior da visualização";
+"I5o-BY-DxZ.ibShadowedToolTip" = "Exibir metadados, como palavras-chave e categorias, como uma tabela na parte superior da pré-visualização";
 # EN: Display metadata like keywords and categories as a table at the top of the preview
 
 "IJn-41-e8h.title" = "seu aplicativo padrão";
 # EN: their default application
 
-"IQ8-Fj-4UY.ibShadowedToolTip" = "Incorpore mapas iThoughts X, Freemind e MindManager adicionados com sintaxe de inclusão de arquivo como diagramas Mermaid. Se for falso, use o Quick Look Preview quando disponível; caso contrário, um contorno Markdown.";
+"IQ8-Fj-4UY.ibShadowedToolTip" = "Incorpora mapas do iThoughts X, Freemind e MindManager, adicionados com a sintaxe de inclusão de arquivos, como diagramas Mermaid. Se desativado, usa a pré-visualização do Quick Look quando disponível; caso contrário, uma estrutura em Markdown.";
 # EN: Embed iThoughts X, Freemind, and MindManager maps added with file inclusion syntax as Mermaid diagrams. If false, use Quick Look Preview when available, otherwise a Markdown outline.
 
-"ITh-gm-46F.title" = "Use IDs de notas de rodapé aleatórios";
+"ITh-gm-46F.title" = "Usar IDs aleatórios de notas de rodapé";
 # EN: Use random footnote IDs
 
 "IVH-Jr-IkW.title" = "Usar formato strftime";
 # EN: Use strftime format
 
-"IZg-ti-hnv.title" = "Antes do primeiro semestre";
+"IZg-ti-hnv.title" = "Antes dos H1";
 # EN: Before H1s
 
-"IhI-cQ-v2U.title" = "Evite viúvas em manchetes e parágrafos";
+"IhI-cQ-v2U.title" = "Evitar viúvas em títulos e parágrafos";
 # EN: Prevent widows in headlines and paragraphs
 
-"JGR-Av-Wfn.ibShadowedToolTip" = "Quando um documento Scrivener for aberto em Marked, abra-o automaticamente também em Scrivener.";
+"JGR-Av-Wfn.ibShadowedToolTip" = "Quando um documento do Scrivener é aberto no Marked, abri-lo automaticamente também no Scrivener.";
 # EN: When a Scrivener document is opened in Marked, automatically open it in Scrivener as well.
 
-"JLp-l0-ioD.ibShadowedToolTip" = "Se marcada, as anotações feitas nos documentos Scrivener aparecerão destacadas na visualização. Desmarque para ocultar completamente.";
+"JLp-l0-ioD.ibShadowedToolTip" = "Se marcada, as anotações feitas nos documentos Scrivener aparecerão destacadas na pré-visualização. Desmarque para ocultá-las completamente.";
 # EN: If checked, annotations made in Scrivener documents will show up highlighted in the preview. Uncheck to hide completely.
 
-"JQY-Hw-HJ6.title" = "Blocos de código recuados";
+"JQY-Hw-HJ6.title" = "Blocos de código indentados";
 # EN: Indented code blocks
 
 "JZz-jb-ngW.title" = "Canto superior direito";
 # EN: Top Right
 
-"JcE-oV-hOM.title" = "Requer ⌘-clique";
+"JcE-oV-hOM.title" = "Exigir ⌘-clique";
 # EN: Require ⌘-click
 
 "Jol-Hz-xqH.title" = "Restaurar formatos padrão";
 # EN: Restore Default Formats
 
-"K8M-5m-vyf.ibShadowedToolTip" = "Defina como os novos documentos são abertos (em janelas, guias ou automático — respeitando as configurações globais do macOS)";
+"K8M-5m-vyf.ibShadowedToolTip" = "Define como os novos documentos são abertos (em janelas, guias ou automaticamente, respeitando os ajustes globais do macOS)";
 # EN: Define how new documents open (in windows, tabs, or automatic — respecting macOS global settings)
 
 "KH1-JN-s5N.title" = "Novos documentos são abertos em:";
 # EN: New documents open in:
 
-"KZ9-X7-6t5.ibShadowedToolTip" = "Converta o controle de alterações no Word para CriticMarkup no documento Markdown importado e converta CriticMarkup para controle de alterações do Word ao exportar DOCX";
+"KZ9-X7-6t5.ibShadowedToolTip" = "Converta o controle de alterações no Word para CriticMarkup no documento Markdown importado e converta CriticMarkup para controle de alterações do Word ao exportar para DOCX";
 # EN: Convert change tracking in Word to CriticMarkup in the imported Markdown document, and convert CriticMarkup to Word change tracking when exporting DOCX
 
-"KdO-n7-O3H.ibShadowedToolTip" = "Se marcada, os blocos de código sempre serão forçados a quebrar (em vez de rolar ou transbordar), independentemente das configurações do tema.";
+"KdO-n7-O3H.ibShadowedToolTip" = "Se marcada, os blocos de código sempre terão quebra de linha forçada (em vez de rolagem ou transbordamento), independentemente das configurações do tema.";
 # EN: If checked, code blocks will always be forced to wrap (instead of scrolling or overflowing) regardless of theme settings.
 
 "Kh0-Vf-5CX.title" = "a janela atual";
 # EN: the current window
 
-"KuU-LW-ujd.title" = "Coloque marcadores de notas de rodapé com colchetes";
+"KuU-LW-ujd.title" = "Colocar marcadores de notas de rodapé entre colchetes";
 # EN: Surround footnote markers with square brackets
 
-"KuV-0Q-4Pv.title" = "Estilize blocos textuais (código) como poesia";
+"KuV-0Q-4Pv.title" = "Estilizar blocos literais (código) como poesia";
 # EN: Style verbatim (code) blocks as poetry
 
 "L0D-Jd-N9X.title" = "Escolha o aplicativo";
 # EN: Choose App
 
-"LEm-ar-mkL.ibShadowedToolTip" = "Esmaeça a janela quando ela não estiver focada. Use o controle deslizante para definir a opacidade.";
+"LEm-ar-mkL.ibShadowedToolTip" = "Esmaecer a janela quando ela não estiver em foco. Use o controle deslizante para definir a opacidade.";
 # EN: Fade the window when it's not focused. Use the slider to set the opacity.
 
 "LUe-ZW-HZi.ibShadowedToolTip" = "Fonte a ser usada para cabeçalho e rodapé.";
@@ -2601,13 +2601,13 @@ Write all responses in %@." = "You help someone review a document open in Marked
 
 "LuR-pP-xeu.title" = "14";
 
-"M7o-ma-vSC.ibShadowedToolTip" = "Renderizar: nome: sintaxe como emoji GitHub";
+"M7o-ma-vSC.ibShadowedToolTip" = "Renderizar a sintaxe :name: como emoji do GitHub";
 # EN: Render :name: syntax as GitHub emoji
 
 "MDL-6U-a9Z.title" = "Cabeçalho";
 # EN: Header
 
-"MIS-0g-3Yg.ibShadowedToolTip" = "Defina o nível de registro a ser exibido. Se estiver usando o registro para enviar para suporte, defina como Todos.";
+"MIS-0g-3Yg.ibShadowedToolTip" = "Defina o nível de registro em log a exibir. Se estiver usando o log para enviar ao suporte, defina como Todos.";
 # EN: Define the level of logging to display. If using logging to submit for support, set this to All.
 
 "MK1-clr-ann.ibShadowedToolTip" = "Limpe o editor de anotações selecionado e mostre o seletor de aplicativos ao anotar imagens.";
@@ -2619,7 +2619,7 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "MK1-clr-txt.ibShadowedToolTip" = "Limpe o editor de texto selecionado e mostre o seletor de aplicativos durante a edição.";
 # EN: Clear the selected text editor and show the app picker when editing.
 
-"MKC-t1-NID.ibShadowedToolTip" = "Selecione um perfil de exportação para carregar predefinições. O perfil atual é o que é atualizado quando as configurações são alteradas.";
+"MKC-t1-NID.ibShadowedToolTip" = "Selecione um Perfil de Exportação para carregar predefinições. O perfil atual é atualizado quando os ajustes são alterados.";
 # EN: Select an Export Profile to load presests. The current Profile is what is updated when settings change.
 
 "MKc-Ft-Ctr.ibShadowedToolTip" = "Formatação para o centro do rodapé.";
@@ -2634,7 +2634,7 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "MKc-Hd-LblC.title" = "Centro superior";
 # EN: Top Center
 
-"MdN-sr-Pc8.ibShadowedToolTip" = "Extensão padrão para arquivos vinculados ao wiki. Se estiver definido, você pode omitir a extensão de um [[link wiki]].";
+"MdN-sr-Pc8.ibShadowedToolTip" = "Extensão padrão para arquivos com links wiki. Se definida, você pode omitir a extensão de um [[link wiki]].";
 # EN: Default extension for wiki-linked files. If this is set, you can omit the extension from a [[wiki link]].
 
 "MeS-Nh-evV.title" = "Remover antes de renderizar";
@@ -2643,10 +2643,10 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "Mf6-wk-Yq2.title" = "Estilo padrão:";
 # EN: Default style:
 
-"MhT-dx-CLj.title" = "Sempre abra novos documentos no modo de revisão";
+"MhT-dx-CLj.title" = "Sempre abrir novos documentos no modo de revisão";
 # EN: Always open new documents in proofing mode
 
-"Mlj-LN-4UN.title" = "Mostrar contagem de caracteres";
+"Mlj-LN-4UN.title" = "Mostrar contagem de caracteres em vez disso";
 # EN: Show character count instead
 
 "Mp7-hK-lJh.title" = "9";
@@ -2654,31 +2654,31 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "NjU-jW-Kzx.title" = "Notas de rodapé/citações";
 # EN: Footnotes/Citations
 
-"Njg-0h-h1v.title" = "Documentos Scrivener, Fountain, Word e CriticMarkup";
+"Njg-0h-h1v.title" = "Documentos do Scrivener, Fountain, Word e CriticMarkup";
 # EN: Scrivener, Fountain, Word, and CriticMarkup documents
 
 "Nm6-SK-AuG.ibShadowedToolTip" = "Quando habilitado, Marked observará o arquivo CSS atual em busca de alterações no disco, auxiliando na edição de estilo personalizado e no desenvolvimento web.";
 # EN: When this is enabled, Marked will watch the current CSS file for disk changes, aiding in custom style editing and web development.
 
-"NrG-bn-91R.title" = "Fronteira:";
+"NrG-bn-91R.title" = "Borda:";
 # EN: Border:
 
 "NsQ-wV-kdZ.title" = "Rodapé";
 # EN: Footer
 
-"O5N-R0-dHn.ibShadowedToolTip" = "As tags recebem um estilo especial e ficam ocultas quando a opção \"Mostrar comentários\" está desabilitada.";
+"O5N-R0-dHn.ibShadowedToolTip" = "As tags recebem um estilo especial e ficam ocultas quando \"Mostrar Comentários\" está desativado.";
 # EN: Tags receive special styling, and are hidden when "Show Comments" is disabled.
 
-"O8o-5s-Qjg.title" = "Marte";
+"O8o-5s-Qjg.title" = "MarsEdit:";
 # EN: MarsEdit:
 
-"Oi5-Z5-rJa.title" = "Habilite CriticMarkup automaticamente";
+"Oi5-Z5-rJa.title" = "Ativar o CriticMarkup automaticamente";
 # EN: Enable CriticMarkup automatically
 
 "Omh-HV-uOd.ibShadowedToolTip" = "Defina a opacidade de uma janela de fundo translúcida";
 # EN: Set the opacity of a translucent background window
 
-"OsX-xc-G6C.title" = "Abrir paleta de ações:";
+"OsX-xc-G6C.title" = "Abrir a paleta de ações:";
 # EN: Open Action Palette:
 
 "OuF-Ny-wbW.title" = "Erros e avisos";
@@ -2687,10 +2687,10 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "OxR-5f-L0P.title" = "Destaque de sintaxe";
 # EN: Syntax highlighting
 
-"P68-Ab-P9o.ibShadowedToolTip" = "Inclua e carregue KaTeX para exibir equações LaTeX/MathML. Mais rápido que MathJax, mas com menos recursos.";
+"P68-Ab-P9o.ibShadowedToolTip" = "Incluir e carregar o KaTeX para exibir equações LaTeX/MathML. Mais rápido que o MathJax, mas com menos recursos.";
 # EN: Include and load KaTeX for displaying LaTeX/MathML equations. Faster than MathJax but with fewer features.
 
-"PCa-hl-R5C.title" = "Equações numéricas ativadas";
+"PCa-hl-R5C.title" = "Numerar equações em";
 # EN: Number equations on
 
 "PJB-9U-ID9.title" = "Ignorar";
@@ -2701,7 +2701,7 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "PO1-MV-JTk.title" = "processador";
 # EN: processor
 
-"PSf-q5-RfW.title" = "Configurações de importação";
+"PSf-q5-RfW.title" = "Importar Ajustes";
 # EN: Import Settings
 
 "Phg-rJ-VPT.title" = "Gerenciar estilos";
@@ -2710,43 +2710,43 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "Ppc-Il-MIm.title" = "Editar CSS";
 # EN: Edit CSS
 
-"Q5F-mw-2vJ.title" = "Limite a largura do texto na visualização para:";
+"Q5F-mw-2vJ.title" = "Limitar a largura do texto na pré-visualização a:";
 # EN: Limit text width in Preview to:
 
 "Q60-Vq-7a6.title" = "Deslocamento da numeração de páginas:";
 # EN: Page numbering offset:
 
-"QbK-bc-clJ.title" = "Visualize apenas estas extensões:";
+"QbK-bc-clJ.title" = "Pré-visualizar apenas estas extensões:";
 # EN: Only preview these extensions:
 
-"Qc9-WE-2sr.ibShadowedToolTip" = "Incluir MathJax do pacote local (v3)";
+"Qc9-WE-2sr.ibShadowedToolTip" = "Incluir o MathJax do pacote local (v3)";
 # EN: Include MathJax from local bundle (v3)
 
 "Qc9-WE-2sr.title" = "Local";
 
-"Qi0-3X-zug.ibShadowedToolTip" = "Se marcada, as anotações feitas nos documentos Scrivener aparecerão destacadas na visualização. Desmarque para ocultar completamente.";
+"Qi0-3X-zug.ibShadowedToolTip" = "Se marcada, as anotações feitas nos documentos Scrivener aparecerão destacadas na pré-visualização. Desmarque para ocultá-las completamente.";
 # EN: If checked, annotations made in Scrivener documents will show up highlighted in the preview. Uncheck to hide completely.
 
-"QmQ-of-AsC.ibShadowedToolTip" = "Ignore o título do primeiro nível do documento ao usar H1s como quebras de página.";
+"QmQ-of-AsC.ibShadowedToolTip" = "Ignorar o primeiro título de nível um do documento ao usar os H1 como quebras de página.";
 # EN: Ignore the first level-one headline in the document when using H1s as page breaks.
 
-"Qz7-4r-MXY.ibShadowedToolTip" = "Ignorar bloquear texto citado na contagem de palavras";
+"Qz7-4r-MXY.ibShadowedToolTip" = "Ignorar texto de citação em bloco na contagem de palavras";
 # EN: Ignore block quoted text in word count
 
-"RGW-BJ-5Zj.title" = "Gere citações e pontuação tipograficamente corretas";
+"RGW-BJ-5Zj.title" = "Gerar aspas e pontuação tipograficamente corretas";
 # EN: Generate typographically correct quotes and punctuation
 
 "RL3-oF-r0C.title" = "Leanpub/GitBook:";
 
-"RTI-D2-a9q.ibShadowedToolTip" = "Incluir MathJax da Rede de Distribuição de Conteúdo (v3) (requer conexão com a Internet)";
+"RTI-D2-a9q.ibShadowedToolTip" = "Incluir o MathJax da rede de distribuição de conteúdo (CDN) (v3) (requer conexão com a internet)";
 # EN: Include MathJax from Content Distribution Network (v3) (requires intenret connection)
 
 "RTI-D2-a9q.title" = "CDN";
 
-"RTW-vf-ycw.ibShadowedToolTip" = "Conceda acesso total ao disco para Marked. Isso pode ajudar na execução de processadores personalizados e permitir o funcionamento de links Wiki e carregamento de imagens sem a necessidade de solicitar permissões. Este botão exibirá instruções para acessar Configurações do sistema->Privacidade e segurança->Acesso total ao disco.";
+"RTW-vf-ycw.ibShadowedToolTip" = "Conceda acesso total ao disco ao Marked. Isso pode ajudar na execução de processadores personalizados e permitir o funcionamento de links wiki e o carregamento de imagens sem solicitar permissões. Este botão exibirá instruções para acessar Ajustes do Sistema > Privacidade e Segurança > Acesso Total ao Disco.";
 # EN: Grant full disk access to Marked. This can help with running custom processors and allow functioning of Wiki Links and image loading without having to request permissions. This button will display instructions for accessing System Settings->Privacy & Security->Full Disk Access.
 
-"RVc-RV-blW.title" = "Editor de anotação/marcação de imagem:";
+"RVc-RV-blW.title" = "Editor de anotação/marcação de imagens:";
 # EN: Image annotation/markup editor:
 
 "RYg-nX-enl.title" = "Inferior Esquerdo";
@@ -2764,82 +2764,82 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "Rgj-wK-JAZ.title" = "Abaixo do cabeçalho";
 # EN: Below Header
 
-"S9C-5F-fjM.ibShadowedToolTip" = "Esta opção evita que os títulos da próxima seção apareçam na parte inferior de uma página sem sucesso no conteúdo";
+"S9C-5F-fjM.ibShadowedToolTip" = "Esta opção impede que os títulos da próxima seção apareçam no fim de uma página sem conteúdo em seguida.";
 # EN: This option prevents headlines for the next section from appearing at the bottom of a page without succeeding content
 
-"S9S-ig-vSU.title" = "Mostrar todos os marcadores de comparação";
+"S9S-ig-vSU.title" = "Mostrar todos os marcadores de diff";
 # EN: Show all diff markers
 
 "S9e-pQ-ucC.title" = "Modo escuro";
 # EN: Dark Mode
 
-"SFF-15-E3P.ibShadowedToolTip" = "Selecione um aplicativo para abrir quando uma imagem local for clicada com o botão direito e \"Editar imagem\" for selecionado.";
+"SFF-15-E3P.ibShadowedToolTip" = "Selecione um aplicativo para abrir quando uma imagem local for clicada com o botão direito do mouse e a opção \"Editar imagem\" for selecionada.";
 # EN: Select an application to open when a local image is right clicked and "Edit image" is selected.
 
-"SGK-88-OvM.title" = "Mapas mentais e contornos:";
+"SGK-88-OvM.title" = "Mapas mentais e estruturas:";
 # EN: Mind Maps and Outlines:
 
-"SMh-60-p6C.title" = "Incluir o título da postagem como título H1";
+"SMh-60-p6C.title" = "Incluir o título da publicação como título H1";
 # EN: Include post title as H1 Headline
 
-"SWA-N0-eSk.ibShadowedToolTip" = "Gerenciar predefinições de perfil de exportação";
+"SWA-N0-eSk.ibShadowedToolTip" = "Gerenciar predefinições do Perfil de Exportação";
 # EN: Manage Export Profile presets
 
-"Scr-Cm-Md1.ibShadowedToolTip" = "Quando nenhum documento de metadados estiver presente, acrescente Título e Autor das configurações de compilação do projeto Scrivener.";
+"Scr-Cm-Md1.ibShadowedToolTip" = "Quando não houver documento de metadados, acrescentar no início o título e o autor dos ajustes de compilação do projeto do Scrivener.";
 # EN: When no metadata document is present, prepend Title and Author from the Scrivener project's compile settings.
 
-"Scr-Cm-Md2.title" = "Adicionar metadados de compilação (título, autor) quando ausentes";
+"Scr-Cm-Md2.title" = "Adicionar metadados de compilação (título, autor) quando estiverem ausentes";
 # EN: Add compile metadata (title, author) when missing
 
-"Sdx-KR-dGL.ibShadowedToolTip" = "Mostre a contagem de palavras (e o botão de estatísticas) na barra inferior da janela de visualização.";
+"Sdx-KR-dGL.ibShadowedToolTip" = "Mostrar a contagem de palavras (e o botão de estatísticas) na barra inferior da janela de pré-visualização.";
 # EN: Show word count (and statistics button) in the bottom bar of the preview window.
 
-"SiX-cw-FAe.title" = "Detectar e estilizar texto RTL";
+"SiX-cw-FAe.title" = "Detectar e aplicar estilo a texto RTL";
 # EN: Detect and style RTL text
 
-"Sre-H2-Wzk.title" = "Artigo 3";
+"Sre-H2-Wzk.title" = "Item 3";
 # EN: Item 3
 
-"T9h-aY-5E3.title" = "Ative o Outline para extensões:";
+"T9h-aY-5E3.title" = "Ativar a estrutura para as extensões:";
 # EN: Enable Outline for extensions:
 
-"TNs-O2-x5B.title" = "Habilitar popovers de links";
+"TNs-O2-x5B.title" = "Ativar popovers de links";
 # EN: Enable link popovers
 
-"TPp-Ke-U9k.title" = "Use o estilo APA";
+"TPp-Ke-U9k.title" = "Usar estilo APA";
 # EN: Use APA Style
 
 "TcW-Xs-Ysi.ibExternalAccessibilityDescription" = "Role para editar";
 # EN: Scroll to edit
 
-"TcW-Xs-Ysi.ibExternalAccessibilityHelp" = "Ao atualizar a visualização, Marked pode determinar onde o documento foi alterado e rolar automaticamente até ele. Use os botões de opção para escolher se a primeira ou a última edição será direcionada.";
+"TcW-Xs-Ysi.ibExternalAccessibilityHelp" = "Ao atualizar a pré-visualização, o Marked pode determinar onde o documento foi alterado e rolar automaticamente até esse ponto. Use os botões de opção para escolher se a primeira ou a última edição será o destino da rolagem.";
 # EN: When updating the preview, Marked can determine where the document changed and automatically scroll to it. Use the radio buttons to choose whether the first or last edit is targeted.
 
-"TcW-Xs-Ysi.ibShadowedToolTip" = "Ao atualizar a visualização, Marked pode determinar onde o documento foi alterado e rolar automaticamente até ele. Use os botões de opção para escolher se a primeira ou a última edição será direcionada.";
+"TcW-Xs-Ysi.ibShadowedToolTip" = "Ao atualizar a pré-visualização, o Marked pode determinar onde o documento foi alterado e rolar automaticamente até esse ponto. Use os botões de opção para escolher se a primeira ou a última edição será o destino da rolagem.";
 # EN: When updating the preview, Marked can determine where the document changed and automatically scroll to it. Use the radio buttons to choose whether the first or last edit is targeted.
 
 "Tmj-K9-Wme.ibShadowedToolTip" = "Coloque notas de rodapé (se houver) em sua própria página, no final do documento impresso.";
 # EN: Put footnotes (if any) on their own page at the end of the printed document.
 
-"Tqt-fq-FsL.title" = "Incluir títulos de documentos como manchetes";
+"Tqt-fq-FsL.title" = "Incluir os títulos dos documentos como títulos";
 # EN: Include document titles as headlines
 
 "U3r-q6-mHL.title" = "Ocorrências mínimas para considerar uma repetição:";
 # EN: Minimum occurrences to consider a repeat:
 
-"U7q-wI-xVS.title" = "Analise estatísticas de legibilidade";
+"U7q-wI-xVS.title" = "Analisar estatísticas de legibilidade";
 # EN: Analyze readability statistics
 
-"U8g-ad-L13.title" = "Selecione o logotipo";
+"U8g-ad-L13.title" = "Selecionar logotipo";
 # EN: Select Logo
 
-"UFU-6X-tIJ.title" = "Novos documentos usam custom:";
+"UFU-6X-tIJ.title" = "Novos documentos usam personalizado:";
 # EN: New documents use custom:
 
-"UKR-2T-kb6.ibShadowedToolTip" = "Por padrão, Marked imprimirá/exportará com fundo branco. Se quiser incluir cores de fundo e imagens de temas personalizados, habilite esta opção.";
+"UKR-2T-kb6.ibShadowedToolTip" = "Por padrão, o Marked imprimirá/exportará com fundo branco. Se quiser incluir cores de fundo e imagens de temas personalizados, ative esta opção.";
 # EN: By default Marked will print/export with a white background. If you want to include background colors and images from custom themes, enable this option.
 
-"UN9-2r-shh.title" = "Use ⌥⌘E para abrir o editor padrão.";
+"UN9-2r-shh.title" = "Usar ⌥⌘E para abrir o editor padrão.";
 # EN: Use ⌥⌘E to open default editor.
 
 "URP-XW-mRF.title" = "Feito";
@@ -2856,73 +2856,73 @@ Write all responses in %@." = "You help someone review a document open in Marked
 
 "VXI-JI-yLT.title" = "200";
 
-"Vgw-RR-opt.title" = "Variáveis ​​disponíveis:";
+"Vgw-RR-opt.title" = "Variáveis disponíveis:";
 # EN: Variables available:
 
-"Vpb-AA-dA9.title" = "Claro";
+"Vpb-AA-dA9.title" = "Limpar";
 # EN: Clear
 
-"Vvh-pv-YEe.title" = "Habilitar suporte Leanpub";
+"Vvh-pv-YEe.title" = "Ativar suporte ao Leanpub";
 # EN: Enable Leanpub support
 
 "Vxy-KJ-QGj.title" = "Somente se o idioma for especificado";
 # EN: Only if language specified
 
-"W8i-Kd-FGD.title" = "Visualização de sincronização e rolagem de origem";
+"W8i-Kd-FGD.title" = "Sincronizar a rolagem da pré-visualização e do código-fonte";
 # EN: Sync preview and source scroll
 
-"WMu-Ng-C1G.ibShadowedToolTip" = "Respeite as quebras de linha no texto do parágrafo, substituindo por quebras rígidas em vez de concatenar com a linha anterior.";
+"WMu-Ng-C1G.ibShadowedToolTip" = "Respeitar as quebras de linha no texto dos parágrafos, substituindo-as por quebras forçadas em vez de concatená-las à linha anterior.";
 # EN: Respect line breaks in paragraph text, replacing with hard breaks instead of concatenating with the previous line.
 
-"WOj-Fg-hnd.ibShadowedToolTip" = "Incorpore arquivos OmniOutliner (.ooutline) como diagramas Mermaid. Se desativado, os arquivos OmniOutlineir incluídos na sintaxe include serão renderizados como Markdown listas/checklists.";
+"WOj-Fg-hnd.ibShadowedToolTip" = "Incorporar arquivos do OmniOutliner (.ooutline) como diagramas Mermaid. Se desativado, os arquivos do OmniOutliner incluídos com a sintaxe de inclusão serão renderizados como listas/listas de tarefas em Markdown.";
 # EN: Embed OmniOutliner (.ooutline) files as Mermaid diagrams. If disabled, OmniOutlineir files included with include syntax will be rendered as Markdown lists/checklists.
 
-"Wcb-ed-SyD.title" = "Renderize ~text~ como sublinhado";
+"Wcb-ed-SyD.title" = "Renderizar ~text~ como sublinhado";
 # EN: Render ~text~ as underscore
 
-"Wif-YO-AUc.title" = "Manchetes recolhem seções";
+"Wif-YO-AUc.title" = "Títulos recolhem seções";
 # EN: Headlines collapse sections
 
 "Wkh-0o-sjb.title" = "Imprimir/PDF:";
 # EN: Print/PDF:
 
-"WpI-FN-1um.title" = "Renderizar GitHub :emoji:";
+"WpI-FN-1um.title" = "Renderizar :emoji: do GitHub";
 # EN: Render GitHub :emoji:
 
-"WtW-MJ-k53.ibShadowedToolTip" = "Selecione um aplicativo para abrir quando uma imagem local for clicada com o botão direito e \"Editar imagem\" for selecionado.";
+"WtW-MJ-k53.ibShadowedToolTip" = "Selecione um aplicativo para abrir quando uma imagem local for clicada com o botão direito do mouse e a opção \"Editar imagem\" for selecionada.";
 # EN: Select an application to open when a local image is right clicked and "Edit image" is selected.
 
-"X4i-G8-Z34.ibShadowedToolTip" = "Se desmarcada, a primeira página não imprimirá um cabeçalho.";
+"X4i-G8-Z34.ibShadowedToolTip" = "Se desmarcada, a primeira página será impressa sem cabeçalho.";
 # EN: If unchecked, the first page will not print a header.
 
 "X9J-Tv-1N2.title" = "Acima do rodapé";
 # EN: Above Footer
 
-"XeI-Ez-OJE.ibShadowedToolTip" = "Desative a análise de legibilidade (índice Gunning Fog, tempo de leitura, etc.). Se seus documentos forem grandes o suficiente para causar \"rodas giratórias\" prolongadas durante a carga, essa provavelmente é a causa.";
+"XeI-Ez-OJE.ibShadowedToolTip" = "Desativar a análise de legibilidade (índice Gunning-Fog, tempo de leitura etc.). Se os seus documentos forem grandes o suficiente para causar longos períodos do cursor giratório ao carregar, essa provavelmente é a causa.";
 # EN: Disable readability analysis (Gunning Fog index, reading time, etc.). If your documents are large enough to cause extended "spinning wheels" on load, this is likely the cause.
 
-"XzC-mD-IIK.ibShadowedToolTip" = "Offset aplicado à numeração de páginas: 0 para numerar a primeira página “1”. 1 para iniciar a numeração da página em 2, -1 para tornar a segunda página a página 1.";
+"XzC-mD-IIK.ibShadowedToolTip" = "Deslocamento aplicado à numeração de páginas: 0 para numerar a primeira página como “1”; 1 para iniciar a numeração na página 2; -1 para que a segunda página seja a página 1.";
 # EN: Offset applied to page numbering: 0 to number the first page "1". 1 to start page numbering at 2, -1 to make the second page page 1.
 
-"Xzn-6O-vFG.ibShadowedToolTip" = "Incorpore arquivos OPML como diagramas Mermaid. Se desativado, os arquivos OPML incluídos com a sintaxe include serão renderizados como listas Markdown.";
+"Xzn-6O-vFG.ibShadowedToolTip" = "Incorporar arquivos OPML como diagramas Mermaid. Se desativado, os arquivos OPML incluídos com a sintaxe de inclusão serão renderizados como listas em Markdown.";
 # EN: Embed OPML files as Mermaid diagrams. If disabled, OPML files included with include syntax will be rendered as Markdown lists.
 
-"Y6m-B7-bA2.title" = "Custom Regras";
+"Y6m-B7-bA2.title" = "Regras Personalizadas";
 # EN: Custom Rules
 
-"YKB-Zl-d5d.ibShadowedToolTip" = "Selecione um editor de texto para receber o documento atual ao digitar ⌘⌥E.";
+"YKB-Zl-d5d.ibShadowedToolTip" = "Selecione um editor de texto para receber o documento atual ao pressionar ⌘⌥E.";
 # EN: Select a text editor to receive the current document when you type ⌘⌥E.
 
-"YQ3-UW-R5s.ibShadowedToolTip" = "Interprete arquivos denominados SUMMARY.md como arquivos de índice para documentação do GitBook.";
+"YQ3-UW-R5s.ibShadowedToolTip" = "Interpretar arquivos chamados SUMMARY.md como arquivos de índice da documentação do GitBook.";
 # EN: Interpret files named SUMMARY.md as index files for GitBook documentation.
 
-"YWC-gr-yeu.ibShadowedToolTip" = "Se marcado, os temas podem causar agrupamento em blocos de pré-código. Se um tema não fornecer encapsulamento, blocos de código transbordantes se estenderão para fora da tela. Se desmarcado, o estouro horizontal sempre rolará.";
+"YWC-gr-yeu.ibShadowedToolTip" = "Se marcada, os temas podem aplicar quebra de linha dentro de blocos pre>code. Se um tema não oferecer quebra de linha, os blocos de código que excederem a largura se estenderão para fora da tela. Se desmarcada, o excedente horizontal sempre terá rolagem.";
 # EN: If checked, themes are allowed to cause wrapping within pre>code blocks. If a theme doesn't provide wrapping, overflowing code blocks will extend off the screen. If unchecked, horizontal overflow will always scroll.
 
 "YXS-n3-wSV.title" = "Renderização:";
 # EN: Rendering:
 
-"Ymy-c6-Yb7.title" = "OPML arquivos";
+"Ymy-c6-Yb7.title" = "Arquivos OPML";
 # EN: OPML files
 
 "Yrs-be-jLg.title" = "Incorporar imagens ao copiar HTML";
@@ -2934,16 +2934,16 @@ Write all responses in %@." = "You help someone review a document open in Marked
 "Z9r-Qa-Pnl.ibShadowedToolTip" = "Fonte a ser usada para cabeçalho e rodapé.";
 # EN: Font to use for header and footer.
 
-"Zol-ww-fJ4.ibShadowedToolTip" = "As tags recebem um estilo especial e ficam ocultas quando a opção \"Mostrar comentários\" está desabilitada.";
+"Zol-ww-fJ4.ibShadowedToolTip" = "As tags recebem um estilo especial e ficam ocultas quando \"Mostrar Comentários\" está desativado.";
 # EN: Tags receive special styling, and are hidden when "Show Comments" is disabled.
 
-"a2v-00-Rwj.ibShadowedToolTip" = "Formato de data usando formatação strftime.";
+"a2v-00-Rwj.ibShadowedToolTip" = "Formato de data com formatação strftime.";
 # EN: Date format using strftime formatting.
 
-"aEa-mI-GYx.ibShadowedToolTip" = "Adicionar panorâmica (arrastar) e zoom (⌘-rolar)";
+"aEa-mI-GYx.ibShadowedToolTip" = "Adicionar panorâmica (arrastar) e zoom (⌘-rolagem)";
 # EN: Add panning (drag) and zooming (⌘-scroll)
 
-"aMd-UD-exr.ibShadowedToolTip" = "Quando ativado, copiar HTML para a área de transferência irá procurar imagens locais e codificá-las em Base64 para incluí-las como URLs de dados no código-fonte";
+"aMd-UD-exr.ibShadowedToolTip" = "Quando ativado, ao copiar HTML para a área de transferência, o Marked procurará imagens locais e as codificará em Base64 para incluí-las como URLs de dados no código-fonte.";
 # EN: When enabled, copying HTML to the clipboard will scan for local images and Base64 encode them to include as data urls in the source code
 
 "aQJ-xH-0Q0.title" = "Mostrar marcador de edição mais recente";
