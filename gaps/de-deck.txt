@@ -132,6 +132,21 @@ A paragraph that starts with `^` is a speaker note. The caret and one following 
 
 A line that is only `. . .` pauses before the next block. A line that is only `[.build-lists: notFirst]` (or `true`, `false`, or `all`) sets list building for that slide. The last such line on the slide wins, and the line is not shown. A line that begins with `[fit]` followed by a space scales that line to the width of the content column.
 
+## Slide colors [slide-colors]
+
+A slide can set its own colors with lines that are only a command in square brackets. The lines are not shown, and the last one for a key wins.
+
+| Line | Effect |
+| --- | --- |
+| `[.alt]` | Uses the alternate palette of the current theme, so the slide stands out from the rest of the deck. Each theme has its own, in light and dark. |
+| `[.background: #102030]` | Sets the slide's background. |
+| `[.color: #ffffff]` | Sets the text color. |
+| `[.accent: #ff8800]` | Sets the accent used for the rule under a title, bullets, links, and the quote bar. |
+
+Colors are `#rgb` or `#rrggbb`. A value that is not a color is ignored. If you set a background without a text color, the text becomes white or near black, whichever is easier to read. The accent is never guessed, so a slide with only a custom background keeps the theme's accent, which may not read well on it. Explicit lines override the alt palette, so `[.alt]` with `[.accent: #00ff00]` is the alt colors with a green accent.
+
+The colors apply to that slide only, including its tile in the overview and its preview in the presenter window. Lines inside a fenced code block are left alone.
+
 ## Transitions [transitions]
 
 A transition animates the move from one slide to the next. Set one for the whole deck with `transition:` in the command block or front matter, and override it for one slide with a line that is only `[.transition: push]`. The line is not shown, and the last one on the slide wins. `[.transition: none]` turns transitions off for that slide.
@@ -276,6 +291,21 @@ Ship status, then the ask.
 Ein Absatz, der mit `^` beginnt, ist eine Sprechernotiz. Das Caret und ein folgendes Leerzeichen werden entfernt. Notizen dürfen an beliebiger Stelle der Folie stehen und erscheinen in dieser Reihenfolge. Sie sind nicht Teil der Folie.
 
 Eine Zeile, die nur aus `. . .` besteht, legt vor dem nächsten Block eine Pause ein. Eine Zeile, die nur aus `[.build-lists: notFirst]` (oder `true`, `false` oder `all`) besteht, legt den Listenaufbau für diese Folie fest. Die letzte solche Zeile auf der Folie gilt, und die Zeile wird nicht angezeigt. Eine Zeile, die mit `[fit]` gefolgt von einem Leerzeichen beginnt, wird auf die Breite der Inhaltsspalte skaliert.
+
+## Folienfarben [slide-colors]
+
+Eine Folie kann eigene Farben festlegen, mit Zeilen, die nur aus einem Befehl in eckigen Klammern bestehen. Die Zeilen werden nicht angezeigt, und die letzte Zeile für einen Schlüssel gilt.
+
+| Zeile | Wirkung |
+| --- | --- |
+| `[.alt]` | Verwendet die alternative Palette des aktuellen Themas, damit sich die Folie vom Rest des Decks abhebt. Jedes Thema hat eine eigene, jeweils für hell und dunkel. |
+| `[.background: #102030]` | Legt den Hintergrund der Folie fest. |
+| `[.color: #ffffff]` | Legt die Textfarbe fest. |
+| `[.accent: #ff8800]` | Legt die Akzentfarbe fest, die für die Linie unter einem Titel, Aufzählungszeichen, Links und den Zitatbalken verwendet wird. |
+
+Farben sind `#rgb` oder `#rrggbb`. Ein Wert, der keine Farbe ist, wird ignoriert. Legen Sie einen Hintergrund ohne Textfarbe fest, wird der Text weiß oder fast schwarz, je nachdem, was sich besser lesen lässt. Der Akzent wird nie erraten. Eine Folie mit nur einem eigenen Hintergrund behält deshalb den Akzent des Themas, der darauf möglicherweise schlecht lesbar ist. Ausdrückliche Zeilen überschreiben die Alt-Palette: `[.alt]` zusammen mit `[.accent: #00ff00]` ergibt die Alt-Farben mit grünem Akzent.
+
+Die Farben gelten nur für diese Folie, auch für ihre Kachel in der Übersicht und ihre Vorschau im Referentenfenster. Zeilen in einem umzäunten Codeblock bleiben unverändert.
 
 ## Übergänge [transitions]
 
