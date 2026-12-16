@@ -1,0 +1,499 @@
+# Help translation gap — de — Deck.md
+# Feature: Deck (slides), overview, transitions, Scroll to Edit in a deck
+# Generated: 2026-12-14
+#
+# A German machine-translated draft of the new page, and the short mentions
+# around it, is already on this branch so help can be built before this
+# review. Please correct that German. Do not machine-overwrite the rest of
+# the finished pages.
+#
+# Return: PR to ttscoff/marked-docs with the corrected German files.
+
+=== LOCATION 1 ===
+File: de/Deck.md (new page, draft already on main)
+Also update: de/config.yaml (page entry after Teleprompter; draft already on main)
+
+=== ENGLISH TARGET ===
+# <%= @title %>
+
+Deck turns a Markdown document into slides in the preview. Breaks, speaker notes, and builds use the same syntax as Deckset and Pandoc. Marked still runs the document's current processor, including a custom processor. The deck theme belongs to the mode. It is not in the style menu, and the document's style returns when you leave.
+
+## Entering Deck [entering-deck]
+
+Choose {% appmenu Preview, Deck %}. If a file begins with `deck: true` and that document has no saved choice, it opens in Deck. A choice you already made for the document wins over the file. `deck: false` keeps Deck off only when there is no saved choice.
+
+Marked remembers whether Deck was on, which slide you were on, and whether you turned on [Scroll to Edit](#deck-scroll-to-edit) for the deck, for each document. The slide is remembered by the line where it starts. If you quit during Present, the next launch opens in rehearsal, not in Present.
+
+Deck is unavailable for an HTML preview. If the deck theme cannot be loaded, Deck stays off and the status bar says the deck theme could not be loaded.
+
+Choose **Deck** again, or click **Exit** on the band, to leave. If Present is running, it ends first. Leaving restores the document style and enables the style menu.
+
+## Rehearsal [rehearsal]
+
+The preview shows one slide in a 16:9 frame, or 4:3 when the file says `ratio: 4:3`. The frame is letterboxed on a dark stage and scaled to fit. A band along the bottom shows **Deck**, the slide count (`3 / 12`), previous and next chevrons, an overview button, the theme and appearance menus, a play button for **Present**, and **Exit**. Hover over a button to see its name. Speaker notes for the current slide sit in that band and scroll. If the slide is taller than the frame, the band shows **Overflow**. The audience view does not.
+
+The style menu is dimmed while Deck is on, and style changes are ignored. Your document's saved style is unchanged.
+
+When the preview is first responder:
+
+- {% kbd right %}, {% kbd down %}, {% kbd space %}, or {% kbd pgdn %}: next step, then the next slide.
+- {% kbd left %}, {% kbd up %}, or {% kbd pgup %}: previous step. From the first step of a slide, this shows the previous slide fully built.
+- {% kbd o %}: open the [slide overview](#overview). {% kbd o %} or {% kbd esc %} closes it again.
+- {% kbd e %} and {% kbd shift E %}: next and previous slide with an edit, when [Scroll to Edit](#deck-scroll-to-edit) is on for the deck.
+- {% kbd esc %} does not leave Deck.
+
+Those keys keep their usual meaning while you are typing in the source editor or another text field.
+
+If [CriticMarkup](CriticMarkup.html) is on, Deck shows the accepted text for the whole time the mode is on. Leaving restores the view you were using. That temporary choice is not saved as your CriticMarkup setting.
+
+A save during rehearsal rebuilds the deck and stays on the slide that contains the stored line.
+
+### Slide overview [overview]
+
+Press {% kbd o %} or click the overview button on the band to see every slide as a tile, in the current theme and appearance. The slide you are on has its number highlighted. The arrow keys move the outline, {% kbd home %} and {% kbd end %} jump to the first and last tile, and {% kbd return %} or {% kbd space %} goes to the outlined slide. You can also click a tile. Press {% kbd o %} or {% kbd esc %}, or click outside the tiles, to close the overview without moving.
+
+If at least two slides start with a level-1 heading (`# Title`), the overview groups the tiles into sections. Each section has a header with its heading text and slide count, and starts on a new row. Slides before the first `# ` slide sit in an unlabeled group at the top. Click a header to go to that section's first slide. Press {% kbd [ %} or {% kbd ] %} to move the outline to the previous or next section, and the up and down arrows carry on into the neighboring section. To get useful sections, use a `#` heading on the slide that opens each part of your talk, and use `##` or smaller on the slides inside it. A deck that puts `#` on every slide gets a header for every slide.
+
+The overview works in rehearsal and in the presenter view, which has its own overview button. In the presenter view, choosing a slide moves the audience screen too. The audience screen never shows it.
+
+### Scroll to Edit in a deck [deck-scroll-to-edit]
+
+Choose **Scroll to Edit** from the preview's right-click menu or the menu bar while Deck is on to turn it on for the deck. After each save, the deck then jumps to the slide with the first edit, or the last edit if Settings reverses the diff order. Press {% kbd e %} to go to the next slide with an edit and {% kbd shift E %} to go back. Both wrap around at the ends. The slide you land on is shown fully built.
+
+The deck uses the same edit markers as the normal preview. Turn on **Show all diff markers** in {% prefspane Preview %} to have a marker, and so a stop for {% kbd e %}, on every slide that changed. Scroll to Edit for the deck is separate from Scroll to Edit for the normal preview, and it is off by default. It is saved with the document, so it is still on when you open the file again. Edit markers are never drawn on a slide. In Present, the deck does not jump and {% kbd e %} does nothing.
+
+## Present [present]
+
+**Present** is the play button on the band, and in the Preview menu as **Present Deck**. The menu item is available only while Deck is on.
+
+With two or more displays, the audience sees the frame on the other display, with no notes and no band. Your document window stays where it is and shows the notes, the next slide, a timer, and the slide count. On the last slide the next-slide area says **End**. The timer starts when Present begins. Click the timer to reset it. Click the audience frame or the next-slide thumbnail to advance. Clicking the notes does not advance.
+
+With one display, the document window fills the screen with the audience frame. Notes, the band, and the timer hide. {% kbd esc %} leaves Present and returns to rehearsal. It does not leave Deck. {% kbd esc %} does nothing while a text field is focused.
+
+If the audience display disconnects, the audience window closes and the presentation continues on the one display you still have.
+
+A save during Present does not change what the audience sees. The presenter shows **Updated** when a new version is ready. Accept it to rebuild both views and stay on the slide that contains the stored line. Leaving Present applies a pending rebuild as you return to rehearsal.
+
+## Themes and appearance [themes]
+
+Deck has six themes: **Standard**, **League**, **Night**, **Solarized**, **Paper**, and **Dracula**. Each has a light and a dark appearance, and you choose the two separately. **Automatic** follows your Mac and changes with it, even during a presentation.
+
+You can set them in four places. From strongest to weakest:
+
+1. {% appmenu Preview, Deck Theme %} and {% appmenu Preview, Deck Appearance %}, or the two pop-up menus in the band while you rehearse. Marked remembers the choice for that document. Choose **Document Default** to clear it.
+2. `theme:` and `appearance:` in the file.
+3. **Default deck theme** and **Default deck appearance** in {% prefspane Preview %}.
+4. Standard, with the appearance that follows your Mac.
+
+The theme and the appearance are resolved on their own, so picking a dark appearance leaves the theme from the file alone. The old `theme: light` and `theme: dark` still work and mean Standard in that appearance. An `appearance:` line in the same file wins over them. A change applies at once to the preview and to the audience screen, and keeps you on the same slide.
+
+## Writing slides [writing-slides]
+
+A slide break is a line that is only `---`, with a blank line above and below, outside a fenced code block. A `---` without those blank lines stays a horizontal rule. Fenced code is never a break, a note, or a command. A document with no breaks is one slide. An empty slide is dropped.
+
+Commands sit at the top of the file, one per line, with no blank line between them. A blank line ends the block. The same keys are read from YAML front matter when Marked has already removed that block.
+
+| Command | Values |
+|---|---|
+| `deck` | `true` or `false` |
+| `build-lists` | `true`, `false`, `all` (the same as `true`), or `notFirst` |
+| `ratio` | `16:9` or `4:3` |
+| `theme` | `standard`, `league`, `night`, `solarized`, `paper`, or `dracula` |
+| `appearance` | `light`, `dark`, or `auto` |
+| `transition` | `none`, `fade`, `push`, `cover`, `zoom`, or `star` |
+
+Values are compared without case sensitivity. An unknown value is ignored. Defaults are deck off unless the menu turned it on, lists not building, 16:9, the Standard theme, an appearance that follows the system, and no transition. A line with any other key ends the command block and stays in the slide.
+
+```markdown
+deck: true
+build-lists: true
+ratio: 16:9
+theme: league
+appearance: dark
+transition: fade
+
+# Quarterly review
+
+Ship status, then the ask.
+
+^ Open by thanking the support crew.
+
+---
+
+## Where we are
+
+- Preview is solid
+- Export profiles need a pass
+
+^ Pause after the first bullet.
+```
+
+A paragraph that starts with `^` is a speaker note. The caret and one following space are removed. Notes may sit anywhere in the slide and appear in that order. They are not part of the slide.
+
+A line that is only `. . .` pauses before the next block. A line that is only `[.build-lists: notFirst]` (or `true`, `false`, or `all`) sets list building for that slide. The last such line on the slide wins, and the line is not shown. A line that begins with `[fit]` followed by a space scales that line to the width of the content column.
+
+## Slide colors [slide-colors]
+
+A slide can set its own colors with lines that are only a command in square brackets. The lines are not shown, and the last one for a key wins.
+
+| Line | Effect |
+| --- | --- |
+| `[.alt]` | Uses the alternate palette of the current theme, so the slide stands out from the rest of the deck. Each theme has its own, in light and dark. |
+| `[.background: #102030]` | Sets the slide's background. |
+| `[.color: #ffffff]` | Sets the text color. |
+| `[.accent: #ff8800]` | Sets the accent used for the rule under a title, bullets, links, and the quote bar. |
+
+Colors are `#rgb` or `#rrggbb`. A value that is not a color is ignored. If you set a background without a text color, the text becomes white or near black, whichever is easier to read. The accent is never guessed, so a slide with only a custom background keeps the theme's accent, which may not read well on it. Explicit lines override the alt palette, so `[.alt]` with `[.accent: #00ff00]` is the alt colors with a green accent.
+
+The colors apply to that slide only, including its tile in the overview and its preview in the presenter window. Lines inside a fenced code block are left alone.
+
+## Transitions [transitions]
+
+A transition animates the move from one slide to the next. Set one for the whole deck with `transition:` in the command block or front matter, and override it for one slide with a line that is only `[.transition: push]`. The line is not shown, and the last one on the slide wins. `[.transition: none]` turns transitions off for that slide.
+
+| Name | Motion |
+|---|---|
+| `fade` | The old slide fades out to show the new one. |
+| `push` | The new slide pushes the old one out to the left. |
+| `cover` | The new slide slides in over the old one. |
+| `zoom` | The old slide grows and fades while the new one settles in. |
+| `star` | A star wipe. The new slide opens through a growing five-point star. Going back, the star closes over the slide you leave. A joke, but it works. |
+
+A slide's transition is the one used when you arrive at it. Going back plays the motion in reverse, using the transition of the slide you are leaving. Each takes about 0.4 seconds. List builds and pauses do not animate, and neither does entering Deck, a rebuild after a save, or jumping to a line. Both screens animate during Present. With Reduce motion turned on in System Settings, slides switch at once.
+
+## Layout [layout]
+
+Title-like slides are centered: one heading, or one heading plus one paragraph of 240 characters or fewer, a single blockquote, or a single image. Every other slide is top-aligned, with lists, code, and tables left-aligned.
+
+Pictures and video stay inside the slide. An image or a clip on its own fills the frame without cropping, and one under a heading or beside a line of text takes the room that is left. Use a Markdown image tag for a picture. A video works the same way: when the file is a known video type (`mp4`, `m4v`, `mov`, `webm`, or `ogv`), `![](clip.mp4)` becomes a video player in Deck, and your Markdown stays as it is. An HTML `<video>` tag works too. A video is a build step. Move forward once to play it, and the next forward step stops it and moves on, so you never have to click the player. Moving back rewinds the clip, and a clip also stops when you leave its slide. In the presenter view the clip plays muted, and the next-slide area reads "Play video" before it starts. Keep the files in a folder next to the document and link them with relative paths.
+
+When list building is on, items appear in source order. `notFirst` leaves the first item visible and builds the rest. A `. . .` pause is its own step, and a list after that pause still builds item by item.
+
+## Other modes [other-modes]
+
+Starting Deck turns off Book Mode, Teleprompter, Reading Mode, and Speed Read. Turning any of those on leaves Deck first.
+
+=== GERMAN APPLIED (draft on main; please correct) ===
+# <%= @title %>
+
+Deck verwandelt ein Markdown-Dokument in der Vorschau in Folien. Umbrüche, Sprechernotizen und Aufbauschritte verwenden dieselbe Syntax wie Deckset und Pandoc. Marked führt weiterhin den aktuellen Prozessor des Dokuments aus, auch einen benutzerdefinierten Prozessor. Das Deck-Thema gehört zum Modus. Es steht nicht im Stilmenü, und der Stil des Dokuments kehrt zurück, sobald Sie den Modus verlassen.
+
+## Deck aufrufen [entering-deck]
+
+Wählen Sie {% appmenu Vorschau, Deck %}. Beginnt eine Datei mit `deck: true` und hat das Dokument keine gespeicherte Auswahl, wird es in Deck geöffnet. Eine Auswahl, die Sie bereits für das Dokument getroffen haben, hat Vorrang vor der Datei. `deck: false` hält Deck nur dann ausgeschaltet, wenn keine gespeicherte Auswahl vorhanden ist.
+
+Marked merkt sich für jedes Dokument, ob Deck eingeschaltet war, auf welcher Folie Sie waren und ob Sie [Zur Bearbeitung scrollen](#deck-scroll-to-edit) für das Deck aktiviert haben. Die Folie wird anhand der Zeile gespeichert, in der sie beginnt. Wenn Sie Marked während Present beenden, öffnet sich beim nächsten Start die Probeansicht, nicht Present.
+
+Deck ist für eine HTML-Vorschau nicht verfügbar. Kann das Deck-Thema nicht geladen werden, bleibt Deck ausgeschaltet, und die Statusleiste meldet, dass das Deck-Thema nicht geladen werden konnte.
+
+Wählen Sie erneut **Deck** oder klicken Sie in der Leiste auf **Exit**, um den Modus zu verlassen. Läuft gerade Present, wird es zuerst beendet. Beim Verlassen wird der Stil des Dokuments wiederhergestellt und das Stilmenü wieder aktiviert.
+
+## Probeansicht [rehearsal]
+
+Die Vorschau zeigt eine Folie in einem 16:9-Rahmen oder in 4:3, wenn die Datei `ratio: 4:3` angibt. Der Rahmen wird mit Letterbox-Rändern auf einer dunklen Bühne dargestellt und passend skaliert. Eine Leiste am unteren Rand zeigt **Deck**, die Folienanzahl (`3 / 12`), Pfeile für vorherige und nächste Folie, eine Übersichtsschaltfläche, die Menüs für Thema und Erscheinungsbild, eine Wiedergabetaste für **Present** und **Exit**. Bewegen Sie den Mauszeiger über eine Schaltfläche, um ihren Namen zu sehen. Die Sprechernotizen der aktuellen Folie stehen in dieser Leiste und lassen sich scrollen. Ist die Folie höher als der Rahmen, zeigt die Leiste **Overflow** an. Die Publikumsansicht zeigt das nicht.
+
+Das Stilmenü ist abgeblendet, solange Deck eingeschaltet ist, und Stiländerungen werden ignoriert. Der gespeicherte Stil Ihres Dokuments bleibt unverändert.
+
+Wenn die Vorschau den Fokus hat:
+
+- {% kbd right %}, {% kbd down %}, {% kbd space %} oder {% kbd pgdn %}: nächster Schritt, danach die nächste Folie.
+- {% kbd left %}, {% kbd up %} oder {% kbd pgup %}: vorheriger Schritt. Vom ersten Schritt einer Folie aus zeigt das die vorherige Folie vollständig aufgebaut.
+- {% kbd o %}: die [Folienübersicht](#overview) öffnen. {% kbd o %} oder {% kbd esc %} schließt sie wieder.
+- {% kbd e %} und {% kbd shift E %}: nächste und vorherige Folie mit einer Änderung, wenn [Zur Bearbeitung scrollen](#deck-scroll-to-edit) für das Deck aktiviert ist.
+- {% kbd esc %} verlässt Deck nicht.
+
+Diese Tasten behalten ihre übliche Bedeutung, während Sie im Quelltext-Editor oder in einem anderen Textfeld tippen.
+
+Ist [CriticMarkup](CriticMarkup.html) aktiviert, zeigt Deck die gesamte Zeit über, in der der Modus aktiv ist, den akzeptierten Text. Beim Verlassen wird die zuvor verwendete Ansicht wiederhergestellt. Diese vorübergehende Auswahl wird nicht als Ihre CriticMarkup-Einstellung gespeichert.
+
+Ein Sichern während der Probeansicht baut das Deck neu auf und bleibt auf der Folie, die die gespeicherte Zeile enthält.
+
+### Folienübersicht [overview]
+
+Drücken Sie {% kbd o %} oder klicken Sie in der Leiste auf die Übersichtsschaltfläche, um alle Folien als Kacheln zu sehen, im aktuellen Thema und Erscheinungsbild. Bei der aktuellen Folie ist die Nummer hervorgehoben. Mit den Pfeiltasten bewegen Sie die Umrandung, {% kbd home %} und {% kbd end %} springen zur ersten und letzten Kachel, und {% kbd return %} oder {% kbd space %} wechselt zur umrandeten Folie. Sie können auch auf eine Kachel klicken. Drücken Sie {% kbd o %} oder {% kbd esc %} oder klicken Sie außerhalb der Kacheln, um die Übersicht zu schließen, ohne die Folie zu wechseln.
+
+Beginnen mindestens zwei Folien mit einer Überschrift der Ebene 1 (`# Title`), gruppiert die Übersicht die Kacheln in Abschnitte. Jeder Abschnitt hat eine Kopfzeile mit dem Überschriftentext und der Folienanzahl und beginnt in einer neuen Zeile. Folien vor der ersten `# `-Folie stehen oben in einer unbeschrifteten Gruppe. Klicken Sie auf eine Kopfzeile, um zur ersten Folie dieses Abschnitts zu springen. Mit {% kbd [ %} oder {% kbd ] %} bewegen Sie die Umrandung zum vorherigen oder nächsten Abschnitt, und die Pfeiltasten nach oben und unten laufen im benachbarten Abschnitt weiter. Für sinnvolle Abschnitte verwenden Sie eine `#`-Überschrift auf der Folie, die jeden Teil Ihres Vortrags einleitet, und `##` oder kleiner auf den Folien darin. Ein Deck, das `#` auf jeder Folie verwendet, erhält für jede Folie eine Kopfzeile.
+
+Die Übersicht funktioniert in der Probeansicht und in der Referentenansicht, die eine eigene Übersichtsschaltfläche hat. In der Referentenansicht bewegt die Wahl einer Folie auch den Publikumsbildschirm. Der Publikumsbildschirm zeigt die Übersicht nie an.
+
+### Zur Bearbeitung scrollen in einem Deck [deck-scroll-to-edit]
+
+Wählen Sie bei eingeschaltetem Deck **Zur Bearbeitung scrollen** im Kontextmenü der Vorschau oder in der Menüleiste, um es für das Deck zu aktivieren. Nach jedem Sichern springt das Deck dann zur Folie mit der ersten Änderung, oder mit der letzten Änderung, wenn die Einstellungen die Reihenfolge der Differenzen umkehren. Drücken Sie {% kbd e %}, um zur nächsten Folie mit einer Änderung zu gehen, und {% kbd shift E %}, um zurückzugehen. Beide Tasten springen an den Enden an die gegenüberliegende Seite. Die Folie, auf der Sie landen, wird vollständig aufgebaut gezeigt.
+
+Das Deck verwendet dieselben Änderungsmarkierungen wie die normale Vorschau. Aktivieren Sie **Alle Diff-Marker anzeigen** unter {% prefspane Preview %}, damit jede geänderte Folie eine Markierung und damit einen Halt für {% kbd e %} erhält. Diese Auswahl ist unabhängig von Zur Bearbeitung scrollen für die normale Vorschau und standardmäßig ausgeschaltet. Sie wird mit dem Dokument gespeichert und ist daher beim erneuten Öffnen der Datei weiterhin aktiv. Änderungsmarkierungen werden nie auf einer Folie gezeichnet. In Present springt das Deck nicht, und {% kbd e %} bewirkt nichts.
+
+## Present [present]
+
+**Present** ist die Wiedergabetaste in der Leiste und steht im Menü „Vorschau“ als **Present Deck**. Der Menüeintrag ist nur verfügbar, solange Deck eingeschaltet ist.
+
+Bei zwei oder mehr Bildschirmen sieht das Publikum den Rahmen auf dem anderen Bildschirm, ohne Notizen und ohne Leiste. Ihr Dokumentfenster bleibt, wo es ist, und zeigt die Notizen, die nächste Folie, einen Timer und die Folienanzahl. Auf der letzten Folie steht im Bereich der nächsten Folie **End**. Der Timer startet, wenn Present beginnt. Klicken Sie auf den Timer, um ihn zurückzusetzen. Klicken Sie auf den Publikumsrahmen oder auf die Miniatur der nächsten Folie, um weiterzuschalten. Ein Klick auf die Notizen schaltet nicht weiter.
+
+Bei einem Bildschirm füllt das Dokumentfenster den Bildschirm mit dem Publikumsrahmen. Notizen, Leiste und Timer werden ausgeblendet. {% kbd esc %} beendet Present und kehrt zur Probeansicht zurück. Deck wird dabei nicht verlassen. {% kbd esc %} bewirkt nichts, solange ein Textfeld den Fokus hat.
+
+Wird der Publikumsbildschirm getrennt, schließt sich das Publikumsfenster, und die Präsentation läuft auf dem verbleibenden Bildschirm weiter.
+
+Ein Sichern während Present ändert nichts an dem, was das Publikum sieht. Die Referentenansicht zeigt **Updated**, sobald eine neue Version bereitsteht. Übernehmen Sie sie, um beide Ansichten neu aufzubauen und auf der Folie zu bleiben, die die gespeicherte Zeile enthält. Beim Verlassen von Present wird ein ausstehender Neuaufbau angewendet, während Sie zur Probeansicht zurückkehren.
+
+## Themen und Erscheinungsbild [themes]
+
+Deck hat sechs Themen: **Standard**, **League**, **Night**, **Solarized**, **Paper** und **Dracula**. Jedes hat ein helles und ein dunkles Erscheinungsbild, die Sie getrennt wählen. **Automatic** folgt Ihrem Mac und wechselt mit ihm, auch während einer Präsentation.
+
+Sie können beides an vier Stellen festlegen, hier von der stärksten zur schwächsten:
+
+1. {% appmenu Vorschau, Deck Theme %} und {% appmenu Vorschau, Deck Appearance %} oder die beiden Einblendmenüs in der Leiste während der Probeansicht. Marked merkt sich die Auswahl für dieses Dokument. Wählen Sie **Document Default**, um sie zu löschen.
+2. `theme:` und `appearance:` in der Datei.
+3. **Default deck theme** und **Default deck appearance** unter {% prefspane Preview %}.
+4. Standard, mit dem Erscheinungsbild, das Ihrem Mac folgt.
+
+Thema und Erscheinungsbild werden jeweils für sich ermittelt. Wenn Sie also ein dunkles Erscheinungsbild wählen, bleibt das Thema aus der Datei unberührt. Die älteren Angaben `theme: light` und `theme: dark` funktionieren weiterhin und bedeuten Standard in diesem Erscheinungsbild. Eine `appearance:`-Zeile in derselben Datei hat Vorrang vor ihnen. Eine Änderung wirkt sofort auf die Vorschau und auf den Publikumsbildschirm und lässt Sie auf derselben Folie.
+
+## Folien schreiben [writing-slides]
+
+Ein Folienumbruch ist eine Zeile, die nur aus `---` besteht, mit einer Leerzeile davor und danach, außerhalb eines abgegrenzten Codeblocks. Ein `---` ohne diese Leerzeilen bleibt eine horizontale Trennlinie. Abgegrenzter Code ist nie ein Umbruch, eine Notiz oder ein Befehl. Ein Dokument ohne Umbrüche ist eine einzige Folie. Eine leere Folie wird verworfen.
+
+Befehle stehen am Anfang der Datei, einer pro Zeile und ohne Leerzeile dazwischen. Eine Leerzeile beendet den Block. Dieselben Schlüssel werden aus dem YAML-Frontmatter gelesen, wenn Marked diesen Block bereits entfernt hat.
+
+| Befehl | Werte |
+|---|---|
+| `deck` | `true` oder `false` |
+| `build-lists` | `true`, `false`, `all` (gleichbedeutend mit `true`) oder `notFirst` |
+| `ratio` | `16:9` oder `4:3` |
+| `theme` | `standard`, `league`, `night`, `solarized`, `paper` oder `dracula` |
+| `appearance` | `light`, `dark` oder `auto` |
+| `transition` | `none`, `fade`, `push`, `cover`, `zoom` oder `star` |
+
+Werte werden ohne Beachtung der Groß- und Kleinschreibung verglichen. Ein unbekannter Wert wird ignoriert. Die Standardwerte sind: Deck aus, sofern es nicht über das Menü eingeschaltet wurde, Listen ohne schrittweisen Aufbau, 16:9, das Thema Standard, ein Erscheinungsbild, das dem System folgt, und kein Übergang. Eine Zeile mit einem anderen Schlüssel beendet den Befehlsblock und bleibt Teil der Folie.
+
+```markdown
+deck: true
+build-lists: true
+ratio: 16:9
+theme: league
+appearance: dark
+transition: fade
+
+# Quarterly review
+
+Ship status, then the ask.
+
+^ Open by thanking the support crew.
+
+---
+
+## Where we are
+
+- Preview is solid
+- Export profiles need a pass
+
+^ Pause after the first bullet.
+```
+
+Ein Absatz, der mit `^` beginnt, ist eine Sprechernotiz. Das Caret und ein folgendes Leerzeichen werden entfernt. Notizen dürfen an beliebiger Stelle der Folie stehen und erscheinen in dieser Reihenfolge. Sie sind nicht Teil der Folie.
+
+Eine Zeile, die nur aus `. . .` besteht, legt vor dem nächsten Block eine Pause ein. Eine Zeile, die nur aus `[.build-lists: notFirst]` (oder `true`, `false` oder `all`) besteht, legt den Listenaufbau für diese Folie fest. Die letzte solche Zeile auf der Folie gilt, und die Zeile wird nicht angezeigt. Eine Zeile, die mit `[fit]` gefolgt von einem Leerzeichen beginnt, wird auf die Breite der Inhaltsspalte skaliert.
+
+## Folienfarben [slide-colors]
+
+Eine Folie kann eigene Farben festlegen, mit Zeilen, die nur aus einem Befehl in eckigen Klammern bestehen. Die Zeilen werden nicht angezeigt, und die letzte Zeile für einen Schlüssel gilt.
+
+| Zeile | Wirkung |
+| --- | --- |
+| `[.alt]` | Verwendet die alternative Palette des aktuellen Themas, damit sich die Folie vom Rest des Decks abhebt. Jedes Thema hat eine eigene, jeweils für hell und dunkel. |
+| `[.background: #102030]` | Legt den Hintergrund der Folie fest. |
+| `[.color: #ffffff]` | Legt die Textfarbe fest. |
+| `[.accent: #ff8800]` | Legt die Akzentfarbe fest, die für die Linie unter einem Titel, Aufzählungszeichen, Links und den Zitatbalken verwendet wird. |
+
+Farben sind `#rgb` oder `#rrggbb`. Ein Wert, der keine Farbe ist, wird ignoriert. Legen Sie einen Hintergrund ohne Textfarbe fest, wird der Text weiß oder fast schwarz, je nachdem, was sich besser lesen lässt. Der Akzent wird nie erraten. Eine Folie mit nur einem eigenen Hintergrund behält deshalb den Akzent des Themas, der darauf möglicherweise schlecht lesbar ist. Ausdrückliche Zeilen überschreiben die Alt-Palette: `[.alt]` zusammen mit `[.accent: #00ff00]` ergibt die Alt-Farben mit grünem Akzent.
+
+Die Farben gelten nur für diese Folie, auch für ihre Kachel in der Übersicht und ihre Vorschau im Referentenfenster. Zeilen in einem umzäunten Codeblock bleiben unverändert.
+
+## Übergänge [transitions]
+
+Ein Übergang animiert den Wechsel von einer Folie zur nächsten. Legen Sie mit `transition:` im Befehlsblock oder im Frontmatter einen Übergang für das gesamte Deck fest und überschreiben Sie ihn für eine einzelne Folie mit einer Zeile, die nur aus `[.transition: push]` besteht. Die Zeile wird nicht angezeigt, und die letzte auf der Folie gilt. `[.transition: none]` schaltet Übergänge für diese Folie aus.
+
+| Name | Bewegung |
+|---|---|
+| `fade` | Die alte Folie blendet aus und gibt die neue frei. |
+| `push` | Die neue Folie schiebt die alte nach links hinaus. |
+| `cover` | Die neue Folie schiebt sich über die alte. |
+| `zoom` | Die alte Folie wächst und blendet aus, während sich die neue einfindet. |
+| `star` | Eine Sternblende. Die neue Folie öffnet sich durch einen wachsenden fünfzackigen Stern. Beim Zurückgehen schließt sich der Stern über der Folie, die Sie verlassen. Ein Scherz, aber er funktioniert. |
+
+Der Übergang einer Folie ist der, der beim Erreichen dieser Folie verwendet wird. Beim Zurückgehen wird die Bewegung rückwärts abgespielt, mit dem Übergang der Folie, die Sie verlassen. Jeder dauert etwa 0,4 Sekunden. Listenaufbau und Pausen werden nicht animiert, ebenso wenig das Aufrufen von Deck, ein Neuaufbau nach dem Sichern oder der Sprung zu einer Zeile. Während Present animieren beide Bildschirme. Ist in den Systemeinstellungen „Bewegung reduzieren“ eingeschaltet, wechseln die Folien sofort.
+
+## Layout [layout]
+
+Titelähnliche Folien werden zentriert: eine Überschrift oder eine Überschrift mit einem Absatz von höchstens 240 Zeichen, ein einzelnes Blockzitat oder ein einzelnes Bild. Jede andere Folie ist oben ausgerichtet, mit linksbündigen Listen, Code und Tabellen.
+
+Bilder und Videos bleiben innerhalb der Folie. Ein einzelnes Bild oder ein einzelner Clip füllt den Bildausschnitt ohne Beschnitt, und ein Medium unter einer Überschrift oder neben einer Textzeile nimmt den verbleibenden Platz ein. Verwenden Sie für ein Bild ein Markdown-Bildtag. Ein Video funktioniert genauso: Handelt es sich bei der Datei um einen bekannten Videotyp (`mp4`, `m4v`, `mov`, `webm` oder `ogv`), wird `![](clip.mp4)` in Deck zu einem Videoplayer, und Ihr Markdown bleibt unverändert. Auch ein HTML-`<video>`-Tag funktioniert. Ein Video ist ein Aufbauschritt. Mit dem ersten Vorwärtsschritt starten Sie die Wiedergabe, und der nächste Vorwärtsschritt hält das Video an und geht weiter, sodass Sie nie auf den Player klicken müssen. Wenn Sie zurückgehen, wird der Clip zurückgespult, und ein Clip stoppt auch, wenn Sie die Folie verlassen. In der Moderatoransicht wird der Clip stummgeschaltet abgespielt, und im Bereich für die nächste Folie steht „Video abspielen“, bevor die Wiedergabe beginnt. Legen Sie die Dateien in einem Ordner neben dem Dokument ab, und verlinken Sie sie mit relativen Pfaden.
+
+Ist der Listenaufbau eingeschaltet, erscheinen die Einträge in der Reihenfolge der Quelle. `notFirst` lässt den ersten Eintrag sichtbar und baut die übrigen auf. Eine `. . .`-Pause ist ein eigener Schritt, und eine Liste nach dieser Pause wird weiterhin Eintrag für Eintrag aufgebaut.
+
+## Andere Modi [other-modes]
+
+Beim Starten von Deck werden Buchmodus, Teleprompter, Lesemodus und Speed Read ausgeschaltet. Wenn Sie einen dieser Modi einschalten, wird zuvor Deck verlassen.
+
+=== LOCATION 2 ===
+File: de/config.yaml
+Section: page entry Deck (after Teleprompter)
+
+=== ENGLISH TARGET ===
+  - title: Deck
+    file: Deck
+    description: Deck presents a Markdown document as slides, with speaker notes, list builds, and Present on another display.
+    keywords:
+    - deck
+    - slides
+    - present
+    - speaker notes
+    - slideshow
+    - slide overview
+    - transitions
+    - star wipe
+    wiki_keywords:
+    - deck
+    - slide deck
+
+=== GERMAN APPLIED (draft on main; please correct) ===
+  - title: Deck
+    file: Deck
+    description: Deck zeigt ein Markdown-Dokument als Folien, mit Sprechernotizen, schrittweisen Listen und Präsentation auf einem zweiten Bildschirm.
+    keywords:
+    - deck
+    - folien
+    - präsentation
+    - sprechernotizen
+    - übersicht
+    - übergänge
+    - sternwisch
+    wiki_keywords:
+    - deck
+    - folien
+
+=== LOCATION 3 ===
+File: de/Whats_New.md
+Section: Deck paragraph, after the Teleprompter paragraph
+
+=== ENGLISH TARGET ===
+[Deck](Deck.html) presents the preview as slides, with speaker notes, list builds, transitions, six themes, and Present on a second display. A slide overview, grouped by your `#` headings, lets you jump anywhere. Scroll to Edit can follow your edits through the deck.
+
+=== GERMAN APPLIED (draft on main; please correct) ===
+[Deck](Deck.html) zeigt die Vorschau als Folien – mit Sprechernotizen, schrittweise eingeblendeten Listen, Übergängen, sechs Stilen und der Option „Present“ auf einem zweiten Bildschirm. Eine Folienübersicht, gruppiert nach Ihren `#`-Überschriften, lässt Sie an jede beliebige Stelle springen. „Zur Bearbeitung scrollen“ kann Ihren Änderungen im Foliensatz folgen.
+
+=== LOCATION 4 ===
+File: de/Keyboard_Shortcuts.md
+Section: Deck [deck] (two tables, before the table of contents navigation section)
+
+=== ENGLISH TARGET ===
+### Deck [deck]
+
+While Deck is on and the preview is first responder, these keys step through the deck. In the source editor they keep their usual meaning. Escape during Present returns to rehearsal and does not leave Deck.
+
+|                                              Shortcut | Function                                      |
+| ----------------------------------------------------: | :-------------------------------------------- |
+| **{{right}}** / **{{down}}** / **Space** / **Page Down** | Next step, then the next slide            |
+|           **{{left}}** / **{{up}}** / **Page Up** | Previous step, or the previous slide fully built |
+|                                                 **O** | Open or close the slide overview              |
+|                                  **E** / **Shift-E** | Next or previous slide with an edit during rehearsal, when Scroll to Edit is on for the deck |
+|                                           **{{esc}}** | Leave Present and return to rehearsal, or close the overview |
+[Deck]
+
+While the slide overview is open, these keys apply instead.
+
+|                                              Shortcut | Function                                      |
+| ----------------------------------------------------: | :-------------------------------------------- |
+| **{{left}}** / **{{right}}** / **{{up}}** / **{{down}}** | Move the outline between slides            |
+|                                  **Home** / **End** | First or last slide                           |
+|                                  **[** / **]** | Previous or next section                      |
+|                              **Return** / **Space** | Go to the outlined slide                      |
+|                                      **O** / **{{esc}}** | Close the overview                            |
+[DeckOverview]
+
+=== GERMAN APPLIED (draft on main; please correct) ===
+### Deck [deck]
+
+Solange Deck aktiv ist und die Vorschau den Fokus hat, schalten diese Tasten durch das Deck. Im Quelltext-Editor behalten sie ihre übliche Bedeutung. Mit Esc im Präsentationsmodus kehren Sie zur Probe zurück, ohne Deck zu verlassen.
+
+|                                              Tastenkombination | Funktion                                      |
+| ----------------------------------------------------: | :-------------------------------------------- |
+| **{{right}}** / **{{down}}** / **Leertaste** / **Bild ab** | Nächster Schritt, danach die nächste Folie            |
+|           **{{left}}** / **{{up}}** / **Bild auf** | Vorheriger Schritt oder die vorherige Folie vollständig aufgebaut |
+|                                                 **O** | Folienübersicht öffnen oder schließen              |
+|                                  **E** / **Umschalt-E** | Nächste oder vorherige Folie mit einer Änderung, wenn „Zur Bearbeitung scrollen“ für das Deck aktiviert ist |
+|                                           **{{esc}}** | Präsentationsmodus verlassen und zur Probe zurückkehren oder die Übersicht schließen |
+[Deck]
+
+Solange die Folienübersicht geöffnet ist, gelten stattdessen diese Tasten.
+
+|                                              Tastenkombination | Funktion                                      |
+| ----------------------------------------------------: | :-------------------------------------------- |
+| **{{left}}** / **{{right}}** / **{{up}}** / **{{down}}** | Markierung zwischen den Folien bewegen            |
+|                                  **Pos1** / **Ende** | Erste oder letzte Folie                           |
+|                                  **[** / **]** | Vorheriger oder nächster Abschnitt                      |
+|                              **Return** / **Leertaste** | Zur markierten Folie wechseln                      |
+|                                      **O** / **{{esc}}** | Übersicht schließen                            |
+[DeckOverview]
+
+=== LOCATION 5 ===
+File: de/Settings_Preview.md
+Sections: a note after Reverse diff order (Diff-Reihenfolge umkehren), and the new Deck [deck] section before Appearance
+
+=== ENGLISH TARGET ===
+Scroll to edit applies to the normal preview. While [Deck](Deck.html) is on, the same menu item is a separate choice for the deck, off by default and saved with the document. See [Scroll to Edit in a deck](Deck.html#deck-scroll-to-edit).
+
+### Deck [deck]
+
+Default deck theme
+: The theme [Deck](Deck.html) uses when a document does not choose one. Standard, League, Night, Solarized, Paper, or Dracula.
+
+Default deck appearance
+: Whether Deck defaults to a light or dark look, or follows macOS (Automatic). A document's front matter or your pick from the Deck menu overrides this.
+
+=== GERMAN APPLIED (draft on main; please correct) ===
+„Zur Bearbeitung scrollen“ gilt für die normale Vorschau. Wenn [Deck](Deck.html) aktiviert ist, ist derselbe Menüpunkt eine eigene Einstellung für das Deck: Sie ist standardmäßig deaktiviert und wird mit dem Dokument gespeichert. Siehe [Zur Bearbeitung scrollen in einem Deck](Deck.html#deck-scroll-to-edit).
+
+### Deck [deck]
+
+Default deck theme
+: Der Stil, den [Deck](Deck.html) verwendet, wenn ein Dokument keinen eigenen wählt. Standard, League, Night, Solarized, Paper oder Dracula.
+
+Default deck appearance
+: Legt fest, ob Deck standardmäßig hell oder dunkel erscheint oder dem System (Automatisch) folgt. Das Front Matter eines Dokuments oder Ihre Auswahl im Deck-Menü hat Vorrang vor dieser Einstellung.
+
+=== LOCATION 6 ===
+File: de/Interface_Features.md
+Sections: Scroll to Edit [scrolltoedit] (new last paragraph) and Autoscroll [autoscroll]
+
+=== ENGLISH TARGET ===
+In [Deck](Deck.html), Scroll to Edit is its own choice. It is off by default and saved with the document. When it is on, the deck jumps to the slide with the first edit, and {% kbd e %} steps through the slides with edits.
+
+See the dedicated [Autoscroll](Autoscroll.html) topic. [Teleprompter](Teleprompter.html) is a preview mode with its own theme, [Follow Voice](Teleprompter.html#follow-voice), and [voice recording](Teleprompter.html#recording). [Deck](Deck.html) presents the preview as slides. [Special syntax can insert pauses](Special_Syntax.html#pauses).
+
+=== GERMAN APPLIED (draft on main; please correct) ===
+In [Deck](Deck.html) ist „Zur Bearbeitung scrollen“ eine eigene Option. Sie ist standardmäßig deaktiviert und wird mit dem Dokument gespeichert. Ist sie aktiviert, springt das Deck zur Folie mit der ersten Änderung, und {% kbd e %} durchläuft die Folien mit Änderungen.
+
+Ausführlich beschrieben unter [Autoscroll](Autoscroll.html). Der [Teleprompter](Teleprompter.html) ist ein Vorschaumodus mit eigenem Stil, [Stimme folgen](Teleprompter.html#follow-voice) und [Sprachaufnahme](Teleprompter.html#recording). [Deck](Deck.html) zeigt die Vorschau als Folien. [Spezielle Syntax kann Pausen einfügen](Special_Syntax.html#pauses).
+
+=== LOCATION 7 ===
+File: de/Teleprompter.md (Style and other modes [style-and-other-modes]) and de/Book_Mode.md (Limitations [limitations], first bullet)
+
+=== ENGLISH TARGET ===
+Starting Teleprompter turns off Book Mode, Reading Mode, Speed Read, and Deck. Turning any of those on leaves Teleprompter.
+
+- Starting Reading Mode, Speed Read, Teleprompter, Deck, or Find leaves Book Mode, and turning Book Mode on ends Reading Mode, Speed Read, Teleprompter, and Deck and closes the Find bar.
+
+=== GERMAN APPLIED (draft on main; please correct) ===
+Wenn Sie den Teleprompter starten, schaltet Marked Buchmodus, Lesemodus, Schnelllesen und Deck aus. Umgekehrt beendet das Einschalten eines dieser Modi den Teleprompter.
+
+- Wenn Sie den Lesemodus, das Schnelllesen, den Teleprompter, Deck oder die Suche starten, verlässt Marked den Buchmodus. Umgekehrt beendet das Einschalten des Buchmodus Lesemodus, Schnelllesen, Teleprompter und Deck und schließt die Suchleiste.
+
+=== NOTES ===
+- Sie throughout.
+- Keep anchors byte-identical: [entering-deck], [rehearsal], [overview], [deck-scroll-to-edit], [present], [themes], [writing-slides], [transitions], [layout], [other-modes], [deck], [DeckOverview].
+- Keep {% kbd %}, {% appmenu %}, and {% prefspane %} tokens unchanged. The menu path in German help is {% appmenu Vorschau, Deck %}. The item names Deck Theme and Deck Appearance in the Preview menu are not localized in the app yet, so they stay in English inside the path.
+- The Deck control bar and the Deck settings are now localized in the app, so the draft's English button names should follow them: Zurück, Weiter, Übersicht, Präsentieren, Beenden, Deck-Theme, and Deck-Erscheinungsbild. The settings are Standard-Deck-Theme and Standard-Erscheinungsbild für Deck. The theme names are Standard, League, Nacht, Solarized, Papier, and Dracula. Please align the page with those wording choices (the app strings are in Marked/de.lproj/MarkdownDocument.strings under deck.js.* and in Settings.strings).
+- The new Pictures and video paragraph in Location 1 (Layout) is the latest addition to the page. Check it for Videoplayer, Aufbauschritt (a build step), and the quoted label Video abspielen, which matches the app string.
+- App wording used in the draft: Zur Bearbeitung scrollen (menu item), Alle Diff-Marker anzeigen (setting), Vorschau (menu). The existing finished pages call the setting Zum Bearbeiten scrollen, so please pick one wording for the setting and the menu item.
+- "Deck" is the name of the mode and stays untranslated. Please check Foliensatz, Folie, Übersicht, and Abschnitt (a section is a group of slides under a # heading) for consistency with Teleprompter and Buchmodus.
+- Star wipe is a joke transition named star (Sternwisch in the draft). The names none, fade, push, cover, zoom, and star are the literal values in [.transition: x] and must stay in English inside code.
+- wiki_keywords "deck" and "folien" belong on this page only.
