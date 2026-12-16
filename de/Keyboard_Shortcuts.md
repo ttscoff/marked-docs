@@ -140,6 +140,8 @@ Solange Deck aktiv ist und die Vorschau den Fokus hat, schalten diese Tasten dur
 | ----------------------------------------------------: | :-------------------------------------------- |
 | **{{right}}** / **{{down}}** / **Leertaste** / **Bild ab** | Nächster Schritt, danach die nächste Folie            |
 |           **{{left}}** / **{{up}}** / **Bild auf** | Vorheriger Schritt oder die vorherige Folie vollständig aufgebaut |
+|                      **{{cmd}}{{left}}** / **Pos1** | Erste Folie                               |
+|                       **{{cmd}}{{right}}** / **Ende** | Letzte Folie, vollständig aufgebaut       |
 |                                                 **O** | Folienübersicht öffnen oder schließen              |
 |                                  **E** / **Umschalt-E** | Nächste oder vorherige Folie mit einer Änderung, wenn „Zur Bearbeitung scrollen“ für das Deck aktiviert ist |
 |                                           **{{esc}}** | Präsentationsmodus verlassen und zur Probe zurückkehren oder die Übersicht schließen |

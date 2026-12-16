@@ -22,6 +22,8 @@ When the preview is first responder:
 
 - {% kbd right %}, {% kbd down %}, {% kbd space %}, or {% kbd pgdn %}: next step, then the next slide.
 - {% kbd left %}, {% kbd up %}, or {% kbd pgup %}: previous step. From the first step of a slide, this shows the previous slide fully built.
+- {% kbd cmd left %} or {% kbd home %}: first slide.
+- {% kbd cmd right %} or {% kbd end %}: last slide, fully built.
 - {% kbd o %}: open the [slide overview](#overview). {% kbd o %} or {% kbd esc %} closes it again.
 - {% kbd e %} and {% kbd shift E %}: next and previous slide with an edit, when [Scroll to Edit](#deck-scroll-to-edit) is on for the deck.
 - {% kbd esc %} does not leave Deck.
@@ -84,7 +86,7 @@ Commands sit at the top of the file, one per line, with no blank line between th
 | `ratio` | `16:9` or `4:3` |
 | `theme` | `standard`, `league`, `night`, `solarized`, `paper`, or `dracula` |
 | `appearance` | `light`, `dark`, or `auto` |
-| `transition` | `none`, `fade`, `push`, `cover`, `zoom`, or `star` |
+| `transition` | `none`, `fade`, `push`, `cover`, `zoom`, `star`, or `cube` |
 
 Values are compared without case sensitivity. An unknown value is ignored. Defaults are deck off unless the menu turned it on, lists not building, 16:9, the Standard theme, an appearance that follows the system, and no transition. A line with any other key ends the command block and stays in the slide.
 
@@ -116,6 +118,21 @@ A paragraph that starts with `^` is a speaker note. The caret and one following 
 
 A line that is only `. . .` pauses before the next block. A line that is only `[.build-lists: notFirst]` (or `true`, `false`, or `all`) sets list building for that slide. The last such line on the slide wins, and the line is not shown. A line that begins with `[fit]` followed by a space scales that line to the width of the content column.
 
+## Slide colors [slide-colors]
+
+A slide can set its own colors with lines that are only a command in square brackets. The lines are not shown, and the last one for a key wins.
+
+| Line | Effect |
+| --- | --- |
+| `[.alt]` | Uses the alternate palette of the current theme, so the slide stands out from the rest of the deck. Each theme has its own, in light and dark. |
+| `[.background: #102030]` | Sets the slide's background. |
+| `[.color: #ffffff]` | Sets the text color. |
+| `[.accent: #ff8800]` | Sets the accent used for the rule under a title, bullets, links, and the quote bar. |
+
+Colors are `#rgb` or `#rrggbb`. A value that is not a color is ignored. If you set a background without a text color, the text becomes white or near black, whichever is easier to read. The accent is never guessed, so a slide with only a custom background keeps the theme's accent, which may not read well on it. Explicit lines override the alt palette, so `[.alt]` with `[.accent: #00ff00]` is the alt colors with a green accent.
+
+The colors apply to that slide only, including its tile in the overview and its preview in the presenter window. Lines inside a fenced code block are left alone.
+
 ## Transitions [transitions]
 
 A transition animates the move from one slide to the next. Set one for the whole deck with `transition:` in the command block or front matter, and override it for one slide with a line that is only `[.transition: push]`. The line is not shown, and the last one on the slide wins. `[.transition: none]` turns transitions off for that slide.
@@ -127,8 +144,9 @@ A transition animates the move from one slide to the next. Set one for the whole
 | `cover` | The new slide slides in over the old one. |
 | `zoom` | The old slide grows and fades while the new one settles in. |
 | `star` | A star wipe. The new slide opens through a growing five-point star. Going back, the star closes over the slide you leave. A joke, but it works. |
+| `cube` | The slide turns to the next one like a face of a cube. The frame pulls back so the turn fits, then moves back in. |
 
-A slide's transition is the one used when you arrive at it. Going back plays the motion in reverse, using the transition of the slide you are leaving. Each takes about 0.4 seconds. List builds and pauses do not animate, and neither does entering Deck, a rebuild after a save, or jumping to a line. Both screens animate during Present. With Reduce motion turned on in System Settings, slides switch at once.
+A slide's transition is the one used when you arrive at it. Going back plays the motion in reverse, using the transition of the slide you are leaving. Each takes about 0.4 seconds. Cube takes a little longer, so it can pull back and settle. List builds and pauses do not animate, and neither does entering Deck, a rebuild after a save, or jumping to a line. Both screens animate during Present. With Reduce motion turned on in System Settings, slides switch at once.
 
 ## Layout [layout]
 

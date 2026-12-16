@@ -114,6 +114,8 @@ Zolang Deck is ingeschakeld en de preview de first responder is, bladeren deze t
 | ----------------------------------------------------: | :-------------------------------------------- |
 | **{{right}}** / **{{down}}** / **Spatiebalk** / **Page Down** | Volgende stap, daarna de volgende dia            |
 |           **{{left}}** / **{{up}}** / **Page Up** | Vorige stap, of de vorige dia volledig opgebouwd |
+|                      **{{cmd}}{{left}}** / **Home** | Eerste dia                                |
+|                       **{{cmd}}{{right}}** / **End** | Laatste dia, volledig opgebouwd           |
 |                                                 **O** | Het diaoverzicht openen of sluiten              |
 |                                  **E** / **Shift-E** | Volgende of vorige dia met een wijziging, wanneer Scroll naar Bewerken is ingeschakeld voor de deck |
 |                                           **{{esc}}** | Present verlaten en terugkeren naar de repetitiemodus, of het overzicht sluiten |

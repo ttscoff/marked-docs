@@ -128,6 +128,8 @@ Quando Deck è attivo e l'anteprima è il first responder, questi tasti scorrono
 | ----------------------------------------------------: | :-------------------------------------------- |
 | **{{right}}** / **{{down}}** / **Spazio** / **Pagina giù** | Passo successivo, poi la slide successiva |
 |           **{{left}}** / **{{up}}** / **Pagina su** | Passo precedente, oppure la slide precedente completamente costruita |
+|                      **{{cmd}}{{left}}** / **Home** | Prima slide                               |
+|                       **{{cmd}}{{right}}** / **Fine** | Ultima slide, completamente costruita     |
 |                                                 **O** | Apre o chiude la panoramica delle slide       |
 |                                  **E** / **Shift-E** | Slide successiva o precedente con una modifica, quando Scorri fino a Modifica è attivo per il deck |
 |                                           **{{esc}}** | Esce da Present e torna alla prova, oppure chiude la panoramica |

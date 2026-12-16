@@ -116,6 +116,8 @@ Enquanto o Deck estiver ativado e a prévia for o first responder, estas teclas 
 | ----------------------------------------------------: | :-------------------------------------------- |
 | **{{right}}** / **{{down}}** / **Espaço** / **Page Down** | Próxima etapa e, depois, o próximo slide            |
 |           **{{left}}** / **{{up}}** / **Page Up** | Etapa anterior ou slide anterior totalmente montado |
+|                      **{{cmd}}{{left}}** / **Home** | Primeiro slide                            |
+|                       **{{cmd}}{{right}}** / **End** | Último slide, totalmente construído       |
 |                                                 **O** | Abrir ou fechar a visão geral dos slides              |
 |                                  **E** / **Shift-E** | Próximo ou anterior slide com uma edição, quando Role para Editar está ativado para o deck |
 |                                           **{{esc}}** | Sair do Present e voltar ao ensaio, ou fechar a visão geral |

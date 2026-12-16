@@ -24,6 +24,8 @@ Wenn die Vorschau den Fokus hat:
 
 - {% kbd right %}, {% kbd down %}, {% kbd space %} oder {% kbd pgdn %}: nächster Schritt, danach die nächste Folie.
 - {% kbd left %}, {% kbd up %} oder {% kbd pgup %}: vorheriger Schritt. Vom ersten Schritt einer Folie aus zeigt das die vorherige Folie vollständig aufgebaut.
+- {% kbd cmd left %} oder {% kbd home %}: erste Folie.
+- {% kbd cmd right %} oder {% kbd end %}: letzte Folie, vollständig aufgebaut.
 - {% kbd o %}: die [Folienübersicht](#overview) öffnen. {% kbd o %} oder {% kbd esc %} schließt sie wieder.
 - {% kbd e %} und {% kbd shift E %}: nächste und vorherige Folie mit einer Änderung, wenn [Zur Bearbeitung scrollen](#deck-scroll-to-edit) für das Deck aktiviert ist.
 - {% kbd esc %} verlässt Deck nicht.
@@ -86,7 +88,7 @@ Befehle stehen am Anfang der Datei, einer pro Zeile und ohne Leerzeile dazwische
 | `ratio` | `16:9` oder `4:3` |
 | `theme` | `standard`, `league`, `night`, `solarized`, `paper` oder `dracula` |
 | `appearance` | `light`, `dark` oder `auto` |
-| `transition` | `none`, `fade`, `push`, `cover`, `zoom` oder `star` |
+| `transition` | `none`, `fade`, `push`, `cover`, `zoom`, `star` oder `cube` |
 
 Werte werden ohne Beachtung der Groß- und Kleinschreibung verglichen. Ein unbekannter Wert wird ignoriert. Die Standardwerte sind: Deck aus, sofern es nicht über das Menü eingeschaltet wurde, Listen ohne schrittweisen Aufbau, 16:9, das Thema Standard, ein Erscheinungsbild, das dem System folgt, und kein Übergang. Eine Zeile mit einem anderen Schlüssel beendet den Befehlsblock und bleibt Teil der Folie.
 
@@ -118,6 +120,21 @@ Ein Absatz, der mit `^` beginnt, ist eine Sprechernotiz. Das Caret und ein folge
 
 Eine Zeile, die nur aus `. . .` besteht, legt vor dem nächsten Block eine Pause ein. Eine Zeile, die nur aus `[.build-lists: notFirst]` (oder `true`, `false` oder `all`) besteht, legt den Listenaufbau für diese Folie fest. Die letzte solche Zeile auf der Folie gilt, und die Zeile wird nicht angezeigt. Eine Zeile, die mit `[fit]` gefolgt von einem Leerzeichen beginnt, wird auf die Breite der Inhaltsspalte skaliert.
 
+## Folienfarben [slide-colors]
+
+Eine Folie kann eigene Farben festlegen, mit Zeilen, die nur aus einem Befehl in eckigen Klammern bestehen. Die Zeilen werden nicht angezeigt, und die letzte Zeile für einen Schlüssel gilt.
+
+| Zeile | Wirkung |
+| --- | --- |
+| `[.alt]` | Verwendet die alternative Palette des aktuellen Themas, damit sich die Folie vom Rest des Decks abhebt. Jedes Thema hat eine eigene, jeweils für hell und dunkel. |
+| `[.background: #102030]` | Legt den Hintergrund der Folie fest. |
+| `[.color: #ffffff]` | Legt die Textfarbe fest. |
+| `[.accent: #ff8800]` | Legt die Akzentfarbe fest, die für die Linie unter einem Titel, Aufzählungszeichen, Links und den Zitatbalken verwendet wird. |
+
+Farben sind `#rgb` oder `#rrggbb`. Ein Wert, der keine Farbe ist, wird ignoriert. Legen Sie einen Hintergrund ohne Textfarbe fest, wird der Text weiß oder fast schwarz, je nachdem, was sich besser lesen lässt. Der Akzent wird nie erraten. Eine Folie mit nur einem eigenen Hintergrund behält deshalb den Akzent des Themas, der darauf möglicherweise schlecht lesbar ist. Ausdrückliche Zeilen überschreiben die Alt-Palette: `[.alt]` zusammen mit `[.accent: #00ff00]` ergibt die Alt-Farben mit grünem Akzent.
+
+Die Farben gelten nur für diese Folie, auch für ihre Kachel in der Übersicht und ihre Vorschau im Referentenfenster. Zeilen in einem umzäunten Codeblock bleiben unverändert.
+
 ## Übergänge [transitions]
 
 Ein Übergang animiert den Wechsel von einer Folie zur nächsten. Legen Sie mit `transition:` im Befehlsblock oder im Frontmatter einen Übergang für das gesamte Deck fest und überschreiben Sie ihn für eine einzelne Folie mit einer Zeile, die nur aus `[.transition: push]` besteht. Die Zeile wird nicht angezeigt, und die letzte auf der Folie gilt. `[.transition: none]` schaltet Übergänge für diese Folie aus.
@@ -129,6 +146,7 @@ Ein Übergang animiert den Wechsel von einer Folie zur nächsten. Legen Sie mit 
 | `cover` | Die neue Folie schiebt sich über die alte. |
 | `zoom` | Die alte Folie wächst und blendet aus, während sich die neue einfindet. |
 | `star` | Eine Sternblende. Die neue Folie öffnet sich durch einen wachsenden fünfzackigen Stern. Beim Zurückgehen schließt sich der Stern über der Folie, die Sie verlassen. Ein Scherz, aber er funktioniert. |
+| `cube` | Die Folie dreht sich zur nächsten wie eine Würfelseite. Der Rahmen zoomt etwas heraus, damit die Drehung Platz hat, und dann wieder heran. |
 
 Der Übergang einer Folie ist der, der beim Erreichen dieser Folie verwendet wird. Beim Zurückgehen wird die Bewegung rückwärts abgespielt, mit dem Übergang der Folie, die Sie verlassen. Jeder dauert etwa 0,4 Sekunden. Listenaufbau und Pausen werden nicht animiert, ebenso wenig das Aufrufen von Deck, ein Neuaufbau nach dem Sichern oder der Sprung zu einer Zeile. Während Present animieren beide Bildschirme. Ist in den Systemeinstellungen „Bewegung reduzieren“ eingeschaltet, wechseln die Folien sofort.
 

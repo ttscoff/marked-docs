@@ -114,6 +114,8 @@ Lorsque Deck est activé et que l'aperçu est le premier répondeur, ces touches
 | ----------------------------------------------------: | :-------------------------------------------- |
 | **{{right}}** / **{{down}}** / **Espace** / **Page suivante** | Étape suivante, puis diapositive suivante |
 |           **{{left}}** / **{{up}}** / **Page précédente** | Étape précédente, ou diapositive précédente entièrement construite |
+|                      **{{cmd}}{{left}}** / **Début** | Première diapositive                      |
+|                       **{{cmd}}{{right}}** / **Fin** | Dernière diapositive, entièrement construite |
 |                                                 **O** | Ouvrir ou fermer l'aperçu des diapositives |
 |                                  **E** / **Maj-E** | Diapositive suivante ou précédente comportant une modification, lorsque le Défiler jusqu'au point d'édition est activé pour le deck |
 |                                           **{{esc}}** | Quitter Présenter et revenir à la répétition, ou fermer l'aperçu |

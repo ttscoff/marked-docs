@@ -116,6 +116,8 @@ Amíg a Deck be van kapcsolva, és az előnézet az első válaszadó, ezekkel a
 | ----------------------------------------------------: | :-------------------------------------------- |
 | **{{right}}** / **{{down}}** / **Szóköz** / **Page Down** | Következő lépés, majd a következő dia            |
 |           **{{left}}** / **{{up}}** / **Page Up** | Előző lépés, vagy az előző dia teljesen felépítve |
+|                      **{{cmd}}{{left}}** / **Home** | Első dia                                  |
+|                       **{{cmd}}{{right}}** / **End** | Utolsó dia, teljesen felépítve            |
 |                                                 **O** | A diaáttekintő megnyitása vagy bezárása              |
 |                                  **E** / **Shift-E** | A következő vagy az előző szerkesztést tartalmazó dia, ha a Görgessen a Szerkesztés lehetőséghez be van kapcsolva a Deckhez |
 |                                           **{{esc}}** | Kilépés a Presentből és visszatérés a próbához, vagy az áttekintő bezárása |
