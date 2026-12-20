@@ -31,46 +31,46 @@
 # Strings in this section: 14
 # Missing or still English in Marked/pt-BR.lproj/Settings.strings.
 
-"tooltip.openCustomWordStylesFolder" = "Open the folder where Marked looks for custom DOCX export styles. On the Mac App Store build, this can ask for access first.";
+"tooltip.openCustomWordStylesFolder" = "Abra a pasta onde o Marked procura estilos personalizados de exportação DOCX. Na versão da Mac App Store, pode ser necessário conceder acesso primeiro.";
 # EN: Open the folder where Marked looks for custom DOCX export styles. On the Mac App Store build, this can ask for access first.
 
-"setting.openCustomWordStylesFolder.button" = "Open Custom Word Styles Folder…";
+"setting.openCustomWordStylesFolder.button" = "Abrir pasta de estilos personalizados do Word…";
 # EN: Open Custom Word Styles Folder…
 
-"setting.openCustomWordStylesFolder" = "Custom Word Styles folder";
+"setting.openCustomWordStylesFolder" = "Pasta de estilos personalizados do Word";
 # EN: Custom Word Styles folder
 
-"setting.openLinksInBackgroundHint.body" = "Command-click to open in background.";
+"setting.openLinksInBackgroundHint.body" = "Clique com Command para abrir em segundo plano.";
 # EN: Command-click to open in background.
 
-"tooltip.headerFooterLogo" = "Add an image to the header. Drop an image in this well to define the logo. This is what will be used if %logo appears in the format strings below.";
+"tooltip.headerFooterLogo" = "Adicione uma imagem ao cabeçalho. Solte uma imagem neste espaço para definir o logotipo. Ele será usado se %logo aparecer nas cadeias de formato abaixo.";
 # EN: Add an image to the header. Drop an image in this well to define the logo. This is what will be used if %logo appears in the format strings below.
 
-"setting.openLinksInBackground" = "Always open links in the background";
+"setting.openLinksInBackground" = "Sempre abrir links em segundo plano";
 # EN: Always open links in the background
 
-"setting.apexOptEmojiAutocorrect" = "Emoji name autocorrect";
+"setting.apexOptEmojiAutocorrect" = "Correção automática de nomes de emoji";
 # EN: Emoji name autocorrect
 
 "setting.headerFooterTimeFormat.placeholder" = "%I:%M %p";
 # EN: %I:%M %p
 
-"setting.previewBaseFontSize" = "Default preview font size (px)";
+"setting.previewBaseFontSize" = "Tamanho padrão da fonte da pré-visualização (px)";
 # EN: Default preview font size (px)
 
-"setting.showHeaderLinkIcons" = "Display header link icons";
+"setting.showHeaderLinkIcons" = "Mostrar ícones de link nos títulos";
 # EN: Display header link icons
 
-"tooltip.showHeaderLinkIcons" = "Show a link icon next to headings on hover. Click to copy a Marked deep link to that heading.";
+"tooltip.showHeaderLinkIcons" = "Mostra um ícone de link ao lado dos títulos ao passar o cursor. Clique para copiar um link direto do Marked para esse título.";
 # EN: Show a link icon next to headings on hover. Click to copy a Marked deep link to that heading.
 
-"tooltip.openLinksInBackground" = "Open web links in your default browser without switching away from Marked.";
+"tooltip.openLinksInBackground" = "Abre links da web no seu navegador padrão sem sair do Marked.";
 # EN: Open web links in your default browser without switching away from Marked.
 
-"setting.previewBaseFontSize.tooltip" = "Blank uses the style's own size. A positive number sets the preview root font size in CSS pixels. Images stay the same size. Export and print do not use this size.";
+"setting.previewBaseFontSize.tooltip" = "Em branco, usa o tamanho do próprio estilo. Um número positivo define o tamanho da fonte raiz da pré-visualização em pixels CSS. As imagens mantêm o mesmo tamanho. A exportação e a impressão não usam esse tamanho.";
 # EN: Blank uses the style's own size. A positive number sets the preview root font size in CSS pixels. Images stay the same size. Export and print do not use this size.
 
-"tooltip.excludeCaptionsFromCounts" = "Ignore block quoted text in word count";
+"tooltip.excludeCaptionsFromCounts" = "Ignorar texto em bloco de citação na contagem de palavras";
 # EN: Ignore block quoted text in word count
 
 === END Settings.strings (gaps) ===
@@ -79,7 +79,7 @@
 # Strings in this section: 1
 # Missing or still English in Marked/pt-BR.lproj/PreviewContextMenu.strings.
 
-"menu.copyMarkedLinkToHeading" = "Copy Marked Link to Heading";
+"menu.copyMarkedLinkToHeading" = "Copiar link do Marked para o título";
 # EN: Copy Marked Link to Heading
 
 === END PreviewContextMenu.strings ===
@@ -88,19 +88,19 @@
 # Strings in this section: 5
 # Missing or still English in Marked/pt-BR.lproj/Tips.strings.
 
-"tip.conductorOverrideAccessibility" = "Custom rule override";
+"tip.conductorOverrideAccessibility" = "Substituição por regra personalizada";
 # EN: Custom rule override
 
-"tip.conductorOverrideClickSuspend" = "Click to suspend overrides";
+"tip.conductorOverrideClickSuspend" = "Clique para suspender as substituições";
 # EN: Click to suspend overrides
 
-"tip.conductorOverrideClickEnable" = "Click to enable overrides";
+"tip.conductorOverrideClickEnable" = "Clique para ativar as substituições";
 # EN: Click to enable overrides
 
-"tip.conductorOverrideManual" = "%lu custom rules manually enabled";
+"tip.conductorOverrideManual" = "%lu regras personalizadas ativadas manualmente";
 # EN: %lu custom rules manually enabled
 
-"tip.conductorOverridePinned" = "Override: %@";
+"tip.conductorOverridePinned" = "Substituição: %@";
 # EN: Override: %@
 
 === END Tips.strings ===
@@ -109,31 +109,31 @@
 # Strings in this section: 9
 # Missing or still English in Marked/pt-BR.lproj/KBShortcuts.strings.
 
-"kbs.action.dingus.magicFootnote" = "Magic footnote: insert [^n] at caret and append matching [^n]: definition at end of document; jump between marker and definition when caret is on existing footnote";
+"kbs.action.dingus.magicFootnote" = "Nota de rodapé mágica: insere [^n] na posição do cursor e acrescenta a definição [^n]: correspondente no fim do documento; alterna entre o marcador e a definição quando o cursor está em uma nota existente";
 # EN: Magic footnote: insert [^n] at caret and append matching [^n]: definition at end of document; jump between marker and definition when caret is on existing footnote
 
-"kbs.hud.toggleReadingMode" = "Toggle Reading Mode";
+"kbs.hud.toggleReadingMode" = "Alternar modo de leitura";
 # EN: Toggle Reading Mode
 
-"kbs.hud.cycleCommentsFootnotes" = "Cycle Comments and Footnotes";
+"kbs.hud.cycleCommentsFootnotes" = "Percorrer comentários e notas de rodapé";
 # EN: Cycle Comments and Footnotes
 
-"kbs.nav.readingMode" = "Reading Mode";
+"kbs.nav.readingMode" = "Modo de leitura";
 # EN: Reading Mode
 
-"kbs.hud.readingHighlight" = "Highlight selection or toggle current unit";
+"kbs.hud.readingHighlight" = "Destacar a seleção ou alternar a unidade atual";
 # EN: Highlight selection or toggle current unit
 
-"kbs.hud.readingComment" = "Add or edit comment at reading point";
+"kbs.hud.readingComment" = "Adicionar ou editar comentário no ponto de leitura";
 # EN: Add or edit comment at reading point
 
-"kbs.hud.readingNextPrevUnit" = "Next/Previous Reading Unit";
+"kbs.hud.readingNextPrevUnit" = "Unidade de leitura anterior/seguinte";
 # EN: Next/Previous Reading Unit
 
-"kbs.caption.readingMode" = "Reading Mode";
+"kbs.caption.readingMode" = "Modo de leitura";
 # EN: Reading Mode
 
-"kbs.action.dingus.magicReferenceLink" = "Magic reference link: wrap selection as [text][n] and append a [n]: definition at end of document; jump between marker and definition when caret is on existing reference";
+"kbs.action.dingus.magicReferenceLink" = "Link de referência mágico: envolve a seleção como [texto][n] e acrescenta uma definição [n]: no fim do documento; alterna entre o marcador e a definição quando o cursor está em uma referência existente";
 # EN: Magic reference link: wrap selection as [text][n] and append a [n]: definition at end of document; jump between marker and definition when caret is on existing reference
 
 === END KBShortcuts.strings ===
@@ -1006,7 +1006,7 @@
 # EN: Next step
 # DRAFT: Próxima etapa
 
-"nav.quickConfig" = "Config. rápida";
+"nav.quickConfig" = "Configuração rápida";
 # EN: Quick Config
 # DRAFT: Config. rápida
 
@@ -1022,7 +1022,7 @@
 # EN: Start over
 # DRAFT: Começar de novo
 
-"button.applySettings" = "Aplicar ajustes";
+"button.applySettings" = "Aplicar configurações";
 # EN: Apply settings
 # DRAFT: Aplicar ajustes
 
@@ -1054,7 +1054,7 @@
 # EN: <strong>Marked</strong> is an advanced Markdown preview application (not an editor). It watches your file for changes and updates the preview every time you save, so you can focus on writing.
 # DRAFT: <strong>Marked</strong> é um aplicativo avançado de pré-visualização de Markdown (não é um editor). Ele observa o arquivo e atualiza a pré-visualização sempre que você salva, para que você possa se concentrar na escrita.
 
-"step.welcome.callout" = "<strong>Config. rápida</strong> define processador, estilo e opções relacionadas em poucos cliques. Use o botão <strong>Config. rápida</strong> abaixo a qualquer momento durante este tour.";
+"step.welcome.callout" = "<strong>Configuração rápida</strong> define processador, estilo e opções relacionadas em poucos cliques. Use o botão <strong>Configuração rápida</strong> abaixo a qualquer momento durante este tour.";
 # EN: <strong>Quick Config</strong> sets processor, style, and related options in a few clicks. Use the <strong>Quick Config</strong> button below anytime during this tour.
 # DRAFT: <strong>Config. rápida</strong> define processador, estilo e opções relacionadas em poucos cliques. Use o botão <strong>Config. rápida</strong> abaixo a qualquer momento durante este tour.
 
@@ -1066,11 +1066,11 @@
 # EN: Getting Started
 # DRAFT: Primeiros passos
 
-"step.start.body1" = "A maneira mais fácil de usar o <strong>Marked</strong> é arrastar um documento para o ícone do Marked no Dock. Abra o mesmo documento no editor e no Marked ao mesmo tempo. Você pode usar o ícone de proxy do macOS para abrir rapidamente o documento a partir do editor.";
+"step.start.body1" = "A maneira mais fácil de usar o <strong>Marked</strong> é arrastar um documento para o ícone do Marked no Dock. Abra o mesmo documento no editor e no Marked ao mesmo tempo. Você pode usar o ícone proxy do macOS para abrir rapidamente o documento a partir do editor.";
 # EN: The easiest way to use <strong>Marked</strong> is to drag a document to the Marked icon in your Dock. Open the same document in your editor and in Marked at the same time. You can use the macOS Proxy Icon to quickly open the document from your editor.
 # DRAFT: A maneira mais fácil de usar o <strong>Marked</strong> é arrastar um documento para o ícone do Marked no Dock. Abra o mesmo documento no editor e no Marked ao mesmo tempo. Você pode usar o ícone de proxy do macOS para abrir rapidamente o documento a partir do editor.
 
-"step.start.videoAria" = "Usar o ícone de proxy do macOS para abrir rapidamente um documento a partir do editor";
+"step.start.videoAria" = "Usar o ícone proxy do macOS para abrir rapidamente um documento a partir do editor";
 # EN: Using the macOS Proxy Icon to quickly open a document from your editor
 # DRAFT: Usar o ícone de proxy do macOS para abrir rapidamente um documento a partir do editor
 
@@ -1090,7 +1090,7 @@
 # EN: Marked preview window updating when the source file is saved
 # DRAFT: Janela de pré-visualização do Marked sendo atualizada quando o arquivo de origem é salvo
 
-"step.preview.body2" = "Use o menu de estilo no canto inferior esquerdo para mudar a aparência da pré-visualização. Esse estilo também vale para impressão e exportações como PDF e EPUB. Adicione seu próprio CSS em <strong><a href=\"x-marked-3://stylemanager\" tabindex=\"0\">Gerenciar estilos</a></strong>. Há mais estilos na <strong><a href=\"x-marked-3://stylegallery\" tabindex=\"0\">Galeria de Estilos Personalizados</a></strong>.";
+"step.preview.body2" = "Use o menu de estilo no canto inferior esquerdo para mudar a aparência da pré-visualização. Esse estilo também vale para impressão e exportações como PDF e EPUB. Adicione seu próprio CSS no <strong><a href=\"x-marked-3://stylemanager\" tabindex=\"0\">Gerenciador de estilos</a></strong>. Há mais estilos na <strong><a href=\"x-marked-3://stylegallery\" tabindex=\"0\">Galeria de estilos</a></strong>.";
 # EN: Use the style menu in the lower left to change how the preview looks. That style also applies to print and exports like PDF and EPUB. Add your own CSS from the <strong><a href="x-marked-3://stylemanager" tabindex="0">Style Manager</a></strong>. Additional Styles are available in the <strong><a href="x-marked-3://stylegallery" tabindex="0">Style Gallery</a></strong>.
 # DRAFT: Use o menu de estilo no canto inferior esquerdo para mudar a aparência da pré-visualização. Esse estilo também vale para impressão e exportações como PDF e EPUB. Adicione seu próprio CSS em <strong><a href="x-marked-3://stylemanager" tabindex="0">Gerenciar estilos</a></strong>. Há mais estilos na <strong><a href="x-marked-3://stylegallery" tabindex="0">Galeria de Estilos Personalizados</a></strong>.
 
@@ -1118,7 +1118,7 @@
 # EN: Export palette showing available export formats
 # DRAFT: Paleta de exportação mostrando os formatos disponíveis
 
-"step.tools.body3" = "Consulte a <strong><a href=\"x-marked-3://help\" tabindex=\"0\">Ajuda</a></strong> para regras personalizadas, revisão, estatísticas, suporte ao Scrivener e outros recursos avançados. Ajuste tudo em <strong><a href=\"x-marked-3://pref/general\" tabindex=\"0\">Marked &gt; Ajustes</a></strong>.";
+"step.tools.body3" = "Explore a <strong><a href=\"x-marked-3://help\" tabindex=\"0\">Ajuda</a></strong> para ver regras personalizadas, revisão, estatísticas, suporte ao Scrivener e outros recursos avançados. Ajuste tudo em <strong><a href=\"x-marked-3://pref/general\" tabindex=\"0\">Marked &gt; Ajustes</a></strong>.";
 # EN: Explore the <strong><a href="x-marked-3://help" tabindex="0">Help</a></strong> for Custom Rules, proofing, statistics, Scrivener support, and other advanced features. Adjust everything in <strong><a href="x-marked-3://pref/general" tabindex="0">Marked &gt; Settings</a></strong>.
 # DRAFT: Consulte a <strong><a href="x-marked-3://help" tabindex="0">Ajuda</a></strong> para regras personalizadas, revisão, estatísticas, suporte ao Scrivener e outros recursos avançados. Ajuste tudo em <strong><a href="x-marked-3://pref/general" tabindex="0">Marked &gt; Ajustes</a></strong>.
 
@@ -1142,7 +1142,7 @@
 # EN: Books, blogs, and academic papers. General-purpose Markdown settings.
 # DRAFT: Livros, blogs e artigos acadêmicos. Ajustes de Markdown de uso geral.
 
-"config.prose.details" = "<li>Processador: MultiMarkdown<ul><li>Markdown padrão + extensões</li><li>Notas de rodapé e citações</li><li>Tabelas</li></ul></li><li>Suporte a metadados (YAML ou MMD)</li><li>MathJax opcional</li><li>Regras personalizadas podem substituir processador, estilo e mais por documento</li>";
+"config.prose.details" = "<li>Processador: MultiMarkdown<ul><li>Markdown padrão + extensões</li><li>Notas de rodapé e citações</li><li>Tabelas</li></ul></li><li>Suporte a metadados (YAML ou MMD)</li><li>MathJax opcional</li><li>Regras personalizadas podem substituir processador, estilo e mais, por documento</li>";
 # EN: <li>Processor: MultiMarkdown<ul><li>Standard Markdown + extensions</li><li>Footnotes and citations</li><li>Tables</li></ul></li><li>Metadata support (YAML or MMD)</li><li>Optional MathJax</li><li>Custom Rules can override processor, style, and more per document</li>
 # DRAFT: <li>Processador: MultiMarkdown<ul><li>Markdown padrão + extensões</li><li>Notas de rodapé e citações</li><li>Tabelas</li></ul></li><li>Suporte a metadados (YAML ou MMD)</li><li>MathJax opcional</li><li>Regras personalizadas podem substituir processador, estilo e mais por documento</li>
 
@@ -1154,7 +1154,7 @@
 # EN: GitHub READMEs and technical docs. Settings tuned for GFM workflows.
 # DRAFT: READMEs do GitHub e documentação técnica. Ajustes pensados para fluxos GFM.
 
-"config.code.details" = "<li>Processador: CommonMark (GFM)<ul><li>GitHub Flavored Markdown</li></ul></li><li>Estilo de pré-visualização GitHub</li><li>Caixas de seleção e emoji do GitHub</li><li>Destaque de sintaxe</li><li>MathJax</li><li>Regras personalizadas podem substituir processador, estilo e mais por documento</li>";
+"config.code.details" = "<li>Processador: CommonMark (GFM)<ul><li>GitHub Flavored Markdown</li></ul></li><li>Estilo de pré-visualização do GitHub</li><li>Caixas de seleção e emojis do GitHub</li><li>Destaque de sintaxe</li><li>MathJax</li><li>Regras personalizadas podem substituir processador, estilo e mais, por documento</li>";
 # EN: <li>Processor: CommonMark (GFM)<ul><li>GitHub Flavored Markdown</li></ul></li><li>GitHub preview style</li><li>GitHub checkboxes and emoji</li><li>Syntax highlighting</li><li>MathJax</li><li>Custom Rules can override processor, style, and more per document</li>
 # DRAFT: <li>Processador: CommonMark (GFM)<ul><li>GitHub Flavored Markdown</li></ul></li><li>Estilo de pré-visualização GitHub</li><li>Caixas de seleção e emoji do GitHub</li><li>Destaque de sintaxe</li><li>MathJax</li><li>Regras personalizadas podem substituir processador, estilo e mais por documento</li>
 
