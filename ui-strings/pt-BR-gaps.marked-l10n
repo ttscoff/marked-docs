@@ -538,448 +538,448 @@
 "Metadata: Date" = "Metadados: data";
 # EN: Metadata: Date
 
-"Do you want to copy this Style to Marked's Application Support folder?" = "Do you want to copy this Style to Marked's Application Support folder?";
+"Do you want to copy this Style to Marked's Application Support folder?" = "Você quer copiar este estilo para a pasta Application Support do Marked?";
 # EN: Do you want to copy this Style to Marked's Application Support folder?
 
-"Metadata: Author" = "Metadata: Author";
+"Metadata: Author" = "Metadados: autor";
 # EN: Metadata: Author
 
-"Insert Title H1" = "Insert Title H1";
+"Insert Title H1" = "Inserir título H1";
 # EN: Insert Title H1
 
-"Edit in default editor" = "Edit in default editor";
+"Edit in default editor" = "Editar no editor padrão";
 # EN: Edit in default editor
 
-"Invalid URL" = "Invalid URL";
+"Invalid URL" = "URL inválida";
 # EN: Invalid URL
 
-"1 rule matched" = "1 rule matched";
+"1 rule matched" = "1 regra com correspondência";
 # EN: 1 rule matched
 
-"Marked Style" = "Marked Style";
+"Marked Style" = "Estilo do Marked";
 # EN: Marked Style
 
-"Clear test results" = "Clear test results";
+"Clear test results" = "Limpar resultados do teste";
 # EN: Clear test results
 
-"Folder" = "Folder";
+"Folder" = "Pasta";
 # EN: Folder
 
-"Cannot execute binary in sandboxed app" = "Cannot execute binary in sandboxed app";
+"Cannot execute binary in sandboxed app" = "Não é possível executar o binário em um app em sandbox";
 # EN: Cannot execute binary in sandboxed app
 
-"Shortcut" = "Shortcut";
+"Shortcut" = "Atalho";
 # EN: Shortcut
 
-"Extract" = "Extract";
+"Extract" = "Extrair";
 # EN: Extract
 
-"Shortcut Error" = "Shortcut Error";
+"Shortcut Error" = "Erro de atalho";
 # EN: Shortcut Error
 
-"iThoughts Document" = "iThoughts Document";
+"iThoughts Document" = "Documento iThoughts";
 # EN: iThoughts Document
 
-"Restore Default Order" = "Restore Default Order";
+"Restore Default Order" = "Restaurar ordem padrão";
 # EN: Restore Default Order
 
-"Styles will be stored in:\n%@" = "Styles will be stored in:\n%@";
+"Styles will be stored in:\n%@" = "Os estilos serão armazenados em:\n%@";
 # EN: Styles will be stored in:\n%@
 
-"Remove “%@”?" = "Remove “%@”?";
+"Remove “%@”?" = "Remover “%@”?";
 # EN: Remove “%@”?
 
-"Name for this rule" = "Name for this rule";
+"Name for this rule" = "Nome desta regra";
 # EN: Name for this rule
 
-"Update Permissions" = "Update Permissions";
+"Update Permissions" = "Atualizar permissões";
 # EN: Update Permissions
 
-"End" = "End";
+"End" = "Fim";
 # EN: End
 
-"Automatic extraction failed. Loading page for manual selection..." = "Automatic extraction failed. Loading page for manual selection...";
+"Automatic extraction failed. Loading page for manual selection..." = "A extração automática falhou. Carregando a página para seleção manual...";
 # EN: Automatic extraction failed. Loading page for manual selection...
 
-"Clipboard Preview" = "Clipboard Preview";
+"Clipboard Preview" = "Pré-visualização da área de transferência";
 # EN: Clipboard Preview
 
-"Strip Metadata" = "Strip Metadata";
+"Strip Metadata" = "Remover metadados";
 # EN: Strip Metadata
 
-"Type" = "Type";
+"Type" = "Tipo";
 # EN: Type
 
-"Cancel" = "Cancel";
+"Cancel" = "Cancelar";
 # EN: Cancel
 
-"Marked cannot access %@. Please grant permission when prompted." = "Marked cannot access %@. Please grant permission when prompted.";
+"Marked cannot access %@. Please grant permission when prompted." = "O Marked não consegue acessar %@. Conceda permissão quando solicitado.";
 # EN: Marked cannot access %@. Please grant permission when prompted.
 
-"Enter a URL for extraction" = "Enter a URL for extraction";
+"Enter a URL for extraction" = "Insira uma URL para extração";
 # EN: Enter a URL for extraction
 
-"Rules" = "Rules";
+"Rules" = "Regras";
 # EN: Rules
 
-"Insert CSS: %@" = "Insert CSS: %@";
+"Insert CSS: %@" = "Inserir CSS: %@";
 # EN: Insert CSS: %@
 
-"Commands Copied" = "Commands Copied";
+"Commands Copied" = "Comandos copiados";
 # EN: Commands Copied
 
-"Enter the search string (smart case matching). Enable Regex for ICU patterns (^ and $ match each line; use (?smi) for flags), or wrap in /pattern/ when Regex is off." = "Enter the search string (smart case matching). Enable Regex for ICU patterns (^ and $ match each line; use (?smi) for flags), or wrap in /pattern/ when Regex is off.";
+"Enter the search string (smart case matching). Enable Regex for ICU patterns (^ and $ match each line; use (?smi) for flags), or wrap in /pattern/ when Regex is off." = "Insira a cadeia de busca (correspondência inteligente de maiúsculas e minúsculas). Ative Regex para padrões ICU (^ e $ correspondem a cada linha; use (?smi) para flags) ou envolva em /padrão/ quando o Regex estiver desativado.";
 # EN: Enter the search string (smart case matching). Enable Regex for ICU patterns (^ and $ match each line; use (?smi) for flags), or wrap in /pattern/ when Regex is off.
 
-"Run Processor" = "Run Processor";
+"Run Processor" = "Executar processador";
 # EN: Run Processor
 
-"Delete" = "Delete";
+"Delete" = "Excluir";
 # EN: Delete
 
-"Content processed and opened in Marked" = "Content processed and opened in Marked";
+"Content processed and opened in Marked" = "Conteúdo processado e aberto no Marked";
 # EN: Content processed and opened in Marked
 
-"The CSS file for this style cannot be found. Removing the reference will detach it from Marked." = "The CSS file for this style cannot be found. Removing the reference will detach it from Marked.";
+"The CSS file for this style cannot be found. Removing the reference will detach it from Marked." = "O arquivo CSS deste estilo não foi encontrado. Remover a referência o desvinculará do Marked.";
 # EN: The CSS file for this style cannot be found. Removing the reference will detach it from Marked.
 
-"Preprocessor" = "Preprocessor";
+"Preprocessor" = "Pré-processador";
 # EN: Preprocessor
 
-"Metadata" = "Metadata";
+"Metadata" = "Metadados";
 # EN: Metadata
 
-"Select one or more CSS files to add to your custom styles." = "Select one or more CSS files to add to your custom styles.";
+"Select one or more CSS files to add to your custom styles." = "Selecione um ou mais arquivos CSS para adicionar aos seus estilos personalizados.";
 # EN: Select one or more CSS files to add to your custom styles.
 
-"Do you want to copy these Styles to Marked's Application Support folder?" = "Do you want to copy these Styles to Marked's Application Support folder?";
+"Do you want to copy these Styles to Marked's Application Support folder?" = "Você quer copiar estes estilos para a pasta Application Support do Marked?";
 # EN: Do you want to copy these Styles to Marked's Application Support folder?
 
-"Search and Replace" = "Search and Replace";
+"Search and Replace" = "Buscar e substituir";
 # EN: Search and Replace
 
-"Convert MMD to YAML" = "Convert MMD to YAML";
+"Convert MMD to YAML" = "Converter MMD para YAML";
 # EN: Convert MMD to YAML
 
-"Convert MMD Meta to YAML" = "Convert MMD Meta to YAML";
+"Convert MMD Meta to YAML" = "Converter metadados MMD para YAML";
 # EN: Convert MMD Meta to YAML
 
-"Marked cannot access %@." = "Marked cannot access %@.";
+"Marked cannot access %@." = "O Marked não consegue acessar %@.";
 # EN: Marked cannot access %@.
 
-"Copy to Application Support" = "Copy to Application Support";
+"Copy to Application Support" = "Copiar para Application Support";
 # EN: Copy to Application Support
 
-"Rule ID" = "Rule ID";
+"Rule ID" = "ID da regra";
 # EN: Rule ID
 
-"Save" = "Save";
+"Save" = "Salvar";
 # EN: Save
 
-"Failed to get page content" = "Failed to get page content";
+"Failed to get page content" = "Falha ao obter o conteúdo da página";
 # EN: Failed to get page content
 
-"Preprocess" = "Preprocess";
+"Preprocess" = "Pré-processar";
 # EN: Preprocess
 
-"Converting selected content to Markdown..." = "Converting selected content to Markdown...";
+"Converting selected content to Markdown..." = "Convertendo o conteúdo selecionado para Markdown...";
 # EN: Converting selected content to Markdown...
 
-"Convert reference-style links to inline [text](url) format after Markdownifying" = "Convert reference-style links to inline [text](url) format after Markdownifying";
+"Convert reference-style links to inline [text](url) format after Markdownifying" = "Converter links no estilo de referência para o formato em linha [texto](url) depois de converter para Markdown";
 # EN: Convert reference-style links to inline [text](url) format after Markdownifying
 
-"Add Action" = "Add Action";
+"Add Action" = "Adicionar ação";
 # EN: Add Action
 
-"Keep Current Order" = "Keep Current Order";
+"Keep Current Order" = "Manter ordem atual";
 # EN: Keep Current Order
 
-"Select the shortcut to run" = "Select the shortcut to run";
+"Select the shortcut to run" = "Selecione o atalho a executar";
 # EN: Select the shortcut to run
 
-"Convert YAML Meta to MMD" = "Convert YAML Meta to MMD";
+"Convert YAML Meta to MMD" = "Converter metadados YAML para MMD";
 # EN: Convert YAML Meta to MMD
 
-"Workflow Path" = "Workflow Path";
+"Workflow Path" = "Caminho do fluxo de trabalho";
 # EN: Workflow Path
 
-"Service" = "Service";
+"Service" = "Serviço";
 # EN: Service
 
-"Edit JS…" = "Edit JS…";
+"Edit JS…" = "Editar JS…";
 # EN: Edit JS…
 
-"Edit Script…" = "Edit Script…";
+"Edit Script…" = "Editar script…";
 # EN: Edit Script…
 
-"Please enter a URL first" = "Please enter a URL first";
+"Please enter a URL first" = "Insira uma URL primeiro";
 # EN: Please enter a URL first
 
-"Insert Text File" = "Insert Text File";
+"Insert Text File" = "Inserir arquivo de texto";
 # EN: Insert Text File
 
 "Max" = "Max";
 # EN: Max
 
-"Move to Application Support" = "Move to Application Support";
+"Move to Application Support" = "Mover para Application Support";
 # EN: Move to Application Support
 
-"Failed to create preview" = "Failed to create preview";
+"Failed to create preview" = "Falha ao criar a pré-visualização";
 # EN: Failed to create preview
 
-"Add %lu Custom Styles" = "Add %lu Custom Styles";
+"Add %lu Custom Styles" = "Adicionar %lu estilos personalizados";
 # EN: Add %lu Custom Styles
 
-"Remove original CSS file" = "Remove original CSS file";
+"Remove original CSS file" = "Remover o arquivo CSS original";
 # EN: Remove original CSS file
 
-"JS File Path" = "JS File Path";
+"JS File Path" = "Caminho do arquivo JS";
 # EN: JS File Path
 
 " Manual" = " Manual";
 # EN:  Manual
 
-"Metadata: Title" = "Metadata: Title";
+"Metadata: Title" = "Metadados: título";
 # EN: Metadata: Title
 
-"Insert JS: %@" = "Insert JS: %@";
+"Insert JS: %@" = "Inserir JS: %@";
 # EN: Insert JS: %@
 
-"Duplicate" = "Duplicate";
+"Duplicate" = "Duplicar";
 # EN: Duplicate
 
-"Failed to load page: %@" = "Failed to load page: %@";
+"Failed to load page: %@" = "Falha ao carregar a página: %@";
 # EN: Failed to load page: %@
 
-"Inline links" = "Inline links";
+"Inline links" = "Links em linha";
 # EN: Inline links
 
-"Heading 1 styling" = "Heading 1 styling";
+"Heading 1 styling" = "Estilo do Título 1";
 # EN: Heading 1 styling
 
-"Scrivener Document" = "Scrivener Document";
+"Scrivener Document" = "Documento Scrivener";
 # EN: Scrivener Document
 
-"Rule" = "Rule";
+"Rule" = "Regra";
 # EN: Rule
 
-"Filename" = "Filename";
+"Filename" = "Nome do arquivo";
 # EN: Filename
 
-"Actions" = "Actions";
+"Actions" = "Ações";
 # EN: Actions
 
-"No shortcut name provided." = "No shortcut name provided.";
+"No shortcut name provided." = "Nenhum nome de atalho informado.";
 # EN: No shortcut name provided.
 
-"Enter a URL and click Convert to extract content" = "Enter a URL and click Convert to extract content";
+"Enter a URL and click Convert to extract content" = "Insira uma URL e clique em Converter para extrair o conteúdo";
 # EN: Enter a URL and click Convert to extract content
 
-"Run Embedded Script" = "Run Embedded Script";
+"Run Embedded Script" = "Executar script incorporado";
 # EN: Run Embedded Script
 
-"Process" = "Process";
+"Process" = "Processar";
 # EN: Process
 
-"OPML Document" = "OPML Document";
+"OPML Document" = "Documento OPML";
 # EN: OPML Document
 
-"The '%@' style has been saved and added to your custom styles. Would you like to apply it to the current document?" = "The '%@' style has been saved and added to your custom styles. Would you like to apply it to the current document?";
+"The '%@' style has been saved and added to your custom styles. Would you like to apply it to the current document?" = "O estilo '%@' foi salvo e adicionado aos seus estilos personalizados. Você quer aplicá-lo ao documento atual?";
 # EN: The '%@' style has been saved and added to your custom styles. Would you like to apply it to the current document?
 
-"Dark Mode" = "Dark Mode";
+"Dark Mode" = "Modo escuro";
 # EN: Dark Mode
 
-"Insert CSS File" = "Insert CSS File";
+"Insert CSS File" = "Inserir arquivo CSS";
 # EN: Insert CSS File
 
-"In order to run some scripts and commands, Marked needs Full Disk Access. To grant this, click the button below to open System Settings -> Privacy and Security, then add Marked to the Full Disk Access list." = "In order to run some scripts and commands, Marked needs Full Disk Access. To grant this, click the button below to open System Settings -> Privacy and Security, then add Marked to the Full Disk Access list.";
+"In order to run some scripts and commands, Marked needs Full Disk Access. To grant this, click the button below to open System Settings -> Privacy and Security, then add Marked to the Full Disk Access list." = "Para executar alguns scripts e comandos, o Marked precisa de Acesso Total ao Disco. Para conceder, clique no botão abaixo para abrir Ajustes do Sistema -> Privacidade e Segurança e adicione o Marked à lista de Acesso Total ao Disco.";
 # EN: In order to run some scripts and commands, Marked needs Full Disk Access. To grant this, click the button below to open System Settings -> Privacy and Security, then add Marked to the Full Disk Access list.
 
-"Normalize Headers" = "Normalize Headers";
+"Normalize Headers" = "Normalizar títulos";
 # EN: Normalize Headers
 
-"Enter the shell command to run" = "Enter the shell command to run";
+"Enter the shell command to run" = "Insira o comando de shell a executar";
 # EN: Enter the shell command to run
 
-"Insert File: %@" = "Insert File: %@";
+"Insert File: %@" = "Inserir arquivo: %@";
 # EN: Insert File: %@
 
-"Ok, let's do it" = "Ok, let's do it";
+"Ok, let's do it" = "Ok, vamos lá";
 # EN: Ok, let's do it
 
-"Edit CSS…" = "Edit CSS…";
+"Edit CSS…" = "Editar CSS…";
 # EN: Edit CSS…
 
-"Shift Headers" = "Shift Headers";
+"Shift Headers" = "Deslocar títulos";
 # EN: Shift Headers
 
-"Insert JS File" = "Insert JS File";
+"Insert JS File" = "Inserir arquivo JS";
 # EN: Insert JS File
 
-"Set Style" = "Set Style";
+"Set Style" = "Definir estilo";
 # EN: Set Style
 
-"Use from Current Location" = "Use from Current Location";
+"Use from Current Location" = "Usar a partir da localização atual";
 # EN: Use from Current Location
 
-"Processor" = "Processor";
+"Processor" = "Processador";
 # EN: Processor
 
-"Add TOC" = "Add TOC";
+"Add TOC" = "Adicionar sumário";
 # EN: Add TOC
 
-"Plain Text File" = "Plain Text File";
+"Plain Text File" = "Arquivo de texto simples";
 # EN: Plain Text File
 
-"Swift service not available" = "Swift service not available";
+"Swift service not available" = "Serviço Swift indisponível";
 # EN: Swift service not available
 
-"Insert JS URL" = "Insert JS URL";
+"Insert JS URL" = "Inserir URL de JS";
 # EN: Insert JS URL
 
-"The path %@ is a directory, not a file." = "The path %@ is a directory, not a file.";
+"The path %@ is a directory, not a file." = "O caminho %@ é uma pasta, não um arquivo.";
 # EN: The path %@ is a directory, not a file.
 
-"Keyboard shortcut to toggle this rule's manual enable state in the focused preview." = "Keyboard shortcut to toggle this rule's manual enable state in the focused preview.";
+"Keyboard shortcut to toggle this rule's manual enable state in the focused preview." = "Atalho de teclado para alternar o estado de ativação manual desta regra na pré-visualização em foco.";
 # EN: Keyboard shortcut to toggle this rule's manual enable state in the focused preview.
 
-"Insert CSS" = "Insert CSS";
+"Insert CSS" = "Inserir CSS";
 # EN: Insert CSS
 
-"Not Now" = "Not Now";
+"Not Now" = "Agora não";
 # EN: Not Now
 
-"+ Action" = "+ Action";
+"+ Action" = "+ Ação";
 # EN: + Action
 
-"MindNode Document" = "MindNode Document";
+"MindNode Document" = "Documento MindNode";
 # EN: MindNode Document
 
-"Add a Custom Style" = "Add a Custom Style";
+"Add a Custom Style" = "Adicionar um estilo personalizado";
 # EN: Add a Custom Style
 
-"Preview: —" = "Preview: —";
+"Preview: —" = "Pré-visualização: —";
 # EN: Preview: —
 
-"Enter the metadata value" = "Enter the metadata value";
+"Enter the metadata value" = "Insira o valor do metadado";
 # EN: Enter the metadata value
 
-"Run System Service" = "Run System Service";
+"Run System Service" = "Executar serviço do sistema";
 # EN: Run System Service
 
-"Path" = "Path";
+"Path" = "Caminho";
 # EN: Path
 
 "Min" = "Min";
 # EN: Min
 
-"Search" = "Search";
+"Search" = "Buscar";
 # EN: Search
 
-"Enter the number of header levels to shift, positive for up, negative for down" = "Enter the number of header levels to shift, positive for up, negative for down";
+"Enter the number of header levels to shift, positive for up, negative for down" = "Insira o número de níveis de título a deslocar, positivo para subir, negativo para descer";
 # EN: Enter the number of header levels to shift, positive for up, negative for down
 
-"Default Editor" = "Default Editor";
+"Default Editor" = "Editor padrão";
 # EN: Default Editor
 
-"New Rule" = "New Rule";
+"New Rule" = "Nova regra";
 # EN: New Rule
 
-"Manually run" = "Manually run";
+"Manually run" = "Executar manualmente";
 # EN: Manually run
 
-"Move to Trash" = "Move to Trash";
+"Move to Trash" = "Mover para a Lixeira";
 # EN: Move to Trash
 
-"Marked cannot access %@. Please grant permission when prompted, or use Help->Crossgrade to get the non-sandboxed version." = "Marked cannot access %@. Please grant permission when prompted, or use Help->Crossgrade to get the non-sandboxed version.";
+"Marked cannot access %@. Please grant permission when prompted, or use Help->Crossgrade to get the non-sandboxed version." = "O Marked não consegue acessar %@. Conceda permissão quando solicitado ou use Ajuda->Crossgrade para obter a versão sem sandbox.";
 # EN: Marked cannot access %@. Please grant permission when prompted, or use Help->Crossgrade to get the non-sandboxed version.
 
-"Import or duplicate a style with a file path to edit its contents." = "Import or duplicate a style with a file path to edit its contents.";
+"Import or duplicate a style with a file path to edit its contents." = "Importe ou duplique um estilo com um caminho de arquivo para editar seu conteúdo.";
 # EN: Import or duplicate a style with a file path to edit its contents.
 
-"Copy Terminal Commands" = "Copy Terminal Commands";
+"Copy Terminal Commands" = "Copiar comandos do Terminal";
 # EN: Copy Terminal Commands
 
-"Unknown error." = "Unknown error.";
+"Unknown error." = "Erro desconhecido.";
 # EN: Unknown error.
 
-"Test against a file to see which rules pass." = "Test against a file to see which rules pass.";
+"Test against a file to see which rules pass." = "Teste em um arquivo para ver quais regras passam.";
 # EN: Test against a file to see which rules pass.
 
-"Failed to launch command" = "Failed to launch command";
+"Failed to launch command" = "Falha ao iniciar o comando";
 # EN: Failed to launch command
 
-"Adds a Manually enabled criterion with an optional keyboard shortcut to toggle the rule from the focused preview." = "Adds a Manually enabled criterion with an optional keyboard shortcut to toggle the rule from the focused preview.";
+"Adds a Manually enabled criterion with an optional keyboard shortcut to toggle the rule from the focused preview." = "Adiciona um critério de ativação manual com um atalho de teclado opcional para alternar a regra a partir da pré-visualização em foco.";
 # EN: Adds a Manually enabled criterion with an optional keyboard shortcut to toggle the rule from the focused preview.
 
-"Filter Styles" = "Filter Styles";
+"Filter Styles" = "Filtrar estilos";
 # EN: Filter Styles
 
-"Word Document" = "Word Document";
+"Word Document" = "Documento do Word";
 # EN: Word Document
 
-"Insert JavaScript File" = "Insert JavaScript File";
+"Insert JavaScript File" = "Inserir arquivo JavaScript";
 # EN: Insert JavaScript File
 
-"Duplicated" = "Duplicated";
+"Duplicated" = "Duplicado";
 # EN: Duplicated
 
-"Style file not found on disk." = "Style file not found on disk.";
+"Style file not found on disk." = "Arquivo de estilo não encontrado no disco.";
 # EN: Style file not found on disk.
 
-"Commands copied to clipboard, paste into your Terminal application to run" = "Commands copied to clipboard, paste into your Terminal application to run";
+"Commands copied to clipboard, paste into your Terminal application to run" = "Comandos copiados para a área de transferência; cole-os no seu aplicativo Terminal para executá-los";
 # EN: Commands copied to clipboard, paste into your Terminal application to run
 
-"File Path" = "File Path";
+"File Path" = "Caminho do arquivo";
 # EN: File Path
 
-"Style" = "Style";
+"Style" = "Estilo";
 # EN: Style
 
-"Insert JavaScript from URL" = "Insert JavaScript from URL";
+"Insert JavaScript from URL" = "Inserir JavaScript de URL";
 # EN: Insert JavaScript from URL
 
-"Highland Document" = "Highland Document";
+"Highland Document" = "Documento Highland";
 # EN: Highland Document
 
-"Replace" = "Replace";
+"Replace" = "Substituir";
 # EN: Replace
 
-"No URL available for processing" = "No URL available for processing";
+"No URL available for processing" = "Nenhuma URL disponível para processamento";
 # EN: No URL available for processing
 
-"The style file could not be found." = "The style file could not be found.";
+"The style file could not be found." = "O arquivo de estilo não foi encontrado.";
 # EN: The style file could not be found.
 
-"Test Rules" = "Test Rules";
+"Test Rules" = "Testar regras";
 # EN: Test Rules
 
-"Insert File" = "Insert File";
+"Insert File" = "Inserir arquivo";
 # EN: Insert File
 
-"Apply rules and reload all Preview windows" = "Apply rules and reload all Preview windows";
+"Apply rules and reload all Preview windows" = "Aplicar regras e recarregar todas as janelas de pré-visualização";
 # EN: Apply rules and reload all Preview windows
 
-"No rules matched" = "No rules matched";
+"No rules matched" = "Nenhuma regra com correspondência";
 # EN: No rules matched
 
-"Enter the file path" = "Enter the file path";
+"Enter the file path" = "Insira o caminho do arquivo";
 # EN: Enter the file path
 
-"Duplicate or import the style again to recreate the file before editing." = "Duplicate or import the style again to recreate the file before editing.";
+"Duplicate or import the style again to recreate the file before editing." = "Duplique ou importe o estilo novamente para recriar o arquivo antes de editar.";
 # EN: Duplicate or import the style again to recreate the file before editing.
 
-"Raw" = "Raw";
+"Raw" = "Bruto";
 # EN: Raw
 
-"Apply Style" = "Apply Style";
+"Apply Style" = "Aplicar estilo";
 # EN: Apply Style
 
-"MarsEdit Preview" = "MarsEdit Preview";
+"MarsEdit Preview" = "Pré-visualização do MarsEdit";
 # EN: MarsEdit Preview
 
-"Select the position to insert the table of contents" = "Select the position to insert the table of contents";
+"Select the position to insert the table of contents" = "Selecione a posição para inserir o sumário";
 # EN: Select the position to insert the table of contents
 
 === END SpecialWindows.strings ===
