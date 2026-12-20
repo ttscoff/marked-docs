@@ -1,0 +1,1277 @@
+# Marked Localization Gaps
+# Locale: pt-BR (Brazilian Portuguese)
+# Generated: 2026-12-20
+# Catch-up package for remaining English UI strings, plus Quick Overview drafts.
+#
+# HOW TO TRANSLATE
+# ----------------
+# Fill in or correct the string on each line: "key" = "your translation";
+# Keep keys unchanged. Preserve %@, %ld, %lu, {n}, {total}, HTML tags,
+# and keyboard symbols.
+# Do not translate product names (Marked, CriticMarkup, etc.) unless
+# your locale normally localizes them.
+#
+# Entries still in English need a translation. Overview.json entries are
+# current splash drafts for correction.
+#
+# Return this file with translations filled in (same filename).
+# Merge with: python3 scripts/merge_localization_updates.py <this-file>
+#
+# SUMMARY
+# -------
+#   Remaining English UI strings: 309
+#   Settings.strings: 14
+#   PreviewContextMenu.strings: 1
+#   Tips.strings: 5
+#   KBShortcuts.strings: 9
+#   SpecialWindows.strings: 280
+#   Overview.json: 71
+
+=== BEGIN Settings.strings (gaps) ===
+# Strings in this section: 14
+# Missing or still English in Marked/pt-BR.lproj/Settings.strings.
+
+"tooltip.openCustomWordStylesFolder" = "Open the folder where Marked looks for custom DOCX export styles. On the Mac App Store build, this can ask for access first.";
+# EN: Open the folder where Marked looks for custom DOCX export styles. On the Mac App Store build, this can ask for access first.
+
+"setting.openCustomWordStylesFolder.button" = "Open Custom Word Styles Folder…";
+# EN: Open Custom Word Styles Folder…
+
+"setting.openCustomWordStylesFolder" = "Custom Word Styles folder";
+# EN: Custom Word Styles folder
+
+"setting.openLinksInBackgroundHint.body" = "Command-click to open in background.";
+# EN: Command-click to open in background.
+
+"tooltip.headerFooterLogo" = "Add an image to the header. Drop an image in this well to define the logo. This is what will be used if %logo appears in the format strings below.";
+# EN: Add an image to the header. Drop an image in this well to define the logo. This is what will be used if %logo appears in the format strings below.
+
+"setting.openLinksInBackground" = "Always open links in the background";
+# EN: Always open links in the background
+
+"setting.apexOptEmojiAutocorrect" = "Emoji name autocorrect";
+# EN: Emoji name autocorrect
+
+"setting.headerFooterTimeFormat.placeholder" = "%I:%M %p";
+# EN: %I:%M %p
+
+"setting.previewBaseFontSize" = "Default preview font size (px)";
+# EN: Default preview font size (px)
+
+"setting.showHeaderLinkIcons" = "Display header link icons";
+# EN: Display header link icons
+
+"tooltip.showHeaderLinkIcons" = "Show a link icon next to headings on hover. Click to copy a Marked deep link to that heading.";
+# EN: Show a link icon next to headings on hover. Click to copy a Marked deep link to that heading.
+
+"tooltip.openLinksInBackground" = "Open web links in your default browser without switching away from Marked.";
+# EN: Open web links in your default browser without switching away from Marked.
+
+"setting.previewBaseFontSize.tooltip" = "Blank uses the style's own size. A positive number sets the preview root font size in CSS pixels. Images stay the same size. Export and print do not use this size.";
+# EN: Blank uses the style's own size. A positive number sets the preview root font size in CSS pixels. Images stay the same size. Export and print do not use this size.
+
+"tooltip.excludeCaptionsFromCounts" = "Ignore block quoted text in word count";
+# EN: Ignore block quoted text in word count
+
+=== END Settings.strings (gaps) ===
+
+=== BEGIN PreviewContextMenu.strings ===
+# Strings in this section: 1
+# Missing or still English in Marked/pt-BR.lproj/PreviewContextMenu.strings.
+
+"menu.copyMarkedLinkToHeading" = "Copy Marked Link to Heading";
+# EN: Copy Marked Link to Heading
+
+=== END PreviewContextMenu.strings ===
+
+=== BEGIN Tips.strings ===
+# Strings in this section: 5
+# Missing or still English in Marked/pt-BR.lproj/Tips.strings.
+
+"tip.conductorOverrideAccessibility" = "Custom rule override";
+# EN: Custom rule override
+
+"tip.conductorOverrideClickSuspend" = "Click to suspend overrides";
+# EN: Click to suspend overrides
+
+"tip.conductorOverrideClickEnable" = "Click to enable overrides";
+# EN: Click to enable overrides
+
+"tip.conductorOverrideManual" = "%lu custom rules manually enabled";
+# EN: %lu custom rules manually enabled
+
+"tip.conductorOverridePinned" = "Override: %@";
+# EN: Override: %@
+
+=== END Tips.strings ===
+
+=== BEGIN KBShortcuts.strings ===
+# Strings in this section: 9
+# Missing or still English in Marked/pt-BR.lproj/KBShortcuts.strings.
+
+"kbs.action.dingus.magicFootnote" = "Magic footnote: insert [^n] at caret and append matching [^n]: definition at end of document; jump between marker and definition when caret is on existing footnote";
+# EN: Magic footnote: insert [^n] at caret and append matching [^n]: definition at end of document; jump between marker and definition when caret is on existing footnote
+
+"kbs.hud.toggleReadingMode" = "Toggle Reading Mode";
+# EN: Toggle Reading Mode
+
+"kbs.hud.cycleCommentsFootnotes" = "Cycle Comments and Footnotes";
+# EN: Cycle Comments and Footnotes
+
+"kbs.nav.readingMode" = "Reading Mode";
+# EN: Reading Mode
+
+"kbs.hud.readingHighlight" = "Highlight selection or toggle current unit";
+# EN: Highlight selection or toggle current unit
+
+"kbs.hud.readingComment" = "Add or edit comment at reading point";
+# EN: Add or edit comment at reading point
+
+"kbs.hud.readingNextPrevUnit" = "Next/Previous Reading Unit";
+# EN: Next/Previous Reading Unit
+
+"kbs.caption.readingMode" = "Reading Mode";
+# EN: Reading Mode
+
+"kbs.action.dingus.magicReferenceLink" = "Magic reference link: wrap selection as [text][n] and append a [n]: definition at end of document; jump between marker and definition when caret is on existing reference";
+# EN: Magic reference link: wrap selection as [text][n] and append a [n]: definition at end of document; jump between marker and definition when caret is on existing reference
+
+=== END KBShortcuts.strings ===
+
+=== BEGIN SpecialWindows.strings ===
+# Strings in this section: 280
+# Missing or still English in Marked/pt-BR.lproj/SpecialWindows.strings.
+
+"WebView crashed - using safe mode. Try Automatic button instead." = "WebView crashed - using safe mode. Try Automatic button instead.";
+# EN: WebView crashed - using safe mode. Try Automatic button instead.
+
+"Custom Processor" = "Custom Processor";
+# EN: Custom Processor
+
+"Reveal in Finder" = "Reveal in Finder";
+# EN: Reveal in Finder
+
+"Load the URL in a web view to manually select the main content area for extraction" = "Load the URL in a web view to manually select the main content area for extraction";
+# EN: Load the URL in a web view to manually select the main content area for extraction
+
+"Show disabled styles" = "Show disabled styles";
+# EN: Show disabled styles
+
+"Fountain Document" = "Fountain Document";
+# EN: Fountain Document
+
+"Choose how you want to edit this style's CSS." = "Choose how you want to edit this style's CSS.";
+# EN: Choose how you want to edit this style's CSS.
+
+"Minimum header level to include in the TOC (1-6)" = "Minimum header level to include in the TOC (1-6)";
+# EN: Minimum header level to include in the TOC (1-6)
+
+"CSS File Path" = "CSS File Path";
+# EN: CSS File Path
+
+"Add Manually Enabled" = "Add Manually Enabled";
+# EN: Add Manually Enabled
+
+"Page loaded. Click on the main content area to select it." = "Page loaded. Click on the main content area to select it.";
+# EN: Page loaded. Click on the main content area to select it.
+
+"Source Code" = "Source Code";
+# EN: Source Code
+
+"Cannot access executable" = "Cannot access executable";
+# EN: Cannot access executable
+
+"Order" = "Order";
+# EN: Order
+
+"Use Readability to find the content of the page" = "Use Readability to find the content of the page";
+# EN: Use Readability to find the content of the page
+
+"Set Metadata" = "Set Metadata";
+# EN: Set Metadata
+
+"Maximum depth of the table of contents (1-6)" = "Maximum depth of the table of contents (1-6)";
+# EN: Maximum depth of the table of contents (1-6)
+
+"Testing %@" = "Testing %@";
+# EN: Testing %@
+
+"Duplicate or re-import the style to recreate it." = "Duplicate or re-import the style to recreate it.";
+# EN: Duplicate or re-import the style to recreate it.
+
+"Manually enabled" = "Manually enabled";
+# EN: Manually enabled
+
+"Metadata: Keywords" = "Metadata: Keywords";
+# EN: Metadata: Keywords
+
+"Metadata type" = "Metadata type";
+# EN: Metadata type
+
+"Ready" = "Ready";
+# EN: Ready
+
+"Metadata: %@" = "Metadata: %@";
+# EN: Metadata: %@
+
+"Source" = "Source";
+# EN: Source
+
+"Built-in styles are read-only." = "Built-in styles are read-only.";
+# EN: Built-in styles are read-only.
+
+"Please select content area first" = "Please select content area first";
+# EN: Please select content area first
+
+"All" = "All";
+# EN: All
+
+"Mark All" = "Mark All";
+# EN: Mark All
+
+"JavaScript URL" = "JavaScript URL";
+# EN: JavaScript URL
+
+"File includes" = "File includes";
+# EN: File includes
+
+"Testing…" = "Testing…";
+# EN: Testing…
+
+"Add Custom Styles" = "Add Custom Styles";
+# EN: Add Custom Styles
+
+"Heading 2 styling" = "Heading 2 styling";
+# EN: Heading 2 styling
+
+"Marked ran your command but pandoc reported:\n\n%@\n\nIf citations are missing, grant access when prompted for the .bib file and document folder." = "Marked ran your command but pandoc reported:\n\n%@\n\nIf citations are missing, grant access when prompted for the .bib file and document folder.";
+# EN: Marked ran your command but pandoc reported:\n\n%@\n\nIf citations are missing, grant access when prompted for the .bib file and document folder.
+
+"This style has no editable file on disk." = "This style has no editable file on disk.";
+# EN: This style has no editable file on disk.
+
+"Convert YAML to MMD" = "Convert YAML to MMD";
+# EN: Convert YAML to MMD
+
+"Add Styles" = "Add Styles";
+# EN: Add Styles
+
+"Restore Default Styles" = "Restore Default Styles";
+# EN: Restore Default Styles
+
+"Built-in styles will be re-enabled. Restore the default built-in order as well?" = "Built-in styles will be re-enabled. Restore the default built-in order as well?";
+# EN: Built-in styles will be re-enabled. Restore the default built-in order as well?
+
+"Style Preview" = "Style Preview";
+# EN: Style Preview
+
+"Style Gallery" = "Style Gallery";
+# EN: Style Gallery
+
+"Paragraph styling includes <strong>bold text</strong>, <em>italic text</em>, inline <code>code text</code>, and a readable sentence for spacing." = "Paragraph styling includes <strong>bold text</strong>, <em>italic text</em>, inline <code>code text</code>, and a readable sentence for spacing.";
+# EN: Paragraph styling includes <strong>bold text</strong>, <em>italic text</em>, inline <code>code text</code>, and a readable sentence for spacing.
+
+"Style Generator" = "Style Generator";
+# EN: Style Generator
+
+"Title Source" = "Title Source";
+# EN: Title Source
+
+"Edit Text…" = "Edit Text…";
+# EN: Edit Text…
+
+"Run Rule" = "Run Rule";
+# EN: Run Rule
+
+"Duplicate the style to create an editable copy." = "Duplicate the style to create an editable copy.";
+# EN: Duplicate the style to create an editable copy.
+
+"Mark all %lu files as reviewed?" = "Mark all %lu files as reviewed?";
+# EN: Mark all %lu files as reviewed?
+
+"New Action" = "New Action";
+# EN: New Action
+
+"Manage Styles" = "Manage Styles";
+# EN: Manage Styles
+
+"Trigger shortcut:" = "Trigger shortcut:";
+# EN: Trigger shortcut:
+
+"Metadata: Tags" = "Metadata: Tags";
+# EN: Metadata: Tags
+
+"Loading page for manual selection..." = "Loading page for manual selection...";
+# EN: Loading page for manual selection...
+
+"Add New Style" = "Add New Style";
+# EN: Add New Style
+
+"URL entered. Click Convert to extract content or Manual for direct selection." = "URL entered. Click Convert to extract content or Manual for direct selection.";
+# EN: URL entered. Click Convert to extract content or Manual for direct selection.
+
+"Style Saved Successfully!" = "Style Saved Successfully!";
+# EN: Style Saved Successfully!
+
+"Test File" = "Test File";
+# EN: Test File
+
+"Add Title" = "Add Title";
+# EN: Add Title
+
+"Select the processor" = "Select the processor";
+# EN: Select the processor
+
+"Choose “Remove Reference” to keep the CSS file, or “Move to Trash” to delete the file from disk." = "Choose “Remove Reference” to keep the CSS file, or “Move to Trash” to delete the file from disk.";
+# EN: Choose “Remove Reference” to keep the CSS file, or “Move to Trash” to delete the file from disk.
+
+"Text Match" = "Text Match";
+# EN: Text Match
+
+"Styles" = "Styles";
+# EN: Styles
+
+"Enter the metadata key" = "Enter the metadata key";
+# EN: Enter the metadata key
+
+"Key" = "Key";
+# EN: Key
+
+"Metadata: Processor" = "Metadata: Processor";
+# EN: Metadata: Processor
+
+"After First H2" = "After First H2";
+# EN: After First H2
+
+"Command" = "Command";
+# EN: Command
+
+"Tree" = "Tree";
+# EN: Tree
+
+"Clear" = "Clear";
+# EN: Clear
+
+"Preview: %@" = "Preview: %@";
+# EN: Preview: %@
+
+"Self-Link URLs" = "Self-Link URLs";
+# EN: Self-Link URLs
+
+"Run Shortcut" = "Run Shortcut";
+# EN: Run Shortcut
+
+"Any File" = "Any File";
+# EN: Any File
+
+"The file %@ does not exist." = "The file %@ does not exist.";
+# EN: The file %@ does not exist.
+
+"Enter the number of header levels to shift" = "Enter the number of header levels to shift";
+# EN: Enter the number of header levels to shift
+
+"After First H1" = "After First H1";
+# EN: After First H1
+
+"Insert TOC" = "Insert TOC";
+# EN: Insert TOC
+
+"Content selected: %@. Converting to Markdown..." = "Content selected: %@. Converting to Markdown...";
+# EN: Content selected: %@. Converting to Markdown...
+
+"- Action" = "- Action";
+# EN: - Action
+
+"Generate Style" = "Generate Style";
+# EN: Generate Style
+
+"Enter the replacement string (use $1, $2, etc. for backreferences, and use [%key] for metadata replacement)" = "Enter the replacement string (use $1, $2, etc. for backreferences, and use [%key] for metadata replacement)";
+# EN: Enter the replacement string (use $1, $2, etc. for backreferences, and use [%key] for metadata replacement)
+
+"Enter the name of the style to apply" = "Enter the name of the style to apply";
+# EN: Enter the name of the style to apply
+
+"Enter a URL and click to select content area" = "Enter a URL and click to select content area";
+# EN: Enter a URL and click to select content area
+
+"Couldn’t move the CSS file to Trash." = "Couldn’t move the CSS file to Trash.";
+# EN: Couldn’t move the CSS file to Trash.
+
+"Value" = "Value";
+# EN: Value
+
+"Preview" = "Preview";
+# EN: Preview
+
+"Edit the text content" = "Edit the text content";
+# EN: Edit the text content
+
+"Could not add the style file." = "Could not add the style file.";
+# EN: Could not add the style file.
+
+"Top" = "Top";
+# EN: Top
+
+"Auto-detection failed. Please select content area manually." = "Auto-detection failed. Please select content area manually.";
+# EN: Auto-detection failed. Please select content area manually.
+
+"Insert JavaScript" = "Insert JavaScript";
+# EN: Insert JavaScript
+
+"Delete Metadata" = "Delete Metadata";
+# EN: Delete Metadata
+
+"Self-Link URLS" = "Self-Link URLS";
+# EN: Self-Link URLS
+
+"Content converted and opened in Marked" = "Content converted and opened in Marked";
+# EN: Content converted and opened in Marked
+
+"Select the file type" = "Select the file type";
+# EN: Select the file type
+
+"Run: %@" = "Run: %@";
+# EN: Run: %@
+
+"Select the processor to use" = "Select the processor to use";
+# EN: Select the processor to use
+
+"Failed to extract page content safely" = "Failed to extract page content safely";
+# EN: Failed to extract page content safely
+
+"Service Name" = "Service Name";
+# EN: Service Name
+
+"Custom Preprocessor" = "Custom Preprocessor";
+# EN: Custom Preprocessor
+
+"Test rules against file" = "Test rules against file";
+# EN: Test rules against file
+
+"/bin/bash, /usr/bin/ruby, etc." = "/bin/bash, /usr/bin/ruby, etc.";
+# EN: /bin/bash, /usr/bin/ruby, etc.
+
+"Continue" = "Continue";
+# EN: Continue
+
+"Controls" = "Controls";
+# EN: Controls
+
+"Select the source for the title" = "Select the source for the title";
+# EN: Select the source for the title
+
+"Restore built-in styles" = "Restore built-in styles";
+# EN: Restore built-in styles
+
+"Each file is marked reviewed at its current contents. Files you change later will show as changed." = "Each file is marked reviewed at its current contents. Files you change later will show as changed.";
+# EN: Each file is marked reviewed at its current contents. Files you change later will show as changed.
+
+"Remove Reference" = "Remove Reference";
+# EN: Remove Reference
+
+"Metadata: Draft" = "Metadata: Draft";
+# EN: Metadata: Draft
+
+"Open in New Window" = "Open in New Window";
+# EN: Open in New Window
+
+"Run Automator Workflow" = "Run Automator Workflow";
+# EN: Run Automator Workflow
+
+"Shortcut Name" = "Shortcut Name";
+# EN: Shortcut Name
+
+"Processing with Gather service..." = "Processing with Gather service...";
+# EN: Processing with Gather service...
+
+"Selected content converted and opened in Marked" = "Selected content converted and opened in Marked";
+# EN: Selected content converted and opened in Marked
+
+"Failed to run shortcut \"%@\".\n%@" = "Failed to run shortcut \"%@\".\n%@";
+# EN: Failed to run shortcut "%@".\n%@
+
+"Extension" = "Extension";
+# EN: Extension
+
+"Loading page..." = "Loading page...";
+# EN: Loading page...
+
+"Builtin" = "Builtin";
+# EN: Builtin
+
+"Select the style to apply" = "Select the style to apply";
+# EN: Select the style to apply
+
+"Enabled" = "Enabled";
+# EN: Enabled
+
+"Insert Text" = "Insert Text";
+# EN: Insert Text
+
+"Open style in…" = "Open style in…";
+# EN: Open style in…
+
+"Unknown Action" = "Unknown Action";
+# EN: Unknown Action
+
+"Custom Processor Rules" = "Custom Processor Rules";
+# EN: Custom Processor Rules
+
+"Find & Replace" = "Find & Replace";
+# EN: Find & Replace
+
+"Kind" = "Kind";
+# EN: Kind
+
+"%lu rules matched" = "%lu rules matched";
+# EN: %lu rules matched
+
+"Select the Conductor rule to run" = "Select the Conductor rule to run";
+# EN: Select the Conductor rule to run
+
+"Run Command" = "Run Command";
+# EN: Run Command
+
+"Pandoc bibliography or citation warning" = "Pandoc bibliography or citation warning";
+# EN: Pandoc bibliography or citation warning
+
+"Metadata: Date" = "Metadata: Date";
+# EN: Metadata: Date
+
+"Do you want to copy this Style to Marked's Application Support folder?" = "Do you want to copy this Style to Marked's Application Support folder?";
+# EN: Do you want to copy this Style to Marked's Application Support folder?
+
+"Metadata: Author" = "Metadata: Author";
+# EN: Metadata: Author
+
+"Insert Title H1" = "Insert Title H1";
+# EN: Insert Title H1
+
+"Edit in default editor" = "Edit in default editor";
+# EN: Edit in default editor
+
+"Invalid URL" = "Invalid URL";
+# EN: Invalid URL
+
+"1 rule matched" = "1 rule matched";
+# EN: 1 rule matched
+
+"Marked Style" = "Marked Style";
+# EN: Marked Style
+
+"Clear test results" = "Clear test results";
+# EN: Clear test results
+
+"Folder" = "Folder";
+# EN: Folder
+
+"Cannot execute binary in sandboxed app" = "Cannot execute binary in sandboxed app";
+# EN: Cannot execute binary in sandboxed app
+
+"Shortcut" = "Shortcut";
+# EN: Shortcut
+
+"Extract" = "Extract";
+# EN: Extract
+
+"Shortcut Error" = "Shortcut Error";
+# EN: Shortcut Error
+
+"iThoughts Document" = "iThoughts Document";
+# EN: iThoughts Document
+
+"Restore Default Order" = "Restore Default Order";
+# EN: Restore Default Order
+
+"Styles will be stored in:\n%@" = "Styles will be stored in:\n%@";
+# EN: Styles will be stored in:\n%@
+
+"Remove “%@”?" = "Remove “%@”?";
+# EN: Remove “%@”?
+
+"Name for this rule" = "Name for this rule";
+# EN: Name for this rule
+
+"Update Permissions" = "Update Permissions";
+# EN: Update Permissions
+
+"End" = "End";
+# EN: End
+
+"Automatic extraction failed. Loading page for manual selection..." = "Automatic extraction failed. Loading page for manual selection...";
+# EN: Automatic extraction failed. Loading page for manual selection...
+
+"Clipboard Preview" = "Clipboard Preview";
+# EN: Clipboard Preview
+
+"Strip Metadata" = "Strip Metadata";
+# EN: Strip Metadata
+
+"Type" = "Type";
+# EN: Type
+
+"Cancel" = "Cancel";
+# EN: Cancel
+
+"Marked cannot access %@. Please grant permission when prompted." = "Marked cannot access %@. Please grant permission when prompted.";
+# EN: Marked cannot access %@. Please grant permission when prompted.
+
+"Enter a URL for extraction" = "Enter a URL for extraction";
+# EN: Enter a URL for extraction
+
+"Rules" = "Rules";
+# EN: Rules
+
+"Insert CSS: %@" = "Insert CSS: %@";
+# EN: Insert CSS: %@
+
+"Commands Copied" = "Commands Copied";
+# EN: Commands Copied
+
+"Enter the search string (smart case matching). Enable Regex for ICU patterns (^ and $ match each line; use (?smi) for flags), or wrap in /pattern/ when Regex is off." = "Enter the search string (smart case matching). Enable Regex for ICU patterns (^ and $ match each line; use (?smi) for flags), or wrap in /pattern/ when Regex is off.";
+# EN: Enter the search string (smart case matching). Enable Regex for ICU patterns (^ and $ match each line; use (?smi) for flags), or wrap in /pattern/ when Regex is off.
+
+"Run Processor" = "Run Processor";
+# EN: Run Processor
+
+"Delete" = "Delete";
+# EN: Delete
+
+"Content processed and opened in Marked" = "Content processed and opened in Marked";
+# EN: Content processed and opened in Marked
+
+"The CSS file for this style cannot be found. Removing the reference will detach it from Marked." = "The CSS file for this style cannot be found. Removing the reference will detach it from Marked.";
+# EN: The CSS file for this style cannot be found. Removing the reference will detach it from Marked.
+
+"Preprocessor" = "Preprocessor";
+# EN: Preprocessor
+
+"Metadata" = "Metadata";
+# EN: Metadata
+
+"Select one or more CSS files to add to your custom styles." = "Select one or more CSS files to add to your custom styles.";
+# EN: Select one or more CSS files to add to your custom styles.
+
+"Do you want to copy these Styles to Marked's Application Support folder?" = "Do you want to copy these Styles to Marked's Application Support folder?";
+# EN: Do you want to copy these Styles to Marked's Application Support folder?
+
+"Search and Replace" = "Search and Replace";
+# EN: Search and Replace
+
+"Convert MMD to YAML" = "Convert MMD to YAML";
+# EN: Convert MMD to YAML
+
+"Convert MMD Meta to YAML" = "Convert MMD Meta to YAML";
+# EN: Convert MMD Meta to YAML
+
+"Marked cannot access %@." = "Marked cannot access %@.";
+# EN: Marked cannot access %@.
+
+"Copy to Application Support" = "Copy to Application Support";
+# EN: Copy to Application Support
+
+"Rule ID" = "Rule ID";
+# EN: Rule ID
+
+"Save" = "Save";
+# EN: Save
+
+"Failed to get page content" = "Failed to get page content";
+# EN: Failed to get page content
+
+"Preprocess" = "Preprocess";
+# EN: Preprocess
+
+"Converting selected content to Markdown..." = "Converting selected content to Markdown...";
+# EN: Converting selected content to Markdown...
+
+"Convert reference-style links to inline [text](url) format after Markdownifying" = "Convert reference-style links to inline [text](url) format after Markdownifying";
+# EN: Convert reference-style links to inline [text](url) format after Markdownifying
+
+"Add Action" = "Add Action";
+# EN: Add Action
+
+"Keep Current Order" = "Keep Current Order";
+# EN: Keep Current Order
+
+"Select the shortcut to run" = "Select the shortcut to run";
+# EN: Select the shortcut to run
+
+"Convert YAML Meta to MMD" = "Convert YAML Meta to MMD";
+# EN: Convert YAML Meta to MMD
+
+"Workflow Path" = "Workflow Path";
+# EN: Workflow Path
+
+"Service" = "Service";
+# EN: Service
+
+"Edit JS…" = "Edit JS…";
+# EN: Edit JS…
+
+"Edit Script…" = "Edit Script…";
+# EN: Edit Script…
+
+"Please enter a URL first" = "Please enter a URL first";
+# EN: Please enter a URL first
+
+"Insert Text File" = "Insert Text File";
+# EN: Insert Text File
+
+"Max" = "Max";
+# EN: Max
+
+"Move to Application Support" = "Move to Application Support";
+# EN: Move to Application Support
+
+"Failed to create preview" = "Failed to create preview";
+# EN: Failed to create preview
+
+"Add %lu Custom Styles" = "Add %lu Custom Styles";
+# EN: Add %lu Custom Styles
+
+"Remove original CSS file" = "Remove original CSS file";
+# EN: Remove original CSS file
+
+"JS File Path" = "JS File Path";
+# EN: JS File Path
+
+" Manual" = " Manual";
+# EN:  Manual
+
+"Metadata: Title" = "Metadata: Title";
+# EN: Metadata: Title
+
+"Insert JS: %@" = "Insert JS: %@";
+# EN: Insert JS: %@
+
+"Duplicate" = "Duplicate";
+# EN: Duplicate
+
+"Failed to load page: %@" = "Failed to load page: %@";
+# EN: Failed to load page: %@
+
+"Inline links" = "Inline links";
+# EN: Inline links
+
+"Heading 1 styling" = "Heading 1 styling";
+# EN: Heading 1 styling
+
+"Scrivener Document" = "Scrivener Document";
+# EN: Scrivener Document
+
+"Rule" = "Rule";
+# EN: Rule
+
+"Filename" = "Filename";
+# EN: Filename
+
+"Actions" = "Actions";
+# EN: Actions
+
+"No shortcut name provided." = "No shortcut name provided.";
+# EN: No shortcut name provided.
+
+"Enter a URL and click Convert to extract content" = "Enter a URL and click Convert to extract content";
+# EN: Enter a URL and click Convert to extract content
+
+"Run Embedded Script" = "Run Embedded Script";
+# EN: Run Embedded Script
+
+"Process" = "Process";
+# EN: Process
+
+"OPML Document" = "OPML Document";
+# EN: OPML Document
+
+"The '%@' style has been saved and added to your custom styles. Would you like to apply it to the current document?" = "The '%@' style has been saved and added to your custom styles. Would you like to apply it to the current document?";
+# EN: The '%@' style has been saved and added to your custom styles. Would you like to apply it to the current document?
+
+"Dark Mode" = "Dark Mode";
+# EN: Dark Mode
+
+"Insert CSS File" = "Insert CSS File";
+# EN: Insert CSS File
+
+"In order to run some scripts and commands, Marked needs Full Disk Access. To grant this, click the button below to open System Settings -> Privacy and Security, then add Marked to the Full Disk Access list." = "In order to run some scripts and commands, Marked needs Full Disk Access. To grant this, click the button below to open System Settings -> Privacy and Security, then add Marked to the Full Disk Access list.";
+# EN: In order to run some scripts and commands, Marked needs Full Disk Access. To grant this, click the button below to open System Settings -> Privacy and Security, then add Marked to the Full Disk Access list.
+
+"Normalize Headers" = "Normalize Headers";
+# EN: Normalize Headers
+
+"Enter the shell command to run" = "Enter the shell command to run";
+# EN: Enter the shell command to run
+
+"Insert File: %@" = "Insert File: %@";
+# EN: Insert File: %@
+
+"Ok, let's do it" = "Ok, let's do it";
+# EN: Ok, let's do it
+
+"Edit CSS…" = "Edit CSS…";
+# EN: Edit CSS…
+
+"Shift Headers" = "Shift Headers";
+# EN: Shift Headers
+
+"Insert JS File" = "Insert JS File";
+# EN: Insert JS File
+
+"Set Style" = "Set Style";
+# EN: Set Style
+
+"Use from Current Location" = "Use from Current Location";
+# EN: Use from Current Location
+
+"Processor" = "Processor";
+# EN: Processor
+
+"Add TOC" = "Add TOC";
+# EN: Add TOC
+
+"Plain Text File" = "Plain Text File";
+# EN: Plain Text File
+
+"Swift service not available" = "Swift service not available";
+# EN: Swift service not available
+
+"Insert JS URL" = "Insert JS URL";
+# EN: Insert JS URL
+
+"The path %@ is a directory, not a file." = "The path %@ is a directory, not a file.";
+# EN: The path %@ is a directory, not a file.
+
+"Keyboard shortcut to toggle this rule's manual enable state in the focused preview." = "Keyboard shortcut to toggle this rule's manual enable state in the focused preview.";
+# EN: Keyboard shortcut to toggle this rule's manual enable state in the focused preview.
+
+"Insert CSS" = "Insert CSS";
+# EN: Insert CSS
+
+"Not Now" = "Not Now";
+# EN: Not Now
+
+"+ Action" = "+ Action";
+# EN: + Action
+
+"MindNode Document" = "MindNode Document";
+# EN: MindNode Document
+
+"Add a Custom Style" = "Add a Custom Style";
+# EN: Add a Custom Style
+
+"Preview: —" = "Preview: —";
+# EN: Preview: —
+
+"Enter the metadata value" = "Enter the metadata value";
+# EN: Enter the metadata value
+
+"Run System Service" = "Run System Service";
+# EN: Run System Service
+
+"Path" = "Path";
+# EN: Path
+
+"Min" = "Min";
+# EN: Min
+
+"Search" = "Search";
+# EN: Search
+
+"Enter the number of header levels to shift, positive for up, negative for down" = "Enter the number of header levels to shift, positive for up, negative for down";
+# EN: Enter the number of header levels to shift, positive for up, negative for down
+
+"Default Editor" = "Default Editor";
+# EN: Default Editor
+
+"New Rule" = "New Rule";
+# EN: New Rule
+
+"Manually run" = "Manually run";
+# EN: Manually run
+
+"Move to Trash" = "Move to Trash";
+# EN: Move to Trash
+
+"Marked cannot access %@. Please grant permission when prompted, or use Help->Crossgrade to get the non-sandboxed version." = "Marked cannot access %@. Please grant permission when prompted, or use Help->Crossgrade to get the non-sandboxed version.";
+# EN: Marked cannot access %@. Please grant permission when prompted, or use Help->Crossgrade to get the non-sandboxed version.
+
+"Import or duplicate a style with a file path to edit its contents." = "Import or duplicate a style with a file path to edit its contents.";
+# EN: Import or duplicate a style with a file path to edit its contents.
+
+"Copy Terminal Commands" = "Copy Terminal Commands";
+# EN: Copy Terminal Commands
+
+"Unknown error." = "Unknown error.";
+# EN: Unknown error.
+
+"Test against a file to see which rules pass." = "Test against a file to see which rules pass.";
+# EN: Test against a file to see which rules pass.
+
+"Failed to launch command" = "Failed to launch command";
+# EN: Failed to launch command
+
+"Adds a Manually enabled criterion with an optional keyboard shortcut to toggle the rule from the focused preview." = "Adds a Manually enabled criterion with an optional keyboard shortcut to toggle the rule from the focused preview.";
+# EN: Adds a Manually enabled criterion with an optional keyboard shortcut to toggle the rule from the focused preview.
+
+"Filter Styles" = "Filter Styles";
+# EN: Filter Styles
+
+"Word Document" = "Word Document";
+# EN: Word Document
+
+"Insert JavaScript File" = "Insert JavaScript File";
+# EN: Insert JavaScript File
+
+"Duplicated" = "Duplicated";
+# EN: Duplicated
+
+"Style file not found on disk." = "Style file not found on disk.";
+# EN: Style file not found on disk.
+
+"Commands copied to clipboard, paste into your Terminal application to run" = "Commands copied to clipboard, paste into your Terminal application to run";
+# EN: Commands copied to clipboard, paste into your Terminal application to run
+
+"File Path" = "File Path";
+# EN: File Path
+
+"Style" = "Style";
+# EN: Style
+
+"Insert JavaScript from URL" = "Insert JavaScript from URL";
+# EN: Insert JavaScript from URL
+
+"Highland Document" = "Highland Document";
+# EN: Highland Document
+
+"Replace" = "Replace";
+# EN: Replace
+
+"No URL available for processing" = "No URL available for processing";
+# EN: No URL available for processing
+
+"The style file could not be found." = "The style file could not be found.";
+# EN: The style file could not be found.
+
+"Test Rules" = "Test Rules";
+# EN: Test Rules
+
+"Insert File" = "Insert File";
+# EN: Insert File
+
+"Apply rules and reload all Preview windows" = "Apply rules and reload all Preview windows";
+# EN: Apply rules and reload all Preview windows
+
+"No rules matched" = "No rules matched";
+# EN: No rules matched
+
+"Enter the file path" = "Enter the file path";
+# EN: Enter the file path
+
+"Duplicate or import the style again to recreate the file before editing." = "Duplicate or import the style again to recreate the file before editing.";
+# EN: Duplicate or import the style again to recreate the file before editing.
+
+"Raw" = "Raw";
+# EN: Raw
+
+"Apply Style" = "Apply Style";
+# EN: Apply Style
+
+"MarsEdit Preview" = "MarsEdit Preview";
+# EN: MarsEdit Preview
+
+"Select the position to insert the table of contents" = "Select the position to insert the table of contents";
+# EN: Select the position to insert the table of contents
+
+=== END SpecialWindows.strings ===
+
+=== BEGIN Overview.json ===
+# Strings in this section: 71
+# Quick Overview splash, Quick Config, and window chrome.
+# Keep HTML tags, hrefs, {n}, {total}, and product names unchanged.
+# Edit the translation in place.
+
+"page.title" = "Visão geral rápida do Marked";
+# EN: Marked Quick Overview
+# DRAFT: Visão geral rápida do Marked
+
+"nav.aria" = "Navegação do tour";
+# EN: Tour navigation
+# DRAFT: Navegação do tour
+
+"nav.prev" = "Etapa anterior";
+# EN: Previous step
+# DRAFT: Etapa anterior
+
+"nav.next" = "Próxima etapa";
+# EN: Next step
+# DRAFT: Próxima etapa
+
+"nav.quickConfig" = "Config. rápida";
+# EN: Quick Config
+# DRAFT: Config. rápida
+
+"button.ok" = "OK";
+# EN: OK
+# DRAFT: OK
+
+"button.exitSetup" = "Sair da configuração";
+# EN: Exit setup
+# DRAFT: Sair da configuração
+
+"button.startOver" = "Começar de novo";
+# EN: Start over
+# DRAFT: Começar de novo
+
+"button.applySettings" = "Aplicar ajustes";
+# EN: Apply settings
+# DRAFT: Aplicar ajustes
+
+"button.openCustomRules" = "Abrir regras personalizadas";
+# EN: Open Custom Rules
+# DRAFT: Abrir regras personalizadas
+
+"button.processorSettings" = "Ajustes do processador";
+# EN: Processor Settings
+# DRAFT: Ajustes do processador
+
+"button.tryAgain" = "Tentar de novo";
+# EN: Try again
+# DRAFT: Tentar de novo
+
+"button.exit" = "Sair";
+# EN: Exit
+# DRAFT: Sair
+
+"button.settings" = "Ajustes";
+# EN: Settings
+# DRAFT: Ajustes
+
+"step.welcome.title" = "Bem-vindo ao Marked";
+# EN: Welcome to Marked
+# DRAFT: Bem-vindo ao Marked
+
+"step.welcome.body" = "<strong>Marked</strong> é um aplicativo avançado de pré-visualização de Markdown (não é um editor). Ele observa o arquivo e atualiza a pré-visualização sempre que você salva, para que você possa se concentrar na escrita.";
+# EN: <strong>Marked</strong> is an advanced Markdown preview application (not an editor). It watches your file for changes and updates the preview every time you save, so you can focus on writing.
+# DRAFT: <strong>Marked</strong> é um aplicativo avançado de pré-visualização de Markdown (não é um editor). Ele observa o arquivo e atualiza a pré-visualização sempre que você salva, para que você possa se concentrar na escrita.
+
+"step.welcome.callout" = "<strong>Config. rápida</strong> define processador, estilo e opções relacionadas em poucos cliques. Use o botão <strong>Config. rápida</strong> abaixo a qualquer momento durante este tour.";
+# EN: <strong>Quick Config</strong> sets processor, style, and related options in a few clicks. Use the <strong>Quick Config</strong> button below anytime during this tour.
+# DRAFT: <strong>Config. rápida</strong> define processador, estilo e opções relacionadas em poucos cliques. Use o botão <strong>Config. rápida</strong> abaixo a qualquer momento durante este tour.
+
+"step.welcome.videoAria" = "Vídeo de lançamento do Marked 3";
+# EN: Marked 3 launch video
+# DRAFT: Vídeo de lançamento do Marked 3
+
+"step.start.title" = "Primeiros passos";
+# EN: Getting Started
+# DRAFT: Primeiros passos
+
+"step.start.body1" = "A maneira mais fácil de usar o <strong>Marked</strong> é arrastar um documento para o ícone do Marked no Dock. Abra o mesmo documento no editor e no Marked ao mesmo tempo. Você pode usar o ícone de proxy do macOS para abrir rapidamente o documento a partir do editor.";
+# EN: The easiest way to use <strong>Marked</strong> is to drag a document to the Marked icon in your Dock. Open the same document in your editor and in Marked at the same time. You can use the macOS Proxy Icon to quickly open the document from your editor.
+# DRAFT: A maneira mais fácil de usar o <strong>Marked</strong> é arrastar um documento para o ícone do Marked no Dock. Abra o mesmo documento no editor e no Marked ao mesmo tempo. Você pode usar o ícone de proxy do macOS para abrir rapidamente o documento a partir do editor.
+
+"step.start.videoAria" = "Usar o ícone de proxy do macOS para abrir rapidamente um documento a partir do editor";
+# EN: Using the macOS Proxy Icon to quickly open a document from your editor
+# DRAFT: Usar o ícone de proxy do macOS para abrir rapidamente um documento a partir do editor
+
+"step.start.body2" = "Você também pode usar <strong>Arquivo &gt; Abrir</strong>. Depois de configurar <a href=\"x-marked-3://pref/apps\" tabindex=\"0\">Ajustes &gt; Aplicativos</a>, abra o arquivo atual no editor com <kbd>Cmd</kbd>+<kbd>E</kbd>.";
+# EN: You can also use <strong>File &gt; Open</strong>. After configuring <a href="x-marked-3://pref/apps" tabindex="0">Settings &gt; Applications</a>, open the current file in your editor with <kbd>Cmd</kbd>+<kbd>E</kbd>.
+# DRAFT: Você também pode usar <strong>Arquivo &gt; Abrir</strong>. Depois de configurar <a href="x-marked-3://pref/apps" tabindex="0">Ajustes &gt; Aplicativos</a>, abra o arquivo atual no editor com <kbd>Cmd</kbd>+<kbd>E</kbd>.
+
+"step.preview.title" = "Pré-visualização e estilo";
+# EN: Preview and Style
+# DRAFT: Pré-visualização e estilo
+
+"step.preview.body1" = "A pré-visualização é atualizada sempre que você salva. Em apps com salvamento automático, ela é atualizada enquanto você digita.";
+# EN: The preview updates every time you save. In apps that auto-save, the preview refreshes as you type.
+# DRAFT: A pré-visualização é atualizada sempre que você salva. Em apps com salvamento automático, ela é atualizada enquanto você digita.
+
+"step.preview.videoAria" = "Janela de pré-visualização do Marked sendo atualizada quando o arquivo de origem é salvo";
+# EN: Marked preview window updating when the source file is saved
+# DRAFT: Janela de pré-visualização do Marked sendo atualizada quando o arquivo de origem é salvo
+
+"step.preview.body2" = "Use o menu de estilo no canto inferior esquerdo para mudar a aparência da pré-visualização. Esse estilo também vale para impressão e exportações como PDF e EPUB. Adicione seu próprio CSS em <strong><a href=\"x-marked-3://stylemanager\" tabindex=\"0\">Gerenciar estilos</a></strong>. Há mais estilos na <strong><a href=\"x-marked-3://stylegallery\" tabindex=\"0\">Galeria de Estilos Personalizados</a></strong>.";
+# EN: Use the style menu in the lower left to change how the preview looks. That style also applies to print and exports like PDF and EPUB. Add your own CSS from the <strong><a href="x-marked-3://stylemanager" tabindex="0">Style Manager</a></strong>. Additional Styles are available in the <strong><a href="x-marked-3://stylegallery" tabindex="0">Style Gallery</a></strong>.
+# DRAFT: Use o menu de estilo no canto inferior esquerdo para mudar a aparência da pré-visualização. Esse estilo também vale para impressão e exportações como PDF e EPUB. Adicione seu próprio CSS em <strong><a href="x-marked-3://stylemanager" tabindex="0">Gerenciar estilos</a></strong>. Há mais estilos na <strong><a href="x-marked-3://stylegallery" tabindex="0">Galeria de Estilos Personalizados</a></strong>.
+
+"step.preview.imgAlt" = "Menu seletor de estilo no rodapé da janela de pré-visualização";
+# EN: Style picker menu in the preview window footer
+# DRAFT: Menu seletor de estilo no rodapé da janela de pré-visualização
+
+"step.tools.title" = "Ferramentas, exportação e mais";
+# EN: Tools, Export, and More
+# DRAFT: Ferramentas, exportação e mais
+
+"step.tools.body1" = "Sumário, destaque de palavras-chave, exportação e mais ficam no rodapé da pré-visualização. O ícone de engrenagem abre ferramentas adicionais.";
+# EN: Table of Contents, keyword highlighting, export, and more live in the preview footer. The gear icon opens additional tools.
+# DRAFT: Sumário, destaque de palavras-chave, exportação e mais ficam no rodapé da pré-visualização. O ícone de engrenagem abre ferramentas adicionais.
+
+"step.tools.imgAlt" = "Rodapé da janela de pré-visualização com ferramentas e controles de exportação";
+# EN: Preview window footer with tools and export controls
+# DRAFT: Rodapé da janela de pré-visualização com ferramentas e controles de exportação
+
+"step.tools.body2" = "A exportação oferece suporte a HTML, PDF, DOCX, EPUB e mais. Pressione <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> para copiar o HTML para a área de transferência.";
+# EN: Export supports HTML, PDF, DOCX, EPUB, and more. Press <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> to copy HTML to the clipboard.
+# DRAFT: A exportação oferece suporte a HTML, PDF, DOCX, EPUB e mais. Pressione <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> para copiar o HTML para a área de transferência.
+
+"step.tools.videoAria" = "Paleta de exportação mostrando os formatos disponíveis";
+# EN: Export palette showing available export formats
+# DRAFT: Paleta de exportação mostrando os formatos disponíveis
+
+"step.tools.body3" = "Consulte a <strong><a href=\"x-marked-3://help\" tabindex=\"0\">Ajuda</a></strong> para regras personalizadas, revisão, estatísticas, suporte ao Scrivener e outros recursos avançados. Ajuste tudo em <strong><a href=\"x-marked-3://pref/general\" tabindex=\"0\">Marked &gt; Ajustes</a></strong>.";
+# EN: Explore the <strong><a href="x-marked-3://help" tabindex="0">Help</a></strong> for Custom Rules, proofing, statistics, Scrivener support, and other advanced features. Adjust everything in <strong><a href="x-marked-3://pref/general" tabindex="0">Marked &gt; Settings</a></strong>.
+# DRAFT: Consulte a <strong><a href="x-marked-3://help" tabindex="0">Ajuda</a></strong> para regras personalizadas, revisão, estatísticas, suporte ao Scrivener e outros recursos avançados. Ajuste tudo em <strong><a href="x-marked-3://pref/general" tabindex="0">Marked &gt; Ajustes</a></strong>.
+
+"config.focus.title" = "Qual é o seu foco de escrita?";
+# EN: What's your writing focus?
+# DRAFT: Qual é o seu foco de escrita?
+
+"config.focus.subtitle" = "Escolha um foco para definir algumas opções básicas.<br>Todas as preferências podem ser alteradas depois em <strong><button type=\"button\" id=\"preflink\" class=\"text-button inline-link\">Ajustes</button></strong>.";
+# EN: Choose a focus to set some basic options.<br>All preferences can be changed later in <strong><button type="button" id="preflink" class="text-button inline-link">Settings</button></strong>.
+# DRAFT: Escolha um foco para definir algumas opções básicas.<br>Todas as preferências podem ser alteradas depois em <strong><button type="button" id="preflink" class="text-button inline-link">Ajustes</button></strong>.
+
+"config.focus.note" = "Precisa de Discount ou Kramdown? Altere o processador a qualquer momento em Ajustes.";
+# EN: Need Discount or Kramdown? Change the processor anytime in Settings.
+# DRAFT: Precisa de Discount ou Kramdown? Altere o processador a qualquer momento em Ajustes.
+
+"config.prose" = "Prosa";
+# EN: Prose
+# DRAFT: Prosa
+
+"config.prose.desc" = "Livros, blogs e artigos acadêmicos. Ajustes de Markdown de uso geral.";
+# EN: Books, blogs, and academic papers. General-purpose Markdown settings.
+# DRAFT: Livros, blogs e artigos acadêmicos. Ajustes de Markdown de uso geral.
+
+"config.prose.details" = "<li>Processador: MultiMarkdown<ul><li>Markdown padrão + extensões</li><li>Notas de rodapé e citações</li><li>Tabelas</li></ul></li><li>Suporte a metadados (YAML ou MMD)</li><li>MathJax opcional</li><li>Regras personalizadas podem substituir processador, estilo e mais por documento</li>";
+# EN: <li>Processor: MultiMarkdown<ul><li>Standard Markdown + extensions</li><li>Footnotes and citations</li><li>Tables</li></ul></li><li>Metadata support (YAML or MMD)</li><li>Optional MathJax</li><li>Custom Rules can override processor, style, and more per document</li>
+# DRAFT: <li>Processador: MultiMarkdown<ul><li>Markdown padrão + extensões</li><li>Notas de rodapé e citações</li><li>Tabelas</li></ul></li><li>Suporte a metadados (YAML ou MMD)</li><li>MathJax opcional</li><li>Regras personalizadas podem substituir processador, estilo e mais por documento</li>
+
+"config.code" = "Código";
+# EN: Code
+# DRAFT: Código
+
+"config.code.desc" = "READMEs do GitHub e documentação técnica. Ajustes pensados para fluxos GFM.";
+# EN: GitHub READMEs and technical docs. Settings tuned for GFM workflows.
+# DRAFT: READMEs do GitHub e documentação técnica. Ajustes pensados para fluxos GFM.
+
+"config.code.details" = "<li>Processador: CommonMark (GFM)<ul><li>GitHub Flavored Markdown</li></ul></li><li>Estilo de pré-visualização GitHub</li><li>Caixas de seleção e emoji do GitHub</li><li>Destaque de sintaxe</li><li>MathJax</li><li>Regras personalizadas podem substituir processador, estilo e mais por documento</li>";
+# EN: <li>Processor: CommonMark (GFM)<ul><li>GitHub Flavored Markdown</li></ul></li><li>GitHub preview style</li><li>GitHub checkboxes and emoji</li><li>Syntax highlighting</li><li>MathJax</li><li>Custom Rules can override processor, style, and more per document</li>
+# DRAFT: <li>Processador: CommonMark (GFM)<ul><li>GitHub Flavored Markdown</li></ul></li><li>Estilo de pré-visualização GitHub</li><li>Caixas de seleção e emoji do GitHub</li><li>Destaque de sintaxe</li><li>MathJax</li><li>Regras personalizadas podem substituir processador, estilo e mais por documento</li>
+
+"config.equations.title" = "Você precisa de equações?";
+# EN: Do you require equations?
+# DRAFT: Você precisa de equações?
+
+"config.no" = "Não";
+# EN: No
+# DRAFT: Não
+
+"config.no.details" = "<li>Desativa o suporte a MathJax</li>";
+# EN: <li>Disables MathJax support</li>
+# DRAFT: <li>Desativa o suporte a MathJax</li>
+
+"config.yes" = "Sim";
+# EN: Yes
+# DRAFT: Sim
+
+"config.yes.details" = "<li>Ativa o suporte a MathJax</li>";
+# EN: <li>Enables MathJax support</li>
+# DRAFT: <li>Ativa o suporte a MathJax</li>
+
+"config.confirm.title" = "Está bom assim?";
+# EN: Look good?
+# DRAFT: Está bom assim?
+
+"config.confirm.note" = "Regras personalizadas: disponíveis em Ajustes &gt; Processador para automação por documento.";
+# EN: Custom Rules: available in Settings &gt; Processor for per-document automation.
+# DRAFT: Regras personalizadas: disponíveis em Ajustes &gt; Processador para automação por documento.
+
+"config.saved.title" = "Configuração salva";
+# EN: Configuration saved
+# DRAFT: Configuração salva
+
+"config.error.title" = "Erro ao salvar a configuração";
+# EN: Error saving configuration
+# DRAFT: Erro ao salvar a configuração
+
+"js.quickConfig" = "Config. rápida";
+# EN: Quick Config
+# DRAFT: Config. rápida
+
+"js.stepOf" = "Etapa {n} de {total}";
+# EN: Step {n} of {total}
+# DRAFT: Etapa {n} de {total}
+
+"js.applySettings" = "Aplicar ajustes";
+# EN: Apply settings
+# DRAFT: Aplicar ajustes
+
+"js.applying" = "Aplicando...";
+# EN: Applying...
+# DRAFT: Aplicando...
+
+"js.settings" = "Ajustes";
+# EN: Settings
+# DRAFT: Ajustes
+
+"js.enabled" = "Ativado";
+# EN: Enabled
+# DRAFT: Ativado
+
+"js.disabled" = "Desativado";
+# EN: Disabled
+# DRAFT: Desativado
+
+"chrome.close" = "Fechar";
+# EN: Close
+# DRAFT: Fechar
+
+"chrome.closeA11y" = "Fechar a visão geral";
+# EN: Close overview
+# DRAFT: Fechar a visão geral
+
+"chrome.showFuture" = "Mostrar esta janela no futuro";
+# EN: Show this window in the future
+# DRAFT: Mostrar esta janela no futuro
+
+"chrome.showFutureA11y" = "Mostrar a visão geral rápida ao iniciar o Marked";
+# EN: Show Quick Overview when Marked launches
+# DRAFT: Mostrar a visão geral rápida ao iniciar o Marked
+
+"chrome.windowA11y" = "Visão geral rápida do Marked";
+# EN: Marked Quick Overview
+# DRAFT: Visão geral rápida do Marked
+
+"chrome.contentA11y" = "Conteúdo da visão geral do Marked";
+# EN: Marked overview content
+# DRAFT: Conteúdo da visão geral do Marked
+
+"config.processor" = "Processador";
+# EN: Processor
+# DRAFT: Processador
+
+"config.defaultStyle" = "Estilo padrão";
+# EN: Default Style
+# DRAFT: Estilo padrão
+
+"config.syntaxHighlighting" = "Destaque de sintaxe";
+# EN: Syntax Highlighting
+# DRAFT: Destaque de sintaxe
+
+"config.syntaxHighlightStyle" = "Tema de sintaxe";
+# EN: Syntax Highlight Style
+# DRAFT: Tema de sintaxe
+
+"config.githubCheckboxes" = "Caixas de seleção do GitHub";
+# EN: GitHub Checkboxes
+# DRAFT: Caixas de seleção do GitHub
+
+"config.githubEmoji" = "Emoji do GitHub";
+# EN: GitHub Emoji
+# DRAFT: Emoji do GitHub
+
+"config.mathjax" = "MathJax";
+# EN: MathJax
+# DRAFT: MathJax
+
+=== END Overview.json ===
