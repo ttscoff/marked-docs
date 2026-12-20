@@ -1,0 +1,313 @@
+# Marked Localization Update
+# Locale: it (Italian)
+# Feature: Quick Overview splash screen
+# Generated: 2026-12-20
+#
+# HOW TO TRANSLATE
+# ----------------
+# Fill in or correct the string on each line: "key" = "your translation";
+# Keep keys unchanged. Preserve HTML tags, hrefs, {n}, {total}, and
+# keyboard labels such as Cmd, Shift, and E.
+# Do not translate product names (Marked, MultiMarkdown, GitHub, MathJax,
+# Discount, Kramdown, Scrivener) unless your locale already localizes them.
+#
+# DRAFT lines are the current splash translations for review.
+#
+# Return this file with translations filled in (same filename).
+# Merge with: python3 scripts/merge_localization_updates.py <this-file>
+#
+# SUMMARY
+# -------
+#   Overview.json: 71
+
+=== BEGIN Overview.json ===
+# Strings in this section: 71
+# Quick Overview splash, Quick Config, and window chrome.
+# Keep HTML tags, hrefs, {n}, {total}, and product names unchanged.
+# Edit the translation in place.
+
+"page.title" = "Panoramica rapida di Marked";
+# EN: Marked Quick Overview
+# DRAFT: Panoramica rapida di Marked
+
+"nav.aria" = "Navigazione del tour";
+# EN: Tour navigation
+# DRAFT: Navigazione del tour
+
+"nav.prev" = "Passaggio precedente";
+# EN: Previous step
+# DRAFT: Passaggio precedente
+
+"nav.next" = "Passaggio successivo";
+# EN: Next step
+# DRAFT: Passaggio successivo
+
+"nav.quickConfig" = "Config. rapida";
+# EN: Quick Config
+# DRAFT: Config. rapida
+
+"button.ok" = "OK";
+# EN: OK
+# DRAFT: OK
+
+"button.exitSetup" = "Esci dalla configurazione";
+# EN: Exit setup
+# DRAFT: Esci dalla configurazione
+
+"button.startOver" = "Ricomincia";
+# EN: Start over
+# DRAFT: Ricomincia
+
+"button.applySettings" = "Applica impostazioni";
+# EN: Apply settings
+# DRAFT: Applica impostazioni
+
+"button.openCustomRules" = "Apri regole personalizzate";
+# EN: Open Custom Rules
+# DRAFT: Apri regole personalizzate
+
+"button.processorSettings" = "Impostazioni processore";
+# EN: Processor Settings
+# DRAFT: Impostazioni processore
+
+"button.tryAgain" = "Riprova";
+# EN: Try again
+# DRAFT: Riprova
+
+"button.exit" = "Esci";
+# EN: Exit
+# DRAFT: Esci
+
+"button.settings" = "Impostazioni";
+# EN: Settings
+# DRAFT: Impostazioni
+
+"step.welcome.title" = "Benvenuto in Marked";
+# EN: Welcome to Marked
+# DRAFT: Benvenuto in Marked
+
+"step.welcome.body" = "<strong>Marked</strong> è un’applicazione avanzata di anteprima Markdown (non un editor). Controlla il file e aggiorna l’anteprima ogni volta che salvi, così puoi concentrarti sulla scrittura.";
+# EN: <strong>Marked</strong> is an advanced Markdown preview application (not an editor). It watches your file for changes and updates the preview every time you save, so you can focus on writing.
+# DRAFT: <strong>Marked</strong> è un’applicazione avanzata di anteprima Markdown (non un editor). Controlla il file e aggiorna l’anteprima ogni volta che salvi, così puoi concentrarti sulla scrittura.
+
+"step.welcome.callout" = "<strong>Config. rapida</strong> imposta processore, stile e opzioni correlate in pochi clic. Usa il pulsante <strong>Config. rapida</strong> qui sotto in qualsiasi momento durante questo tour.";
+# EN: <strong>Quick Config</strong> sets processor, style, and related options in a few clicks. Use the <strong>Quick Config</strong> button below anytime during this tour.
+# DRAFT: <strong>Config. rapida</strong> imposta processore, stile e opzioni correlate in pochi clic. Usa il pulsante <strong>Config. rapida</strong> qui sotto in qualsiasi momento durante questo tour.
+
+"step.welcome.videoAria" = "Video di lancio di Marked 3";
+# EN: Marked 3 launch video
+# DRAFT: Video di lancio di Marked 3
+
+"step.start.title" = "Per iniziare";
+# EN: Getting Started
+# DRAFT: Per iniziare
+
+"step.start.body1" = "Il modo più semplice per usare <strong>Marked</strong> è trascinare un documento sull’icona di Marked nel Dock. Apri lo stesso documento nell’editor e in Marked contemporaneamente. Puoi usare l’icona proxy di macOS per aprire rapidamente il documento dall’editor.";
+# EN: The easiest way to use <strong>Marked</strong> is to drag a document to the Marked icon in your Dock. Open the same document in your editor and in Marked at the same time. You can use the macOS Proxy Icon to quickly open the document from your editor.
+# DRAFT: Il modo più semplice per usare <strong>Marked</strong> è trascinare un documento sull’icona di Marked nel Dock. Apri lo stesso documento nell’editor e in Marked contemporaneamente. Puoi usare l’icona proxy di macOS per aprire rapidamente il documento dall’editor.
+
+"step.start.videoAria" = "Usare l’icona proxy di macOS per aprire rapidamente un documento dall’editor";
+# EN: Using the macOS Proxy Icon to quickly open a document from your editor
+# DRAFT: Usare l’icona proxy di macOS per aprire rapidamente un documento dall’editor
+
+"step.start.body2" = "Puoi anche usare <strong>File &gt; Aprire</strong>. Dopo aver configurato <a href=\"x-marked-3://pref/apps\" tabindex=\"0\">Impostazioni &gt; Applicazioni</a>, apri il file corrente nell’editor con <kbd>Cmd</kbd>+<kbd>E</kbd>.";
+# EN: You can also use <strong>File &gt; Open</strong>. After configuring <a href="x-marked-3://pref/apps" tabindex="0">Settings &gt; Applications</a>, open the current file in your editor with <kbd>Cmd</kbd>+<kbd>E</kbd>.
+# DRAFT: Puoi anche usare <strong>File &gt; Aprire</strong>. Dopo aver configurato <a href="x-marked-3://pref/apps" tabindex="0">Impostazioni &gt; Applicazioni</a>, apri il file corrente nell’editor con <kbd>Cmd</kbd>+<kbd>E</kbd>.
+
+"step.preview.title" = "Anteprima e stile";
+# EN: Preview and Style
+# DRAFT: Anteprima e stile
+
+"step.preview.body1" = "L’anteprima si aggiorna ogni volta che salvi. Nelle app con salvataggio automatico, si aggiorna mentre scrivi.";
+# EN: The preview updates every time you save. In apps that auto-save, the preview refreshes as you type.
+# DRAFT: L’anteprima si aggiorna ogni volta che salvi. Nelle app con salvataggio automatico, si aggiorna mentre scrivi.
+
+"step.preview.videoAria" = "Finestra di anteprima di Marked che si aggiorna quando il file di origine viene salvato";
+# EN: Marked preview window updating when the source file is saved
+# DRAFT: Finestra di anteprima di Marked che si aggiorna quando il file di origine viene salvato
+
+"step.preview.body2" = "Usa il menu stile in basso a sinistra per cambiare l’aspetto dell’anteprima. Quello stile vale anche per la stampa e per esportazioni come PDF ed EPUB. Aggiungi il tuo CSS da <strong><a href=\"x-marked-3://stylemanager\" tabindex=\"0\">Gestisci stili</a></strong>. Altri stili sono disponibili nella <strong><a href=\"x-marked-3://stylegallery\" tabindex=\"0\">galleria di stili personalizzati</a></strong>.";
+# EN: Use the style menu in the lower left to change how the preview looks. That style also applies to print and exports like PDF and EPUB. Add your own CSS from the <strong><a href="x-marked-3://stylemanager" tabindex="0">Style Manager</a></strong>. Additional Styles are available in the <strong><a href="x-marked-3://stylegallery" tabindex="0">Style Gallery</a></strong>.
+# DRAFT: Usa il menu stile in basso a sinistra per cambiare l’aspetto dell’anteprima. Quello stile vale anche per la stampa e per esportazioni come PDF ed EPUB. Aggiungi il tuo CSS da <strong><a href="x-marked-3://stylemanager" tabindex="0">Gestisci stili</a></strong>. Altri stili sono disponibili nella <strong><a href="x-marked-3://stylegallery" tabindex="0">galleria di stili personalizzati</a></strong>.
+
+"step.preview.imgAlt" = "Menu di selezione dello stile nel piè di pagina della finestra di anteprima";
+# EN: Style picker menu in the preview window footer
+# DRAFT: Menu di selezione dello stile nel piè di pagina della finestra di anteprima
+
+"step.tools.title" = "Strumenti, esportazione e altro";
+# EN: Tools, Export, and More
+# DRAFT: Strumenti, esportazione e altro
+
+"step.tools.body1" = "Indice, evidenziazione delle parole chiave, esportazione e altro si trovano nel piè di pagina dell’anteprima. L’icona a ingranaggio apre strumenti aggiuntivi.";
+# EN: Table of Contents, keyword highlighting, export, and more live in the preview footer. The gear icon opens additional tools.
+# DRAFT: Indice, evidenziazione delle parole chiave, esportazione e altro si trovano nel piè di pagina dell’anteprima. L’icona a ingranaggio apre strumenti aggiuntivi.
+
+"step.tools.imgAlt" = "Piè di pagina della finestra di anteprima con strumenti e controlli di esportazione";
+# EN: Preview window footer with tools and export controls
+# DRAFT: Piè di pagina della finestra di anteprima con strumenti e controlli di esportazione
+
+"step.tools.body2" = "L’esportazione supporta HTML, PDF, DOCX, EPUB e altro. Premi <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> per copiare l’HTML negli appunti.";
+# EN: Export supports HTML, PDF, DOCX, EPUB, and more. Press <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> to copy HTML to the clipboard.
+# DRAFT: L’esportazione supporta HTML, PDF, DOCX, EPUB e altro. Premi <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> per copiare l’HTML negli appunti.
+
+"step.tools.videoAria" = "Tavolozza di esportazione con i formati disponibili";
+# EN: Export palette showing available export formats
+# DRAFT: Tavolozza di esportazione con i formati disponibili
+
+"step.tools.body3" = "Consulta l’<strong><a href=\"x-marked-3://help\" tabindex=\"0\">Aiuto</a></strong> per regole personalizzate, revisione, statistiche, supporto Scrivener e altre funzioni avanzate. Regola tutto in <strong><a href=\"x-marked-3://pref/general\" tabindex=\"0\">Marked &gt; Impostazioni</a></strong>.";
+# EN: Explore the <strong><a href="x-marked-3://help" tabindex="0">Help</a></strong> for Custom Rules, proofing, statistics, Scrivener support, and other advanced features. Adjust everything in <strong><a href="x-marked-3://pref/general" tabindex="0">Marked &gt; Settings</a></strong>.
+# DRAFT: Consulta l’<strong><a href="x-marked-3://help" tabindex="0">Aiuto</a></strong> per regole personalizzate, revisione, statistiche, supporto Scrivener e altre funzioni avanzate. Regola tutto in <strong><a href="x-marked-3://pref/general" tabindex="0">Marked &gt; Impostazioni</a></strong>.
+
+"config.focus.title" = "Qual è il tuo tipo di scrittura?";
+# EN: What's your writing focus?
+# DRAFT: Qual è il tuo tipo di scrittura?
+
+"config.focus.subtitle" = "Scegli un tipo per impostare alcune opzioni di base.<br>Tutte le preferenze si possono cambiare in seguito in <strong><button type=\"button\" id=\"preflink\" class=\"text-button inline-link\">Impostazioni</button></strong>.";
+# EN: Choose a focus to set some basic options.<br>All preferences can be changed later in <strong><button type="button" id="preflink" class="text-button inline-link">Settings</button></strong>.
+# DRAFT: Scegli un tipo per impostare alcune opzioni di base.<br>Tutte le preferenze si possono cambiare in seguito in <strong><button type="button" id="preflink" class="text-button inline-link">Impostazioni</button></strong>.
+
+"config.focus.note" = "Ti servono Discount o Kramdown? Cambia il processore in qualsiasi momento nelle Impostazioni.";
+# EN: Need Discount or Kramdown? Change the processor anytime in Settings.
+# DRAFT: Ti servono Discount o Kramdown? Cambia il processore in qualsiasi momento nelle Impostazioni.
+
+"config.prose" = "Prosa";
+# EN: Prose
+# DRAFT: Prosa
+
+"config.prose.desc" = "Libri, blog e articoli accademici. Impostazioni Markdown di uso generale.";
+# EN: Books, blogs, and academic papers. General-purpose Markdown settings.
+# DRAFT: Libri, blog e articoli accademici. Impostazioni Markdown di uso generale.
+
+"config.prose.details" = "<li>Processore: MultiMarkdown<ul><li>Markdown standard + estensioni</li><li>Note a piè di pagina e citazioni</li><li>Tabelle</li></ul></li><li>Supporto metadati (YAML o MMD)</li><li>MathJax facoltativo</li><li>Le regole personalizzate possono sostituire processore, stile e altro per documento</li>";
+# EN: <li>Processor: MultiMarkdown<ul><li>Standard Markdown + extensions</li><li>Footnotes and citations</li><li>Tables</li></ul></li><li>Metadata support (YAML or MMD)</li><li>Optional MathJax</li><li>Custom Rules can override processor, style, and more per document</li>
+# DRAFT: <li>Processore: MultiMarkdown<ul><li>Markdown standard + estensioni</li><li>Note a piè di pagina e citazioni</li><li>Tabelle</li></ul></li><li>Supporto metadati (YAML o MMD)</li><li>MathJax facoltativo</li><li>Le regole personalizzate possono sostituire processore, stile e altro per documento</li>
+
+"config.code" = "Codice";
+# EN: Code
+# DRAFT: Codice
+
+"config.code.desc" = "README GitHub e documentazione tecnica. Impostazioni pensate per i flussi GFM.";
+# EN: GitHub READMEs and technical docs. Settings tuned for GFM workflows.
+# DRAFT: README GitHub e documentazione tecnica. Impostazioni pensate per i flussi GFM.
+
+"config.code.details" = "<li>Processore: CommonMark (GFM)<ul><li>GitHub Flavored Markdown</li></ul></li><li>Stile di anteprima GitHub</li><li>Caselle di controllo ed emoji GitHub</li><li>Evidenziazione della sintassi</li><li>MathJax</li><li>Le regole personalizzate possono sostituire processore, stile e altro per documento</li>";
+# EN: <li>Processor: CommonMark (GFM)<ul><li>GitHub Flavored Markdown</li></ul></li><li>GitHub preview style</li><li>GitHub checkboxes and emoji</li><li>Syntax highlighting</li><li>MathJax</li><li>Custom Rules can override processor, style, and more per document</li>
+# DRAFT: <li>Processore: CommonMark (GFM)<ul><li>GitHub Flavored Markdown</li></ul></li><li>Stile di anteprima GitHub</li><li>Caselle di controllo ed emoji GitHub</li><li>Evidenziazione della sintassi</li><li>MathJax</li><li>Le regole personalizzate possono sostituire processore, stile e altro per documento</li>
+
+"config.equations.title" = "Ti servono le equazioni?";
+# EN: Do you require equations?
+# DRAFT: Ti servono le equazioni?
+
+"config.no" = "No";
+# EN: No
+# DRAFT: No
+
+"config.no.details" = "<li>Disattiva il supporto MathJax</li>";
+# EN: <li>Disables MathJax support</li>
+# DRAFT: <li>Disattiva il supporto MathJax</li>
+
+"config.yes" = "Sì";
+# EN: Yes
+# DRAFT: Sì
+
+"config.yes.details" = "<li>Attiva il supporto MathJax</li>";
+# EN: <li>Enables MathJax support</li>
+# DRAFT: <li>Attiva il supporto MathJax</li>
+
+"config.confirm.title" = "Ti sembra a posto?";
+# EN: Look good?
+# DRAFT: Ti sembra a posto?
+
+"config.confirm.note" = "Regole personalizzate: disponibili in Impostazioni &gt; Processore per l’automazione per documento.";
+# EN: Custom Rules: available in Settings &gt; Processor for per-document automation.
+# DRAFT: Regole personalizzate: disponibili in Impostazioni &gt; Processore per l’automazione per documento.
+
+"config.saved.title" = "Configurazione salvata";
+# EN: Configuration saved
+# DRAFT: Configurazione salvata
+
+"config.error.title" = "Errore nel salvataggio della configurazione";
+# EN: Error saving configuration
+# DRAFT: Errore nel salvataggio della configurazione
+
+"js.quickConfig" = "Config. rapida";
+# EN: Quick Config
+# DRAFT: Config. rapida
+
+"js.stepOf" = "Passaggio {n} di {total}";
+# EN: Step {n} of {total}
+# DRAFT: Passaggio {n} di {total}
+
+"js.applySettings" = "Applica impostazioni";
+# EN: Apply settings
+# DRAFT: Applica impostazioni
+
+"js.applying" = "Applicazione...";
+# EN: Applying...
+# DRAFT: Applicazione...
+
+"js.settings" = "Impostazioni";
+# EN: Settings
+# DRAFT: Impostazioni
+
+"js.enabled" = "Attivato";
+# EN: Enabled
+# DRAFT: Attivato
+
+"js.disabled" = "Disattivato";
+# EN: Disabled
+# DRAFT: Disattivato
+
+"chrome.close" = "Chiudi";
+# EN: Close
+# DRAFT: Chiudi
+
+"chrome.closeA11y" = "Chiudi panoramica";
+# EN: Close overview
+# DRAFT: Chiudi panoramica
+
+"chrome.showFuture" = "Mostra questa finestra in futuro";
+# EN: Show this window in the future
+# DRAFT: Mostra questa finestra in futuro
+
+"chrome.showFutureA11y" = "Mostra la panoramica rapida all’avvio di Marked";
+# EN: Show Quick Overview when Marked launches
+# DRAFT: Mostra la panoramica rapida all’avvio di Marked
+
+"chrome.windowA11y" = "Panoramica rapida di Marked";
+# EN: Marked Quick Overview
+# DRAFT: Panoramica rapida di Marked
+
+"chrome.contentA11y" = "Contenuto della panoramica di Marked";
+# EN: Marked overview content
+# DRAFT: Contenuto della panoramica di Marked
+
+"config.processor" = "Processore";
+# EN: Processor
+# DRAFT: Processore
+
+"config.defaultStyle" = "Stile predefinito";
+# EN: Default Style
+# DRAFT: Stile predefinito
+
+"config.syntaxHighlighting" = "Evidenziazione della sintassi";
+# EN: Syntax Highlighting
+# DRAFT: Evidenziazione della sintassi
+
+"config.syntaxHighlightStyle" = "Tema di sintassi";
+# EN: Syntax Highlight Style
+# DRAFT: Tema di sintassi
+
+"config.githubCheckboxes" = "Caselle di controllo GitHub";
+# EN: GitHub Checkboxes
+# DRAFT: Caselle di controllo GitHub
+
+"config.githubEmoji" = "Emoji GitHub";
+# EN: GitHub Emoji
+# DRAFT: Emoji GitHub
+
+"config.mathjax" = "MathJax";
+# EN: MathJax
+# DRAFT: MathJax
+
+=== END Overview.json ===

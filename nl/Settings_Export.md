@@ -8,84 +8,137 @@ Opties in de {% prefspane Export %}:
 
 [1]: images/screenshots/preferences-Export.jpg @2x width=920px height=1031px class=preferencepane-scroll
 
-### Profiel exporteren [export-profile]
+### Export Profiles [export-profile]
 
 Profiel exporteren
-: selecteer een opgeslagen profiel in het pop-upmenu. Profielen slaan een volledige set exportvoorkeuren op, zodat u snel kunt schakelen tussen workflows (bijvoorbeeld afdrukken PDF versus web HTML). Zie [Export Profiles](Exporting.html#export-profiles).
+: Kies een opgeslagen profiel in het menu. Profielen bewaren een volledige set exportvoorkeuren om snel tussen werkwijzen te wisselen (bijvoorbeeld afdruk-PDF of web-HTML). Het huidige profiel wordt bijgewerkt wanneer instellingen veranderen. Zie [Export Profiles](Exporting.html#export-profiles).
 
 Nieuw
-: een nieuw profiel maken op basis van de huidige instellingen.
+: Maakt een nieuw profiel van de huidige instellingen.
 
-Beheer
-: open profielbeheer om profielen te hernoemen, dupliceren of verwijderen.
+Beheren
+: Opent het profielbeheer om profielen te hernoemen, te dupliceren of te verwijderen.
 
-### Afdrukken/PDF [printpdf]
+### Print and PDF [printpdf]
 
-Schakel links/highlights uit bij het exporteren van PDF of afdrukken
-: verwijdert de opmaak (onderstreping en kleur) van koppelingen tijdens het afdrukken.
+Schakel links/highlights uit voor PDF/Afdrukken
+: Verwijdert de opmaak (onderstreping en kleur) van koppelingen bij het afdrukken.
 
 Neem de URL op als tekstannotatie
-: Bij het afdrukken of exporteren van PDF verschijnt de URL voor een link na de gekoppelde tekst.
+: Bij afdrukken of PDF-export verschijnt de URL van een link na de gekoppelde tekst.
 
-Vervang horizontale regels door pagina-einden
-: Zet horizontale regels in het document om in pagina-einden (hierdoor worden voetnoten bovendien op een nieuwe pagina geforceerd).
-
-Afbeeldingen insluiten tijdens het kopiëren van HTML
-: Indien ingeschakeld, zal het kopiëren van HTML naar het klembord scannen naar lokale afbeeldingen en Base64 codeert deze zodat ze als gegevens-URL's in de broncode kunnen worden opgenomen.
+Afbeeldingen insluiten bij het kopiëren van HTML
+: Als dit aan staat, zoekt het kopiëren van HTML naar het klembord naar lokale afbeeldingen en codeert ze als Base64-data-URL's in de bron.
 
 Achtergrondkleuren en afbeeldingen afdrukken
-: Standaard wordt Marked afgedrukt/exporteren met een witte achtergrond. Als u achtergrondkleuren en afbeeldingen van aangepaste thema's wilt opnemen, schakelt u deze optie in.
+: Standaard drukt Marked af of exporteert met een witte achtergrond. Zet dit aan om achtergrondkleuren en afbeeldingen van aangepaste stijlen mee te nemen.
+
+Leesmodusmarkeringen opnemen
+: Neem opgeslagen leesmarkeringen standaard op bij afdrukken of opslaan als PDF.
+
+Toon opmerkingen in Print/PDF
+: Neemt CriticMarkup-, Scrivener-, Word- en Fountain-opmerkingen op als gemarkeerde tekst bij afdrukken of PDF-export. Voetnoten staan al in het document en veranderen niet.
 
 Voorkom verweesde krantenkoppen
-: deze optie voorkomt dat de koppen voor het volgende gedeelte onder aan een pagina verschijnen zonder daaropvolgende inhoud.
-
-Sluit eerste H1 uit
-: negeer de eerste kop van niveau één in het document wanneer u H1's als pagina-einden gebruikt.
+: Voorkomt dat de kop van de volgende sectie onderaan een pagina blijft staan zonder de inhoud die erop volgt.
 
 Gebruik eerste H1 als reservetitel
-: Wanneer u apps zoals Bear of de streaming preview gebruikt, kunt u met deze optie de bestandsnaam overschrijven met de inhoud van de eerste H1 in het document. Als er metadata voor "titel" is opgegeven, heeft dat altijd voorrang.
+: Bij apps zoals Bear of de streamingvoorvertoning kunt u de bestandsnaam vervangen door de inhoud van de eerste H1. Als er metadata voor "title" is opgegeven, heeft die altijd voorrang.
 
-Voeg eerder pagina-einden toe
-: Gebruik kopteksten van niveau 1/2 als sectieverdelers en begin ze altijd op een nieuwe pagina. Selecteer 'Voetnoten' om altijd een pagina-einde toe te voegen vóór voetnoten in het document.
+Titel toevoegen aan literatuurlijst
+: Zet deze titel voor de literatuurlijst wanneer het document er nog geen heeft.
 
-Geef pagina-einden aan in het voorbeeld
-: Geef een licht onderbroken lijn weer waar onderbrekingen worden ingevoegd met de syntaxis <!\--BREAK\--> of door de opties voor automatisch afbreken in de exportinstellingen aan te vinken.
+Titel
+: Titeltekst van de literatuurlijst. De standaard is Literatuurlijst. Dit veld is beschikbaar wanneer **Titel toevoegen aan literatuurlijst** aan staat.
+
+Voetnoten voor literatuurlijst
+: Houdt voetnoten boven de literatuurlijst. Uit betekent dat de lijst eerst komt en de voetnoten erna. Dit geldt wanneer Apex de lijst automatisch plaatst. De optie is niet beschikbaar zolang **Voetnoten onderaan de pagina** aan staat.
+
+Voetnoten onderaan de pagina
+: Zet voetnoten onderaan de pagina waarop ze voorkomen, in plaats van aan het einde van het document. Gepagineerde PDF en boekmodus gebruiken deze plaatsing. Zolang dit aan staat, zijn **Voetnoten voor literatuurlijst** en **Vóór voetnoten** niet beschikbaar.
 
 Custom lettergrootte voor exporteren/afdrukken
-: Indien ingesteld, wordt alle tekst geschaald op basis van de geselecteerde puntinstelling (standaard ingesteld op een basis van 10 punten).
+: Als dit aan staat, wordt alle tekst geschaald naar de gekozen puntgrootte (de standaardbasis is 10 punten).
 
-Marges
-: Definieer afdrukmarges (opgegeven in punten) voor boven, onder, links en rechts.
+Custom lettergrootte voor exporteren/afdrukken
+: Puntgrootte die wordt gebruikt wanneer **Custom lettergrootte voor exporteren/afdrukken** aan staat. Het bereik is 8 tot 24.
+
+### Inhoudsopgave [table-of-contents]
 
 Inhoudsopgave afdrukken
-: Automatische inhoudsopgave opnemen in print/PDF.
+: Neemt een automatische inhoudsopgave op in de afdruk of de PDF.
 
 Pagina-einde na
-: automatisch naar een nieuwe pagina gaan na een ingevoegde inhoudsopgave.
+: Gaat naar een nieuwe pagina na een ingevoegde inhoudsopgave. Beschikbaar wanneer **Inhoudsopgave afdrukken** aan staat.
 
-Inhoudsopgave niveaumarkeringen
-: gebruik de vervolgkeuzelijsten om de lijstitemmarkering in te stellen voor elk inspringingsniveau in een inhoudsopgave.
+TOC level H1 marker
+: Kiest de lijstmarkering voor H1-items in de inhoudsopgave. **TOC level H2 marker** tot en met **TOC level H6 marker** stellen de markering van elk dieper niveau in. Niveaus na H6 gebruiken de H6-markering.
 
-### Kop- en voetteksten [headers-and-footers]
+### Afdrukmarges definiëren (opgegeven in punten) [margins]
 
-Configureer lettertype, logo, kop-/voettekstvelden, datum- en tijdnotaties, opname van de eerste pagina, offset van paginanummering en randen. Tijdelijke aanduidingen voor velden zijn `%title`, `%logo`, `%page`, `%total`, `%date`, `%time`, `%h1`, `%h2` en andere.
+Top margin
+: Bovenste afdrukmarge, in punten. **Bottom margin**, **Left margin** en **Right margin** stellen de andere drie zijden in.
 
-Zie [Headers and Footers](Exporting.html#headers-and-footers) in [Exporting](Exporting.html) voor verwijzing naar tijdelijke aanduidingen en voorbeelden. Zie [Date and Time Formats](Exporting.html#dateandtimeformats) voor `%date` en `%time` formaatcodes.
+### Kop- en voetteksten: [headers-and-footers]
 
-Opnemen op eerste pagina
-: Als de optie voor kop- en/of voettekst niet is aangevinkt, wordt de eerste pagina niet met het opgegeven type afgedrukt.
+Stel lettertype, logo, kop- en voettekstvelden, datum- en tijdnotatie, opname op de eerste pagina, paginanummerverschuiving en randen in. Plaatshouders zijn onder meer `%title`, `%logo`, `%page`, `%total`, `%date`, `%time`, `%h1`, `%h2` en andere.
+
+Zie [Headers and Footers](Exporting.html#headers-and-footers) in [Exporting](Exporting.html) voor de plaatshouders en voorbeelden. Zie [Date and Time Formats](Exporting.html#dateandtimeformats) voor de codes van `%date` en `%time`.
+
+Lettertype:
+: Lettertype van kop- en voetteksten.
+
+Header/footer font size
+: Puntgrootte van kop- en voettekst.
+
+Koptekst links
+: Tekst of plaatshouders voor de linkerkant van de koptekst. **Koptekst midden** en **Koptekst rechts** stellen de andere koptekstvelden in. **Voettekst links**, **Voettekst midden** en **Voettekst rechts** stellen de voettekstvelden in.
 
 Datumformaat
-: strftime-stijl formatstring voor `%date` in kop- en voetteksten. Zie [Date and Time Formats](Exporting.html#dateandtimeformats).
+: strftime-achtige notatie voor `%date` in kop- en voetteksten. De standaard is `%m-%d-%Y`. Zie [Date and Time Formats](Exporting.html#dateandtimeformats).
 
 Tijdformaat
-: strftime-stijl formatstring voor `%time` in kop- en voetteksten. Zie [Date and Time Formats](Exporting.html#dateandtimeformats).
+: strftime-achtige notatie voor `%time` in kop- en voetteksten. De standaard is `%I:%M %p`. Zie [Date and Time Formats](Exporting.html#dateandtimeformats).
 
-Verschuiving van paginanummering
-: wordt gebruikt om aan te passen bij welk nummer de paginanummers beginnen. Als u bijvoorbeeld een inhoudsopgave op de eerste pagina hebt en wilt dat de nummering op de tweede pagina begint, stelt u de verschuiving in op -1. Pagina 2 wordt nu pagina 1 en het totaal aantal pagina's wordt dienovereenkomstig aangepast.
+Header on first page
+: Als dit uit staat, drukt de eerste pagina geen koptekst af.
 
-Grens
-: Druk een horizontale lijn af onder de koptekst en/of boven de voettekst.
+Footer on first page
+: Als dit uit staat, drukt de eerste pagina geen voettekst af.
 
-Standaardformaten herstellen
-: Datum- en tijdnotatiereeksen opnieuw instellen op de standaardwaarden van Marked (`%m-%d-%Y` en `%I:%M %p`). Zie [Date and Time Formats](Exporting.html#dateandtimeformats).
+Offset paginanummering:
+: Past aan bij welk nummer de paginanummering begint. Als de inhoudsopgave bijvoorbeeld op de eerste pagina staat en u de nummering op de tweede pagina wilt laten beginnen, zet u de verschuiving op -1. Pagina 2 wordt dan pagina 1 en het totaal aantal pagina's wordt aangepast.
+
+Border below header
+: Drukt een horizontale lijn onder de koptekst.
+
+Border above footer
+: Drukt een horizontale lijn boven de voettekst.
+
+Logo:
+: Pad naar de afbeelding die wordt gebruikt voor `%logo` in een kop- of voettekst.
+
+**Herstel standaardnotaties** staat in het PDF-exportvenster, bij Kop- en voetteksten. De knop zet de datum- en tijdnotatie terug op `%m-%d-%Y` en `%I:%M %p`.
+
+### Pagina-einden: [page-breaks]
+
+Vervang horizontale regels door pagina-einden
+: Zet horizontale regels in het document om in pagina-einden. Dit dwingt voetnoten ook naar een nieuwe pagina.
+
+Vóór voetnoten
+: Zet voetnoten, als die er zijn, op een eigen pagina aan het einde van het afgedrukte document. Niet beschikbaar zolang **Voetnoten onderaan de pagina** aan staat.
+
+Vóór literatuurlijst
+: Begint de literatuurlijst op een nieuwe pagina. Een kop direct erboven blijft bij de lijst.
+
+Vóór H1's
+: Gebruikt koppen van niveau 1 als sectiescheiding en begint ze altijd op een nieuwe pagina.
+
+Vóór H2s
+: Gebruikt koppen van niveau 2 als sectiescheiding en begint ze altijd op een nieuwe pagina.
+
+Sluit eerste H1 uit
+: Negeert de eerste kop van niveau één in het document wanneer H1's als pagina-einden dienen. Dit selectievakje verschijnt wanneer **Vóór H1's** aan staat.
+
+Show page breaks in preview
+: Toont een lichte stippellijn waar einden worden ingevoegd met de syntaxis &lt;!\--BREAK\--&gt; of door de automatische eindopties in de exportinstellingen aan te vinken.

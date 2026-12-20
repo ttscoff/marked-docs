@@ -1,0 +1,371 @@
+# Marked Localization Gaps
+# Locale: de (German)
+# Generated: 2026-12-20
+# Catch-up package for remaining English UI strings, plus Quick Overview drafts.
+#
+# HOW TO TRANSLATE
+# ----------------
+# Fill in or correct the string on each line: "key" = "your translation";
+# Keep keys unchanged. Preserve %@, %ld, %lu, {n}, {total}, HTML tags,
+# and keyboard symbols.
+# Do not translate product names (Marked, CriticMarkup, etc.) unless
+# your locale normally localizes them.
+#
+# Entries still in English need a translation. Overview.json entries are
+# current splash drafts for correction.
+#
+# Return this file with translations filled in (same filename).
+# Merge with: python3 scripts/merge_localization_updates.py <this-file>
+#
+# SUMMARY
+# -------
+#   Remaining English UI strings: 14
+#   MainMenuMAS.strings: 7
+#   SpecialWindows.strings: 7
+#   Overview.json: 71
+
+=== BEGIN MainMenuMAS.strings ===
+# Strings in this section: 7
+# Missing or still English in Marked/de.lproj/MainMenuMAS.strings.
+
+"lSX-4a-rct.title" = "Review Marked";
+# EN: Review Marked
+
+"F2g-OQ-AX1.title" = "Process Markdown inside of HTML";
+# EN: Process Markdown inside of HTML
+
+"MAS-reset-trial.title" = "Restart Trial";
+# EN: Restart Trial
+
+"CIg-C0-cyi.ibShadowedToolTip" = "Save a clipboard or content extractor preview as a Markdown file";
+# EN: Save a clipboard or content extractor preview as a Markdown file
+
+"MAS-show-review-prompt.title" = "Show Review Prompt Now";
+# EN: Show Review Prompt Now
+
+"mvT-hU-P08.title" = "Generate IDs on Headlines";
+# EN: Generate IDs on Headlines
+
+"MAS-reset-review-prompt.title" = "Reset Review Prompt";
+# EN: Reset Review Prompt
+
+=== END MainMenuMAS.strings ===
+
+=== BEGIN SpecialWindows.strings ===
+# Strings in this section: 7
+# Missing or still English in Marked/de.lproj/SpecialWindows.strings.
+
+"Mark All" = "Mark All";
+# EN: Mark All
+
+"Mark all %lu files as reviewed?" = "Mark all %lu files as reviewed?";
+# EN: Mark all %lu files as reviewed?
+
+"Each file is marked reviewed at its current contents. Files you change later will show as changed." = "Each file is marked reviewed at its current contents. Files you change later will show as changed.";
+# EN: Each file is marked reviewed at its current contents. Files you change later will show as changed.
+
+"Open in New Window" = "Open in New Window";
+# EN: Open in New Window
+
+"%lu rules matched" = "%lu rules matched";
+# EN: %lu rules matched
+
+"1 rule matched" = "1 rule matched";
+# EN: 1 rule matched
+
+"No rules matched" = "No rules matched";
+# EN: No rules matched
+
+=== END SpecialWindows.strings ===
+
+=== BEGIN Overview.json ===
+# Strings in this section: 71
+# Quick Overview splash, Quick Config, and window chrome.
+# Keep HTML tags, hrefs, {n}, {total}, and product names unchanged.
+# Edit the translation in place.
+
+"page.title" = "Marked Kurzübersicht";
+# EN: Marked Quick Overview
+# DRAFT: Marked Kurzübersicht
+
+"nav.aria" = "Tour-Navigation";
+# EN: Tour navigation
+# DRAFT: Tour-Navigation
+
+"nav.prev" = "Vorheriger Schritt";
+# EN: Previous step
+# DRAFT: Vorheriger Schritt
+
+"nav.next" = "Nächster Schritt";
+# EN: Next step
+# DRAFT: Nächster Schritt
+
+"nav.quickConfig" = "Schnellkonfiguration";
+# EN: Quick Config
+# DRAFT: Schnellkonfiguration
+
+"button.ok" = "OK";
+# EN: OK
+# DRAFT: OK
+
+"button.exitSetup" = "Einrichtung beenden";
+# EN: Exit setup
+# DRAFT: Einrichtung beenden
+
+"button.startOver" = "Neu beginnen";
+# EN: Start over
+# DRAFT: Neu beginnen
+
+"button.applySettings" = "Einstellungen anwenden";
+# EN: Apply settings
+# DRAFT: Einstellungen anwenden
+
+"button.openCustomRules" = "Eigene Regeln öffnen";
+# EN: Open Custom Rules
+# DRAFT: Eigene Regeln öffnen
+
+"button.processorSettings" = "Verarbeitungseinstellungen";
+# EN: Processor Settings
+# DRAFT: Verarbeitungseinstellungen
+
+"button.tryAgain" = "Erneut versuchen";
+# EN: Try again
+# DRAFT: Erneut versuchen
+
+"button.exit" = "Beenden";
+# EN: Exit
+# DRAFT: Beenden
+
+"button.settings" = "Einstellungen";
+# EN: Settings
+# DRAFT: Einstellungen
+
+"step.welcome.title" = "Willkommen bei Marked";
+# EN: Welcome to Marked
+# DRAFT: Willkommen bei Marked
+
+"step.welcome.body" = "<strong>Marked</strong> ist eine fortgeschrittene Markdown-Vorschauanwendung (kein Editor). Sie überwacht Ihre Datei auf Änderungen und aktualisiert die Vorschau bei jedem Speichern, damit Sie sich aufs Schreiben konzentrieren können.";
+# EN: <strong>Marked</strong> is an advanced Markdown preview application (not an editor). It watches your file for changes and updates the preview every time you save, so you can focus on writing.
+# DRAFT: <strong>Marked</strong> ist eine fortgeschrittene Markdown-Vorschauanwendung (kein Editor). Sie überwacht Ihre Datei auf Änderungen und aktualisiert die Vorschau bei jedem Speichern, damit Sie sich aufs Schreiben konzentrieren können.
+
+"step.welcome.callout" = "<strong>Schnellkonfiguration</strong> legt Prozessor, Stil und verwandte Optionen mit wenigen Klicks fest. Nutzen Sie die Schaltfläche <strong>Schnellkonfiguration</strong> unten jederzeit während dieser Tour.";
+# EN: <strong>Quick Config</strong> sets processor, style, and related options in a few clicks. Use the <strong>Quick Config</strong> button below anytime during this tour.
+# DRAFT: <strong>Schnellkonfiguration</strong> legt Prozessor, Stil und verwandte Optionen mit wenigen Klicks fest. Nutzen Sie die Schaltfläche <strong>Schnellkonfiguration</strong> unten jederzeit während dieser Tour.
+
+"step.welcome.videoAria" = "Marked-3-Startvideo";
+# EN: Marked 3 launch video
+# DRAFT: Marked-3-Startvideo
+
+"step.start.title" = "Erste Schritte";
+# EN: Getting Started
+# DRAFT: Erste Schritte
+
+"step.start.body1" = "Am einfachsten verwenden Sie <strong>Marked</strong>, indem Sie ein Dokument auf das Marked-Symbol im Dock ziehen. Öffnen Sie dasselbe Dokument gleichzeitig im Editor und in Marked. Mit dem macOS-Proxy-Symbol können Sie das Dokument schnell aus dem Editor öffnen.";
+# EN: The easiest way to use <strong>Marked</strong> is to drag a document to the Marked icon in your Dock. Open the same document in your editor and in Marked at the same time. You can use the macOS Proxy Icon to quickly open the document from your editor.
+# DRAFT: Am einfachsten verwenden Sie <strong>Marked</strong>, indem Sie ein Dokument auf das Marked-Symbol im Dock ziehen. Öffnen Sie dasselbe Dokument gleichzeitig im Editor und in Marked. Mit dem macOS-Proxy-Symbol können Sie das Dokument schnell aus dem Editor öffnen.
+
+"step.start.videoAria" = "Das macOS-Proxy-Symbol verwenden, um ein Dokument schnell aus dem Editor zu öffnen";
+# EN: Using the macOS Proxy Icon to quickly open a document from your editor
+# DRAFT: Das macOS-Proxy-Symbol verwenden, um ein Dokument schnell aus dem Editor zu öffnen
+
+"step.start.body2" = "Sie können auch <strong>Ablage &gt; Öffnen</strong> verwenden. Nach der Konfiguration unter <a href=\"x-marked-3://pref/apps\" tabindex=\"0\">Einstellungen &gt; Anwendungen</a> öffnen Sie die aktuelle Datei im Editor mit <kbd>Cmd</kbd>+<kbd>E</kbd>.";
+# EN: You can also use <strong>File &gt; Open</strong>. After configuring <a href="x-marked-3://pref/apps" tabindex="0">Settings &gt; Applications</a>, open the current file in your editor with <kbd>Cmd</kbd>+<kbd>E</kbd>.
+# DRAFT: Sie können auch <strong>Ablage &gt; Öffnen</strong> verwenden. Nach der Konfiguration unter <a href="x-marked-3://pref/apps" tabindex="0">Einstellungen &gt; Anwendungen</a> öffnen Sie die aktuelle Datei im Editor mit <kbd>Cmd</kbd>+<kbd>E</kbd>.
+
+"step.preview.title" = "Vorschau und Stil";
+# EN: Preview and Style
+# DRAFT: Vorschau und Stil
+
+"step.preview.body1" = "Die Vorschau wird bei jedem Speichern aktualisiert. In Apps mit automatischem Speichern aktualisiert sie sich schon beim Tippen.";
+# EN: The preview updates every time you save. In apps that auto-save, the preview refreshes as you type.
+# DRAFT: Die Vorschau wird bei jedem Speichern aktualisiert. In Apps mit automatischem Speichern aktualisiert sie sich schon beim Tippen.
+
+"step.preview.videoAria" = "Marked-Vorschaufenster, das sich aktualisiert, wenn die Quelldatei gespeichert wird";
+# EN: Marked preview window updating when the source file is saved
+# DRAFT: Marked-Vorschaufenster, das sich aktualisiert, wenn die Quelldatei gespeichert wird
+
+"step.preview.body2" = "Mit dem Stilmenü unten links ändern Sie das Aussehen der Vorschau. Dieser Stil gilt auch für den Druck und für Exporte wie PDF und EPUB. Eigenes CSS fügen Sie über <strong><a href=\"x-marked-3://stylemanager\" tabindex=\"0\">Stile verwalten</a></strong> hinzu. Weitere Stile finden Sie in der <strong><a href=\"x-marked-3://stylegallery\" tabindex=\"0\">Eigenen Stil-Galerie</a></strong>.";
+# EN: Use the style menu in the lower left to change how the preview looks. That style also applies to print and exports like PDF and EPUB. Add your own CSS from the <strong><a href="x-marked-3://stylemanager" tabindex="0">Style Manager</a></strong>. Additional Styles are available in the <strong><a href="x-marked-3://stylegallery" tabindex="0">Style Gallery</a></strong>.
+# DRAFT: Mit dem Stilmenü unten links ändern Sie das Aussehen der Vorschau. Dieser Stil gilt auch für den Druck und für Exporte wie PDF und EPUB. Eigenes CSS fügen Sie über <strong><a href="x-marked-3://stylemanager" tabindex="0">Stile verwalten</a></strong> hinzu. Weitere Stile finden Sie in der <strong><a href="x-marked-3://stylegallery" tabindex="0">Eigenen Stil-Galerie</a></strong>.
+
+"step.preview.imgAlt" = "Stilauswahl in der Fußzeile des Vorschaufensters";
+# EN: Style picker menu in the preview window footer
+# DRAFT: Stilauswahl in der Fußzeile des Vorschaufensters
+
+"step.tools.title" = "Werkzeuge, Export und mehr";
+# EN: Tools, Export, and More
+# DRAFT: Werkzeuge, Export und mehr
+
+"step.tools.body1" = "Inhaltsverzeichnis, Stichworthervorhebung, Export und mehr befinden sich in der Fußzeile der Vorschau. Das Zahnradsymbol öffnet weitere Werkzeuge.";
+# EN: Table of Contents, keyword highlighting, export, and more live in the preview footer. The gear icon opens additional tools.
+# DRAFT: Inhaltsverzeichnis, Stichworthervorhebung, Export und mehr befinden sich in der Fußzeile der Vorschau. Das Zahnradsymbol öffnet weitere Werkzeuge.
+
+"step.tools.imgAlt" = "Fußzeile des Vorschaufensters mit Werkzeugen und Exportsteuerung";
+# EN: Preview window footer with tools and export controls
+# DRAFT: Fußzeile des Vorschaufensters mit Werkzeugen und Exportsteuerung
+
+"step.tools.body2" = "Der Export unterstützt HTML, PDF, DOCX, EPUB und mehr. Drücken Sie <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd>, um HTML in die Zwischenablage zu kopieren.";
+# EN: Export supports HTML, PDF, DOCX, EPUB, and more. Press <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> to copy HTML to the clipboard.
+# DRAFT: Der Export unterstützt HTML, PDF, DOCX, EPUB und mehr. Drücken Sie <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd>, um HTML in die Zwischenablage zu kopieren.
+
+"step.tools.videoAria" = "Exportpalette mit den verfügbaren Exportformaten";
+# EN: Export palette showing available export formats
+# DRAFT: Exportpalette mit den verfügbaren Exportformaten
+
+"step.tools.body3" = "In der <strong><a href=\"x-marked-3://help\" tabindex=\"0\">Hilfe</a></strong> finden Sie Eigene Regeln, Korrekturlesen, Statistiken, Scrivener-Unterstützung und weitere erweiterte Funktionen. Alles stellen Sie unter <strong><a href=\"x-marked-3://pref/general\" tabindex=\"0\">Marked &gt; Einstellungen</a></strong> ein.";
+# EN: Explore the <strong><a href="x-marked-3://help" tabindex="0">Help</a></strong> for Custom Rules, proofing, statistics, Scrivener support, and other advanced features. Adjust everything in <strong><a href="x-marked-3://pref/general" tabindex="0">Marked &gt; Settings</a></strong>.
+# DRAFT: In der <strong><a href="x-marked-3://help" tabindex="0">Hilfe</a></strong> finden Sie Eigene Regeln, Korrekturlesen, Statistiken, Scrivener-Unterstützung und weitere erweiterte Funktionen. Alles stellen Sie unter <strong><a href="x-marked-3://pref/general" tabindex="0">Marked &gt; Einstellungen</a></strong> ein.
+
+"config.focus.title" = "Worauf liegt Ihr Schreibschwerpunkt?";
+# EN: What's your writing focus?
+# DRAFT: Worauf liegt Ihr Schreibschwerpunkt?
+
+"config.focus.subtitle" = "Wählen Sie einen Schwerpunkt, um einige Grundeinstellungen festzulegen.<br>Alle Einstellungen können später unter <strong><button type=\"button\" id=\"preflink\" class=\"text-button inline-link\">Einstellungen</button></strong> geändert werden.";
+# EN: Choose a focus to set some basic options.<br>All preferences can be changed later in <strong><button type="button" id="preflink" class="text-button inline-link">Settings</button></strong>.
+# DRAFT: Wählen Sie einen Schwerpunkt, um einige Grundeinstellungen festzulegen.<br>Alle Einstellungen können später unter <strong><button type="button" id="preflink" class="text-button inline-link">Einstellungen</button></strong> geändert werden.
+
+"config.focus.note" = "Brauchen Sie Discount oder Kramdown? Den Prozessor können Sie jederzeit in den Einstellungen ändern.";
+# EN: Need Discount or Kramdown? Change the processor anytime in Settings.
+# DRAFT: Brauchen Sie Discount oder Kramdown? Den Prozessor können Sie jederzeit in den Einstellungen ändern.
+
+"config.prose" = "Prosa";
+# EN: Prose
+# DRAFT: Prosa
+
+"config.prose.desc" = "Bücher, Blogs und wissenschaftliche Arbeiten. Allgemeine Markdown-Einstellungen.";
+# EN: Books, blogs, and academic papers. General-purpose Markdown settings.
+# DRAFT: Bücher, Blogs und wissenschaftliche Arbeiten. Allgemeine Markdown-Einstellungen.
+
+"config.prose.details" = "<li>Prozessor: MultiMarkdown<ul><li>Standard-Markdown + Erweiterungen</li><li>Fußnoten und Zitate</li><li>Tabellen</li></ul></li><li>Metadatenunterstützung (YAML oder MMD)</li><li>Optionales MathJax</li><li>Eigene Regeln können Prozessor, Stil und mehr pro Dokument überschreiben</li>";
+# EN: <li>Processor: MultiMarkdown<ul><li>Standard Markdown + extensions</li><li>Footnotes and citations</li><li>Tables</li></ul></li><li>Metadata support (YAML or MMD)</li><li>Optional MathJax</li><li>Custom Rules can override processor, style, and more per document</li>
+# DRAFT: <li>Prozessor: MultiMarkdown<ul><li>Standard-Markdown + Erweiterungen</li><li>Fußnoten und Zitate</li><li>Tabellen</li></ul></li><li>Metadatenunterstützung (YAML oder MMD)</li><li>Optionales MathJax</li><li>Eigene Regeln können Prozessor, Stil und mehr pro Dokument überschreiben</li>
+
+"config.code" = "Code";
+# EN: Code
+# DRAFT: Code
+
+"config.code.desc" = "GitHub-READMEs und technische Dokumentation. Einstellungen für GFM-Arbeitsabläufe.";
+# EN: GitHub READMEs and technical docs. Settings tuned for GFM workflows.
+# DRAFT: GitHub-READMEs und technische Dokumentation. Einstellungen für GFM-Arbeitsabläufe.
+
+"config.code.details" = "<li>Prozessor: CommonMark (GFM)<ul><li>GitHub Flavored Markdown</li></ul></li><li>GitHub-Vorschaustil</li><li>GitHub-Kontrollkästchen und Emojis</li><li>Syntaxhervorhebung</li><li>MathJax</li><li>Eigene Regeln können Prozessor, Stil und mehr pro Dokument überschreiben</li>";
+# EN: <li>Processor: CommonMark (GFM)<ul><li>GitHub Flavored Markdown</li></ul></li><li>GitHub preview style</li><li>GitHub checkboxes and emoji</li><li>Syntax highlighting</li><li>MathJax</li><li>Custom Rules can override processor, style, and more per document</li>
+# DRAFT: <li>Prozessor: CommonMark (GFM)<ul><li>GitHub Flavored Markdown</li></ul></li><li>GitHub-Vorschaustil</li><li>GitHub-Kontrollkästchen und Emojis</li><li>Syntaxhervorhebung</li><li>MathJax</li><li>Eigene Regeln können Prozessor, Stil und mehr pro Dokument überschreiben</li>
+
+"config.equations.title" = "Benötigen Sie Formeln?";
+# EN: Do you require equations?
+# DRAFT: Benötigen Sie Formeln?
+
+"config.no" = "Nein";
+# EN: No
+# DRAFT: Nein
+
+"config.no.details" = "<li>Deaktiviert die MathJax-Unterstützung</li>";
+# EN: <li>Disables MathJax support</li>
+# DRAFT: <li>Deaktiviert die MathJax-Unterstützung</li>
+
+"config.yes" = "Ja";
+# EN: Yes
+# DRAFT: Ja
+
+"config.yes.details" = "<li>Aktiviert die MathJax-Unterstützung</li>";
+# EN: <li>Enables MathJax support</li>
+# DRAFT: <li>Aktiviert die MathJax-Unterstützung</li>
+
+"config.confirm.title" = "Sieht das gut aus?";
+# EN: Look good?
+# DRAFT: Sieht das gut aus?
+
+"config.confirm.note" = "Eigene Regeln: verfügbar unter Einstellungen &gt; Verarbeitung für Automatisierung pro Dokument.";
+# EN: Custom Rules: available in Settings &gt; Processor for per-document automation.
+# DRAFT: Eigene Regeln: verfügbar unter Einstellungen &gt; Verarbeitung für Automatisierung pro Dokument.
+
+"config.saved.title" = "Konfiguration gespeichert";
+# EN: Configuration saved
+# DRAFT: Konfiguration gespeichert
+
+"config.error.title" = "Fehler beim Speichern der Konfiguration";
+# EN: Error saving configuration
+# DRAFT: Fehler beim Speichern der Konfiguration
+
+"js.quickConfig" = "Schnellkonfiguration";
+# EN: Quick Config
+# DRAFT: Schnellkonfiguration
+
+"js.stepOf" = "Schritt {n} von {total}";
+# EN: Step {n} of {total}
+# DRAFT: Schritt {n} von {total}
+
+"js.applySettings" = "Einstellungen anwenden";
+# EN: Apply settings
+# DRAFT: Einstellungen anwenden
+
+"js.applying" = "Wird angewendet...";
+# EN: Applying...
+# DRAFT: Wird angewendet...
+
+"js.settings" = "Einstellungen";
+# EN: Settings
+# DRAFT: Einstellungen
+
+"js.enabled" = "Aktiviert";
+# EN: Enabled
+# DRAFT: Aktiviert
+
+"js.disabled" = "Deaktiviert";
+# EN: Disabled
+# DRAFT: Deaktiviert
+
+"chrome.close" = "Schließen";
+# EN: Close
+# DRAFT: Schließen
+
+"chrome.closeA11y" = "Übersicht schließen";
+# EN: Close overview
+# DRAFT: Übersicht schließen
+
+"chrome.showFuture" = "Dieses Fenster künftig anzeigen";
+# EN: Show this window in the future
+# DRAFT: Dieses Fenster künftig anzeigen
+
+"chrome.showFutureA11y" = "Kurzübersicht beim Start von Marked anzeigen";
+# EN: Show Quick Overview when Marked launches
+# DRAFT: Kurzübersicht beim Start von Marked anzeigen
+
+"chrome.windowA11y" = "Marked Kurzübersicht";
+# EN: Marked Quick Overview
+# DRAFT: Marked Kurzübersicht
+
+"chrome.contentA11y" = "Inhalt der Marked-Übersicht";
+# EN: Marked overview content
+# DRAFT: Inhalt der Marked-Übersicht
+
+"config.processor" = "Prozessor";
+# EN: Processor
+# DRAFT: Prozessor
+
+"config.defaultStyle" = "Standardstil";
+# EN: Default Style
+# DRAFT: Standardstil
+
+"config.syntaxHighlighting" = "Syntaxhervorhebung";
+# EN: Syntax Highlighting
+# DRAFT: Syntaxhervorhebung
+
+"config.syntaxHighlightStyle" = "Syntax-Design";
+# EN: Syntax Highlight Style
+# DRAFT: Syntax-Design
+
+"config.githubCheckboxes" = "GitHub-Kontrollkästchen";
+# EN: GitHub Checkboxes
+# DRAFT: GitHub-Kontrollkästchen
+
+"config.githubEmoji" = "GitHub-Emojis";
+# EN: GitHub Emoji
+# DRAFT: GitHub-Emojis
+
+"config.mathjax" = "MathJax";
+# EN: MathJax
+# DRAFT: MathJax
+
+=== END Overview.json ===

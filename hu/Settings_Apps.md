@@ -10,16 +10,16 @@ A {% prefspane Apps %} opciói:
 
 [1]: images/screenshots/preferences-Apps.jpg @2x width=689px height=1031px class=preferencepane-scroll
 
-### Általános beállítások [general-settings]
+### Külső szerkesztők [external-editors]
 
 Szövegszerkesztő
 : Válasszon ki egy szövegszerkesztőt, amely az {% kbd cmd E %} beírásakor fogadja az aktuális dokumentumot.
 
+A szövegfájlokra mutató hivatkozásoknak meg kell nyílniuk
+: Meghatározza a Marked viselkedését, amikor az előnézeti ablakban egy hivatkozásra kattintva helyi szövegfájlhoz vezet.
+
 Az új fájlok automatikus szerkesztése
 : Az "Új fájl" parancs használatakor ez az opció automatikusan megnyitja a létrehozott fájlt a választott külső szerkesztőben.
-
-A szöveges fájlokra mutató hivatkozásoknak a következő helyen kell megnyílniuk:
-: Meghatározza a Marked viselkedését, amikor az előnézeti ablakban egy hivatkozásra kattintva helyi szövegfájlhoz vezet.
 
 Képszerkesztő
 : Válassza ki azt az alkalmazást, amely megnyílik, ha a helyi képre jobb gombbal kattint, és a „Kép szerkesztése” lehetőséget választja.
@@ -35,6 +35,19 @@ Alapértelmezés szerint a megjegyzések és megjegyzések megjelenítése
 : Ha be van jelölve, a Scrivener, Fountain, Word és CriticMarkup dokumentumokban készített megjegyzések kiemelve jelennek meg az előnézetben. Törölje a jelölést a teljes elrejtéshez. Ezek a {% appmenu Gear, Proofing ({{ctrl}}{{cmd}}C)%} menüből egy dokumentum olvasása közben is átkapcsolhatók.
 : Ha a megjegyzések engedélyezve vannak, a megjegyzések és lábjegyzetek az oldalsávon jelennek meg. Ha egy megjegyzés fölé viszi az egeret, az arra mutat, hogy a megjegyzés hol található a dokumentumban.
 
+#### Hookmark [hookmark]
+
+Oldja fel a hook:// URL-eket a képekben/linkekben
+: A Marked be tudja olvasni a Hookmark által létrehozott URL-eket, és feloldja azokat a lemezen lévő elérési útjukra.
+
+#### Leanpub/GitBook [leanpubgitbook]
+
+Leanpub támogatás engedélyezése
+: A `Book.txt` nevű fájlokat indexfájlként értelmezi, és speciális Leanpub szintaxist kezel.
+
+Engedélyezze a GitBook támogatást
+: A `SUMMARY.md` nevű fájlokat indexfájlként értelmezi a GitBook dokumentációhoz.
+
 #### DocC [docc]
 
 [(Információ a DocC támogatásról)](DocC_Support.html)
@@ -45,72 +58,70 @@ DocC képhivatkozások feloldása
 Sötét és @2x képváltozatok feloldása
 : A (`images/icon.png`) fájlkiterjesztésű helyi képeknél észleli a `~dark` és `@2x` kísérőfájlokat ugyanabban a mappában, és érzékeny `<picture>` jelölést bocsát ki. Bármilyen Markdown vagy HTML dokumentumban működik, nem csak a DocC katalógusokban. Lásd: [Képváltozatok](Image_Variants.html).
 
-#### Hookmark [hookmark]
-
-A hook:// URL-ek feloldása képekben és linkekben
-: A megjelölt be tudja olvasni a Hookmark által létrehozott URL-eket, és feloldja azokat a lemezen lévő elérési útjukra.
-
-#### Leanpub/GitBook [leanpubgitbook]
-
-Leanpub támogatás engedélyezése
-: A `Book.txt` nevű fájlokat indexfájlként értelmezi, és speciális Leanpub szintaxist kezel.
-
-Engedélyezze a GitBook támogatást
-: A `SUMMARY.md` nevű fájlokat indexfájlként értelmezi a GitBook dokumentációhoz.
-
-#### Markdownifier [markdownifier]
-
-Használjon beépített hivatkozásokat
-: A Markdownifier által létrehozott Markdown dokumentumok inline hivatkozásokat használnak hivatkozási hivatkozások helyett.
-
 #### MarsEdit [marsedit]
 
-Bejegyzés címe Markdown fejlécként (h1)
+Adja meg a bejegyzés címét H1 címsorként
 : Használja a kiválasztott bejegyzés címét Markdown fejlécként.
 
-A metaadatok megjelenítése táblázatként
+Metaadatok megjelenítése táblázatként
 : Ha engedélyezve van, a metaadatok, például a kategóriák és a címek Markdown táblázatként jelennek meg az előnézetben.
 
 #### Mappák [folders]
 
 Csak ezeket a bővítményeket tekintse meg
-: Mappa megnyitásakor a Megjelölt a legutóbb módosított dokumentumot keresi, alapértelmezés szerint a következő kiterjesztéssel: `md`, `mmd` és `html`. Az itt található lista felülírja az alapértelmezettet.
+: Mappa megnyitásakor a Marked a legutóbb módosított dokumentumot keresi, alapértelmezés szerint a következő kiterjesztéssel: `md`, `mmd` és `html`.
+
+Mappa előnézeti bővítmények
+: Azok a kiterjesztések, amelyeket a Marked mappa megnyitásakor keres. Akkor érhető el, ha a **Csak ezeket a bővítményeket tekintse meg** be van kapcsolva. Az itt található lista felülírja az alapértelmezettet.
 
 #### Scrivener [scrivener]
 
 [(Információ a Scrivener támogatásáról)](Scrivener_Support.html)
 
-Tartalmazza a dokumentumok címét Markdown fejlécként
+Adja meg a dokumentumok címét címsorként
 : Az oldalak és a beágyazott oldalak címének elemzése hierarchikus Markdown fejlécek létrehozásához.
 
-Ha hiányzik, adja hozzá a fordítási metaadatokat (cím, szerző).
+Ha hiányzik, adja hozzá a fordítási metaadatokat
 : Ha egy Scrivener projektnek nincs `metadata` dokumentuma vagy meglévő MultiMarkdown fejléce, fűzze hozzá a Címet és a Szerzőt a projekt fordítási beállításaiból (`Settings/compile.xml`).
 
-Nyissa meg a .scriv fájlokat a Scrivenerben, amikor a Marked alkalmazásban van megnyitva
+.scriv fájlok megnyitása Scrivener kifejezéssel, ha Marked
 : Ha egy Scrivener dokumentumot a Marked alkalmazásban nyit meg, akkor automatikusan nyissa meg a Scrivenerben is.
 
-#### Word [word]
+Markdown formázás feltételezése
+: Kezelje az iratgyűjtő dokumentumokat a Scrivenerben írt Markdownként (gépelt listák, táblázatok, kerítések, üres sorok a bekezdések között), nem csupán a Scrivener formázott szövegszerkezeteként.
+
+A Scrivener returneket kezelje így
+: A Return értelmezése a Scrivenerben Markdownná alakításkor. Az **Automatikus** a **Markdown formázás feltételezése** beállítást követi: lágy sortörések, ha Markdownot feltételez, bekezdéstörések, ha nem. A **Lágy sortörések (sorok összekapcsolása)** az egymást követő Returnöket egy bekezdésen belüli lágy törésekké vonja össze (egy üres sor új bekezdést kezd; a **Megőrzi a sortöréseket a bekezdésekben** hatálya alá tartozik). A **Bekezdéstörések (külön tartani)** minden Returnt Markdown-bekezdésként tart meg. A csőtáblák és a keretezett kódblokkok érintetlenek maradnak.
+
+#### Szó [word]
 
 [(Tudnivalók a Microsoft Wordről)](Microsoft_Word.html)
 
-Változáskövetés átalakítása <-> CriticMarkup
+Változáskövetés konvertálása ↔ CriticMarkup
 : Ha engedélyezve van, a Word dokumentumok változáskövetése importáláskor CriticMarkup formátumba, a DOCX fájlok exportálásakor pedig a CriticMarkup Word változáskövetéssé.
 
+Custom Word Styles folder
+: Kattintson az **Open Custom Word Styles Folder…** gombra a mappa megnyitásához, ahol a Marked az egyéni DOCX-exportstílusokat keresi (`~/Library/Application Support/Marked/Custom Word Styles/` a Direct és Setapp buildeken). A Mac App Store builden a Marked először hozzáférést kérhet, majd megjegyzi azt a mappát. Lásd: [Munka DOCX-fájlokkal](Working_With_DOCX.html#adding-custom-export-styles).
 
 #### Tree Outliner [tree-outliner]
 
 [(Tudnivalók a Tree Outlinerről)](Tree_Outliner.html)
 
-Headings through level
-: A dokumentum címe az 1. címsor. A vázlat szintjei eddig a szintig címsorok maradnak, a mélyebb csomópontok beágyazott listák lesznek. A jegyzetek bekezdések lesznek. Akkor használatos, ha a **Tree Outliner outlines** ki van kapcsolva az **Embed as Mermaid mind maps** alatt.
+Címsorok eddig a szintig
+: A dokumentum címe az 1. címsor. A vázlat szintjei eddig a szintig címsorok maradnak, a mélyebb csomópontok beágyazott listák lesznek. A jegyzetek bekezdések lesznek. Akkor használatos, ha a **Tree Outliner vázlatok** ki van kapcsolva a **Beágyazás sellő gondolattérképként** alatt.
 
-#### Mind Maps/Outlines [MindMapsOutlines]
+#### Gondolattérképek és körvonalak [MindMapsOutlines]
 
 Beágyazás sellő gondolattérképként
-: Minden jelölőnégyzet egy mellékelt formátumot vezérel. Ha **be** van kapcsolva, a mellékelt fájl Hableány gondolattérkép-diagrammá alakul (tidy-fa-layout). Ha **ki**, a Marked az adott formátum alternatíváját használja.
-: **Mind maps** — iThoughts X (.itmz), MindManager (.mmap), FreeMind (.mm). Ha be van kapcsolva: Mermaid gondolattérkép. Ha ki van kapcsolva: az iThoughts beágyazza előnézeti képét; A MindManager és a FreeMind beágyazott Markdown listákká konvertál.
-: **FerventMind files** (.fvmd). Ha be van kapcsolva: Mermaid-gondolattérkép. Ha ki van kapcsolva: a térkép `preview.png` képe. Lásd: [FerventMind](FerventMind.html).
-: **OPML fájlok** (.opml). Ha be van kapcsolva: Mermaid gondolattérkép. Ha ki: beágyazott Markdown lista.
+: Minden jelölőnégyzet egy mellékelt formátumot vezérel. Ha **be** van kapcsolva, a mellékelt fájl Mermaid gondolattérkép-diagrammá alakul (tidy-fa-layout). Ha **ki**, a Marked az adott formátum alternatíváját használja.
+: **Gondolattérképek (iThoughts)** — iThoughts X (.itmz), MindManager (.mmap), FreeMind (.mm). Ha be van kapcsolva: Mermaid gondolattérkép. Ha ki van kapcsolva: az iThoughts beágyazza előnézeti képét; a MindManager és a FreeMind beágyazott Markdown listákká konvertál.
+: **FerventMind-fájlok** (.fvmd). Ha be van kapcsolva: Mermaid-gondolattérkép. Ha ki van kapcsolva: a térkép `preview.png` képe. Lásd: [FerventMind](FerventMind.html).
+: **OPML fájlokat** (.opml). Ha be van kapcsolva: Mermaid gondolattérkép. Ha ki: beágyazott Markdown lista.
 : **OmniOutliner körvonalai** (.ooutline). Ha be van kapcsolva: Mermaid gondolattérkép. Ha ki van kapcsolva: beágyazott Markdown lista (vagy ellenőrző lista, ahol van).
-: **Bike outlines**. Ha be van kapcsolva: Mermaid-gondolattérkép. Ha ki: beágyazott Markdown-lista. Lásd: [Bike](Bike.html).
-: **Tree Outliner outlines** (.treeoutline). Ha be van kapcsolva: Mermaid-gondolattérkép. Ha ki: Markdown-címsorok és -listák. Lásd: [Tree Outliner](Tree_Outliner.html).
+: **Kerékpár körvonalai**. Ha be van kapcsolva: Mermaid-gondolattérkép. Ha ki: beágyazott Markdown-lista. Lásd: [Bike](Bike.html).
+: **Tree Outliner vázlatok** (.treeoutline). Ha be van kapcsolva: Mermaid-gondolattérkép. Ha ki: Markdown-címsorok és -listák. Lásd: [Tree Outliner](Tree_Outliner.html).
+
+#### Markdownifier [markdownifier]
+
+Használjon beépített hivatkozásokat
+: Miután egy weboldalt Markdownná alakított, a hivatkozási stílusú hivatkozásokat soron belüli `[text](url)` formátumba alakítja.

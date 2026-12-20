@@ -6,10 +6,12 @@ Options in the {% prefspane Advanced %}:
 
 [1]: images/screenshots/preferences-Advanced.jpg @2x width=689px height=1031px class=preferencepane-scroll
 
+### YAML and Metadata [yaml-and-metadata]
+
 YAML and Pandoc Metadata
 : - __Ignore:__ Leaves it exactly as it exists in the document, useful if your processor or preprocessor actually uses the YAML.
 : - __Remove before rendering__: The YAML block is stripped
-: - __Treat as MMD metadata:__ Converts the YAML or Pandoc metadata block to the MultiMarkdown format.
+: - __Convert to MultiMarkdown Metadata:__ Converts the YAML or Pandoc metadata block to the MultiMarkdown format.
 
 Strip MultiMarkdown Metadata headers
 : If this is enabled, MultiMarkdown metadata at the top of the document will be removed before rendering.
@@ -27,9 +29,15 @@ Use system-wide Find pasteboard
 Use {% kbd cmd E %} for Find With Selection
 : By default, {% kbd cmd E %} opens the default editor. If this option is enabled, then {% kbd cmd E %} will function as it does in most text editing applications, using the selected text for Find, and Open in Editor can be triggered with {% kbd opt cmd E %}.
 
+### Debug [debug]
+
 Debug mode
 : Enables debug logging. Use this for your own troubleshooting, and when reporting an issue. Select __Help->Open Debug Log__ to view activity.
-: Setting to _All_ will show info messages, warnings, and error messages. You can also set it to show only errors, or errors and warnings.
 
-Settings Backup
-: You can back up your Settings to a JSON file that can be used to restore settings or port them to a new machine.
+Debug output level
+: Choose **All**, **Errors only**, or **Errors and warnings**. **All** shows info messages, warnings, and error messages. Available when **Debug mode** is on.
+
+### Settings Backup [settings-backup]
+
+Import and export
+: Back up or restore Marked Settings as a `.markedprefs` file. **Export Settings** writes a JSON file that can be used to restore settings or port them to a new machine. **Import Settings** reads a previously exported file.

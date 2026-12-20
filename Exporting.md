@@ -109,7 +109,7 @@ Then using `%md_funkymonkey` in a header field would put "The funkiest monkey" i
 
 See [Date and Time Formats](Exporting.html#dateandtimeformats) for `%date` and `%time` format codes.
 
-The "Page numbering offset" setting can be used to adjust what number the page numbers start at. For example, if you have a table of contents on the first page and want the numbering to start on the second page as page 1, set the offset to -1. Page 2 will now be page 1 in the header/footer (`%page`) and the total pages (`%total`) will be adjusted accordingly.
+The **Page number offset** setting can be used to adjust what number the page numbers start at. For example, if you have a table of contents on the first page and want the numbering to start on the second page as page 1, set the offset to -1. Page 2 will now be page 1 in the header/footer (`%page`) and the total pages (`%total`) will be adjusted accordingly.
 
 You can also specify a header/footer font for a specific document by using MMD metadata at the top of the file:
 
@@ -159,7 +159,7 @@ The **Date format** and **Time format** fields in the {% prefspane Export %} con
 
 **DOCX export** supports the codes listed in the table above. Less common codes may be ignored or passed through unchanged.
 
-Use **Restore Default Formats** in {% prefspane Export %} to reset to `%m-%d-%Y` and `%I:%M %p`.
+Use **Restore Default Formats** on the PDF export window, in Headers and Footers, to reset to `%m-%d-%Y` and `%I:%M %p`.
 
 ### Per-Document Headers and Footers [per-document-headers-and-footers]
 
