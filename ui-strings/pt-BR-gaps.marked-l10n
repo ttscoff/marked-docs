@@ -142,400 +142,400 @@
 # Strings in this section: 280
 # Missing or still English in Marked/pt-BR.lproj/SpecialWindows.strings.
 
-"WebView crashed - using safe mode. Try Automatic button instead." = "WebView crashed - using safe mode. Try Automatic button instead.";
+"WebView crashed - using safe mode. Try Automatic button instead." = "A WebView travou; usando o modo seguro. Tente o botão Automático.";
 # EN: WebView crashed - using safe mode. Try Automatic button instead.
 
-"Custom Processor" = "Custom Processor";
+"Custom Processor" = "Processador personalizado";
 # EN: Custom Processor
 
-"Reveal in Finder" = "Reveal in Finder";
+"Reveal in Finder" = "Mostrar no Finder";
 # EN: Reveal in Finder
 
-"Load the URL in a web view to manually select the main content area for extraction" = "Load the URL in a web view to manually select the main content area for extraction";
+"Load the URL in a web view to manually select the main content area for extraction" = "Carregue a URL em uma visualização web para selecionar manualmente a área principal de conteúdo para extração";
 # EN: Load the URL in a web view to manually select the main content area for extraction
 
-"Show disabled styles" = "Show disabled styles";
+"Show disabled styles" = "Mostrar estilos desativados";
 # EN: Show disabled styles
 
-"Fountain Document" = "Fountain Document";
+"Fountain Document" = "Documento Fountain";
 # EN: Fountain Document
 
-"Choose how you want to edit this style's CSS." = "Choose how you want to edit this style's CSS.";
+"Choose how you want to edit this style's CSS." = "Escolha como você quer editar o CSS deste estilo.";
 # EN: Choose how you want to edit this style's CSS.
 
-"Minimum header level to include in the TOC (1-6)" = "Minimum header level to include in the TOC (1-6)";
+"Minimum header level to include in the TOC (1-6)" = "Nível mínimo de título a incluir no sumário (1-6)";
 # EN: Minimum header level to include in the TOC (1-6)
 
-"CSS File Path" = "CSS File Path";
+"CSS File Path" = "Caminho do arquivo CSS";
 # EN: CSS File Path
 
-"Add Manually Enabled" = "Add Manually Enabled";
+"Add Manually Enabled" = "Adicionar ativação manual";
 # EN: Add Manually Enabled
 
-"Page loaded. Click on the main content area to select it." = "Page loaded. Click on the main content area to select it.";
+"Page loaded. Click on the main content area to select it." = "Página carregada. Clique na área principal de conteúdo para selecioná-la.";
 # EN: Page loaded. Click on the main content area to select it.
 
-"Source Code" = "Source Code";
+"Source Code" = "Código-fonte";
 # EN: Source Code
 
-"Cannot access executable" = "Cannot access executable";
+"Cannot access executable" = "Não é possível acessar o executável";
 # EN: Cannot access executable
 
-"Order" = "Order";
+"Order" = "Ordem";
 # EN: Order
 
-"Use Readability to find the content of the page" = "Use Readability to find the content of the page";
+"Use Readability to find the content of the page" = "Use o Readability para encontrar o conteúdo da página";
 # EN: Use Readability to find the content of the page
 
-"Set Metadata" = "Set Metadata";
+"Set Metadata" = "Definir metadados";
 # EN: Set Metadata
 
-"Maximum depth of the table of contents (1-6)" = "Maximum depth of the table of contents (1-6)";
+"Maximum depth of the table of contents (1-6)" = "Profundidade máxima do sumário (1-6)";
 # EN: Maximum depth of the table of contents (1-6)
 
-"Testing %@" = "Testing %@";
+"Testing %@" = "Testando %@";
 # EN: Testing %@
 
-"Duplicate or re-import the style to recreate it." = "Duplicate or re-import the style to recreate it.";
+"Duplicate or re-import the style to recreate it." = "Duplique ou reimporte o estilo para recriá-lo.";
 # EN: Duplicate or re-import the style to recreate it.
 
-"Manually enabled" = "Manually enabled";
+"Manually enabled" = "Ativado manualmente";
 # EN: Manually enabled
 
-"Metadata: Keywords" = "Metadata: Keywords";
+"Metadata: Keywords" = "Metadados: palavras-chave";
 # EN: Metadata: Keywords
 
-"Metadata type" = "Metadata type";
+"Metadata type" = "Tipo de metadado";
 # EN: Metadata type
 
-"Ready" = "Ready";
+"Ready" = "Pronto";
 # EN: Ready
 
-"Metadata: %@" = "Metadata: %@";
+"Metadata: %@" = "Metadados: %@";
 # EN: Metadata: %@
 
-"Source" = "Source";
+"Source" = "Fonte";
 # EN: Source
 
-"Built-in styles are read-only." = "Built-in styles are read-only.";
+"Built-in styles are read-only." = "Os estilos integrados são somente leitura.";
 # EN: Built-in styles are read-only.
 
-"Please select content area first" = "Please select content area first";
+"Please select content area first" = "Selecione primeiro a área de conteúdo";
 # EN: Please select content area first
 
-"All" = "All";
+"All" = "Todos";
 # EN: All
 
-"Mark All" = "Mark All";
+"Mark All" = "Marcar todos";
 # EN: Mark All
 
-"JavaScript URL" = "JavaScript URL";
+"JavaScript URL" = "URL de JavaScript";
 # EN: JavaScript URL
 
-"File includes" = "File includes";
+"File includes" = "Inclusões de arquivo";
 # EN: File includes
 
-"Testing…" = "Testing…";
+"Testing…" = "Testando…";
 # EN: Testing…
 
-"Add Custom Styles" = "Add Custom Styles";
+"Add Custom Styles" = "Adicionar estilos personalizados";
 # EN: Add Custom Styles
 
-"Heading 2 styling" = "Heading 2 styling";
+"Heading 2 styling" = "Estilo do Título 2";
 # EN: Heading 2 styling
 
-"Marked ran your command but pandoc reported:\n\n%@\n\nIf citations are missing, grant access when prompted for the .bib file and document folder." = "Marked ran your command but pandoc reported:\n\n%@\n\nIf citations are missing, grant access when prompted for the .bib file and document folder.";
+"Marked ran your command but pandoc reported:\n\n%@\n\nIf citations are missing, grant access when prompted for the .bib file and document folder." = "O Marked executou seu comando, mas o pandoc informou:\n\n%@\n\nSe faltarem citações, conceda acesso, quando solicitado, ao arquivo .bib e à pasta do documento.";
 # EN: Marked ran your command but pandoc reported:\n\n%@\n\nIf citations are missing, grant access when prompted for the .bib file and document folder.
 
-"This style has no editable file on disk." = "This style has no editable file on disk.";
+"This style has no editable file on disk." = "Este estilo não tem um arquivo editável no disco.";
 # EN: This style has no editable file on disk.
 
-"Convert YAML to MMD" = "Convert YAML to MMD";
+"Convert YAML to MMD" = "Converter YAML para MMD";
 # EN: Convert YAML to MMD
 
-"Add Styles" = "Add Styles";
+"Add Styles" = "Adicionar estilos";
 # EN: Add Styles
 
-"Restore Default Styles" = "Restore Default Styles";
+"Restore Default Styles" = "Restaurar estilos padrão";
 # EN: Restore Default Styles
 
-"Built-in styles will be re-enabled. Restore the default built-in order as well?" = "Built-in styles will be re-enabled. Restore the default built-in order as well?";
+"Built-in styles will be re-enabled. Restore the default built-in order as well?" = "Os estilos integrados serão reativados. Restaurar também a ordem padrão dos estilos integrados?";
 # EN: Built-in styles will be re-enabled. Restore the default built-in order as well?
 
-"Style Preview" = "Style Preview";
+"Style Preview" = "Pré-visualização do estilo";
 # EN: Style Preview
 
-"Style Gallery" = "Style Gallery";
+"Style Gallery" = "Galeria de estilos";
 # EN: Style Gallery
 
-"Paragraph styling includes <strong>bold text</strong>, <em>italic text</em>, inline <code>code text</code>, and a readable sentence for spacing." = "Paragraph styling includes <strong>bold text</strong>, <em>italic text</em>, inline <code>code text</code>, and a readable sentence for spacing.";
+"Paragraph styling includes <strong>bold text</strong>, <em>italic text</em>, inline <code>code text</code>, and a readable sentence for spacing." = "A formatação do parágrafo inclui <strong>texto em negrito</strong>, <em>texto em itálico</em>, <code>texto de código</code> em linha e uma frase legível para o espaçamento.";
 # EN: Paragraph styling includes <strong>bold text</strong>, <em>italic text</em>, inline <code>code text</code>, and a readable sentence for spacing.
 
-"Style Generator" = "Style Generator";
+"Style Generator" = "Gerador de estilos";
 # EN: Style Generator
 
-"Title Source" = "Title Source";
+"Title Source" = "Fonte do título";
 # EN: Title Source
 
-"Edit Text…" = "Edit Text…";
+"Edit Text…" = "Editar texto…";
 # EN: Edit Text…
 
-"Run Rule" = "Run Rule";
+"Run Rule" = "Executar regra";
 # EN: Run Rule
 
-"Duplicate the style to create an editable copy." = "Duplicate the style to create an editable copy.";
+"Duplicate the style to create an editable copy." = "Duplique o estilo para criar uma cópia editável.";
 # EN: Duplicate the style to create an editable copy.
 
-"Mark all %lu files as reviewed?" = "Mark all %lu files as reviewed?";
+"Mark all %lu files as reviewed?" = "Marcar todos os %lu arquivos como revisados?";
 # EN: Mark all %lu files as reviewed?
 
-"New Action" = "New Action";
+"New Action" = "Nova ação";
 # EN: New Action
 
-"Manage Styles" = "Manage Styles";
+"Manage Styles" = "Gerenciar estilos";
 # EN: Manage Styles
 
-"Trigger shortcut:" = "Trigger shortcut:";
+"Trigger shortcut:" = "Atalho de acionamento:";
 # EN: Trigger shortcut:
 
-"Metadata: Tags" = "Metadata: Tags";
+"Metadata: Tags" = "Metadados: tags";
 # EN: Metadata: Tags
 
-"Loading page for manual selection..." = "Loading page for manual selection...";
+"Loading page for manual selection..." = "Carregando a página para seleção manual...";
 # EN: Loading page for manual selection...
 
-"Add New Style" = "Add New Style";
+"Add New Style" = "Adicionar novo estilo";
 # EN: Add New Style
 
-"URL entered. Click Convert to extract content or Manual for direct selection." = "URL entered. Click Convert to extract content or Manual for direct selection.";
+"URL entered. Click Convert to extract content or Manual for direct selection." = "URL inserida. Clique em Converter para extrair o conteúdo ou em Manual para seleção direta.";
 # EN: URL entered. Click Convert to extract content or Manual for direct selection.
 
-"Style Saved Successfully!" = "Style Saved Successfully!";
+"Style Saved Successfully!" = "Estilo salvo com sucesso!";
 # EN: Style Saved Successfully!
 
-"Test File" = "Test File";
+"Test File" = "Arquivo de teste";
 # EN: Test File
 
-"Add Title" = "Add Title";
+"Add Title" = "Adicionar título";
 # EN: Add Title
 
-"Select the processor" = "Select the processor";
+"Select the processor" = "Selecione o processador";
 # EN: Select the processor
 
-"Choose “Remove Reference” to keep the CSS file, or “Move to Trash” to delete the file from disk." = "Choose “Remove Reference” to keep the CSS file, or “Move to Trash” to delete the file from disk.";
+"Choose “Remove Reference” to keep the CSS file, or “Move to Trash” to delete the file from disk." = "Escolha “Remover referência” para manter o arquivo CSS, ou “Mover para a Lixeira” para excluir o arquivo do disco.";
 # EN: Choose “Remove Reference” to keep the CSS file, or “Move to Trash” to delete the file from disk.
 
-"Text Match" = "Text Match";
+"Text Match" = "Correspondência de texto";
 # EN: Text Match
 
-"Styles" = "Styles";
+"Styles" = "Estilos";
 # EN: Styles
 
-"Enter the metadata key" = "Enter the metadata key";
+"Enter the metadata key" = "Insira a chave de metadado";
 # EN: Enter the metadata key
 
-"Key" = "Key";
+"Key" = "Chave";
 # EN: Key
 
-"Metadata: Processor" = "Metadata: Processor";
+"Metadata: Processor" = "Metadados: processador";
 # EN: Metadata: Processor
 
-"After First H2" = "After First H2";
+"After First H2" = "Depois do primeiro H2";
 # EN: After First H2
 
-"Command" = "Command";
+"Command" = "Comando";
 # EN: Command
 
-"Tree" = "Tree";
+"Tree" = "Árvore";
 # EN: Tree
 
-"Clear" = "Clear";
+"Clear" = "Limpar";
 # EN: Clear
 
-"Preview: %@" = "Preview: %@";
+"Preview: %@" = "Pré-visualização: %@";
 # EN: Preview: %@
 
-"Self-Link URLs" = "Self-Link URLs";
+"Self-Link URLs" = "URLs de links próprios";
 # EN: Self-Link URLs
 
-"Run Shortcut" = "Run Shortcut";
+"Run Shortcut" = "Executar atalho";
 # EN: Run Shortcut
 
-"Any File" = "Any File";
+"Any File" = "Qualquer arquivo";
 # EN: Any File
 
-"The file %@ does not exist." = "The file %@ does not exist.";
+"The file %@ does not exist." = "O arquivo %@ não existe.";
 # EN: The file %@ does not exist.
 
-"Enter the number of header levels to shift" = "Enter the number of header levels to shift";
+"Enter the number of header levels to shift" = "Insira o número de níveis de título a deslocar";
 # EN: Enter the number of header levels to shift
 
-"After First H1" = "After First H1";
+"After First H1" = "Depois do primeiro H1";
 # EN: After First H1
 
-"Insert TOC" = "Insert TOC";
+"Insert TOC" = "Inserir sumário";
 # EN: Insert TOC
 
-"Content selected: %@. Converting to Markdown..." = "Content selected: %@. Converting to Markdown...";
+"Content selected: %@. Converting to Markdown..." = "Conteúdo selecionado: %@. Convertendo para Markdown...";
 # EN: Content selected: %@. Converting to Markdown...
 
-"- Action" = "- Action";
+"- Action" = "- Ação";
 # EN: - Action
 
-"Generate Style" = "Generate Style";
+"Generate Style" = "Gerar estilo";
 # EN: Generate Style
 
-"Enter the replacement string (use $1, $2, etc. for backreferences, and use [%key] for metadata replacement)" = "Enter the replacement string (use $1, $2, etc. for backreferences, and use [%key] for metadata replacement)";
+"Enter the replacement string (use $1, $2, etc. for backreferences, and use [%key] for metadata replacement)" = "Insira a cadeia de substituição (use $1, $2 etc. para referências retroativas e [%key] para substituição de metadados)";
 # EN: Enter the replacement string (use $1, $2, etc. for backreferences, and use [%key] for metadata replacement)
 
-"Enter the name of the style to apply" = "Enter the name of the style to apply";
+"Enter the name of the style to apply" = "Insira o nome do estilo a aplicar";
 # EN: Enter the name of the style to apply
 
-"Enter a URL and click to select content area" = "Enter a URL and click to select content area";
+"Enter a URL and click to select content area" = "Insira uma URL e clique para selecionar a área de conteúdo";
 # EN: Enter a URL and click to select content area
 
-"Couldn’t move the CSS file to Trash." = "Couldn’t move the CSS file to Trash.";
+"Couldn’t move the CSS file to Trash." = "Não foi possível mover o arquivo CSS para a Lixeira.";
 # EN: Couldn’t move the CSS file to Trash.
 
-"Value" = "Value";
+"Value" = "Valor";
 # EN: Value
 
-"Preview" = "Preview";
+"Preview" = "Pré-visualização";
 # EN: Preview
 
-"Edit the text content" = "Edit the text content";
+"Edit the text content" = "Edite o conteúdo de texto";
 # EN: Edit the text content
 
-"Could not add the style file." = "Could not add the style file.";
+"Could not add the style file." = "Não foi possível adicionar o arquivo de estilo.";
 # EN: Could not add the style file.
 
-"Top" = "Top";
+"Top" = "Topo";
 # EN: Top
 
-"Auto-detection failed. Please select content area manually." = "Auto-detection failed. Please select content area manually.";
+"Auto-detection failed. Please select content area manually." = "A detecção automática falhou. Selecione a área de conteúdo manualmente.";
 # EN: Auto-detection failed. Please select content area manually.
 
-"Insert JavaScript" = "Insert JavaScript";
+"Insert JavaScript" = "Inserir JavaScript";
 # EN: Insert JavaScript
 
-"Delete Metadata" = "Delete Metadata";
+"Delete Metadata" = "Excluir metadados";
 # EN: Delete Metadata
 
-"Self-Link URLS" = "Self-Link URLS";
+"Self-Link URLS" = "URLs de links próprios";
 # EN: Self-Link URLS
 
-"Content converted and opened in Marked" = "Content converted and opened in Marked";
+"Content converted and opened in Marked" = "Conteúdo convertido e aberto no Marked";
 # EN: Content converted and opened in Marked
 
-"Select the file type" = "Select the file type";
+"Select the file type" = "Selecione o tipo de arquivo";
 # EN: Select the file type
 
-"Run: %@" = "Run: %@";
+"Run: %@" = "Executar: %@";
 # EN: Run: %@
 
-"Select the processor to use" = "Select the processor to use";
+"Select the processor to use" = "Selecione o processador a usar";
 # EN: Select the processor to use
 
-"Failed to extract page content safely" = "Failed to extract page content safely";
+"Failed to extract page content safely" = "Falha ao extrair o conteúdo da página com segurança";
 # EN: Failed to extract page content safely
 
-"Service Name" = "Service Name";
+"Service Name" = "Nome do serviço";
 # EN: Service Name
 
-"Custom Preprocessor" = "Custom Preprocessor";
+"Custom Preprocessor" = "Pré-processador personalizado";
 # EN: Custom Preprocessor
 
-"Test rules against file" = "Test rules against file";
+"Test rules against file" = "Testar regras em um arquivo";
 # EN: Test rules against file
 
 "/bin/bash, /usr/bin/ruby, etc." = "/bin/bash, /usr/bin/ruby, etc.";
 # EN: /bin/bash, /usr/bin/ruby, etc.
 
-"Continue" = "Continue";
+"Continue" = "Continuar";
 # EN: Continue
 
-"Controls" = "Controls";
+"Controls" = "Controles";
 # EN: Controls
 
-"Select the source for the title" = "Select the source for the title";
+"Select the source for the title" = "Selecione a fonte do título";
 # EN: Select the source for the title
 
-"Restore built-in styles" = "Restore built-in styles";
+"Restore built-in styles" = "Restaurar estilos integrados";
 # EN: Restore built-in styles
 
-"Each file is marked reviewed at its current contents. Files you change later will show as changed." = "Each file is marked reviewed at its current contents. Files you change later will show as changed.";
+"Each file is marked reviewed at its current contents. Files you change later will show as changed." = "Cada arquivo é marcado como revisado no conteúdo atual. Arquivos que você alterar depois aparecerão como alterados.";
 # EN: Each file is marked reviewed at its current contents. Files you change later will show as changed.
 
-"Remove Reference" = "Remove Reference";
+"Remove Reference" = "Remover referência";
 # EN: Remove Reference
 
-"Metadata: Draft" = "Metadata: Draft";
+"Metadata: Draft" = "Metadados: rascunho";
 # EN: Metadata: Draft
 
-"Open in New Window" = "Open in New Window";
+"Open in New Window" = "Abrir em nova janela";
 # EN: Open in New Window
 
-"Run Automator Workflow" = "Run Automator Workflow";
+"Run Automator Workflow" = "Executar fluxo de trabalho do Automator";
 # EN: Run Automator Workflow
 
-"Shortcut Name" = "Shortcut Name";
+"Shortcut Name" = "Nome do atalho";
 # EN: Shortcut Name
 
-"Processing with Gather service..." = "Processing with Gather service...";
+"Processing with Gather service..." = "Processando com o serviço Gather...";
 # EN: Processing with Gather service...
 
-"Selected content converted and opened in Marked" = "Selected content converted and opened in Marked";
+"Selected content converted and opened in Marked" = "Conteúdo selecionado convertido e aberto no Marked";
 # EN: Selected content converted and opened in Marked
 
-"Failed to run shortcut \"%@\".\n%@" = "Failed to run shortcut \"%@\".\n%@";
+"Failed to run shortcut \"%@\".\n%@" = "Falha ao executar o atalho \"%@\".\n%@";
 # EN: Failed to run shortcut "%@".\n%@
 
-"Extension" = "Extension";
+"Extension" = "Extensão";
 # EN: Extension
 
-"Loading page..." = "Loading page...";
+"Loading page..." = "Carregando a página...";
 # EN: Loading page...
 
-"Builtin" = "Builtin";
+"Builtin" = "Integrado";
 # EN: Builtin
 
-"Select the style to apply" = "Select the style to apply";
+"Select the style to apply" = "Selecione o estilo a aplicar";
 # EN: Select the style to apply
 
-"Enabled" = "Enabled";
+"Enabled" = "Ativado";
 # EN: Enabled
 
-"Insert Text" = "Insert Text";
+"Insert Text" = "Inserir texto";
 # EN: Insert Text
 
-"Open style in…" = "Open style in…";
+"Open style in…" = "Abrir estilo em…";
 # EN: Open style in…
 
-"Unknown Action" = "Unknown Action";
+"Unknown Action" = "Ação desconhecida";
 # EN: Unknown Action
 
-"Custom Processor Rules" = "Custom Processor Rules";
+"Custom Processor Rules" = "Regras de processador personalizado";
 # EN: Custom Processor Rules
 
-"Find & Replace" = "Find & Replace";
+"Find & Replace" = "Localizar e substituir";
 # EN: Find & Replace
 
-"Kind" = "Kind";
+"Kind" = "Tipo";
 # EN: Kind
 
-"%lu rules matched" = "%lu rules matched";
+"%lu rules matched" = "%lu regras com correspondência";
 # EN: %lu rules matched
 
-"Select the Conductor rule to run" = "Select the Conductor rule to run";
+"Select the Conductor rule to run" = "Selecione a regra do Conductor a executar";
 # EN: Select the Conductor rule to run
 
-"Run Command" = "Run Command";
+"Run Command" = "Executar comando";
 # EN: Run Command
 
-"Pandoc bibliography or citation warning" = "Pandoc bibliography or citation warning";
+"Pandoc bibliography or citation warning" = "Aviso de bibliografia ou citação do Pandoc";
 # EN: Pandoc bibliography or citation warning
 
-"Metadata: Date" = "Metadata: Date";
+"Metadata: Date" = "Metadados: data";
 # EN: Metadata: Date
 
 "Do you want to copy this Style to Marked's Application Support folder?" = "Do you want to copy this Style to Marked's Application Support folder?";
@@ -1230,7 +1230,7 @@
 # EN: Close overview
 # DRAFT: Fechar a visão geral
 
-"chrome.showFuture" = "Mostrar esta janela no futuro";
+"chrome.showFuture" = "Mostrar esta janela nas próximas vezes";
 # EN: Show this window in the future
 # DRAFT: Mostrar esta janela no futuro
 
@@ -1258,7 +1258,7 @@
 # EN: Syntax Highlighting
 # DRAFT: Destaque de sintaxe
 
-"config.syntaxHighlightStyle" = "Tema de sintaxe";
+"config.syntaxHighlightStyle" = "Estilo de destaque de sintaxe";
 # EN: Syntax Highlight Style
 # DRAFT: Tema de sintaxe
 
@@ -1266,7 +1266,7 @@
 # EN: GitHub Checkboxes
 # DRAFT: Caixas de seleção do GitHub
 
-"config.githubEmoji" = "Emoji do GitHub";
+"config.githubEmoji" = "Emojis do GitHub";
 # EN: GitHub Emoji
 # DRAFT: Emoji do GitHub
 
