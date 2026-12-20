@@ -53,7 +53,7 @@ A Paddle verzió ugyanazokat a szolgáltatásokat kínálja, homokozó korlátoz
 
 ### Állandó feloldó tartókhoz [for-permanent-unlock-holders]
 
-Ha végleges feloldást vagy élettartamra szóló licencet vásárolt a Mac App Store-on keresztül, kérjük, [küldje el e-mailben a fejlesztő](mailto:marked@brettterpstra.com?subject=Marked%20License%20Crossgrade&body=Please%20include%20 a%20UUID%20%28Súgó-%3ECopy%20UUID%20in%20Megjelölve%29%20in%20e%20e-mail%20a%20receipt%20ellenőrzés.) hogy ingyenes életre szóló Paddle licencet kérjen.
+Ha végleges feloldást vagy élettartamra szóló licencet vásárolt a Mac App Store-on keresztül, kérjük, [küldje el e-mailben a fejlesztő](mailto:marked@brettterpstra.com?subject=Marked%20License%20Crossgrade&body=Please%20include%20 a%20UUID%20%28Súgó-%3ECopy%20UUID%20in%20Marked%29%20in%20e%20e-mail%20a%20receipt%20ellenőrzés.) hogy ingyenes életre szóló Paddle licencet kérjen.
 
 **Fontos**: A vásárlás igazolásához kérjük, adja meg az alábbiak egyikét az e-mailben:
 

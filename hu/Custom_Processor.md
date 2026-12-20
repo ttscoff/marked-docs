@@ -126,7 +126,7 @@ Ha egy kiválasztott szabályban szerepel a **Kézi engedélyezés** lehetőség
 Az **Indítási parancsikon** mező jelenik meg a **Kézi hozzáadása mellett
 Engedélyezve**. Kattintson a felvevőre, majd nyomja meg a gombot
 kívánt kombinációt. Ez a parancsikon átkapcsolja a szabályt a
-legelső Megjelölt előnézet (engedélyezés, ha ki, tiltás, ha be). A
+legelső Marked előnézet (engedélyezés, ha ki, tiltás, ha be). A
 parancsikont a szabállyal együtt tárolja, és az indítások során is megmarad.
 Törölje a mezőt a parancsikon eltávolításához.
 
@@ -211,7 +211,7 @@ Futtassa a beágyazott szkriptet
 
 Metaadatok beállítása
 : Metaadatok hozzáadása vagy beállítása. Adjon meg egy kulcsot és egy értéket. Ha a kulcs létezik, akkor az értéke frissül, ha nincs, akkor hozzáadódik. A felhasznált metaadatok típusát a fájl tartalma (vagy egy metaadat-konverziós művelet eredménye) automatikusan meghatározza.
-: Ha nem található meglévő metaadat, akkor a metaadatok MultiMarkdown formátumban kerülnek hozzáadásra egy HTML megjegyzésbe. A Megjelölt képes elolvasni ezeket a metaadatokat, de nem jelennek meg az előnézetben, függetlenül attól, hogy milyen processzort használnak.
+: Ha nem található meglévő metaadat, akkor a metaadatok MultiMarkdown formátumban kerülnek hozzáadásra egy HTML megjegyzésbe. A Marked képes elolvasni ezeket a metaadatokat, de nem jelennek meg az előnézetben, függetlenül attól, hogy milyen processzort használnak.
 
 Metaadatok törlése
 : Metaadatok törlése a kulcsa alapján.
@@ -253,7 +253,7 @@ Fájl beszúrása
 
 Szöveg beszúrása
 : Előugró ablakszerkesztőt biztosít, amellyel közvetlenül beágyazhat szöveget a műveletbe. A pozicionálási beállítások ugyanazok, mint a _Fájl beszúrása_.
-: A beszúrt szövegben bárhol használhatja a `[%key]` billentyűt, ha értékeket szeretne lekérni a dokumentum metaadataiból, környezeti változóiból vagy megjelölt kontextusból (pl. `[%author]`, `[%MARKED_PATH]`). Ez attól függetlenül működik, hogy melyik processzort használja, így nincs szüksége MultiMarkdownra a metaadatok helyettesítéséhez. Az ugyanabban a szabályban szereplő korábbi műveletekből származó értékek (például **Metaadatok beállítása**) vagy egy előző szabályból származó értékek szerepelnek. A páratlan kulcsok helyére üres karakterlánc kerül.
+: A beszúrt szövegben bárhol használhatja a `[%key]` billentyűt, ha értékeket szeretne lekérni a dokumentum metaadataiból, környezeti változóiból vagy Marked kontextusból (pl. `[%author]`, `[%MARKED_PATH]`). Ez attól függetlenül működik, hogy melyik processzort használja, így nincs szüksége MultiMarkdownra a metaadatok helyettesítéséhez. Az ugyanabban a szabályban szereplő korábbi műveletekből származó értékek (például **Metaadatok beállítása**) vagy egy előző szabályból származó értékek szerepelnek. A páratlan kulcsok helyére üres karakterlánc kerül.
 
 CSS fájl beszúrása
 : A kiválasztott CSS-fájlt beszúrja a dokumentumba. Ez minden stíluskiválasztás után betöltődik, és a meglévő stílusok felülbírálására vagy újak hozzáadására használható.
@@ -335,7 +335,7 @@ Marked.hooks.register('update', function() {
 ```
 
 Ez azt eredményezi, hogy a `mermaid.run()` minden alkalommal végrehajtódik
-A Megjelölt részleges frissítést hajt végre.
+A Marked részleges frissítést hajt végre.
 
 ### Tesztszabályok [test-rules]
 
@@ -399,7 +399,7 @@ ki STDOUT-ra.
 
 ## Az egyéni processzorok dinamikus megkerülése [dynamically-bypassing-custom-processors]
 
-Ha egy egyéni processzor a „NOCUSTOM” értéket adja vissza az STDOUT-on, megjelölve
+Ha egy egyéni processzor a „NOCUSTOM” értéket adja vissza az STDOUT-on, Marked
 leállítja az egyéni processzort, és visszatér a
 alapértelmezett belső processzor. Ez lehetővé teszi, hogy létrehozza a
 egyedi processzor, amely el tudja dönteni, hogy szükség van-e rá
@@ -430,7 +430,7 @@ használható a shell szkriptekben:
 : Az elsődleges munkafájl helye (alapkönyvtár) (a munkaszöveg mappája, a Scrivener vagy az indexfájl).
 
 **PATH**
-: Megjelölve beállít egy elérési utat, amely tartalmazza az alapértelmezett végrehajtható mappákat, és hozzáfűzi a fenti `MARKED_ORIGIN` könyvtárat. Az alapértelmezett értékek: `/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin`. Hozzáadhatja sajátját a PATH változó szükség szerinti beállításával, és a Marked elérési útjának hozzáfűzésével vagy felülírásával (pl. `PATH=/usr/local/yourfolder:$PATH`).
+: Marked beállít egy elérési utat, amely tartalmazza az alapértelmezett végrehajtható mappákat, és hozzáfűzi a fenti `MARKED_ORIGIN` könyvtárat. Az alapértelmezett értékek: `/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin`. Hozzáadhatja sajátját a PATH változó szükség szerinti beállításával, és a Marked elérési útjának hozzáfűzésével vagy felülírásával (pl. `PATH=/usr/local/yourfolder:$PATH`).
 
 **OTTHON**
 : A bejelentkezett felhasználó saját könyvtára. A Python és más szkriptek, amelyek a beállított HOME változóra támaszkodnak, automatikusan felveszik ezt, de a szkriptekben más célokra is elérhető.
@@ -439,10 +439,10 @@ használható a shell szkriptekben:
 : A feldolgozás alatt álló elsődleges fájl kiterjesztése. Ez a változó lehetővé teszi, hogy a megtekintett fájl típusától függően különböző folyamatokat írjon le. Például, ha `$MARKED_EXT == "md"` futtassa az előnyben részesített Markdown processzort, de ha `$MARKED_EXT == "textile"` egy Textil processzort.
 
 **MARKED_PATH**
-: Ez a teljes UNIX elérési útja annak a fő fájlnak, amely a betöltéskor megnyílik a Megjelölt mappában.
+: Ez a teljes UNIX elérési útja annak a fő fájlnak, amely a betöltéskor megnyílik a Marked mappában.
 
 **MARKED_INCLUDES**
-: A megjelölt fájl idézőjeles, vesszővel elválasztott listája, amelyet az átadott szövegbe foglaltak a különböző [include syntaxes](Special_Syntax.html#pagebreaks) használatával.
+: A Marked által az átadott szövegbe foglalt fájlok idézőjeles, vesszővel elválasztott listája a különböző [include syntaxes](Special_Syntax.html#pagebreaks) használatával.
 
 **MARKED_PHASE**
 : Ez vagy "PROCESS" vagy "PREPPROCESS" lesz beállítva, ami lehetővé teszi, hogy egyetlen szkriptet használjon mindkét fázis kezelésére e változó alapján.
@@ -561,7 +561,7 @@ az Előnézet jobb oldali eszköztárában.
 ### Előfeldolgozó [preprocessor]
 
 Ha beállítja az előfeldolgozó szabályokat, azok a Marked után futnak le
-kezel minden Megjelölt-specifikus feladatot, például a külsőt is
+kezel minden Marked-specifikus feladatot, például a külsőt is
 dokumentumokat és kódot, de mielőtt lefutná a processzort
 (belső vagy egyedi). Ez lehetőséget ad a renderelésre
 egyéni sablonváltozók, helyettesítések kezelése vagy injektálás
@@ -594,8 +594,8 @@ vagy az "igen" letiltja az egyéni elő-/feldolgozót.
 
 Használati példa:
 
-    Egyedi processzor: igaz
-    Egyéni előfeldolgozó: false
+    Custom Processor: true
+    Custom Preprocessor: false
 
 Amint azt a [Dokumentum
 Beállítások](Per-Document_Settings.html#hidingmeta) oldal, te
@@ -604,14 +604,14 @@ a GitHubból és más processzorokból, amelyek nem távolítják el
 a kimenetből:
 
     <!--
-    Egyedi processzor: igaz
-    Egyéni előfeldolgozó: igaz
+    Custom Processor: true
+    Custom Preprocessor: true
     -->
 
 ## Alternatív Markdown processzor használata [using-an-alternative-markdown-processor]
 
 Bármilyen Markdown íz, amelyet a parancssorból megjeleníthet
-használható a Marked. Képesnek kell lennie befogadni a bemenetet
+használható a Markeddel. Képesnek kell lennie befogadni a bemenetet
 STDIN, ami ugyanaz, mint a Markdown rárakása
 parancssor, azaz `cat myfile.md | myprocessor`. Szükség van rá
 hogy visszaadja a kapott HTML-t az STDOUT-on, amely minden
@@ -629,7 +629,7 @@ pl. `-o - -` gyakran jelzi a bemenetet az STDIN-ről, a kimenetet a következőr
 STDOUT. A részletekért lásd a processzor dokumentációját.
 
 Kipróbáltam az egyéni processzor funkciót a Pandoc segítségével,
-Kramdown, jelzett (kedvezmény), MultiMarkdown 6, Maruku és
+Kramdown, marked (discount), MultiMarkdown 6, Maruku és
 különféle egyéb ízek.
 
 ### Megjegyzés a Pandoc-ról és a Sandboxingról [a-note-about-pandoc-and-sandboxing]
@@ -638,7 +638,7 @@ A Pandoc (és néhány más parancssori eszköz) nem fut be
 a Marked Mac App Store (sandboxos) verziója.
 Ha szüksége van a Pandoc futtatására, használja a **Súgó->Crossgrade** parancsot, hogy a
 ingyenes licenc a közvetlen (Paddle) verzióhoz. Ez igaz
-minden olyan processzorról, amely sandbox problémákba ütközik: ha meg van jelölve
+minden olyan processzorról, amely sandbox problémákba ütközik: ha a Marked
 nem tudja végrehajtani a MAS engedélyekkel kapcsolatos problémák miatt, akkor fog
 ajánlja fel a crossgrade lépéseit. Ha problémákat tapasztal
 és ez nem történik meg, kérem, vegye fel velem a kapcsolatot a
@@ -686,7 +686,7 @@ a parancssoron keresztül érheti el csak
 ## Textil használata [using-textile]
 
 Néhányan megkérdezték, hogyan lehet a Textile-t munkába állni
-Megjelölve. Rendelkezésre kell állnia egy textil átalakítónak
+Marked. Rendelkezésre kell állnia egy textil átalakítónak
 a parancssort. Van néhány lehetőség, köztük a Pandoc
 (lásd fent), de ha még nincs telepítve a Pandoc,
 két másik lehetőség a RedCloth a Ruby és a Textile a Perl számára

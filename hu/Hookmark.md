@@ -6,7 +6,7 @@ A [Hookmark](https://hookproductivity.com/) hivatkozások olyan fájlokra és es
 
 ## Hookmark URL felbontása [hookmark-url-resolution]
 
-A Megjelölt képes feloldani a `hook://` hivatkozásokat a képekhez és más elemekhez egy fájlban, ha a Hookmark integráció engedélyezve van.
+A Marked képes feloldani a `hook://` hivatkozásokat a képekhez és más elemekhez egy fájlban, ha a Hookmark integráció engedélyezve van.
 
 ## Engedélyezze a Beállításokban [enable-in-settings]
 

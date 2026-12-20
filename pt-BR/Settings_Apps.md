@@ -27,7 +27,7 @@ Editor de imagens
 Editor de anotação/marcação de imagem
 : selecione um aplicativo para abrir quando uma imagem local for clicada com o botão direito e "Anotar imagem" estiver selecionado.
 
-Se nenhum editor for escolhido, Marcado apresenta um menu de aplicativos instalados quando você edita ou anota. O menu inclui ferramentas comuns de Markdown, imagem e anotação encontradas no seu Mac, uma opção **Outros…** para escolher qualquer aplicativo de `/Applications` e **Sempre usar este aplicativo** (ativado por padrão) para salvar sua escolha como padrão. Use o botão Limpar (círculo com um X) próximo a cada controle Escolher em {% prefspane Apps %} para remover uma seleção e retornar ao seletor.
+Se nenhum editor for escolhido, Marked apresenta um menu de aplicativos instalados quando você edita ou anota. O menu inclui ferramentas comuns de Markdown, imagem e anotação encontradas no seu Mac, uma opção **Outros…** para escolher qualquer aplicativo de `/Applications` e **Sempre usar este aplicativo** (ativado por padrão) para salvar sua escolha como padrão. Use o botão Limpar (círculo com um X) próximo a cada controle Escolher em {% prefspane Apps %} para remover uma seleção e retornar ao seletor.
 
 ### Configurações específicas do aplicativo [application-specific-settings]
 
@@ -69,7 +69,7 @@ Mostrar metadados como tabela
 #### Pastas [folders]
 
 Visualize apenas estas extensões
-: Ao abrir uma pasta, Marcado procurará o documento alterado mais recentemente, padronizando extensões como `md`, `mmd` e `html`.
+: Ao abrir uma pasta, Marked procurará o documento alterado mais recentemente, padronizando extensões como `md`, `mmd` e `html`.
 
 Extensões de pré-visualização de pastas
 : As extensões que o Marked procura ao abrir uma pasta. Disponível quando **Visualize apenas estas extensões** está ativado. A lista aqui substitui o padrão.
@@ -113,7 +113,7 @@ Títulos até o nível
 #### Mapas mentais e contornos [MindMapsOutlines]
 
 Incorporar como mapas mentais da sereia:
-: cada caixa de seleção controla um formato incluído. Quando **ativado**, o arquivo incluído é convertido em um diagrama de mapa mental Mermaid (layout de árvore organizada). Quando **desativado**, Marcado usa a alternativa para esse formato.
+: cada caixa de seleção controla um formato incluído. Quando **ativado**, o arquivo incluído é convertido em um diagrama de mapa mental Mermaid (layout de árvore organizada). Quando **desativado**, Marked usa a alternativa para esse formato.
 : **Mapas mentais (iThoughts)** — iThoughts X (.itmz), MindManager (.mmap), FreeMind (.mm). Se estiver ativado: mapa mental da sereia. Se desativado: o iThoughts incorpora sua imagem de visualização; MindManager e FreeMind são convertidos em listas Markdown aninhadas.
 : **Arquivos do FerventMind** (.fvmd). Se estiver ativado: mapa mental Mermaid. Se desativado: o `preview.png` do mapa. Consulte [FerventMind](FerventMind.html).
 : **OPML arquivos** (.opml). Se estiver ativado: mapa mental da sereia. Se desativado: lista Markdown aninhada.

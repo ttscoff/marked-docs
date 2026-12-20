@@ -2,7 +2,7 @@
 
 # <%= @title %>
 
-Marked puede abrir documentos en formato de texto enriquecido (`.rtf`) y RTFD (`.rtfd`) directamente. Arrastre un archivo a Marcado o use {% appmenu File, Open... ({{cmd}}O) %}. El documento se convierte a Markdown para obtener una vista previa y exportar.
+Marked puede abrir documentos en formato de texto enriquecido (`.rtf`) y RTFD (`.rtfd`) directamente. Arrastre un archivo a Marked o use {% appmenu File, Open... ({{cmd}}O) %}. El documento se convierte a Markdown para obtener una vista previa y exportar.
 
 Esto funciona bien con documentos de **Pages**, **TextEdit**, **Word** y otras aplicaciones que guardan RTF o RTFD. Marked sigue siendo una herramienta de **vista previa**: se edita en la aplicación original y Marked se actualiza cuando se guarda.
 

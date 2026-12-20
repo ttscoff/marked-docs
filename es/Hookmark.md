@@ -4,7 +4,7 @@
 
 Los enlaces [Hookmark](https://hookproductivity.com/) pueden apuntar a archivos y recursos a los que hace referencia su Markdown, incluidas las imágenes.
 
-## Resolución de URL de marca de gancho [hookmark-url-resolution]
+## Resolución de URL de Hookmark [hookmark-url-resolution]
 
 Marked puede resolver `hook://` enlaces para imágenes y otros recursos en un archivo cuando la integración de Hookmark está habilitada.
 

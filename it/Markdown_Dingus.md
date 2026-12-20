@@ -40,8 +40,8 @@ buffer Markdown corrente. Se le regole personalizzate sono già state eseguite q
 quel file è stato aperto in Marked, potresti vederne gli effetti in
 il testo (ad esempio testo inserito da una regola), ma il
 Dingus non riapplicherà le regole durante la digitazione. Per testare Custom
-Regole, utilizza un'anteprima contrassegnata standard o salva da Dingus
-e apri il file con __Apri in contrassegnato__.
+Regole, utilizza un'anteprima di Marked standard o salva da Dingus
+e apri il file con __Apri in Marked__.
 
 ## Cos'è un "Dingus"? [what-is-a-dingus]
 
@@ -246,7 +246,7 @@ descritto in [Modifica in Dingus] [3] si applica qui.
    mostra il pannello Apri.
 	- Scegli qualsiasi file di testo semplice/Markdown supportato; suo
    i contenuti sostituiranno l'attuale buffer Dingus.
-* __Apri un documento di anteprima contrassegnato in Dingus__
+* __Apri un documento di anteprima di Marked in Dingus__
 	- Da una normale finestra di anteprima, usa __{% appmenu Preview,
    Open in Dingus %}__ (⌥⌘E).
 	- Il Markdown del documento corrente viene caricato in Dingus
@@ -271,7 +271,7 @@ descritto in [Modifica in Dingus] [3] si applica qui.
 
 ### Anteprima in Marked [previewing-in-marked]
 
-* __Apri il documento Dingus come anteprima completa contrassegnata__
+* __Apri il documento Dingus come anteprima completa di Marked__
 	- Fai clic su __Apri in Marked__ nella barra di stato di Dingus oppure utilizza
 
 __{% appmenu File, Open Dingus in Marked %}__ (⌘P).

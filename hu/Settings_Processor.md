@@ -11,7 +11,7 @@ A {% prefspane Processor %} opciói:
 ### Feldolgozás Markdown -val [process-markdown-with]
 
 Alapértelmezett processzor
-: A CommonMark processzort részesítik előnyben a GitHub-felhasználók, a MultiMarkdown ideális az íróknak, a Discount és a Kramdown pedig speciális célokat szolgál. Az **Apex (béta)** lefedi azokat a funkciókat, amelyekért általában a CommonMarkot, a GitHub Flavored Markdownt, a MultiMarkdownt vagy a Kramdownt választják. Lásd: [Apex (béta)](Apex.html). A Marked kompenzálja a szintaxis közötti különbségeket. További információkért lásd a __Súgó->Megjelölési hivatkozás__ részt.
+: A CommonMark processzort részesítik előnyben a GitHub-felhasználók, a MultiMarkdown ideális az íróknak, a Discount és a Kramdown pedig speciális célokat szolgál. Az **Apex (béta)** lefedi azokat a funkciókat, amelyekért általában a CommonMarkot, a GitHub Flavored Markdownt, a MultiMarkdownt vagy a Kramdownt választják. Lásd: [Apex (béta)](Apex.html). A Marked kompenzálja a szintaxis közötti különbségeket. További információkért lásd a __Súgó->Markdown Reference__ részt.
 
 Apex beállítások
 : Ha az **Apex (béta)** az alapértelmezett processzor, kattintson a **Configure Apex** gombra a szintaxis, a hivatkozási fájlok és az indexbeállítások megadásához. Lásd: [Apex beállítások](Apex_Configuration.html).

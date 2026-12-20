@@ -63,7 +63,7 @@ Mermaid コンテンツが存在する場合、{% prefspane Style %} の下部�
 </script>
 ```
 
-このフィールドでは、Marked の [API 機能](https://markedapp.com/jsapi/) がすべて使用できます。 (ロードされたスクリプトで API を使用することもできます。) ライブ プレビューでの API のインタラクティブなデバッグと実験については、マーク付きで Safari の [開発] メニューを使用する方法の詳細については、[WebKit インスペクター](Writing_Custom_CSS.html#webkitinspector) セクションを参照してください。
+このフィールドでは、Marked の [API 機能](https://markedapp.com/jsapi/) がすべて使用できます。 (ロードされたスクリプトで API を使用することもできます。) ライブ プレビューでの API のインタラクティブなデバッグと実験については、Marked で Safari の [開発] メニューを使用する方法の詳細については、[WebKit インスペクター](Writing_Custom_CSS.html#webkitinspector) セクションを参照してください。
 
 これで、更新が実行されるたびに (監視されているソース ファイルが保存されるたびに)、渡された関数が実行されます。実行しているスクリプトに何らかの init または render 関数がある限り、それをフックで呼び出して、ドキュメントが保存され更新がトリガーされるたびにレンダリングすることができます。
 

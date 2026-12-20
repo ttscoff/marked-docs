@@ -86,7 +86,7 @@ O modo de tela inteira pode ser alternado no menu Visualização ou digitando {%
 
 [10]: images/linkpopover.png @2x width=706px height=213px class=center
 
-Clicar em um link externo na visualização do seu documento irá abri-lo no seu navegador padrão. Se você clicar e segurar, ao soltar Marcado você terá três opções: você pode copiar o URL do link para a área de transferência, validar o link ou abrir o link em seu navegador padrão. Basta clicar em qualquer lugar da visualização para fechar a janela. Este recurso pode ser desativado em {% prefspane Preview %} ("Ativar popovers de link").
+Clicar em um link externo na visualização do seu documento irá abri-lo no seu navegador padrão. Se você clicar e segurar, ao soltar Marked você terá três opções: você pode copiar o URL do link para a área de transferência, validar o link ou abrir o link em seu navegador padrão. Basta clicar em qualquer lugar da visualização para fechar a janela. Este recurso pode ser desativado em {% prefspane Preview %} ("Ativar popovers de link").
 
 Veja um [vídeo de visão geral no YouTube](https://www.youtube.com/watch?v=nrt7YZPrnv0&list=PLNoOPRHOBV0ptk_ka386xltm3VyVw6QgZ&index=1).
 
@@ -118,7 +118,7 @@ Quando o processador e/ou pré-processador personalizado está ativado, luzes in
 
 ## Role para editar [scrolltoedit]
 
-O recurso “rolar para editar” no Marked monitora as diferenças entre a atualização mais recente e a última, tentando encontrar o ponto onde você fez as alterações mais recentes. Marcado sempre rastreia isso e uma pequena linha vermelha aparece na visualização para mostrar a localização da primeira alteração detectada. No {% prefspane Preview %}, você pode ativar "Rolar para a primeira edição" e quando uma visualização for atualizada, ela rolará suavemente a visualização para esse local.
+O recurso “rolar para editar” no Marked monitora as diferenças entre a atualização mais recente e a última, tentando encontrar o ponto onde você fez as alterações mais recentes. Marked sempre rastreia isso e uma pequena linha vermelha aparece na visualização para mostrar a localização da primeira alteração detectada. No {% prefspane Preview %}, você pode ativar "Rolar para a primeira edição" e quando uma visualização for atualizada, ela rolará suavemente a visualização para esse local.
 
 Com a opção "Rolar para a primeira edição" desativada, você ainda pode pressionar a tecla "e" a qualquer momento na visualização para ir para o último ponto de edição armazenado.
 
@@ -142,4 +142,4 @@ Selecione Markdown Reference no menu {% appmenu Help %} para exibir um guia que 
 
 ## Atalhos de teclado globais [global-keyboard-shortcuts]
 
-No {% prefspane General %}, você pode designar um atalho de teclado personalizado para ativar Marcado e um para elevar apenas a janela frontal para o topo sem sair do editor.
+No {% prefspane General %}, você pode designar um atalho de teclado personalizado para ativar Marked e um para elevar apenas a janela frontal para o topo sem sair do editor.

@@ -2,19 +2,19 @@
 
 # <%= @title %>
 
-A Megjelölt opciókat kínál.
+A Marked opciókat kínál.
 
 ## Élő előnézeti munkafolyamat [live-preview-workflow]
 
-1. Húzzon egy Markdown fájlt a Megjelölt elemre (vagy használja a {% appmenu File, Open... ({{cmd}}O) %} gombot).
+1. Húzzon egy Markdown fájlt a Marked elemre (vagy használja a {% appmenu File, Open... ({{cmd}}O) %} gombot).
 2. Szerkessze a fájlt a kívánt szerkesztőben.
-3. Mentés --- A Megjelölve automatikusan frissíti az előnézetet.
+3. Mentés --- A Marked automatikusan frissíti az előnézetet.
 
 Tekintse meg az [Élő Markdown Preview on Mac](Live_Markdown_Preview_on_Mac.html) részt a Vault megtekintésével, a streaming előnézetével és a szerkesztő-specifikus útmutatókkal.
 
 ## Húzza a dokkoló ikonra [drag-to-dock-icon]
 
-A Már szerkesztett fájlon a Marked funkció használatának legegyszerűbb módja, ha a dokumentum ikont a szerkesztő eszköztáráról vagy a Finderből a Dock Megjelölt ikonjára húzza. A Marked azonnal elkezdi követni a ráesett Markdown fájlokat (vagy szöveges fájlokat). Fájlokat közvetlenül a Finderből is húzhat.
+A Már szerkesztett fájlon a Marked funkció használatának legegyszerűbb módja, ha a dokumentum ikont a szerkesztő eszköztáráról vagy a Finderből a Dock Marked ikonjára húzza. A Marked azonnal elkezdi követni a ráesett Markdown fájlokat (vagy szöveges fájlokat). Fájlokat közvetlenül a Finderből is húzhat.
 
 ## A menü használata [using-the-menu]
 
@@ -24,9 +24,9 @@ A Már szerkesztett fájlon a Marked funkció használatának legegyszerűbb mó
 
 Természetesen a Markdown fájlokat közvetlenül is megnyithatja az {% appmenu File, Open... ({{cmd}}O) %} menüopció használatával. A Marked jól működik _szövegszerkesztő nélkül_ is. A Markdown előnézetét és konvertálását egyetlen kattintással megtekintheti.
 
-A Megjelölt közvetlenül is megnyithat **`.rtf` és `.rtfd`** fájlokat (például a Pagesből vagy a TextEditből történő exportálást). A rendszer Markdown formátumba konvertálja az előnézethez és frissítéshez, amikor elmenti az eredeti alkalmazásban. Lásd az [RTF és RTFD támogatás](RTF_Support.html) részt a részletekért, beleértve a képeket és a korlátozásokat.
+A Marked közvetlenül is megnyithat **`.rtf` és `.rtfd`** fájlokat (például a Pagesből vagy a TextEditből történő exportálást). A rendszer Markdown formátumba konvertálja az előnézethez és frissítéshez, amikor elmenti az eredeti alkalmazásban. Lásd az [RTF és RTFD támogatás](RTF_Support.html) részt a részletekért, beleértve a képeket és a korlátozásokat.
 
-A megjelölt **`.pdf`** fájlt ugyanúgy meg tud nyitni: a konverzió a háttérben fut, majd az előnézet frissül, ha kész. Ez rövidebb, szöveges PDF-ekhez működik a legjobban; a nagy kézikönyvek és a beolvasott dokumentumok lassabbak és kevésbé pontosak. A részletekért és a korlátozásokért lásd: [PDF támogatás](PDF_Support.html).
+A Marked **`.pdf`** fájlt ugyanúgy meg tud nyitni: a konverzió a háttérben fut, majd az előnézet frissül, ha kész. Ez rövidebb, szöveges PDF-ekhez működik a legjobban; a nagy kézikönyvek és a beolvasott dokumentumok lassabbak és kevésbé pontosak. A részletekért és a korlátozásokért lásd: [PDF támogatás](PDF_Support.html).
 
 ## A vágólapról [from-the-clipboard]
 

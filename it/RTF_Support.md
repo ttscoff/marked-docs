@@ -2,7 +2,7 @@
 
 # <%= @title %>
 
-Marked può aprire direttamente documenti Rich Text Format (`.rtf`) e RTFD (`.rtfd`). Trascina un file su Contrassegnato o usa {% appmenu File, Open... ({{cmd}}O) %}. Il documento viene convertito in Markdown per l'anteprima e l'esportazione.
+Marked può aprire direttamente documenti Rich Text Format (`.rtf`) e RTFD (`.rtfd`). Trascina un file su Marked o usa {% appmenu File, Open... ({{cmd}}O) %}. Il documento viene convertito in Markdown per l'anteprima e l'esportazione.
 
 Funziona bene con i documenti di **Pages**, **TextEdit**, **Word** e altre app che salvano RTF o RTFD. Marked è ancora uno strumento di **anteprima**: modifichi nell'applicazione originale e Marked si aggiorna quando salvi.
 

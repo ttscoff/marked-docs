@@ -2,9 +2,9 @@
 
 # <%= @title %>
 
-Marcado permitirá que certos atributos de um documento sejam definidos no formato de metadados MultiMarkdown (detalhado abaixo). Você pode usá-los para definir características e estilos que afetam apenas aquele documento, sem alterar as configurações padrão.
+Marked permitirá que certos atributos de um documento sejam definidos no formato de metadados MultiMarkdown (detalhado abaixo). Você pode usá-los para definir características e estilos que afetam apenas aquele documento, sem alterar as configurações padrão.
 
-A maioria dos cabeçalhos MultiMarkdown são ignorados pela visualização, mas os seguintes são permitidos e afetam a renderização. Você pode incluir outros metadados a serem renderizados na saída final. Marcado irá apenas ignorar as chaves não listadas abaixo. Se você salvar como HTML e *não* incluir um modelo, Marcado renderizará todas as chaves de metadados conforme esperado.
+A maioria dos cabeçalhos MultiMarkdown são ignorados pela visualização, mas os seguintes são permitidos e afetam a renderização. Você pode incluir outros metadados a serem renderizados na saída final. Marked irá apenas ignorar as chaves não listadas abaixo. Se você salvar como HTML e *não* incluir um modelo, Marked renderizará todas as chaves de metadados conforme esperado.
 
 ## Formato de metadados [metadata-format]
 
@@ -20,30 +20,30 @@ Múltiplas entradas de metadados devem estar em suas próprias linhas, mas sem q
 
 	# O início do texto do documento
 
-## Chaves de metadados marcadas [marked-metadata-keys]
+## Chaves de metadados do Marked [marked-metadata-keys]
 
 ### Ocultando metadados para outros processadores [hidingmeta]
 
-**Observação:** Se você estiver usando um processador personalizado ou postando seu Markdown diretamente em uma fonte que não processa esses metadados, ainda poderá usá-lo adicionando marcadores de comentários HTML antes e depois dos metadados. Ao contrário do MultiMarkdown e de outros processadores, o Marked localizará essas tags em qualquer lugar do documento e as processará/removerá da saída. Assim, o seguinte no cabeçalho fornecerá os resultados desejados em Marcado, mas não aparecerá em outro lugar:
+**Observação:** Se você estiver usando um processador personalizado ou postando seu Markdown diretamente em uma fonte que não processa esses metadados, ainda poderá usá-lo adicionando marcadores de comentários HTML antes e depois dos metadados. Ao contrário do MultiMarkdown e de outros processadores, o Marked localizará essas tags em qualquer lugar do documento e as processará/removerá da saída. Assim, o seguinte no cabeçalho fornecerá os resultados desejados em Marked, mas não aparecerá em outro lugar:
 
 	<!--
-	Estilo Marcado: Meu Estilo Personalizado
-	Processador personalizado: verdadeiro
+	Marked Style: Meu Estilo Personalizado
+	Custom Processor: true
 	-->
 
 *Apenas certifique-se de que a chave de metadados comece no início da linha, sem espaços ou tabulações, e não coloque mais nada na linha após o valor.*
 
 ### Estilos por documento [per-document-styles]
 
-A tecla "Estilo Marcado:" definirá um estilo de visualização para o documento. O valor pode ser o nome de um estilo padrão ou um nome ou caminho para qualquer [Estilo personalizado](Custom_Styles.html) que você definiu nas configurações. Se esta chave for encontrada e corresponder a um estilo que Marked conhece, esse estilo será usado para a visualização toda vez que o documento que a contém for carregado.
+A tecla "Marked Style:" definirá um estilo de visualização para o documento. O valor pode ser o nome de um estilo padrão ou um nome ou caminho para qualquer [Estilo personalizado](Custom_Styles.html) que você definiu nas configurações. Se esta chave for encontrada e corresponder a um estilo que Marked conhece, esse estilo será usado para a visualização toda vez que o documento que a contém for carregado.
 
 **Exemplo**
 
-	Estilo Marcado: Cidadão Honrado
+	Marked Style: Cidadão Honrado
 
 ### Idioma das citações [quotes-language]
 
-Por padrão, Marcado usa aspas no estilo inglês. Você pode modificar isso por documento com a chave "Quotes Language:". Os idiomas disponíveis são:
+Por padrão, Marked usa aspas no estilo inglês. Você pode modificar isso por documento com a chave "Quotes Language:". Os idiomas disponíveis são:
 
 * holandês
 * inglês
@@ -60,7 +60,7 @@ Por padrão, Marcado usa aspas no estilo inglês. Você pode modificar isso por 
 
 ### Nível base do cabeçalho [base-header-level]
 
-Você pode definir o nível de cabeçalho a partir do qual Marcado inicia a contagem com a tecla "Base Header Level:". Deve ser um número de 1 a 6 e modificará a maneira como os cabeçalhos "#" são renderizados. Se você definir o nível do cabeçalho como 3, o que normalmente seria um cabeçalho de primeiro nível (h1) será renderizado como um cabeçalho de terceiro nível (h3) e os cabeçalhos subsequentes na hierarquia serão aumentados em 2.
+Você pode definir o nível de cabeçalho a partir do qual Marked inicia a contagem com a tecla "Base Header Level:". Deve ser um número de 1 a 6 e modificará a maneira como os cabeçalhos "#" são renderizados. Se você definir o nível do cabeçalho como 3, o que normalmente seria um cabeçalho de primeiro nível (h1) será renderizado como um cabeçalho de terceiro nível (h3) e os cabeçalhos subsequentes na hierarquia serão aumentados em 2.
 
 **Exemplo**
 
@@ -80,8 +80,8 @@ Você pode definir o nível de cabeçalho a partir do qual Marcado inicia a cont
 
 Conforme detalhado em [Processador Personalizado](Custom_Processor.html#preprocessor), você pode ativar ou desativar um processador personalizado e um pré-processador personalizado usando metadados:
 
-    Processador personalizado: verdadeiro
-    Pré-processador personalizado: falso
+    Custom Processor: true
+    Custom Preprocessor: false
 
 "true" ou "false" liga e desliga o pré/processador.
 
@@ -111,7 +111,7 @@ As margens de metadados substituem as configurações {% prefspane Export %} e o
 
 ### Inserindo JavaScript [inserting-javascript]
 
-Este método especifica os dados incluídos na tag `<head>` do documento. Marcado ignora a maioria dos valores desta chave, exceto na saída do documento completo, mas respeitará os scripts incluídos desta maneira. As tags de script definidas aqui não estarão no cabeçalho, porém serão anexadas antes da tag de fechamento `</body>`. O jQuery já está carregado e você pode tirar vantagem disso em qualquer script que injetar.
+Este método especifica os dados incluídos na tag `<head>` do documento. Marked ignora a maioria dos valores desta chave, exceto na saída do documento completo, mas respeitará os scripts incluídos desta maneira. As tags de script definidas aqui não estarão no cabeçalho, porém serão anexadas antes da tag de fechamento `</body>`. O jQuery já está carregado e você pode tirar vantagem disso em qualquer script que injetar.
 
 **Exemplo**
 

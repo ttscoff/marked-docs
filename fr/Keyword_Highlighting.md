@@ -54,7 +54,7 @@ Marked soulignera l'utilisation de « voix passive » dans le texte anglais. Com
 
 > le sujet grammatical exprime le thème ou le patient du verbe principal, c'est-à-dire la personne ou la chose qui subit l'action ou dont l'état change.
 
-La voix passive n'est pas mauvaise, comme vous pouvez le lire [dans les articles du linguiste Geoffrey K. Pullum][gkp]. Les passages marqués sont soulignés à la voix passive, mais la décision quant à leur validité vous appartient.
+La voix passive n'est pas mauvaise, comme vous pouvez le lire [dans les articles du linguiste Geoffrey K. Pullum][gkp]. Marked signale les passages à la voix passive, mais la décision quant à leur validité vous appartient.
 
 [passive]: https://en.wikipedia.org/wiki/Passive_voice
 [gkp]: http://languagelog.ldc.upenn.edu/nll/?cat=54

@@ -142,4 +142,4 @@ Seleziona Riferimento Markdown dal menu {% appmenu Help %} per visualizzare una 
 
 ## Scorciatoie da tastiera globali [global-keyboard-shortcuts]
 
-In {% prefspane General %}, puoi designare una scorciatoia da tastiera personalizzata per attivare Segnato e una per sollevare solo la finestra anteriore in alto senza uscire dall'editor.
+In {% prefspane General %}, puoi designare una scorciatoia da tastiera personalizzata per attivare Marked e una per sollevare solo la finestra anteriore in alto senza uscire dall'editor.

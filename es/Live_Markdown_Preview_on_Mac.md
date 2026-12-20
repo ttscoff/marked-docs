@@ -13,8 +13,8 @@ Marked 3 es una aplicación nativa de macOS que observa sus archivos Markdown y 
 
 ## Tres formas de obtener una vista previa [three-ways-to-preview]
 
-1. **Abra un archivo** --- Arrastre un archivo `.md` a Marcado (icono o ventana del Dock). Consulte [Abrir archivos](Opening_Files.html).
-2. **Ver una carpeta o bóveda** --- Arrastre una carpeta de proyecto o una bóveda de Obsidian a Marcado. Consulte [Obsidiana](Obsidian.html), [Documentos de archivos múltiples](Multi-File_Documents.html).
+1. **Abra un archivo** --- Arrastre un archivo `.md` a Marked (icono o ventana del Dock). Consulte [Abrir archivos](Opening_Files.html).
+2. **Ver una carpeta o bóveda** --- Arrastre una carpeta de proyecto o una bóveda de Obsidian a Marked. Consulte [Obsidiana](Obsidian.html), [Documentos de archivos múltiples](Multi-File_Documents.html).
 3. **Vista previa de transmisión** --- Los editores compatibles pasan Markdown a Marked a medida que escribe. Consulte [Vista previa de transmisión](Streaming_Preview.html).
 
 ## Selecciones rápidas por editor [quick-picks-by-editor]
@@ -40,9 +40,9 @@ Marked 3 es una aplicación nativa de macOS que observa sus archivos Markdown y 
 * [Estadísticas del documento](Document_Statistics.html)
 * [Estilos personalizados](Custom_Styles.html) y [Generador de estilos personalizados](Custom_Style_Generator.html)
 
-## Comparar marcado con otras herramientas [compare-marked-to-other-tools]
+## Comparar Marked con otras herramientas [compare-marked-to-other-tools]
 
-* [Vista previa de Marcado vs Obsidiana](Marked_vs_Obsidian_Preview.html)
+* [Vista previa de Marked vs Obsidian](Marked_vs_Obsidian_Preview.html)
 * Comparación de marketing (más corta): [Vista previa de Live Markdown en Mac](https://markedapp.com/markdown-preview/)
 
 ## Solución de problemas [troubleshooting]

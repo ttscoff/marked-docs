@@ -13,8 +13,8 @@ Marked 3 は、Markdown ファイルを監視し、保存時にライブ プレ�
 
 ## プレビューする 3 つの方法 [three-ways-to-preview]
 
-1. **ファイルを開く** --- `.md` ファイルをマーク (Dock アイコンまたはウィンドウ) にドラッグします。 「ファイルを開く」(Opening_Files.html)をご覧ください。
-2. **フォルダーまたは保管庫を監視します** --- プロジェクト フォルダーまたは Obsidian 保管庫を [マーク] にドラッグします。 [Obsidian](Obsidian.html)、[複数ファイルドキュメント](Multi-File_Documents.html)を参照してください。
+1. **ファイルを開く** --- `.md` ファイルを Marked (Dock アイコンまたはウィンドウ) にドラッグします。 「ファイルを開く」(Opening_Files.html)をご覧ください。
+2. **フォルダーまたは保管庫を監視します** --- プロジェクト フォルダーまたは Obsidian 保管庫を [Marked] にドラッグします。 [Obsidian](Obsidian.html)、[複数ファイルドキュメント](Multi-File_Documents.html)を参照してください。
 3. **ストリーミング プレビュー** --- サポートされているエディターは、入力時に Markdown を「Marked」にプッシュします。 「ストリーミングプレビュー」(Streaming_Preview.html)をご覧ください。
 
 ## 編集者によるクイックピック [quick-picks-by-editor]
@@ -40,9 +40,9 @@ Marked 3 は、Markdown ファイルを監視し、保存時にライブ プレ�
 * [文書統計](Document_Statistics.html)
 * [カスタムスタイル](Custom_Styles.html) および [カスタムスタイルジェネレーター](Custom_Style_Generator.html)
 
-## マークを他のツールと比較 [compare-marked-to-other-tools]
+## Marked を他のツールと比較 [compare-marked-to-other-tools]
 
-* [マーク対オブシディアン プレビュー](Marked_vs_Obsidian_Preview.html)
+* [Marked 対オブシディアン プレビュー](Marked_vs_Obsidian_Preview.html)
 * マーケティングの比較 (短い): [Mac でのライブ Markdown プレビュー](https://markedapp.com/markdown-preview/)
 
 ## トラブルシューティング [troubleshooting]

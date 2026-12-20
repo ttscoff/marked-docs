@@ -8,11 +8,11 @@ Para la automatización basada en URL (scripts de shell, `open` comandos y devol
 
 ## Ver el diccionario [viewing-the-dictionary]
 
-En **Editor de secuencias de comandos**, elija {% appmenu File, Open Dictionary... %} y seleccione Marcado. El diccionario enumera comandos en los objetos **aplicación**, **documento** y **ventana**, además de comandos de exportación en el conjunto Marked.
+En **Editor de secuencias de comandos**, elija {% appmenu File, Open Dictionary... %} y seleccione Marked. El diccionario enumera comandos en los objetos **aplicación**, **documento** y **ventana**, además de comandos de exportación en el conjunto Marked.
 
 En macOS, puede buscar definiciones de secuencias de comandos con **Editor de secuencias de comandos**.
 
-## Orientación marcada [targeting-marked]
+## Orientación de Marked [targeting-marked]
 
 Para la instalación estándar:
 
@@ -100,7 +100,7 @@ Estos comandos se aplican al objeto **aplicación** (no a un documento específi
 | `get_available_formats` | Enumere los nombres de formato `convert_to` admitidos. |
 | `get_available_profiles` | Enumere los nombres de los perfiles de exportación (igual que la propiedad `profiles`). |
 
-Traiga Marcado al frente con el comando estándar AppleScript **`activate`**:
+Traiga Marked al frente con el comando estándar AppleScript **`activate`**:
 
 ```applescript
 tell application "Marked"
@@ -378,4 +378,4 @@ Las exportaciones fallidas establecen la cadena de error del script en el comand
 
 ## Integración con otras herramientas [integration-with-other-tools]
 
-Las aplicaciones pueden utilizar la superficie AppleScript de Marked para leer metadatos de documentos. Para flujos de trabajo controlados por shell, observadores de carpetas y devoluciones de llamadas del editor, el [Manejador de URL](URL_Handler.html) suele ser más simple. El [Paquete de bonificación marcado](Workflow_Integration.html#marked-bonus-pack) incluye scripts y servicios adicionales.
+Las aplicaciones pueden utilizar la superficie AppleScript de Marked para leer metadatos de documentos. Para flujos de trabajo controlados por shell, observadores de carpetas y devoluciones de llamadas del editor, el [Manejador de URL](URL_Handler.html) suele ser más simple. El [Paquete de bonificación de Marked](Workflow_Integration.html#marked-bonus-pack) incluye scripts y servicios adicionales.

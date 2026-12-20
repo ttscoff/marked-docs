@@ -10,9 +10,9 @@ Telepítse a bővítménykezelővel; lásd a [README][vimrepo projektet] az `vim
 
 ## macOS és az alkalmazás neve [macos-and-app-name]
 
-A megjelölt csak macOS-re vonatkozik, így a beépülő modul nem töltődik be más rendszerekre. Az alkalmazás alapértelmezett neve **2-val jelölve**; ha a Marked más néven vagy elérési úton van telepítve, állítsa be a `g:marked_app` értéket, hogy megfeleljen (például az alkalmazáscsomag teljes elérési útja). A README lefedi a kilépést, az automatikus kilépést és a fókuszálási viselkedést.
+A Marked csak macOS-re vonatkozik, így a beépülő modul nem töltődik be más rendszerekre. Az alkalmazás alapértelmezett neve **Marked 2**; ha a Marked más néven vagy elérési úton van telepítve, állítsa be a `g:marked_app` értéket, hogy megfeleljen (például az alkalmazáscsomag teljes elérési útja). A README lefedi a kilépést, az automatikus kilépést és a fókuszálási viselkedést.
 
-I> Ez a súgótéma nem része a vim-jelölt projektnek; a legfrissebb parancsokhoz és beállításokhoz használja a [GitHub-tárolót][vimrepo].
+I> Ez a súgótéma nem része a vim-marked projektnek; a legfrissebb parancsokhoz és beállításokhoz használja a [GitHub-tárolót][vimrepo].
 
 
 [vimrepo]: https://github.com/itspriddle/vim-marked

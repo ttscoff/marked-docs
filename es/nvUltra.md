@@ -4,9 +4,9 @@
 
 [nvUltra][nvu] indexa cuadernos de texto sin formato en el disco y puede entregar las notas seleccionadas a Marked con un acceso directo integrado.
 
-## Vista previa de archivo(s) en marcado [preview-files-in-marked]
+## Vista previa de archivo(s) en Marked [preview-files-in-marked]
 
-En el **Navegador de carpetas** de nvUltra (o dondequiera que busque notas), haga clic con la tecla Control y haga clic en los archivos para abrir el menú contextual y elija **Vista previa de archivos en Marcados**.
+En el **Navegador de carpetas** de nvUltra (o dondequiera que busque notas), haga clic con la tecla Control y haga clic en los archivos para abrir el menú contextual y elija **Vista previa de archivos en Marked**.
 
 ![][nvultramenu]
 
@@ -25,7 +25,7 @@ La vista previa se actualiza mientras edita la nota actual.
 
 ## Alternativa: observación de carpetas [alternative-folder-watching]
 
-¿Necesitas que Marked siga **cualquier nota que hayas tocado más recientemente** en una carpeta completa? En su lugar, suelte esa carpeta del cuaderno en Marcado; consulte **[Visualización de carpetas](Folder_Watching.html)** para ver el estilo nvALT, desplazarse a las ediciones y en qué se diferencia ese flujo de trabajo de abrir archivos explícitos.
+¿Necesitas que Marked siga **cualquier nota que hayas tocado más recientemente** en una carpeta completa? En su lugar, suelte esa carpeta del cuaderno en Marked; consulte **[Visualización de carpetas](Folder_Watching.html)** para ver el estilo nvALT, desplazarse a las ediciones y en qué se diferencia ese flujo de trabajo de abrir archivos explícitos.
 
 
 [nvultramenu]: images/nvUltra_preview_in_marked_menu.png width=854px height=264px class=center

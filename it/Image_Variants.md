@@ -14,7 +14,7 @@ Questa preferenza è separata da **Risolvi riferimenti immagine DocC**, che si a
 
 ## Convenzione di denominazione [naming-convention]
 
-Inserisci i file delle varianti nella **stessa cartella** dell'immagine principale. Contrassegnato cerca quattro combinazioni in base al nome della base:
+Inserisci i file delle varianti nella **stessa cartella** dell'immagine principale. Marked cerca quattro combinazioni in base al nome della base:
 
 | Ruolo | Nome file di esempio |
 |------|------------|

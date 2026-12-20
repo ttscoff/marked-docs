@@ -6,7 +6,7 @@
 *このドキュメントの最新バージョンについては、[オンライン版][ヘルプ]をご覧ください。*
 {% endapponly %}
 
-**増え続ける[マーク付きチュートリアルビデオ](https://www.youtube.com/playlist?list=PLNoOPRHOBV0ptk_ka386xltm3VyVw6QgZ)のコレクションを必ずチェックしてください。**
+**増え続ける[Marked チュートリアルビデオ](https://www.youtube.com/playlist?list=PLNoOPRHOBV0ptk_ka386xltm3VyVw6QgZ)のコレクションを必ずチェックしてください。**
 
 ## マークダウンとは何ですか? [whats-markdown]
 
@@ -21,13 +21,13 @@ Marked は GitHub Flavored Markdown、CommonMark (GFM)、Kramdown、および Mu
 
 [Markdown Dingus](x-marked-3://dingus) を使用して、Marked がサポートするさまざまな種類の Markdown を試すことができます。
 
-## 何がマークされていますか? [whats-marked]
+## Marked とは何ですか? [whats-marked]
 
 Marked は、macOS 用のライブ Markdown プレビュー アプリです。ファイルの変更を監視し、保存するたびにプレビューを更新する、エディターに依存しない (マルチ)Markdown プレビュー アプリケーションです。書式設定の詳細を分離して自動化することで、最終的な成果物を常に監視しながら、プレゼンテーションではなく執筆に集中できるようになります。
 
 セットアップのワークフローとエディター固有のクイック スタートについては、「Mac でのライブ Markdown プレビュー」(Live_Markdown_Preview_on_Mac.html) を参照してください。短い製品概要については、[markedapp.com/markdown-preview](https://markedapp.com/markdown-preview/) にアクセスしてください。
 
-マークは、iCloud ドキュメントなど、ローカルでアクセス可能なあらゆるファイルで動作します。テキスト ドキュメントをエディタのツールバーから [マーク] にドラッグするだけで、HTML プレビューとしてレンダリングされ、変更の追跡が開始され、作成中にプレビューが更新されます。基本的な「インクルード」構文を使用して、または Scrivener、Leanpub、mmd_merge インデックス形式を使用して [マルチファイル ドキュメント](Multi-File_Documents.html) をコンパイルすることもできます。
+Marked は、iCloud ドキュメントなど、ローカルでアクセス可能なあらゆるファイルで動作します。テキスト ドキュメントをエディタのツールバーから [Marked] にドラッグするだけで、HTML プレビューとしてレンダリングされ、変更の追跡が開始され、作成中にプレビューが更新されます。基本的な「インクルード」構文を使用して、または Scrivener、Leanpub、mmd_merge インデックス形式を使用して [マルチファイル ドキュメント](Multi-File_Documents.html) をコンパイルすることもできます。
 
 Marked には、ワードカウントやその他のドキュメント統計、他のアプリケーションの上に表示したり、背景で薄暗くしたりする機能などの追加機能があり、巧妙に作成されたさまざまなスタイルで作品を表示できます。印刷、PDF、Word ドキュメント、完全な HTML ドキュメント (スタイルや画像を含む) に出力したり、キーストロークで HTML ソースや RTF データをクリップボードにコピーしたりできます。 Marked には、基本的な AppleScript 辞書と [URL ハンドラー](URL_Handler.html) もあり、ワークフローに簡単に統合できます。
 

@@ -25,8 +25,8 @@ Ten eerste: dit is de eerste metadata-invoer
 **Opmerking:** Als u een aangepaste processor gebruikt of u Markdown rechtstreeks naar een bron plaatst die deze metagegevens niet verwerkt, kunt u deze nog steeds gebruiken door HTML commentaarmarkeringen toe te voegen voor en na de metagegevens. In tegenstelling tot MultiMarkdown en andere processors, zal Marked deze tags overal in het document lokaliseren en ze verwerken/verwijderen uit de uitvoer. Het volgende in de koptekst levert dus de gewenste resultaten op in Marked, maar wordt nergens anders weergegeven:
 
 <!--
-	Marked Stijl: Mijn Custom stijl
-	Custom Processor: waar
+	Marked Style: Mijn Custom stijl
+	Custom Processor: true
 	-->
 
 *Zorg ervoor dat de metadatasleutel aan het begin van de regel begint, zonder spaties of tabs, en plaats niets anders op de regel na de waarde.*
@@ -78,8 +78,8 @@ Rendert als:
 
 Zoals beschreven in [Custom Processor](Custom_Processor.html#preprocessor), kunt u een aangepaste processor en aangepaste preprocessor in- of uitschakelen met behulp van metagegevens:
 
-Custom Processor: waar
-    Custom Preprocessor: onwaar
+Custom Processor: true
+    Custom Preprocessor: false
 
 "true" of "false" zet de pre/processor aan en uit.
 

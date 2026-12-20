@@ -8,7 +8,7 @@ O Ask About Document usa o **Apple Intelligence** e o modelo de linguagem do dis
 
 Apple Intelligence é o sistema da Apple para recursos geradores no dispositivo. O Marked usa a estrutura **Foundation Models** da Apple para acessar o mesmo modelo no dispositivo que alimenta as ferramentas de gravação do sistema, exposto diretamente dentro do Marked para tarefas focadas em documentos.
 
-Marcado envia o texto simples do seu documento (sintaxe do Markdown removida para maior clareza) para este modelo local. O modelo gera resumos, esboços e respostas em um painel flutuante ao lado da janela de visualização. Como o modelo é executado localmente, ele funciona off-line assim que o Apple Intelligence é configurado e o download do modelo do sistema é concluído.
+Marked envia o texto simples do seu documento (sintaxe do Markdown removida para maior clareza) para este modelo local. O modelo gera resumos, esboços e respostas em um painel flutuante ao lado da janela de visualização. Como o modelo é executado localmente, ele funciona off-line assim que o Apple Intelligence é configurado e o download do modelo do sistema é concluído.
 
 O Apple Intelligence é melhor em tarefas linguísticas, como resumo, delineamento, extração de pontos-chave e resposta a perguntas sobre o texto fornecido. Não é um assistente de codificação ou calculadora geral, e documentos muito longos são tratados em seções para que os resultados permaneçam dentro dos limites de contexto do modelo.
 
@@ -35,9 +35,9 @@ Se o seu Mac estiver qualificado, mas o item de menu estiver faltando, confirme 
 1. Abra **Configurações do sistema**.
 2. Acesse **Apple Intelligence e Siri** (ou **Apple Intelligence**, dependendo da versão do seu macOS).
 3. Ative o **Apple Intelligence** e conclua todas as etapas de configuração solicitadas pela Apple.
-4. Aguarde até que o download do modelo no dispositivo seja concluído, se solicitado. Até que o modelo esteja pronto, Marcado pode mostrar o item de menu, mas exibir uma mensagem de que o Apple Intelligence ainda está se preparando.
+4. Aguarde até que o download do modelo no dispositivo seja concluído, se solicitado. Até que o modelo esteja pronto, Marked pode mostrar o item de menu, mas exibir uma mensagem de que o Apple Intelligence ainda está se preparando.
 
-Marcado não inclui uma preferência separada para esse recurso. A disponibilidade segue o status do modelo do sistema relatado pelo macOS.
+Marked não inclui uma preferência separada para esse recurso. A disponibilidade segue o status do modelo do sistema relatado pelo macOS.
 
 ## Abrindo o documento Pergunte sobre [opening-ask-about-document]
 
@@ -63,7 +63,7 @@ Após a conclusão de uma resposta, o foco retorna ao campo de pergunta para que
 | Ação | O que faz |
 | :-- | :-- |
 | **Resumir documento** | Produz um breve resumo coeso do documento completo. Documentos longos são resumidos em seções e combinados. |
-| **Resumir seleção** | Resume apenas o texto atualmente selecionado na visualização. Selecione o texto primeiro; caso contrário, Marcado solicita que você faça uma seleção ou use Resumir Documento. |
+| **Resumir seleção** | Resume apenas o texto atualmente selecionado na visualização. Selecione o texto primeiro; caso contrário, Marked solicita que você faça uma seleção ou use Resumir Documento. |
 | **Esboço** | Constrói um esboço hierárquico da estrutura do documento usando títulos e marcadores. |
 | **Pontos-chave** | Lista os pontos mais importantes do documento como uma lista com marcadores. |
 
@@ -75,7 +75,7 @@ As ações predefinidas não requerem texto no campo de pergunta. Clique em um b
 2. Pressione **Retornar** ou clique em **Perguntar**.
 3. Leia a resposta à medida que ela chega à área de resposta.
 
-Para perguntas sobre uma passagem específica, **selecione o texto na visualização** antes de perguntar. Marcado envia a seleção como contexto em vez de todo o documento quando uma seleção está ativa.
+Para perguntas sobre uma passagem específica, **selecione o texto na visualização** antes de perguntar. Marked envia a seleção como contexto em vez de todo o documento quando uma seleção está ativa.
 
 Clique em **Cancelar** para interromper uma solicitação em andamento.
 
@@ -83,7 +83,7 @@ Clique em **Cancelar** para interromper uma solicitação em andamento.
 
 ### Visão geral rápida de um artigo longo [quick-overview-of-a-long-article]
 
-Abra uma postagem de blog ou relatório extenso em Marcado, escolha **Visualizar > Perguntar sobre o documento…** e clique em **Resumir documento**. Use o resumo para decidir se deseja ler o artigo completo ou refrescar a memória depois de um tempo longe do rascunho.
+Abra uma postagem de blog ou relatório extenso em Marked, escolha **Visualizar > Perguntar sobre o documento…** e clique em **Resumir documento**. Use o resumo para decidir se deseja ler o artigo completo ou refrescar a memória depois de um tempo longe do rascunho.
 
 ### Notas sobre um parágrafo selecionado [notes-on-a-selected-paragraph]
 
@@ -105,7 +105,7 @@ Com uma seleção ativa, faça perguntas mais restritas, como “O que este par�
 
 ## Dicas e limitações [tips-and-limitations]
 
-- **Privacidade:** O processamento usa o modelo no dispositivo da Apple. Marcado ainda lê o texto do seu documento localmente para fornecer conteúdo a esse modelo; trate o material sensível adequadamente.
+- **Privacidade:** O processamento usa o modelo no dispositivo da Apple. Marked ainda lê o texto do seu documento localmente para fornecer conteúdo a esse modelo; trate o material sensível adequadamente.
 - **Precisão:** Verifique fatos importantes em relação à sua fonte. Os resumos de IA podem omitir detalhes ou interpretar mal passagens ambíguas.
 - **Comprimento:** Documentos extremamente longos são processados ​​em partes. Resumos e respostas refletem indiretamente o texto completo; para obter precisão em uma seção, selecione-a primeiro.
 - **Idioma:** Os resultados seguem os recursos de idioma do modelo Apple Intelligence do sistema no seu Mac.

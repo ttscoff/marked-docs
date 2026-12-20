@@ -50,7 +50,7 @@ Az [Egyéni stílusok](Custom_Styles.html) ugyanúgy működnek az EPUB esetébe
 
 * Adjon hozzá CSS-fájlokat a {% prefspane Style %} vagy a [Style Manager](Custom_Styles.html) alatt.
 * Exportálás előtt válassza ki az egyéni témát.
-* A Megjelölve beágyazza a stíluslapot az exportált EPUB-fájlba.
+* A Marked beágyazza a stíluslapot az exportált EPUB-fájlba.
 
 Tippek az EPUB-barát egyéni CSS-hez:
 
@@ -79,7 +79,7 @@ cover image: path/to/image.jpg
 
 ## Több fájlból álló könyvek [multi-file-books]
 
-Hosszabb munkák esetén fordítson fejezeteket [Multi-File Documents](Multi-File_Documents.html) --- indexfájlokkal, Scrivener-exportálással, Leanpub `Book.txt` vagy GitBook-stílusú indexekkel. A megjelölt figyeli a mellékelt fájlokat, megtekinti a teljes könyv előnézetét, és exportál egy EPUB-fájlt az összeállított HTML-ből.
+Hosszabb munkák esetén fordítson fejezeteket [Multi-File Documents](Multi-File_Documents.html) --- indexfájlokkal, Scrivener-exportálással, Leanpub `Book.txt` vagy GitBook-stílusú indexekkel. A Marked figyeli a mellékelt fájlokat, megtekinti a teljes könyv előnézetét, és exportál egy EPUB-fájlt az összeállított HTML-ből.
 
 Az összeállított dokumentum címsorai EPUB [tartalomjegyzék](Document_Navigation.html) néven alakulnak az Apple Books és más olvasók navigációjához.
 
@@ -89,13 +89,13 @@ Az exportált EPUB-fájlok közvetlenül az **Apple Books** alkalmazásban nyíl
 
 ### Apple Books [apple-books]
 
-Húzzon egy exportált `.epub`-t a Könyvek alkalmazásba, vagy adja hozzá a **Fájl → Importálás** menüpontban. Egyéni tipográfia és borítóképek a Megjelölt témában keresztülvihetők. Használja az Apple Books alkalmazást Macen, iPaden vagy iPhone-on az elrendezés ellenőrzéséhez a megosztás előtt.
+Húzzon egy exportált `.epub`-t a Könyvek alkalmazásba, vagy adja hozzá a **Fájl → Importálás** menüpontban. Egyéni tipográfia és borítóképek a Marked témában keresztülvihetők. Használja az Apple Books alkalmazást Macen, iPaden vagy iPhone-on az elrendezés ellenőrzéséhez a megosztás előtt.
 
 ### Kindle Direct Publishing (KDP) [kindle-direct-publishing-kdp]
 
 Az EPUB a [Kindle Direct Publishing] (https://kdp.amazon.com/) által elfogadott feltöltési formátum. Exportáljon a Marked alkalmazásból, és töltse fel a `.epub` fájlt; Az Amazon átalakítja Kindle szállításra. A KDP a [DOCX](Working_With_DOCX.html)-t is elfogadja. Az aktuális követelményekért tekintse meg az Amazon [támogatott e-könyv-formátumait] (https://kdp.amazon.com/en_US/help/topic/G200634390).
 
-**MOBI nem szükséges** új KDP-címeknél. A megjelölt nem exportál MOBI-t.
+**MOBI nem szükséges** új KDP-címeknél. A Marked nem exportál MOBI-t.
 
 Választható: a feltöltés előtt tekintse meg a Kindle elrendezés előnézetét az Amazon ingyenes [Kindle Previewerével] (https://kdp.amazon.com/help/topic/G202131170).
 

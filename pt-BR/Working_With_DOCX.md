@@ -2,11 +2,11 @@
 
 # <%= @title %>
 
-Marked possui amplo suporte para trabalhar com arquivos do Microsoft Word. O fluxo de trabalho típico é **visualizar primeiro, exportar DOCX depois**: abrir ou assistir seu Markdown em Marcado, refinar estilos e revisão na visualização ao vivo e, em seguida, exportar para Word quando o documento estiver pronto.
+Marked possui amplo suporte para trabalhar com arquivos do Microsoft Word. O fluxo de trabalho típico é **visualizar primeiro, exportar DOCX depois**: abrir ou assistir seu Markdown em Marked, refinar estilos e revisão na visualização ao vivo e, em seguida, exportar para Word quando o documento estiver pronto.
 
 ## Abrindo arquivos DOCX [opening-docx-files]
 
-Marcado pode ler um arquivo DOCX e convertê-lo em limpo
+Marked pode ler um arquivo DOCX e convertê-lo em limpo
 Remarcação. Elementos de estilo válidos, como títulos e listas,
 ser convertido em seu equivalente Markdown.
 
@@ -45,11 +45,11 @@ As equações MathJax e Katex exibidas no documento serão convertidas em MathML
 
 Você pode adicionar seus próprios estilos de exportação incluindo um modelo e um arquivo estilos.xml em `~/Library/Application Support/Marked/Custom Word Styles/`. Para criá-los:
 
-1. Abra um arquivo DOCX gerado por Marcado no Word
+1. Abra um arquivo DOCX gerado por Marked no Word
 2. Edite os estilos no editor de estilos para cada elemento, selecionando "Adicionar ao modelo" para cada um.
 3. Salve o arquivo DOCX.
-4. Gere um modelo acessando **Design** na barra superior e, no menu suspenso *Modelo* à esquerda, clique em **Salvar modelo atual**. Nomeie-o como deseja que apareça no menu Estilo marcado e salve-o em `~/Library/Application Support/Marked/Custom Word Styles/STYLENAME.thmx`, onde `STYLENAME` é o nome do seu estilo.
+4. Gere um modelo acessando **Design** na barra superior e, no menu suspenso *Modelo* à esquerda, clique em **Salvar modelo atual**. Nomeie-o como deseja que apareça no menu Estilo do Marked e salve-o em `~/Library/Application Support/Marked/Custom Word Styles/STYLENAME.thmx`, onde `STYLENAME` é o nome do seu estilo.
 5. Vá para o Finder e localize o arquivo DOCX que você salvou do Word. Duplique-o e renomeie a cópia para `FILENAME.zip` e clique duas vezes para descompactar.
 6. No documento descompactado, você verá uma pasta “word” contendo um arquivo estilos.xml. Copie esse arquivo estilos.xml para a mesma pasta acima e nomeie-o `STYLENAME.xml` (onde `STYLENAME` é o nome do seu estilo). Os arquivos `.thmx` e `.xml` devem ter o mesmo nome base (apenas extensões diferentes).
 
-Na próxima vez que você exportar um DOCX do Marcado, verá seu novo estilo no menu Estilo da caixa de diálogo Salvar.
+Na próxima vez que você exportar um DOCX do Marked, verá seu novo estilo no menu Estilo da caixa de diálogo Salvar.

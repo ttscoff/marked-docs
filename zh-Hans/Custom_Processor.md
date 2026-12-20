@@ -3,7 +3,7 @@
 #<%= @title %>
 
 
-标记让您可以完全控制自定义规则、文本
+Marked 让您可以完全控制自定义规则、文本
 转换，以及运行您自己的命令或运行的能力
 基于匹配文件属性的不同处理器。
 
@@ -73,7 +73,7 @@
   文本值周围有斜杠以使其成为常规值
   表达式搜索。
 -_Fileincludes_测试文件是否包含includes
-  文件（使用任何[标记的包括
+  文件（使用任何[Marked 包含
   语法](Multi-File_Documents.html)）。
 - _流式预览来源_ 比对[流式预览](Streaming_Preview.html)里 `source` HTML 注释所写的来源应用，例如 `<!--source:Bear.app-->`。这个值是自由格式。Marked 用 `Bear.app` 和 `Drafts.app` 启用这些应用自己的预览行为，其他名称也可以在这里用规则为该应用添加处理。冒号后面的空格可以省略。比较方式是**是**、**不是**、**包含**和**不包含**。只匹配流式预览窗口。
 - _流式预览格式_ 比对流式预览里的 `format` HTML 注释，例如 `<!--format:fountain-->`。这个值是自由格式。`fountain` 会启用 Fountain 处理，其他值可以由规则匹配，而不改变处理器。比较方式和 _流式预览来源_ 相同，并且只匹配流式预览窗口。
@@ -126,7 +126,7 @@ PDF 导出。你不希望每个人都进行这种转变
 **触发快捷方式**字段出现在**手动添加旁边
 已启用**。单击录音机，然后按 键
 你想要的组合。该快捷方式切换规则
-最前面的标记预览（如果关闭则启用，如果打开则禁用）。的
+最前面的 Marked 预览（如果关闭则启用，如果打开则禁用）。的
 快捷方式与规则一起存储并在启动后持续存在。
 清除该字段以删除快捷方式。
 
@@ -211,7 +211,7 @@ PDF 导出。你不希望每个人都进行这种转变
 
 设置元数据
 ：添加或设置元数据。提供一个键和一个值。如果该键存在，则更新其值，如果不存在，则添加该键。使用的元数据类型将由文件内容（或元数据转换操作的结果）自动确定。
-：如果没有找到现有元数据，元数据将以 MultiMarkdown 格式添加到 HTML 注释中。标记可以读取此元数据，但无论使用什么处理器，它都不会出现在您的预览中。
+：如果没有找到现有元数据，元数据将以 MultiMarkdown 格式添加到 HTML 注释中。Marked 可以读取此元数据，但无论使用什么处理器，它都不会出现在您的预览中。
 
 删除元数据
 ：根据元数据的键删除元数据。
@@ -253,7 +253,7 @@ PDF 导出。你不希望每个人都进行这种转变
 
 插入文本
 ：提供弹出编辑器，您可以使用它直接将文本嵌入到操作中。定位选项与_插入文件_相同。
-：在插入文本中的任意位置使用`[%key]`从文档元数据、环境变量或标记上下文中提取值（例如`[%author]`、`[%MARKED_PATH]`）。无论您使用哪种处理器，这都有效，因此您不需要 MultiMarkdown 来替换元数据。包含来自同一规则中较早操作（例如**设置元数据**）或来自先前规则的值。不匹配的键将替换为空字符串。
+：在插入文本中的任意位置使用`[%key]`从文档元数据、环境变量或 Marked 上下文中提取值（例如`[%author]`、`[%MARKED_PATH]`）。无论您使用哪种处理器，这都有效，因此您不需要 MultiMarkdown 来替换元数据。包含来自同一规则中较早操作（例如**设置元数据**）或来自先前规则的值。不匹配的键将替换为空字符串。
 
 插入 CSS 文件
 ：将选定的 CSS 文件插入到文档中。这将在选择任何样式后加载，并可用于覆盖现有样式或添加新样式。
@@ -315,7 +315,7 @@ PDF 导出。你不希望每个人都进行这种转变
 
 ### 更新挂钩 [updatehook]
 
-标记不会在每次更新时进行完全刷新，所以如果
+Marked 不会在每次更新时进行完全刷新，所以如果
 你有渲染 DOM 部分的脚本，它们需要
 使用 Marked 的 Hook API 运行其渲染函数。
 
@@ -335,7 +335,7 @@ Marked.hooks.register('update', function() {
 ```
 
 这会导致`mermaid.run()`每次都会被执行
-标记执行部分更新。
+Marked 执行部分更新。
 
 ### 测试规则 [test-rules]
 
@@ -399,7 +399,7 @@ Conductor 窗口支持增强的拖放功能
 
 ## 动态绕过自定义处理器 [dynamically-bypassing-custom-processors]
 
-如果自定义处理器在 STDOUT 上返回“NOCUSTOM”，则标记为
+如果自定义处理器在 STDOUT 上返回“NOCUSTOM”，则 Marked
 将终止自定义处理器并回退到
 默认内部处理器。这允许您创建一个
 可以决定是否需要的定制处理器
@@ -423,14 +423,14 @@ Conductor 窗口支持增强的拖放功能
 Marked 在自己的 shell 中运行自定义处理器，这意味着
 标准环境变量不会自动传递。
 您可以使用 Marked 的环境变量来增强您的
-在你的脚本中拥有自己的。标记使以下变量
+在你的脚本中拥有自己的。Marked 使以下变量
 可在您的 shell 脚本中使用：
 
-**标记_来源**
+**MARKED_ORIGIN**
 ：主要工作文件（工作文本、Scrivener 或索引文件的文件夹）的位置（基本目录）。
 
 **路径**
-：标记设置包含默认可执行文件夹的路径，并将该目录附加到上面的`MARKED_ORIGIN`中。默认值为：`/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin`。您可以通过根据需要设置 PATH 变量并附加或覆盖 Marked 的路径（例如 `PATH=/usr/local/yourfolder:$PATH`）来添加自己的路径。
+：Marked 设置包含默认可执行文件夹的路径，并将该目录附加到上面的`MARKED_ORIGIN`中。默认值为：`/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin`。您可以通过根据需要设置 PATH 变量并附加或覆盖 Marked 的路径（例如 `PATH=/usr/local/yourfolder:$PATH`）来添加自己的路径。
 
 **首页**
 ：登录用户的主目录。 Python 和其他依赖于设置的 HOME 变量的脚本将自动选择该变量，但它也可用于脚本中的其他用途。
@@ -438,13 +438,13 @@ Marked 在自己的 shell 中运行自定义处理器，这意味着
 **MARKED_EXT**
 ：正在处理的主文件的扩展名。该变量允许您根据正在查看的文件类型编写不同的进程脚本。例如，如果 `$MARKED_EXT == "md"` 运行您首选的 Markdown 处理器，但如果 `$MARKED_EXT == "textile"` 则运行 Textile 处理器。
 
-**标记路径**
-：这是在加载时标记为打开的主文件的完整 UNIX 路径。
+**MARKED_PATH**
+：这是在加载时在 Marked 中打开的主文件的完整 UNIX 路径。
 
-**标记_包括**
-：使用各种 [include 语法](Special_Syntax.html#pagebreaks) 传递的文本中包含的已标记文件的引用、逗号分隔列表。
+**MARKED_INCLUDES**
+：使用各种 [include 语法](Special_Syntax.html#pagebreaks) 传递的文本中 Marked 所包含文件的引用、逗号分隔列表。
 
-**标记_阶段**
+**MARKED_PHASE**
 ：这将设置为“PROCESS”或“PREPROCESS”，允许您使用单个脚本来处理基于此变量的两个阶段。
 
 **MARKED_CSS_PATH**
@@ -560,14 +560,14 @@ fi
 
 ### 预处理器 [preprocessor]
 
-如果您设置预处理器规则，它们将在标记后运行
-处理任何特定于标记的任务，例如包括外部
+如果您设置预处理器规则，它们将在 Marked 后运行
+处理任何特定于 Marked 的任务，例如包括外部
 文档和代码，但在运行处理器之前
 （内部或自定义）。这使您有机会渲染
 自定义模板变量，处理替换或注入
 通过任何其他方式获取您自己的内容。
 
-标记为工作设置环境变量
+Marked 为工作设置环境变量
 目录 (`MARKED_ORIGIN`) 到父目录
 正在预览文件。您可以使用它来更改工作
 脚本的目录并包含具有相对路径的文件
@@ -611,7 +611,7 @@ fi
 ## 使用替代 Markdown 处理器 [using-an-alternative-markdown-processor]
 
 任何可以从命令行渲染的 Markdown 风格都可以
-与标记一起使用。它需要能够接受输入
+与 Marked 一起使用。它需要能够接受输入
 STDIN，与通过“管道”将 Markdown 传输到它相同
 命令行，即`cat myfile.md | myprocessor`。它需要
 在 STDOUT 上返回生成的 HTML，其中每个
@@ -629,7 +629,7 @@ STDIN，与通过“管道”将 Markdown 传输到它相同
 标准输出。有关详细信息，请参阅处理器的文档。
 
 我已经使用 Pandoc 测试了自定义处理器功能，
-Kramdown、marked（折扣）、MultiMarkdown 6、Maruku 和
+Kramdown、marked (discount)、MultiMarkdown 6、Maruku 和
 各种其他口味。
 
 ### 关于 Pandoc 和沙盒的说明 [a-note-about-pandoc-and-sandboxing]
@@ -638,7 +638,7 @@ Pandoc（和其他一些命令行工具）将无法运行
 Marked 的 Mac App Store（沙盒）版本。
 如果您需要运行 Pandoc，请使用 **Help->Crossgrade** 获取
 直接（Paddle）版本的免费许可证。这是真的
-遇到沙箱问题的任何处理器：如果标记
+遇到沙箱问题的任何处理器：如果 Marked
 由于 MAS 权限问题无法执行它，它将
 提供跨级的步骤。如果您遇到问题
 但这并没有发生，请通过以下方式与我联系
@@ -686,7 +686,7 @@ Pandoc 爱好者都知道，Pandoc 还可以处理
 ## 使用纺织品 [using-textile]
 
 有几个人问如何让 Textile 工作
-标记。您需要有一个纺织转换器，可从
+Marked。您需要有一个纺织转换器，可从
 命令行。有几个选项，包括 Pandoc
 （见上文），但如果您还没有安装 Pandoc，
 另外两个选项是用于 Ruby 的 RedCloth 和用于 Perl 的 Textile

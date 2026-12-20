@@ -22,9 +22,9 @@ A integração AppleScript também permite que aplicativos como Tags.app funcion
 
 ## Manipulador de URL [url-handler]
 
-O [manipulador de URL marcado] [urlhandler] permite integração extensiva simplesmente chamando URLs, seja de AppleScript ou com um comando `open` básico em um script de shell.
+O [manipulador de URL do Marked] [urlhandler] permite integração extensiva simplesmente chamando URLs, seja de AppleScript ou com um comando `open` básico em um script de shell.
 
-## Pacote de bônus marcado [marked-bonus-pack]
+## Pacote de bônus do Marked [marked-bonus-pack]
 
 O Marked Bonus Pack é uma coleção de scripts, comandos e serviços. Alguns trabalham com vários editores, alguns são específicos para determinados editores. Os Serviços geralmente funcionarão com qualquer editor que possua os recursos necessários. O restante é organizado em pastas com base no aplicativo com o qual trabalha.
 

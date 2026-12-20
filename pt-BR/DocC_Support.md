@@ -2,7 +2,7 @@
 
 # <%= @title %>
 
-Marcado compreende catálogos de documentação [Apple DocC](https://www.swift.org/documentation/docc/) (pacotes `.docc`). Quando você visualiza o Markdown que fica dentro ou ao lado de um catálogo, o Marked pode resolver referências de imagem **sem extensão** para arquivos na pasta `Resources` do catálogo — incluindo as variantes `~dark` e `@2x`.
+Marked compreende catálogos de documentação [Apple DocC](https://www.swift.org/documentation/docc/) (pacotes `.docc`). Quando você visualiza o Markdown que fica dentro ou ao lado de um catálogo, o Marked pode resolver referências de imagem **sem extensão** para arquivos na pasta `Resources` do catálogo — incluindo as variantes `~dark` e `@2x`.
 
 Para documentos Markdown normais que usam **caminhos com extensões de arquivo** (`images/icon.png`), consulte [Variantes de imagem](Image_Variants.html). Esse recurso funciona em qualquer lugar; A resolução DocC é específica do catálogo.
 
@@ -10,7 +10,7 @@ Para documentos Markdown normais que usam **caminhos com extensões de arquivo**
 
 Em {% prefspane Apps %}, habilite **Resolver referências de imagem DocC** (ativado por padrão).
 
-A detecção DocC é executada quando Marcado encontra um ancestral de catálogo `.docc` do documento aberto. Nenhum esquema de URL especial ou integração com Xcode é necessário – abra o Markdown do catálogo da mesma forma que faria com qualquer outro arquivo.
+A detecção DocC é executada quando Marked encontra um ancestral de catálogo `.docc` do documento aberto. Nenhum esquema de URL especial ou integração com Xcode é necessário – abra o Markdown do catálogo da mesma forma que faria com qualquer outro arquivo.
 
 ## Referências sem extensão [extensionless-references]
 
@@ -20,7 +20,7 @@ Dentro de um catálogo DocC, os autores normalmente fazem referência a imagens 
 ![Order flow](OrderStateTransitions)
 ```
 
-Marcado resolve `OrderStateTransitions` a `Resources/OrderStateTransitions.png` (ou outro tipo suportado) quando esse arquivo existe no catálogo.
+Marked resolve `OrderStateTransitions` a `Resources/OrderStateTransitions.png` (ou outro tipo suportado) quando esse arquivo existe no catálogo.
 
 Referências que já incluem um caminho e uma extensão — `images/chart.png` — são deixadas para [Variantes de imagem](Image_Variants.html) e não são reescritas pela resolução DocC.
 

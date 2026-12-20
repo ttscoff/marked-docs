@@ -126,7 +126,7 @@ Lorsqu'une règle sélectionnée inclut **Activé manuellement**, un
 Le champ **Raccourci de déclenchement** apparaît à côté de **Ajouter manuellement
 Activé**. Cliquez sur l'enregistreur, puis appuyez sur la touche
 combinaison que vous voulez. Ce raccourci change la règle pour le
-Aperçu marqué au premier plan (activer si désactivé, désactiver si activé). Le
+Aperçu Marked au premier plan (activer si désactivé, désactiver si activé). Le
 le raccourci est stocké avec la règle et persiste lors des lancements.
 Effacez le champ pour supprimer le raccourci.
 
@@ -253,7 +253,7 @@ Insérer un fichier
 
 Insérer du texte
 : Fournit un éditeur contextuel avec lequel vous pouvez intégrer du texte directement dans l'action. Les options de positionnement sont les mêmes que pour _Insérer un fichier_.
-: Utilisez `[%key]` n'importe où dans le texte inséré pour extraire les valeurs des métadonnées du document, des variables d'environnement ou du contexte marqué (par exemple `[%author]`, `[%MARKED_PATH]`). Cela fonctionne quel que soit le processeur que vous utilisez, vous n'avez donc pas besoin de MultiMarkdown pour la substitution des métadonnées. Les valeurs d'actions antérieures dans la même règle (telles que **Définir les métadonnées**) ou d'une règle précédente sont incluses. Les clés sans correspondance sont remplacées par une chaîne vide.
+: Utilisez `[%key]` n'importe où dans le texte inséré pour extraire les valeurs des métadonnées du document, des variables d'environnement ou du contexte de Marked (par exemple `[%author]`, `[%MARKED_PATH]`). Cela fonctionne quel que soit le processeur que vous utilisez, vous n'avez donc pas besoin de MultiMarkdown pour la substitution des métadonnées. Les valeurs d'actions antérieures dans la même règle (telles que **Définir les métadonnées**) ou d'une règle précédente sont incluses. Les clés sans correspondance sont remplacées par une chaîne vide.
 
 Insérer un fichier CSS
 : Injecte un fichier CSS sélectionné dans le document. Celui-ci sera chargé après toute sélection de style et pourra être utilisé pour remplacer les styles existants ou en ajouter de nouveaux.
@@ -315,7 +315,7 @@ Continuer
 
 ### Crochet de mise à jour [updatehook]
 
-Marqué n'effectue pas une actualisation complète à chaque mise à jour, donc si
+Marked n'effectue pas une actualisation complète à chaque mise à jour, donc si
 vous avez des scripts qui restituent des parties du DOM, ils ont besoin
 pour exécuter leur fonction de rendu à l'aide de l'API Hook de Marked.
 
@@ -335,7 +335,7 @@ Marked.hooks.register('update', function() {
 ```
 
 Cela entraînera l'exécution de `mermaid.run()` à chaque fois
-Marqué effectue une mise à jour partielle.
+Marked effectue une mise à jour partielle.
 
 ### Règles de test [test-rules]
 
@@ -399,7 +399,7 @@ vers STDOUT.
 
 ## Contournement dynamique des processeurs personnalisés [dynamically-bypassing-custom-processors]
 
-Si un processeur personnalisé renvoie "NOCUSTOM" sur STDOUT, marqué
+Si un processeur personnalisé renvoie "NOCUSTOM" sur STDOUT, Marked
 mettra fin au processeur personnalisé et reviendra au
 processeur interne par défaut. Cela vous permet de créer un
 processeur personnalisé qui peut décider s'il doit ou non
@@ -423,7 +423,7 @@ variables personnalisées, Marked en inclut certaines.
 Marked exécute le processeur personnalisé dans son propre shell, ce qui signifie
 les variables d'environnement standard ne sont pas automatiquement transmises.
 Vous pouvez utiliser les variables d'environnement de Marked pour augmenter votre
-posséder dans vos scripts. Marqué crée les variables suivantes
+posséder dans vos scripts. Marked crée les variables suivantes
 disponible pour une utilisation dans vos scripts shell :
 
 **MARKED_ORIGIN**
@@ -442,7 +442,7 @@ disponible pour une utilisation dans vos scripts shell :
 : Il s'agit du chemin UNIX complet vers le fichier principal ouvert dans Marked au moment de son chargement.
 
 **MARKED_INCLUDES**
-: Une liste entre guillemets, séparés par des virgules, des fichiers marqués inclus dans le texte transmis en utilisant les différentes [syntaxes d'inclusion](Special_Syntax.html#pagebreaks).
+: Une liste entre guillemets, séparés par des virgules, des fichiers inclus par Marked dans le texte transmis en utilisant les différentes [syntaxes d'inclusion](Special_Syntax.html#pagebreaks).
 
 **MARKED_PHASE**
 : Celui-ci sera défini sur "PROCESS" ou "PREPROCESS", vous permettant d'utiliser un seul script pour gérer les deux phases en fonction de cette variable.
@@ -560,14 +560,14 @@ barre d'outils droite de l'aperçu.
 
 ### Préprocesseur [preprocessor]
 
-Si vous configurez des règles de préprocesseur, elles sont exécutées après Marqué
+Si vous configurez des règles de préprocesseur, elles sont exécutées après Marked
 gère toutes les tâches spécifiques à Marked, telles que l'inclusion de
 documents et code, mais avant d'exécuter le processeur
 (interne ou personnalisé). Cela vous donne une chance de rendre
 variables de modèle personnalisées, gérer les substitutions ou injecter
 votre propre contenu par tout autre moyen.
 
-Marqué définit une variable d'environnement pour le travail
+Marked définit une variable d'environnement pour le travail
 répertoire (`MARKED_ORIGIN`) vers le répertoire parent du
 fichier en cours de prévisualisation. Vous pouvez l'utiliser pour modifier le fonctionnement
 répertoire d'un script et inclure des fichiers avec des chemins relatifs
@@ -594,8 +594,8 @@ ou "oui" désactivera le pré/processeur personnalisé.
 
 Exemple d'utilisation :
 
-    Processeur personnalisé : vrai
-    Préprocesseur personnalisé : faux
+    Custom Processor: true
+    Custom Preprocessor: false
 
 Comme indiqué dans le [Par-Document
 Paramètres](Per-Document_Settings.html#hidingmeta) page, vous
@@ -604,8 +604,8 @@ depuis GitHub et d'autres processeurs qui ne le suppriment pas
 de la sortie :
 
     <!--
-    Processeur personnalisé : vrai
-    Préprocesseur personnalisé : vrai
+    Custom Processor: true
+    Custom Preprocessor: true
     -->
 
 ## Utilisation d'un processeur Markdown alternatif [using-an-alternative-markdown-processor]
@@ -629,7 +629,7 @@ par ex. `-o - -` signale souvent l'entrée de STDIN, la sortie vers
 STDOUT. Consultez la documentation de votre processeur pour plus de détails.
 
 J'ai testé la fonctionnalité Custom Processor avec Pandoc,
-Kramdown, marqué (remise), MultiMarkdown 6, Maruku et
+Kramdown, marked (discount), MultiMarkdown 6, Maruku et
 diverses autres saveurs.
 
 ### Une note sur Pandoc et le Sandboxing [a-note-about-pandoc-and-sandboxing]
@@ -638,7 +638,7 @@ Pandoc (et certains autres outils de ligne de commande) ne fonctionnera pas dans
 la version Mac App Store (sandbox) de Marked.
 Si vous devez exécuter Pandoc, utilisez **Aide->Crossgrade** pour obtenir un
 licence gratuite pour la version directe (Paddle). C'est vrai
-de tout processeur rencontrant des problèmes de sandboxing : s'il est marqué
+de tout processeur rencontrant des problèmes de sandboxing : si Marked
 ne peut pas l'exécuter en raison de problèmes d'autorisations MAS, il le fera
 proposer les étapes de crossgrade. Si vous rencontrez des problèmes
 et cela ne se produit pas, veuillez me contacter via le
@@ -686,7 +686,7 @@ en utilisant des arguments passants dans Marked.
 ## Utilisation de Textile [using-textile]
 
 Quelques personnes ont demandé comment faire fonctionner le textile en
-Marqué. Vous devez disposer d'un convertisseur textile disponible auprès de
+Marked. Vous devez disposer d'un convertisseur textile disponible auprès de
 la ligne de commande. Il existe quelques options, dont Pandoc
 (voir ci-dessus), mais si Pandoc n'est pas déjà installé,
 deux autres options sont RedCloth pour Ruby et Textile pour Perl

@@ -62,7 +62,7 @@ Essas bibliotecas são concatenadas no pacote de visualização do Marked (`mark
 
 ## Localização [localization]
 
-Marcado está disponível em vários idiomas graças a tradutores voluntários:
+Marked está disponível em vários idiomas graças a tradutores voluntários:
 
 - Akira
 - Brett Crawley
@@ -80,4 +80,4 @@ Marcado está disponível em vários idiomas graças a tradutores voluntários:
 
 ## Agradecimentos [acknowledgments]
 
-Obrigado também a Daniel Jalkut pelos anos de orientação e a Felippe van Eekhout pelo ícone Marcado.
+Obrigado também a Daniel Jalkut pelos anos de orientação e a Felippe van Eekhout pelo ícone do Marked.

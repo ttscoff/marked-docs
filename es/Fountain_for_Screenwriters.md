@@ -18,7 +18,7 @@ También puede utilizar "scriptets" en un documento normal para procesar y dise�
     El texto de tu guión...
     [/script]
 
-También puede utilizar etiquetas estándar de estilo Marcado:
+También puede utilizar etiquetas estándar de estilo de Marked:
 
     <!--SCRIPPET-->
     El texto de tu guión...

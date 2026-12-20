@@ -6,7 +6,7 @@
 
 ## Invio da Bear [sending-from-bear]
 
-In Bear scegli **Anteprima in Contrassegnato** dal menu **Visualizza** (il testo può variare leggermente in base alla versione di Bear). Marked riceve un TextBundle, quindi le immagini e le risorse incorporate generalmente viaggiano con il testo.
+In Bear scegli **Anteprima in Marked** dal menu **Visualizza** (il testo può variare leggermente in base alla versione di Bear). Marked riceve un TextBundle, quindi le immagini e le risorse incorporate generalmente viaggiano con il testo.
 
 Anche le immagini a cui si fa riferimento con percorsi assoluti o `https` URL vengono risolte purché Marked possa raggiungerle.
 

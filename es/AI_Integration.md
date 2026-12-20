@@ -50,4 +50,4 @@ open "x-marked-3://defaults?syntaxHighlight=0&refresh=0"
 
 ## Relacionado [related]
 
-[Uso de marcado con codificación agente](Using_Marked_with_Agentic_Coding.html) explica cómo vigilar una carpeta de planes y notas mientras un agente las escribe. La [utilidad de línea de comando](Command_Line_Utility.html) ofrece el mismo tipo de acceso desde la shell, sin un agente.
+[Uso de Marked con codificación agente](Using_Marked_with_Agentic_Coding.html) explica cómo vigilar una carpeta de planes y notas mientras un agente las escribe. La [utilidad de línea de comando](Command_Line_Utility.html) ofrece el mismo tipo de acceso desde la shell, sin un agente.

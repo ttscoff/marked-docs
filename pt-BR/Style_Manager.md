@@ -9,7 +9,7 @@ Os estilos aparecem em menus, em sua ordem, em atalhos de teclado e muito mais.
 ## Abrindo o Gerenciador de Estilos [opening-the-style-manager]
 
 Para abrir o Gerenciador de estilos, clique no botão **Gerenciar estilos…** no {% prefspane Style %}
-painel ou use {% appmenu Style, Manage Styles (~@$m) %}. Você também pode arrastar arquivos CSS diretamente para a janela de preferências --- Marcado
+painel ou use {% appmenu Style, Manage Styles (~@$m) %}. Você também pode arrastar arquivos CSS diretamente para a janela de preferências --- Marked
 irá importá-los, abrir o Style Manager e selecionar a linha recém-adicionada para
 você.
 
@@ -29,7 +29,7 @@ A caixa de seleção **Ativado** adiciona ou remove imediatamente o estilo da ja
 menu, pop-up Estilo padrão e atalhos de teclado. Quando você desabilita um estilo,
 ele fica oculto nos menus, mas permanece no Gerenciador de estilos para fácil reativação.
 
-Se você desabilitar o estilo atualmente ativo, Marcado muda automaticamente para o estilo
+Se você desabilitar o estilo atualmente ativo, Marked muda automaticamente para o estilo
 próximo estilo habilitado disponível.
 
 ### Coluna Nome [name-column]
@@ -46,7 +46,7 @@ nome do estilo integrado, duplique-o primeiro para criar uma cópia editável.
 
 A coluna **Fonte** indica de onde vem o estilo:
 
-- **Integrado**: estilos que vêm com Marcado e são armazenados no aplicativo
+- **Integrado**: estilos que vêm com Marked e são armazenados no aplicativo
   pacote
 - **Personalizado**: estilos que você adicionou de arquivos CSS em sua unidade
 - **Duplicado**: estilos criados pela duplicação de outro estilo (integrado
@@ -66,7 +66,7 @@ a maneira recomendada de personalizar estilos integrados.
 **Revelar**: mostra o arquivo CSS no Finder, facilitando a localização do arquivo no
 sua unidade. Este botão está disponível apenas para estilos personalizados com um caminho de arquivo.
 
-**Excluir**: Remove o estilo de Marcado. Para estilos personalizados, você receberá
+**Excluir**: Remove o estilo de Marked. Para estilos personalizados, você receberá
 a opção de remover apenas a referência (mantendo o arquivo CSS) ou mover
 o arquivo CSS para a Lixeira. Os estilos integrados não podem ser excluídos, mas podem ser
 desativado.

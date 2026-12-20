@@ -96,4 +96,4 @@ Configuración del sistema de partidos
 : cambia el modo oscuro automáticamente cuando el modo oscuro de macOS está activado o desactivado en todo el sistema.
 
 Mostrar ruta completa en el título de la ventana
-: Cuando está habilitado, Marcado mostrará la ruta completa al documento actual en el título de la ventana.
+: Cuando está habilitado, Marked mostrará la ruta completa al documento actual en el título de la ventana.

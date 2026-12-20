@@ -106,7 +106,7 @@ Syntax spec pages (`CommonMark_Spec.md`, `Kramdown_Spec.md`, …) — keep code 
 
 ### Comparaisons et FAQ (`Comparaisons_FAQ/`)
 
-- [✓] **Aperçu marqué vs obsidienne** — `Marked_vs_Obsidian_Preview.md`
+- [✓] **Aperçu Marked vs obsidienne** — `Marked_vs_Obsidian_Preview.md`
 - [✓] **FAQ sur l'aperçu Markdown** — `Markdown_Preview_FAQ.md`
 
 ### Fonctionnalités de lecture (`Lecture_Fonctionnalités/`)
@@ -177,7 +177,7 @@ Syntax spec pages (`CommonMark_Spec.md`, `Kramdown_Spec.md`, …) — keep code 
 - [✓] **Processeur personnalisé** — `Custom_Processor.md`
 - [✓] **Restrictions du bac à sable** — `Sandbox_Restrictions.md`
 - [✓] **Paramètres par document** — `Per-Document_Settings.md`
-- [✓] **Syntaxe spéciale marquée** — `Special_Syntax.md`
+- [✓] **Syntaxe spéciale de Marked** — `Special_Syntax.md`
 - [✓] **Création de tableaux à l'aide de fichiers CSV** — `Creating_Tables_using_CSV_files.md`
 - [✓] **Intégration de cartes mentales et de plans** — `Embedding_Mind_Maps_and_Outlines.md`
 - [✓] **Raccourcis clavier** — `Keyboard_Shortcuts.md`

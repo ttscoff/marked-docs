@@ -86,7 +86,7 @@ El modo de pantalla completa se puede alternar desde el menú Vista previa o esc
 
 [10]: images/linkpopover.png @2x width=706px height=213px class=center
 
-Al hacer clic en un enlace externo en la vista previa de su documento, se abrirá en su navegador predeterminado. Si hace clic y mantiene presionado, cuando suelte Marcado le dará tres opciones: puede copiar la URL del enlace a su portapapeles, validar el enlace o abrir el enlace en su navegador predeterminado. Simplemente haga clic en cualquier lugar de su vista previa para cerrar la ventana. Esta función se puede desactivar en {% prefspane Preview %} ("Habilitar ventanas emergentes de enlaces").
+Al hacer clic en un enlace externo en la vista previa de su documento, se abrirá en su navegador predeterminado. Si hace clic y mantiene presionado, cuando suelte Marked le dará tres opciones: puede copiar la URL del enlace a su portapapeles, validar el enlace o abrir el enlace en su navegador predeterminado. Simplemente haga clic en cualquier lugar de su vista previa para cerrar la ventana. Esta función se puede desactivar en {% prefspane Preview %} ("Habilitar ventanas emergentes de enlaces").
 
 Vea un [video de descripción general en YouTube](https://www.youtube.com/watch?v=nrt7YZPrnv0&list=PLNoOPRHOBV0ptk_ka386xltm3VyVw6QgZ&index=1).
 
@@ -118,7 +118,7 @@ Cuando el procesador personalizado y/o el preprocesador están habilitados, apar
 
 ## Desplácese para editar [scrolltoedit]
 
-La función "desplazarse para editar" en Marked realiza un seguimiento de las diferencias entre la última actualización y la última, intentando encontrar el punto donde realizó los cambios más recientes. Marcado siempre realiza un seguimiento de esto y aparece una pequeña línea roja en la vista previa para mostrarle la ubicación del primer cambio detectado. En {% prefspane Preview %}, puede activar "Desplazarse hasta la primera edición" y cuando se actualice una vista previa, la vista se desplazará suavemente hasta esa ubicación.
+La función "desplazarse para editar" en Marked realiza un seguimiento de las diferencias entre la última actualización y la última, intentando encontrar el punto donde realizó los cambios más recientes. Marked siempre realiza un seguimiento de esto y aparece una pequeña línea roja en la vista previa para mostrarle la ubicación del primer cambio detectado. En {% prefspane Preview %}, puede activar "Desplazarse hasta la primera edición" y cuando se actualice una vista previa, la vista se desplazará suavemente hasta esa ubicación.
 
 Con "Desplazarse a la primera edición" desactivado, aún puedes presionar la tecla "e" en cualquier momento en la vista previa para ir al último punto de edición almacenado.
 
@@ -142,4 +142,4 @@ Seleccione Referencia de Markdown en el menú {% appmenu Help %} para mostrar un
 
 ## Atajos de teclado globales [global-keyboard-shortcuts]
 
-En el {% prefspane General %}, puedes designar un atajo de teclado personalizado para activar Marcado y uno para elevar solo la ventana frontal a la parte superior sin salir del editor.
+En el {% prefspane General %}, puedes designar un atajo de teclado personalizado para activar Marked y uno para elevar solo la ventana frontal a la parte superior sin salir del editor.

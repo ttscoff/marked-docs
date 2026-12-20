@@ -3,7 +3,7 @@
 # <%= @title %>
 
 
-Gemarkeerd geeft u volledige controle met aangepaste regels, tekst
+Marked geeft u volledige controle met aangepaste regels, tekst
 transformaties, en de mogelijkheid om uw eigen opdrachten uit te voeren of uit te voeren
 verschillende processors op basis van overeenkomende bestandseigenschappen.
 
@@ -126,7 +126,7 @@ Wanneer een geselecteerde regel **Handmatig ingeschakeld** bevat, a
 Het veld **Triggersnelkoppeling** verschijnt naast **Handmatig toevoegen
 Ingeschakeld**. Klik op de recorder en druk vervolgens op de toets
 combinatie die je wilt. Die snelkoppeling schakelt de regel voor de
-voorste gemarkeerd voorbeeld (inschakelen indien uitgeschakeld, uitschakelen indien ingeschakeld). De
+voorste Marked-voorbeeld (inschakelen indien uitgeschakeld, uitschakelen indien ingeschakeld). De
 De snelkoppeling wordt bij de regel opgeslagen en blijft bij elke lancering bestaan.
 Wis het veld om de snelkoppeling te verwijderen.
 
@@ -253,7 +253,7 @@ Bestand invoegen
 
 Tekst invoegen
 : Biedt een pop-upeditor waarmee u tekst rechtstreeks in de actie kunt insluiten. Positioneringsopties zijn hetzelfde als bij _Insert File_.
-: Gebruik `[%key]` ergens in de ingevoegde tekst om waarden op te halen uit documentmetagegevens, omgevingsvariabelen of gemarkeerde context (bijvoorbeeld `[%author]`, `[%MARKED_PATH]`). Dit werkt ongeacht welke processor je gebruikt, je hebt dus geen MultiMarkdown nodig voor metadatavervanging. Waarden uit eerdere acties in dezelfde regel (zoals **Metagegevens instellen**) of uit een voorgaande regel zijn opgenomen. Ongeëvenaarde sleutels worden vervangen door een lege string.
+: Gebruik `[%key]` ergens in de ingevoegde tekst om waarden op te halen uit documentmetagegevens, omgevingsvariabelen of Marked-context (bijvoorbeeld `[%author]`, `[%MARKED_PATH]`). Dit werkt ongeacht welke processor je gebruikt, je hebt dus geen MultiMarkdown nodig voor metadatavervanging. Waarden uit eerdere acties in dezelfde regel (zoals **Metagegevens instellen**) of uit een voorgaande regel zijn opgenomen. Ongeëvenaarde sleutels worden vervangen door een lege string.
 
 CSS-bestand invoegen
 : injecteert een geselecteerd CSS-bestand in het document. Dit wordt geladen na elke stijlselectie en kan worden gebruikt om bestaande stijlen te overschrijven of nieuwe toe te voegen.
@@ -335,7 +335,7 @@ Marked.hooks.register('update', function() {
 ```
 
 Dit zorgt ervoor dat `mermaid.run()` elke keer wordt uitgevoerd
-Gemarkeerd voert een gedeeltelijke update uit.
+Marked voert een gedeeltelijke update uit.
 
 ### Testregels [updatehook]
 
@@ -399,7 +399,7 @@ naar STDOUT.
 
 ## Aangepaste processors dynamisch omzeilen [dynamically-bypassing-custom-processors]
 
-Als een aangepaste processor "NOCUSTOM" retourneert op STDOUT, gemarkeerd
+Als een aangepaste processor "NOCUSTOM" retourneert op STDOUT, Marked
 zal de aangepaste processor beëindigen en terugvallen op de
 standaard interne processor. Hiermee kunt u een
 aangepaste processor die kan beslissen of dit wel of niet nodig is
@@ -430,7 +430,7 @@ beschikbaar voor gebruik in uw shellscripts:
 : De locatie (basismap) van uw primaire werkbestand (de map met de werktekst, Scrivener of indexbestand).
 
 **PAD**
-: Gemarkeerd stelt een pad in dat standaard uitvoerbare mappen bevat en voegt de map in `MARKED_ORIGIN` hierboven toe. De standaardwaarden zijn: `/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin`. U kunt uw eigen variabele toevoegen door de PATH-variabele naar wens in te stellen en het pad van Marked toe te voegen of te overschrijven (bijvoorbeeld `PATH=/usr/local/yourfolder:$PATH`).
+: Marked stelt een pad in dat standaard uitvoerbare mappen bevat en voegt de map in `MARKED_ORIGIN` hierboven toe. De standaardwaarden zijn: `/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin`. U kunt uw eigen variabele toevoegen door de PATH-variabele naar wens in te stellen en het pad van Marked toe te voegen of te overschrijven (bijvoorbeeld `PATH=/usr/local/yourfolder:$PATH`).
 
 **HUIS**
 : De thuismap van de ingelogde gebruiker. Python en andere scripts die afhankelijk zijn van de ingestelde HOME-variabele zullen dit automatisch oppikken, maar het is beschikbaar voor ander gebruik in uw scripts.
@@ -594,8 +594,8 @@ of "ja" zal de aangepaste pre/processor uitschakelen.
 
 Voorbeeldgebruik:
 
-    Aangepaste processor: waar
-    Aangepaste preprocessor: false
+    Custom Processor: true
+    Custom Preprocessor: false
 
 Zoals vermeld in de [Per-Document
 Instellingen](Per-Document_Settings.html#hidingmeta) pagina, jij
@@ -604,14 +604,14 @@ het van GitHub en andere processors die het niet verwijderen
 van de uitvoer:
 
     <!--
-    Aangepaste processor: waar
-    Aangepaste preprocessor: waar
+    Custom Processor: true
+    Custom Preprocessor: true
     -->
 
 ## Met behulp van een alternatieve Markdown processor [using-an-alternative-markdown-processor]
 
 Elke Markdown-smaak die u vanaf de opdrachtregel kunt weergeven, kan dat
-worden gebruikt met gemarkeerd. Het moet input kunnen krijgen
+worden gebruikt met Marked. Het moet input kunnen krijgen
 STDIN, wat hetzelfde is als uw Markdown erop "doorsturen".
 opdrachtregel, d.w.z. `cat myfile.md | myprocessor`. Het heeft nodig
 om de resulterende HTML op STDOUT terug te geven, die elke
@@ -629,7 +629,7 @@ bijv. `-o - -` signaleert vaak invoer van STDIN, uitvoer naar
 STDOUT. Raadpleeg de documentatie van uw processor voor meer informatie.
 
 Ik heb de Custom Processor-functie getest met Pandoc,
-Kramdown, gemarkeerd (korting), MultiMarkdown 6, Maruku, en
+Kramdown, marked (discount), MultiMarkdown 6, Maruku, en
 diverse andere smaken.
 
 ### Een opmerking over Pandoc en Sandboxing [a-note-about-pandoc-and-sandboxing]
@@ -638,7 +638,7 @@ Pandoc (en enkele andere opdrachtregelprogramma's) kunnen niet worden uitgevoerd
 de Mac App Store-versie (sandbox) van Marked.
 Als u Pandoc moet uitvoeren, gebruikt u **Help->Crossgrade** om een
 gratis licentie voor de directe (Paddle) versie. Dit is waar
-van elke processor die problemen ondervindt bij het sandboxen: indien gemarkeerd
+van elke processor die problemen ondervindt bij het sandboxen: indien Marked
 kan het niet uitvoeren vanwege MAS-machtigingsproblemen, maar dat zal wel gebeuren
 bieden de stappen om te crossgraden. Als u problemen ondervindt
 en dit gebeurt niet, neem dan contact met mij op via de
@@ -686,7 +686,7 @@ door passerende argumenten te gebruiken in Marked.
 ## Textiel gebruiken [using-textile]
 
 Een paar mensen hebben gevraagd hoe ze textiel kunnen laten werken
-Gemarkeerd. U dient een Textielconverter bij de hand te hebben
+Marked. U dient een Textielconverter bij de hand te hebben
 de opdrachtregel. Er zijn een paar opties, waaronder Pandoc
 (zie hierboven), maar als Pandoc nog niet is geïnstalleerd,
 twee andere opties zijn RedCloth voor Ruby en Textile voor Perl

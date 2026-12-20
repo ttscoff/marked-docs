@@ -14,7 +14,7 @@ Nyomja meg újra ugyanazt a parancsikont, vagy nyomja meg az **Escape** gombot a
 
 Az alapértelmezett parancsikon a {% kbd shift cmd P %}. A módosításhoz nyissa meg a {% prefspane General %} elemet, és rögzítsen egy új kombinációt a **Akciópaletta megnyitása** alatt a **Parancsikonok** részben.
 
-A **Megjelölt aktiválása** és **Első ablak felemelése** lehetőségekkel ellentétben a Gyorsműveletek parancsikon csak akkor működik, ha a Megjelölt az aktív alkalmazás. Frissíti a {% appmenu File, Quick Actions… %} menüparancsot, hogy megfeleljen a beállításnak.
+A **Marked aktiválása** és **Első ablak felemelése** lehetőségekkel ellentétben a Gyorsműveletek parancsikon csak akkor működik, ha a Marked az aktív alkalmazás. Frissíti a {% appmenu File, Quick Actions… %} menüparancsot, hogy megfeleljen a beállításnak.
 
 ## Keresés és szűrés [search-and-filter]
 

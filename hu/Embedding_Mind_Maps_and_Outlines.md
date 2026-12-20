@@ -27,7 +27,7 @@ A FreeMind gondolattérkép-fájlok az `.mm` kiterjesztést használják, és XM
 
 ### OPML (.opml) [opml-opml]
 
-Az OPML (Outline Processor Markup Language) egy XML-formátum hierarchikus körvonalakhoz, amelyet széles körben használnak a körvonalazók és a hírfolyam-olvasók. Az iThoughts és más alkalmazások exportálhatnak OPML-be. A megjelölt konvertálások OPML-fájlokat tartalmaztak Mermaid gondolattérkép-diagramokká.
+Az OPML (Outline Processor Markup Language) egy XML-formátum hierarchikus körvonalakhoz, amelyet széles körben használnak a körvonalazók és a hírfolyam-olvasók. Az iThoughts és más alkalmazások exportálhatnak OPML-be. A Marked a mellékelt OPML-fájlokat Mermaid gondolattérkép-diagramokká alakítja.
 
 ### Kerékpár (.bike) [bike-bike]
 
@@ -39,7 +39,7 @@ Lásd: [Tree Outliner](Tree_Outliner.html). A **Tree Outliner outlines** jelöl�
 
 ## Térképek beágyazása sellődiagramként [embed-maps-as-mermaid-diagrams]
 
-Ha **engedélyezve** (alapértelmezett), a megjelölt konvertálások gondolattérképeket és körvonalakat tartalmaztak [Hableány](https://mermaid.js.org/) diagramokká:
+Ha **engedélyezve** (alapértelmezett), a Marked a mellékelt gondolattérképeket és körvonalakat [Mermaid](https://mermaid.js.org/) diagramokká alakítja:
 
 **iThoughts, FerventMind, MindManager, FreeMind, OPML & Bike** – Mermaid gondolattérkép-diagramok formájában renderelt fa elrendezéssel. Az iThoughts és a MindManager esetében az alakinformációk (lekerekített, téglalap, hatszög stb.) megőrződnek, ahol rendelkezésre állnak. A FreeMind (`.mm`) és az OPML ugyanazt a gondolattérkép-formátumot használja. A kerékpáros (`.bike`) körvonalai a mellékelt fájlnevet (mínusz kiterjesztést) használják gondolattérkép gyökércsomópontként. A csomópontcímkék egyszerű szövegesek (a hivatkozások hivatkozásszöveggé válnak; a feladatok ☐ / ☑ előtagként jelennek meg). A Mermaid alapértelmezés szerint minden Markdown előnézetben szerepel.
 

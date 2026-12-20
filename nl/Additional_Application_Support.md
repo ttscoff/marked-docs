@@ -33,7 +33,7 @@ Begin met [Live Markdown Preview on Mac](Live_Markdown_Preview_on_Mac.html) voor
 | **Tree Outliner** `.treeoutline` | [Tree Outliner](Tree_Outliner.html) |
 | **Traverse** (Stream to Marked) | [Traverse](Traverse.html) |
 | **Ulysses** exportworkflow | [Ulysses](Ulysses.html) |
-| **Vim** (vim-gemarkeerde plug-in) | [Vim](Vim.html) |
+| **Vim** (vim-marked plug-in) | [Vim](Vim.html) |
 | **VS-code** (openen in Marked extensie) | [VS Code](VS_Code.html) |
 | **VoodooPad** | [VoodooPad](VoodooPad.html) |
 | **Xcode-speeltuinen** | [Xcode Playgrounds](Xcode_Playgrounds.html) |

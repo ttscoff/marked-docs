@@ -16,4 +16,4 @@ Return ({% kbd return %}) szünetelteti vagy folytatja a görgetést.
 
 Nyomja meg ismét a {% kbd s %} gombot, vagy az Escape gombot az automatikus görgetés módból való kilépéshez.
 
-Ha a Marked mint telepromptert használja, szkriptelt szüneteket adhat hozzá a Markdown forráshoz – lásd az [Autoscroll pauses](Special_Syntax.html#pauses) részt a [Megjelölt speciális szintaxis](Special_Syntax.html) alatt.
+Ha a Marked mint telepromptert használja, szkriptelt szüneteket adhat hozzá a Markdown forráshoz – lásd az [Autoscroll pauses](Special_Syntax.html#pauses) részt a [Marked speciális szintaxis](Special_Syntax.html) alatt.

@@ -3,7 +3,7 @@
 #<%= @title %>
 
 
-Contrassegnato ti dà il pieno controllo con regole personalizzate, testo
+Marked ti dà il pieno controllo con regole personalizzate, testo
 trasformazioni e la possibilità di eseguire i propri comandi o eseguire
 diversi processori in base alle proprietà dei file corrispondenti.
 
@@ -126,7 +126,7 @@ Quando una regola selezionata include **Abilitato manualmente**, a
 Il campo **Scorciatoia trigger** viene visualizzato accanto a **Aggiungi manualmente
 Abilitato**. Fare clic sul registratore, quindi premere il tasto
 combinazione che desideri. Questa scorciatoia attiva/disattiva la regola per il file
-Anteprima contrassegnata in primo piano (abilita se disattivata, disattiva se attivata). Il
+Anteprima di Marked in primo piano (abilita se disattivata, disattiva se attivata). Il
 il collegamento viene memorizzato con la regola e persiste tra i lanci.
 Cancella il campo per rimuovere il collegamento.
 
@@ -253,7 +253,7 @@ Inserisci file
 
 Inserisci testo
 : fornisce un editor popup con il quale è possibile incorporare il testo direttamente nell'azione. Le opzioni di posizionamento sono le stesse di _Inserisci file_.
-: utilizzare `[%key]` ovunque nel testo inserito per estrarre valori dai metadati del documento, dalle variabili di ambiente o dal contesto contrassegnato (ad esempio `[%author]`, `[%MARKED_PATH]`). Funziona indipendentemente dal processore utilizzato, quindi non è necessario MultiMarkdown per la sostituzione dei metadati. Sono inclusi i valori di azioni precedenti nella stessa regola (come **Imposta metadati**) o di una regola precedente. Le chiavi non corrispondenti vengono sostituite con una stringa vuota.
+: utilizzare `[%key]` ovunque nel testo inserito per estrarre valori dai metadati del documento, dalle variabili di ambiente o dal contesto di Marked (ad esempio `[%author]`, `[%MARKED_PATH]`). Funziona indipendentemente dal processore utilizzato, quindi non è necessario MultiMarkdown per la sostituzione dei metadati. Sono inclusi i valori di azioni precedenti nella stessa regola (come **Imposta metadati**) o di una regola precedente. Le chiavi non corrispondenti vengono sostituite con una stringa vuota.
 
 Inserisci il file CSS
 : inserisce un file CSS selezionato nel documento. Questo verrà caricato dopo qualsiasi selezione di stile e può essere utilizzato per sovrascrivere gli stili esistenti o aggiungerne di nuovi.
@@ -399,7 +399,7 @@ fuori a STDOUT.
 
 ## Bypassando dinamicamente i processori personalizzati [dynamically-bypassing-custom-processors]
 
-Se un processore personalizzato restituisce "NOCUSTOM" su STDOUT, contrassegnato
+Se un processore personalizzato restituisce "NOCUSTOM" su STDOUT, Marked
 terminerà il processore personalizzato e tornerà al file
 processore interno predefinito. Ciò ti consente di creare un file
 processore personalizzato che può decidere se è necessario o meno
@@ -430,7 +430,7 @@ disponibile per l'uso negli script di shell:
 : la posizione (directory di base) del file di lavoro principale (la cartella del testo di lavoro, Scrivener o file indice).
 
 **PERCORSO**
-: Contrassegnato imposta un percorso che include le cartelle eseguibili predefinite e aggiunge la directory nel `MARKED_ORIGIN` sopra. I valori predefiniti sono: `/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin`. Puoi aggiungerne uno tuo impostando la variabile PATH secondo necessità e aggiungendo o sovrascrivendo il percorso di Marked (ad esempio `PATH=/usr/local/yourfolder:$PATH`).
+: Marked imposta un percorso che include le cartelle eseguibili predefinite e aggiunge la directory nel `MARKED_ORIGIN` sopra. I valori predefiniti sono: `/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin`. Puoi aggiungerne uno tuo impostando la variabile PATH secondo necessità e aggiungendo o sovrascrivendo il percorso di Marked (ad esempio `PATH=/usr/local/yourfolder:$PATH`).
 
 **CASA**
 : la directory home dell'utente che ha effettuato l'accesso. Python e altri script che si basano sull'impostazione della variabile HOME lo rileveranno automaticamente, ma è disponibile per altri usi nei tuoi script.
@@ -561,7 +561,7 @@ barra degli strumenti destra dell'anteprima.
 ### Preprocessore [preprocessor]
 
 Se imposti le regole del preprocessore, queste vengono eseguite dopo Marked
-gestisce qualsiasi attività specifica di Mark, come l'inclusione di attività esterne
+gestisce qualsiasi attività specifica di Marked, come l'inclusione di attività esterne
 documenti e codice, ma prima di eseguire il processore
 (interno o personalizzato). Questo ti dà la possibilità di eseguire il rendering
 variabili del modello personalizzato, gestire le sostituzioni o iniettare
@@ -594,8 +594,8 @@ o "sì" disabiliterà il pre/processore personalizzato.
 
 Utilizzo di esempio:
 
-    Processore personalizzato: vero
-    Preprocessore personalizzato: falso
+    Custom Processor: true
+    Custom Preprocessor: false
 
 Come notato nel [Per-Document
 Impostazioni](Per-Document_Settings.html#hidingmeta) pagina, you
@@ -604,8 +604,8 @@ da GitHub e altri processori che non lo rimuovono
 dall'uscita:
 
     <!--
-    Processore personalizzato: vero
-    Preprocessore personalizzato: vero
+    Custom Processor: true
+    Custom Preprocessor: true
     -->
 
 ## Utilizzo di un processore Markdown alternativo [using-an-alternative-markdown-processor]
@@ -629,7 +629,7 @@ ad es. `-o - -` spesso segnala l'ingresso da STDIN, l'uscita a
 STDOUT. Consulta la documentazione del tuo processore per i dettagli.
 
 Ho testato la funzionalità Processore personalizzato con Pandoc,
-Kramdown, contrassegnato (sconto), MultiMarkdown 6, Maruku e
+Kramdown, marked (discount), MultiMarkdown 6, Maruku e
 vari altri gusti.
 
 ### Una nota su Pandoc e Sandboxing [a-note-about-pandoc-and-sandboxing]
@@ -638,7 +638,7 @@ Pandoc (e alcuni altri strumenti da riga di comando) non verranno eseguiti
 la versione Mac App Store (sandbox) di Marked.
 Se hai bisogno di eseguire Pandoc, usa **Aiuto->Crossgrade** per ottenere un file
 licenza gratuita per la versione diretta (Paddle). Questo è vero
-di qualsiasi processore che riscontra problemi di sandboxing: se contrassegnato
+di qualsiasi processore che riscontra problemi di sandboxing: se Marked
 non è possibile eseguirlo a causa di problemi di autorizzazioni MAS, lo farà
 offrire i passaggi per eseguire il crossgrade. Se riscontri problemi
 e questo non sta accadendo, contattami tramite il
@@ -686,7 +686,7 @@ utilizzando argomenti di passaggio in Marked.
 ## Utilizzo dei tessuti [using-textile]
 
 Alcune persone hanno chiesto come far funzionare il settore tessile
-Contrassegnato. È necessario avere a disposizione un convertitore tessile
+Marked. È necessario avere a disposizione un convertitore tessile
 la riga di comando. Ci sono alcune opzioni, incluso Pandoc
 (vedi sopra), ma se non hai già installato Pandoc,
 altre due opzioni sono RedCloth per Ruby e Textile per Perl

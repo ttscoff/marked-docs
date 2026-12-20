@@ -58,7 +58,7 @@ Validar URLs automaticamente na atualização
 ### Role para editar [scroll-to-edit]
 
 Role para editar
-: Ao atualizar a visualização, Marcado pode determinar o primeiro ponto onde o documento foi alterado e rolar automaticamente até ele. Isso mantém a visualização sincronizada com sua localização atual no documento que você está editando. O marcador de edição mais recente é a primeira diferença no documento desde a última atualização. Ativar "Ordem reversa de comparação" considerará a última diferença no documento (de cima para baixo) como a edição mais recente.
+: Ao atualizar a visualização, Marked pode determinar o primeiro ponto onde o documento foi alterado e rolar automaticamente até ele. Isso mantém a visualização sincronizada com sua localização atual no documento que você está editando. O marcador de edição mais recente é a primeira diferença no documento desde a última atualização. Ativar "Ordem reversa de comparação" considerará a última diferença no documento (de cima para baixo) como a edição mais recente.
 
 Mostrar todos os marcadores de comparação
 : Se estiver habilitado, todas as diferenças entre a última atualização e o conteúdo atual serão destacadas na medianiz. Você pode navegar pelas edições, rolando-as até o meio da visualização, usando <kbd>e</kbd> (avançar) e {% kbd shift E %} (retroceder).
@@ -96,4 +96,4 @@ Configuração do sistema de correspondência
 : alterne o modo escuro automaticamente quando o modo escuro do macOS estiver ativado ou desativado em todo o sistema.
 
 Mostrar caminho completo no título da janela
-: Quando ativado, Marcado exibirá o caminho completo para o documento atual no título da janela.
+: Quando ativado, Marked exibirá o caminho completo para o documento atual no título da janela.

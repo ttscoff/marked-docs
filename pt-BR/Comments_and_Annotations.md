@@ -2,11 +2,11 @@
 
 # <%= @title %>
 
-Marcado possui tratamento especial para comentários e anotações.
+Marked possui tratamento especial para comentários e anotações.
 
 ## Fontes de anotação [annotation-sources]
 
-Marcado reconhece comentários vindos de:
+Marked reconhece comentários vindos de:
 
 - Notas de rodapé de redução
 - Comentários do CriticMarkup

@@ -9,7 +9,7 @@ A [MarsEdit][me] a bejegyzéseket az adatbázisában tárolja, nem laza fájlké
 Válassza a {% appmenu File, New, MarsEdit Preview %} lehetőséget. A Marked megkéri az AppleScriptet, hogy olvassa el a **elülső bejegyzést a MarsEditben** (a Red Sweater közvetlen, Mac App Store, Setapp és MarsEdit 4/5 csomagazonosítóit felismeri). Munka közben tartsa a MarsEdit futásban nyitott dokumentummal.
 
 - **Kézi frissítés:** mentse a Marked előnézetéből, ha frissítést szeretne kényszeríteni.
-- **Automatikus frissítések:** lehetővé teszi a megtekintést, így minden MarsEdit automatikus mentése a Megjelölve frissül.
+- **Automatikus frissítések:** lehetővé teszi a megtekintést, így minden MarsEdit automatikus mentése a Marked frissül.
 
 Ha nincs elérhető bejegyzés, a Marked egy rövid hibát jelenít meg az előnézetben az elavult szöveg helyett.
 
@@ -21,7 +21,7 @@ A MarsEdit **extended** mezőjének tartalma a Marked előnézetében és forrá
 
 A MarsEdit címkéi és kategóriái a MultiMarkdown metaadatblokknak vannak kitéve. A MultiMarkdown processzorral ({% prefspane Processor %}) például hivatkozhat rájuk:
 
-    Címkézve: [%tags]
-    Közzétéve: [%categories]
+    Tagged: [%tags]
+    Posted In: [%categories]
 
 [me]: https://www.red-sweater.com/marsedit/

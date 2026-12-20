@@ -35,7 +35,7 @@ Marked recibe el HTML de la selección actual y lo convierte en Markdown.
 Haga clic en **Seleccionar sección** para ingresar al “modo de selección de sección”:
 
 - Pase el cursor sobre la página para resaltar los elementos del bloque que puede seleccionar.
-- Haga clic en un bloque para enviarlo inmediatamente a Marcado (envío único).
+- Haga clic en un bloque para enviarlo inmediatamente a Marked (envío único).
 - Cmd y haga clic en bloques para seleccionar varios bloques (Cmd y haga clic nuevamente para eliminar un bloque).
 - Presione Retorno para enviar los bloques seleccionados actualmente.
 - Presione Esc para cancelar el modo de selección de sección.

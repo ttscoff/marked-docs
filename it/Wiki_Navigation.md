@@ -10,7 +10,7 @@ Per utilizzare il collegamento wiki, abilita **Converti `[[wiki links]]`** in {%
 
 Per una migliore esperienza, imposta **"I collegamenti ai file di testo dovrebbero aprirsi in:"** su *"la finestra corrente"* in {% prefspane Apps %}. Ciò garantisce che la navigazione sembri naturale e che la storia venga preservata.
 
-Se **Evidenzia errori di sintassi Markdown** è abilitato in {% prefspane Proofing %}, la sintassi `[[wiki link]]` che non corrisponde a un nome file nella directory corrente verrà evidenziata in rosso per indicare che un file di riferimento non esiste. Queste evidenziazioni verranno aggiornate man mano che i file vengono aggiunti, ma solo dopo che il file corrente viene salvato o ricaricato. Facendo clic sul collegamento di un file mancante evidenziato verrà proposta la creazione di un nuovo file, aggiungendo l'estensione predefinita, se necessario. Il nuovo file vuoto verrà aperto in Contrassegnato e, se Modifica nuovi documenti è abilitato, il tuo editor verrà aperto con il nuovo file.
+Se **Evidenzia errori di sintassi Markdown** è abilitato in {% prefspane Proofing %}, la sintassi `[[wiki link]]` che non corrisponde a un nome file nella directory corrente verrà evidenziata in rosso per indicare che un file di riferimento non esiste. Queste evidenziazioni verranno aggiornate man mano che i file vengono aggiunti, ma solo dopo che il file corrente viene salvato o ricaricato. Facendo clic sul collegamento di un file mancante evidenziato verrà proposta la creazione di un nuovo file, aggiungendo l'estensione predefinita, se necessario. Il nuovo file vuoto verrà aperto in Marked e, se Modifica nuovi documenti è abilitato, il tuo editor verrà aperto con il nuovo file.
 
 ## Come funzionano i collegamenti Wiki [how-wiki-links-work]
 

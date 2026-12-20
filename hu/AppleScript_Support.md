@@ -8,11 +8,11 @@ Az URL-alapú automatizáláshoz (shell szkriptek, `open` parancsok és visszah�
 
 ## A szótár megtekintése [viewing-the-dictionary]
 
-A **Script Editor** programban válassza a **Fájl → Szótár megnyitása…** lehetőséget, és válassza a Megjelölt lehetőséget. A szótár felsorolja az **alkalmazás**, **dokumentum** és **ablak** objektumok parancsait, valamint a Marked suite exportparancsait.
+A **Script Editor** programban válassza a **Fájl → Szótár megnyitása…** lehetőséget, és válassza a Marked lehetőséget. A szótár felsorolja az **alkalmazás**, **dokumentum** és **ablak** objektumok parancsait, valamint a Marked suite exportparancsait.
 
 MacOS rendszeren a **Script Editor** segítségével böngészhet a szkriptdefiníciók között.
 
-## Célzás megjelölve [targeting-marked]
+## A Marked célzása [targeting-marked]
 
 A szabványos telepítéshez:
 
@@ -94,7 +94,7 @@ Ezek a parancsok az **alkalmazás** objektumra vonatkoznak (nem egy adott dokume
 | --- | --- |
 | `open streaming preview` | Nyisson meg egy [streaming vágólap előnézete](Streaming_Preview.html) ablakot. |
 | `preview clipboard` | Nyissa meg a [vágólap előnézetét](Opening_Files.html) az aktuális vágólap tartalmából (ugyanaz, mint a {% appmenu File, New, Clipboard Preview ({{shift}}{{cmd}}V) %}). |
-| `close all` | Zárja be az összes megnyitott előnézeti dokumentumot (nincs mentési felszólítás; A Megjelölt nem szerkeszti a forrásfájlokat). |
+| `close all` | Zárja be az összes megnyitott előnézeti dokumentumot (nincs mentési felszólítás; A Marked nem szerkeszti a forrásfájlokat). |
 | `get available processors` | Processzornevek listázása: `MultiMarkdown`, `Discount`, `CommonMark (GFM)`, `Kramdown`. |
 | `get preview style names` | Az engedélyezett előnézeti stílus megjelenítési nevek listázása. |
 | `get_available_formats` | A támogatott `convert_to` formátumnevek listája. |
@@ -288,8 +288,8 @@ end tell
 ### Exportálási útvonalak és homokozó [export-paths-and-sandboxing]
 
 - Használjon teljes POSIX elérési utat a célfájlhoz.
-- A Megjelölt képes közbenső mappákat létrehozni, ha az exportálási útvonal **a megnyitott dokumentum mappájában** belül van (például a `.../MyProject/build/output.pdf` címre exportál a `.../MyProject/chapter.md` előnézete közben).
-- A dokumentum mappáján kívülre történő exportáláshoz írható elérési út szükséges, amelyhez a Megjelölt hozzáférhet (mentett dokumentum helye, biztonsági hatókörű könyvjelzők vagy a Megnyitás párbeszédpaneleken megadott mappák). Ha az elérési út nem írható, a parancs az exportálás megkezdése előtt hibát ad vissza.
+- A Marked képes közbenső mappákat létrehozni, ha az exportálási útvonal **a megnyitott dokumentum mappájában** belül van (például a `.../MyProject/build/output.pdf` címre exportál a `.../MyProject/chapter.md` előnézete közben).
+- A dokumentum mappáján kívülre történő exportáláshoz írható elérési út szükséges, amelyhez a Marked hozzáférhet (mentett dokumentum helye, biztonsági hatókörű könyvjelzők vagy a Megnyitás párbeszédpaneleken megadott mappák). Ha az elérési út nem írható, a parancs az exportálás megkezdése előtt hibát ad vissza.
 
 ## `with` opciók (tulajdonságrekord) [with-options-properties-record]
 

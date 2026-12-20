@@ -22,9 +22,9 @@ Az AppleScript integráció azt is lehetővé teszi, hogy az olyan alkalmazások
 
 ## URL-kezelő [url-handler]
 
-A [Megjelölt URL-kezelő][urlhandler] kiterjedt integrációt tesz lehetővé egyszerűen az URL-ek meghívásával, akár AppleScriptből, akár egy héjszkriptben található alap `open` paranccsal.
+A [Marked URL-kezelő][urlhandler] kiterjedt integrációt tesz lehetővé egyszerűen az URL-ek meghívásával, akár AppleScriptből, akár egy héjszkriptben található alap `open` paranccsal.
 
-## Megjelölt bónuszcsomag [marked-bonus-pack]
+## Marked bónuszcsomag [marked-bonus-pack]
 
 A Marked Bonus Pack szkriptek, parancsok és szolgáltatások gyűjteménye. Néhányan több szerkesztővel dolgoznak, vannak, amelyek bizonyos szerkesztőkre vonatkoznak. A Szolgáltatások általában minden olyan szerkesztővel működnek, amely rendelkezik a szükséges képességekkel. A többiek mappákba vannak rendezve az alkalmazás alapján, amellyel dolgoznak.
 

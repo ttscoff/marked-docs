@@ -89,7 +89,7 @@ Az egyes fejlécszínek (H1–H6) külön beállíthatók – a **Reset** segít
 
 ### Sötét mód [dark-mode]
 
-Kapcsolja be a **Sötét mód** lehetőséget a sötét mód színeinek előnézetéhez és konfigurálásához. Ha engedélyezve van, külön színvezérlők jelennek meg a sötét mód változataihoz. A sötét mód stílusai akkor érvényesek, ha a `.inverted` be van állítva a törzselemen a Megjelölve.
+Kapcsolja be a **Sötét mód** lehetőséget a sötét mód színeinek előnézetéhez és konfigurálásához. Ha engedélyezve van, külön színvezérlők jelennek meg a sötét mód változataihoz. A sötét mód stílusai akkor érvényesek, ha a `.inverted` be van állítva a törzselemen a Markedben.
 
 A **Színek létrehozása** használatával automatikusan létrehozhat egy sötét mód palettát a világos mód színei alapján.
 
@@ -218,9 +218,9 @@ Kattintson a **CSS megtekintése** lehetőségre a teljes generált CSS megtekin
 
 Kattintson a **CSS mentése** lehetőségre stílusának CSS-fájlként való letöltéséhez. A letöltés előtt meg kell adnia a metaadatokat (cím, szerző, leírás).
 
-### Hozzáadás a megjelöltekhez [add-to-marked]
+### Hozzáadás a Markedhez [add-to-marked]
 
-Kattintson a **Hozzáadás a megjelölthez** lehetőségre, hogy közvetlenül hozzáadja a stílust a Megjelölt telepítéshez. Ehhez a Markednek futnia kell, és megnyílik egy párbeszédpanel a stílusnév és a szerzői adatok megerősítéséhez.
+Kattintson a **Hozzáadás a Markedhez** lehetőségre, hogy közvetlenül hozzáadja a stílust a Marked telepítéshez. Ehhez a Markednek futnia kell, és megnyílik egy párbeszédpanel a stílusnév és a szerzői adatok megerősítéséhez.
 
 ### Stílus megosztása [share-style]
 

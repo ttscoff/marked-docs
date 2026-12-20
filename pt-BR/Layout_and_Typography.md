@@ -2,17 +2,17 @@
 
 # <%= @title %>
 
-Marcado fornece padrões para melhorar a tipografia e o layout de exportação, além de oferecer controle finito sobre as opções se você precisar de mais personalização.
+Marked fornece padrões para melhorar a tipografia e o layout de exportação, além de oferecer controle finito sobre as opções se você precisar de mais personalização.
 
 ## Tipografia [typography]
 
 ### Hifenização e viúvas [hyphenation-and-widows]
 
-A opção _Hifenização automática em parágrafos_ permite que Marcado determine onde uma linha seria melhor hifenizada para melhorar o "trapo" de um parágrafo. Isso é mais útil ao usar um estilo com alinhamento justificado, mas também pode melhorar o fluxo de leitura em parágrafos mais longos.
+A opção _Hifenização automática em parágrafos_ permite que Marked determine onde uma linha seria melhor hifenizada para melhorar o "trapo" de um parágrafo. Isso é mais útil ao usar um estilo com alinhamento justificado, mas também pode melhorar o fluxo de leitura em parágrafos mais longos.
 
 A opção _Evitar viúvas em títulos e parágrafos_, se habilitada, forçará quebras em títulos e parágrafos para evitar que palavras curtas e únicas terminem sozinhas em uma linha.
 
-Marcado conecta automaticamente os títulos ao seguinte elemento, para evitar títulos órfãos ao exportar para um formato paginado (PDF, impressão).
+Marked conecta automaticamente os títulos ao seguinte elemento, para evitar títulos órfãos ao exportar para um formato paginado (PDF, impressão).
 
 ### Sinais de pontuação [punctuation-marks]
 
@@ -45,4 +45,4 @@ _Permitir que os temas envolvam o texto dentro dos blocos de código_ permite qu
 
 ## Trabalhando em tela cheia [working-full-screen]
 
-Ao usar Marcado no modo de tela inteira (Control-Command-F), você pode limitar a largura do texto exibido para criar uma coluna centralizada de conteúdo legível. A caixa de seleção _Limitar largura do texto na visualização_ ativará um controle deslizante com o qual você pode definir a largura máxima do conteúdo exibido. Isso também afeta a exibição em tela não cheia.
+Ao usar Marked no modo de tela inteira (Control-Command-F), você pode limitar a largura do texto exibido para criar uma coluna centralizada de conteúdo legível. A caixa de seleção _Limitar largura do texto na visualização_ ativará um controle deslizante com o qual você pode definir a largura máxima do conteúdo exibido. Isso também afeta a exibição em tela não cheia.

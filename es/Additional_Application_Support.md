@@ -19,7 +19,7 @@ Comience con [Vista previa de Live Markdown en Mac](Live_Markdown_Preview_on_Mac
 | **FerventMind** mapas `.fvmd` | [FerventMind](FerventMind.html) |
 | **Visualización de carpetas** (nvALT, nvUltra, etc.) | [Visualización de carpetas](Folder_Watching.html) |
 | **Tierras Altas** | [Tierras Altas](Highland.html) |
-| **Marca de gancho** Resolución de URL | [Marca de gancho](Hookmark.html) |
+| **Hookmark** Resolución de URL | [Hookmark](Hookmark.html) |
 | **iA escritor** | [iA Writer](iA_Writer.html) |
 | **iThoughtsX** `.itmz` mapas | [iThoughtsX](iThoughtsX.html) |
 | **MarsEdit** vista previa en vivo | [MarteEditar](MarsEdit.html) |
@@ -37,8 +37,8 @@ Comience con [Vista previa de Live Markdown en Mac](Live_Markdown_Preview_on_Mac
 | **Tree Outliner** `.treeoutline` | [Tree Outliner](Tree_Outliner.html) |
 | **Traverse** (Stream to Marked) | [Traverse](Traverse.html) |
 | **Ulises** flujo de trabajo de exportación | [Ulises](Ulysses.html) |
-| **Vim** (complemento marcado con vim) | [Vim](Vim.html) |
-| **Código VS** (Abrir en extensión marcada) | [Código VS](VS_Code.html) |
+| **Vim** (complemento vim-marked) | [Vim](Vim.html) |
+| **Código VS** (extensión Abrir en Marked) | [Código VS](VS_Code.html) |
 | **VudúPad** | [VoodooPad](VoodooPad.html) |
 | **Patios de juegos Xcode** | [Parques infantiles de Xcode](Xcode_Playgrounds.html) |
 
@@ -62,7 +62,7 @@ Bear, Curio, Drafts, The Archive, Traverse, nvALT, nvUltra y varios otros editor
 
 ## Guiones y paquete de bonificación [scripts-and-bonus-pack]
 
-Las automatizaciones para BBEdit, TextMate, DEVONthink, Emacs, Vim y más se envían con el [Paquete de bonificación marcado][bonificación]. Instale o adapte esos scripts cuando desee macros de barra de menú o editor más allá de las integraciones enumeradas anteriormente.
+Las automatizaciones para BBEdit, TextMate, DEVONthink, Emacs, Vim y más se envían con el [Paquete de bonificación de Marked][bonificación]. Instale o adapte esos scripts cuando desee macros de barra de menú o editor más allá de las integraciones enumeradas anteriormente.
 
 
 [appsettings]: images/screenshots/preferences-Apps.jpg @2x width=689px height=1031px class=preferencepane

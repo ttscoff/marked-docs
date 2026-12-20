@@ -6,7 +6,7 @@
 
 ## Urso/Obsidiana ## [bearobsidian]
 
-Marcado oferece suporte a textos explicativos com a sintaxe usada por Obsidian e Bear, que é uma citação em bloco especialmente formatada:
+Marked oferece suporte a textos explicativos com a sintaxe usada por Obsidian e Bear, que é uma citação em bloco especialmente formatada:
 
 	> [!NOTE] Título da nota
 	> Texto adicional
@@ -31,7 +31,7 @@ Isso criará blocos especialmente formatados.
 
 Você pode usar `+` ou `-` para tornar o texto explicativo recolhível. Um sinal de mais (`+`) significa que o texto explicativo pode ser recolhido, mas o padrão é aberto. Um sinal de menos (`-`) significa que o texto explicativo pode ser recolhido, mas o padrão é fechado.
 
-  ![Chamadas marcadas][chatas]
+  ![Chamadas no Marked][chatas]
 
 [callouts]: images/callouts-800.jpg @2x width=800
 
@@ -128,7 +128,7 @@ O [Teleprompter](Teleprompter.html) rola a visualização para você. Quando voc
 <!--PAUSE:X-->
 ```
 
-Onde `X` é o número de segundos durante os quais Marcado deve pausar. Portanto, inserir `<!--PAUSE:15-->` proporcionaria uma pausa de 15 segundos quando esse ponto do documento atingir o meio da tela.
+Onde `X` é o número de segundos durante os quais Marked deve pausar. Portanto, inserir `<!--PAUSE:15-->` proporcionaria uma pausa de 15 segundos quando esse ponto do documento atingir o meio da tela.
 
 ## Arquivo inclui [file-includes]
 
@@ -148,7 +148,7 @@ Consulte ["Documentos com vários arquivos"][ext] para obter mais informações.
 
 ## Incluindo código [includingcode]
 
-Marcado pode incluir arquivos externos como código usando uma sintaxe semelhante ao arquivo inclui acima:
+Marked pode incluir arquivos externos como código usando uma sintaxe semelhante ao arquivo inclui acima:
 
 	<<(pasta/nome do arquivo)
 

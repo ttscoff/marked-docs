@@ -11,7 +11,7 @@ Opções em {% prefspane Processor %}:
 ### Processe Markdown com [process-markdown-with]
 
 Processe Markdown com
-: O processador CommonMark é preferido para usuários do GitHub, MultiMarkdown é ideal para escritores e Discount e Kramdown têm finalidades especializadas. **Apex (beta)** cobre os recursos pelos quais as pessoas costumam escolher CommonMark, GitHub Flavored Markdown, MultiMarkdown ou Kramdown. Consulte [Apex (beta)](Apex.html). Marcado compensa algumas diferenças entre sintaxe. Consulte __Help->Referência de Markdown__ para obter informações adicionais.
+: O processador CommonMark é preferido para usuários do GitHub, MultiMarkdown é ideal para escritores e Discount e Kramdown têm finalidades especializadas. **Apex (beta)** cobre os recursos pelos quais as pessoas costumam escolher CommonMark, GitHub Flavored Markdown, MultiMarkdown ou Kramdown. Consulte [Apex (beta)](Apex.html). Marked compensa algumas diferenças entre sintaxe. Consulte __Help->Referência de Markdown__ para obter informações adicionais.
 
 Opções do Apex
 : Quando **Apex (beta)** é o processador padrão, clique em **Configurar Apex** para definir sintaxe, arquivos de citação e opções de índice. Consulte [Configuração do Apex](Apex_Configuration.html).
@@ -41,7 +41,7 @@ Manter quebras de linha em parágrafos
 : Respeite as quebras de linha no texto do parágrafo, substituindo por quebras rígidas em vez de concatenar com a linha anterior.
 
 Renderizar caixas de seleção GitHub
-: Renderize `- [ ]` e `- [x]` para criar caixas de seleção em listas. As caixas de seleção são renderizadas para visualização, mas não funcionam em Marcado.
+: Renderize `- [ ]` e `- [x]` para criar caixas de seleção em listas. As caixas de seleção são renderizadas para visualização, mas não funcionam em Marked.
 
 Renderizar GitHub :emoji:
 : Renderize códigos de acesso `:name:` como emoji estilo GitHub na visualização.

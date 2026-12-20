@@ -2,7 +2,7 @@
 
 # <%= @title %>
 
-Qualquer exportação de esboço OPML [OmniOutliner][oo] pode ser arrastada para Marked assim como Markdown. Marcado converte o esboço em títulos Markdown legíveis e listas aninhadas com base na estrutura OmniOutliner (ou OPML genérico).
+Qualquer exportação de esboço OPML [OmniOutliner][oo] pode ser arrastada para Marked assim como Markdown. Marked converte o esboço em títulos Markdown legíveis e listas aninhadas com base na estrutura OmniOutliner (ou OPML genérico).
 
 Em {% prefspane Preview %}, opções separadas controlam a **incorporação de contornos OPML** e **pacotes OmniOutliner (.ooutline)** como **mapas mentais de sereia** versus uma lista Markdown aninhada direta quando você prefere a visualização de diagrama.
 

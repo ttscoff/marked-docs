@@ -2,7 +2,7 @@
 
 # <%= @title %>
 
-マークは多くのエディターやライティング アプリで動作します。このページでは、共有 **設定**、**クリップボード プレビュー**、**ストリーミング プレビュー**へのポインター、およびスクリプト リソースについて説明します。人気のあるアプリの詳細なガイドは、それぞれのヘルプ トピックに記載されています (サイドバーの **サポートされているアプリ** セクションを参照してください)。
+Marked は多くのエディターやライティング アプリで動作します。このページでは、共有 **設定**、**クリップボード プレビュー**、**ストリーミング プレビュー**へのポインター、およびスクリプト リソースについて説明します。人気のあるアプリの詳細なガイドは、それぞれのヘルプ トピックに記載されています (サイドバーの **サポートされているアプリ** セクションを参照してください)。
 
 ## アプリごとのガイド [per-app-guides]
 
@@ -18,7 +18,7 @@
 | **FerventMind** `.fvmd` マップ | [FerventMind](FerventMind.html) |
 | **フォルダー監視** (nvALT、nvUltra など) | [フォルダーウォッチング](Folder_Watching.html) |
 | **ハイランド** | 【ハイランド】(Highland.html) |
-| **フックマーク** URL 解決 | [フックマーク](Hookmark.html) |
+| **Hookmark** URL 解決 | [Hookmark](Hookmark.html) |
 | **iA ライター** | [iAライター](iA_Writer.html) |
 | **iThoughtsX** `.itmz` マップ | [iThoughtsX](iThoughtsX.html) |
 | **MarsEdit** ライブ プレビュー | [マーズ編集](MarsEdit.html) |
@@ -35,8 +35,8 @@
 | **Tree Outliner** `.treeoutline` | [Tree Outliner](Tree_Outliner.html) |
 | **Traverse**（Stream to Marked） | [Traverse](Traverse.html) |
 | **Ulysses** エクスポート ワークフロー | [ユリシーズ](Ulysses.html) |
-| **Vim** (vim マークのプラグイン) | [ヴィム](Vim.html) |
-| **VS Code** (マークされた拡張機能で開く) | 【VSコード】(VS_Code.html) |
+| **Vim** (vim-marked プラグイン) | [ヴィム](Vim.html) |
+| **VS Code** (Marked で開く拡張機能) | 【VSコード】(VS_Code.html) |
 | **ヴードゥーパッド** | [ヴードゥーパッド](VoodooPad.html) |
 | **Xcode プレイグラウンド** | [Xcode プレイグラウンド](Xcode_Playgrounds.html) |
 
@@ -60,7 +60,7 @@ Bear、Curio、Drafts、The Archive、Traverse、nvALT、nvUltra、およびそ�
 
 ## スクリプトとボーナス パック [scripts-and-bonus-pack]
 
-BBEdit、TextMate、DEVONthink、Emacs、Vim などのオートメーションには、[マーク付きボーナス パック][ボーナス] が同梱されています。上記の統合を超えてメニュー バーまたはエディタ マクロが必要な場合は、これらのスクリプトをインストールまたは調整します。
+BBEdit、TextMate、DEVONthink、Emacs、Vim などのオートメーションには、[Marked ボーナス パック][ボーナス] が同梱されています。上記の統合を超えてメニュー バーまたはエディタ マクロが必要な場合は、これらのスクリプトをインストールまたは調整します。
 
 
 [appsettings]: images/screenshots/preferences-Apps.jpg @2x width=689px height=1031px class=preferencepane

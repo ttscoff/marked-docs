@@ -2,9 +2,9 @@
 
 # <%= @title %>
 
-Marcado permite diversas sintaxes diferentes para incluir um arquivo dentro de outro.
+Marked permite diversas sintaxes diferentes para incluir um arquivo dentro de outro.
 
-## Sintaxe marcada [marked-syntax]
+## Sintaxe do Marked [marked-syntax]
 
 Você pode incluir arquivos externos em um único documento de visualização usando a sintaxe especial `<<[path/file]` no início de uma linha. A linha deve ter linhas em branco acima e abaixo dela, e o caminho é considerado relativo ao documento principal, a menos que comece com uma barra (`/`) ou um til (`~`). Barra (diretório raiz) e til (diretório inicial) podem ser usados ​​para definir caminhos absolutos para arquivos. Nenhum caminho é necessário se os arquivos externos estiverem na mesma pasta do documento principal, basta colocar o nome do arquivo (diferenciando maiúsculas de minúsculas e incluindo extensão) entre colchetes.
 
@@ -14,7 +14,7 @@ Você pode usar os cabeçalhos de metadados "Incluir Base" ou "Transcluir Base" 
 
 *Observe que ao visualizar documentos com arquivos incluídos, você pode digitar “I” (shift-i) para ver qual arquivo incluído está na área visível. Pressionar Enter enquanto o caminho do arquivo incluído é exibido abrirá o arquivo incluído no editor padrão.*
 
-Usando este recurso você pode criar documentos/livros grandes usando vários arquivos (por exemplo, um arquivo para cada capítulo) e então especificar a ordem dos documentos em um único arquivo de índice. Não importa como os arquivos são nomeados ou como as pastas são organizadas; o arquivo que você abrir em Marcado será considerado o índice e os arquivos listados dentro dele serão incluídos. Um exemplo de arquivo de índice para um documento de três partes:
+Usando este recurso você pode criar documentos/livros grandes usando vários arquivos (por exemplo, um arquivo para cada capítulo) e então especificar a ordem dos documentos em um único arquivo de índice. Não importa como os arquivos são nomeados ou como as pastas são organizadas; o arquivo que você abrir em Marked será considerado o índice e os arquivos listados dentro dele serão incluídos. Um exemplo de arquivo de índice para um documento de três partes:
 
 Estrutura de pastas:
 
@@ -38,13 +38,13 @@ Estrutura de pastas:
 
 	<<[seções/seção3.md]
 
-Abrir Index.md em Marcado exibirá seu conteúdo com todos os três arquivos incluídos expandidos dentro. Todos os arquivos incluídos serão monitorados em busca de alterações. Ao contrário do documento aberto no Marked, o rastreamento de arquivos incluídos depende do Spotlight para obter atualizações e deve existir em uma pasta indexada pelo Spotlight em seu disco.
+Abrir Index.md em Marked exibirá seu conteúdo com todos os três arquivos incluídos expandidos dentro. Todos os arquivos incluídos serão monitorados em busca de alterações. Ao contrário do documento aberto no Marked, o rastreamento de arquivos incluídos depende do Spotlight para obter atualizações e deve existir em uma pasta indexada pelo Spotlight em seu disco.
 
 Você também pode incluir trechos de código e HTML bruto ou texto usando [variações desta sintaxe](Special_Syntax.html#includingcode).
 
 A exportação HTML final de um documento contendo inclusões terá comentários HTML contendo o caminho relativo do arquivo incluído no início e no final do texto importado.
 
-**Observação:** quanto mais arquivos forem incluídos em um documento, mais lento será o tempo geral de compilação da visualização. Marcado tenta otimizar e armazenar em cache o processo, mas espera alguns atrasos na renderização à medida que o tamanho do documento aumenta.
+**Observação:** quanto mais arquivos forem incluídos em um documento, mais lento será o tempo geral de compilação da visualização. Marked tenta otimizar e armazenar em cache o processo, mas espera alguns atrasos na renderização à medida que o tamanho do documento aumenta.
 
 ## Sintaxe de transclusão de MultiMarkdown [multimarkdown-transclude-syntax]
 
@@ -56,9 +56,9 @@ A sintaxe do código protegido que o MultiMarkdown fornece para incluir arquivos
 
 ## Sintaxe do bloco IA Writer [ia-writer-block-syntax]
 
-Marcado como 2.5.11+ suporta a sintaxe IA Writer [Content Block][ia]. Esta é uma referência que começa com uma barra (`/`) em sua própria linha. Pode ser um exemplo de código, uma imagem, um arquivo markdown ou um arquivo CSV. Tudo será tratado adequadamente com base na extensão do arquivo incluído, e os CSVs serão [convertidos em tabelas Markdown][csv], se possível.
+Marked 2.5.11+ suporta a sintaxe IA Writer [Content Block][ia]. Esta é uma referência que começa com uma barra (`/`) em sua própria linha. Pode ser um exemplo de código, uma imagem, um arquivo markdown ou um arquivo CSV. Tudo será tratado adequadamente com base na extensão do arquivo incluído, e os CSVs serão [convertidos em tabelas Markdown][csv], se possível.
 
-No gravador IA, os arquivos incluídos são trazidos para o contêiner do iCloud e nem sempre exigem caminhos "reais". Em Marcado, a menos que os arquivos incluídos já existam na mesma pasta do arquivo que está sendo visualizado, esta sintaxe deve ser usada com um caminho, absoluto ou relativo. A primeira barra será ignorada, portanto, se for um caminho absoluto, comece com duas barras.
+No gravador IA, os arquivos incluídos são trazidos para o contêiner do iCloud e nem sempre exigem caminhos "reais". Em Marked, a menos que os arquivos incluídos já existam na mesma pasta do arquivo que está sendo visualizado, esta sintaxe deve ser usada com um caminho, absoluto ou relativo. A primeira barra será ignorada, portanto, se for um caminho absoluto, comece com duas barras.
 
 Um snippet de código na mesma pasta do documento que está sendo visualizado:
 
@@ -121,7 +121,7 @@ Exemplo de Leanpub Book.txt:
 
 ###mmd_merge
 
-Para mmd\_merge, Marked exige que a primeira linha seja "#merge" (um gatilho especial marcado para mmd\_merge, tratado como um comentário e ignorado por outros processadores).
+Para mmd\_merge, Marked exige que a primeira linha seja "#merge" (um gatilho especial do Marked para mmd\_merge, tratado como um comentário e ignorado por outros processadores).
 
 [documentação mmd_merge.][mmdm]
 

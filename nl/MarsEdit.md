@@ -19,7 +19,7 @@ De inhoud in het **uitgebreide** veld van MarsEdit wordt in het voorbeeld en de 
 
 De tags en categorieën van MarsEdit worden blootgesteld aan het MultiMarkdown metadatablok. Met de MultiMarkdown processor ({% prefspane Processor %}) kunt u er als volgt naar verwijzen:
 
-Getagd: [%tags]
-    Geplaatst in: [%categorieën]
+Tagged: [%tags]
+    Posted In: [%categories]
 
 [me]: https://www.red-sweater.com/marsedit/

@@ -4,7 +4,7 @@
 
 [DEVONthink](https://www.devontechnologies.com/apps/devonthink) は、AppleScript を使用して、選択した Markdown ファイルを Marked で直接開くことができます。
 
-## 選択したマークダウンをマークで開く [open-selected-markdown-in-marked]
+## 選択したマークダウンを Marked で開く [open-selected-markdown-in-marked]
 
 DEVONthink でこのスクリプトを使用して、現在の選択内容を Marked に送信します。何かが選択されていることを確認し、それが Markdown であることを確認してから、URL エンコードされたファイル パスを指定した `x-marked-3://` を使用してそのファイルを開きます。
 
@@ -69,4 +69,4 @@ end urlEncode
 4. `Open in Marked.scpt` を `Contextual Menu` フォルダーに移動します。
 5. DEVONthink で、ファイルを右クリックし、**スクリプト -> Marked.scpt で開く** を選択します。
 
-I> Marked は、{% prefspane Apps %} で有効になっている場合、`hook://` アセットも解決できます。 [フックマーク](Hookmark.html)を参照してください。
+I> Marked は、{% prefspane Apps %} で有効になっている場合、`hook://` アセットも解決できます。 [Hookmark](Hookmark.html)を参照してください。

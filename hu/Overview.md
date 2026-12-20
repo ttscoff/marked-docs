@@ -6,7 +6,7 @@
 *A dokumentáció legfrissebb verziójához keresse fel az [online verzió][súgót].*
 {% endapponly %}
 
-**Mindenképpen nézze meg a [Megjelölt oktatóvideók] (https://www.youtube.com/playlist?list=PLNoOPRHOBV0ptk_ka386xltm3VyVw6QgZ) növekvő gyűjteményét.**
+**Mindenképpen nézze meg a [Marked oktatóvideók] (https://www.youtube.com/playlist?list=PLNoOPRHOBV0ptk_ka386xltm3VyVw6QgZ) növekvő gyűjteményét.**
 
 ## Mi az a Markdown? [whats-markdown]
 
@@ -21,13 +21,13 @@ A Marked együttműködik a GitHub Flavored Markdown, CommonMark (GFM), Kramdown
 
 A [Markdown Dingus](x-marked-3://dingus) segítségével kísérletezhet a Markdown által támogatott különböző ízekkel.
 
-## Mi van megjelölve? [whats-marked]
+## Mi az a Marked? [whats-marked]
 
 A Marked egy élő Markdown előnézeti alkalmazás macOS-hez --- egy szerkesztő-agnosztikus (Multi)Markdown Preview alkalmazás, amely figyeli a fájl módosításait, és minden mentéskor frissíti az előnézetet. A formázás részleteinek szétválasztása és automatizálása lehetővé teszi, hogy többet összpontosítson az írásra és kevésbé a prezentációra, miközben továbbra is figyelemmel kíséri a végterméket.
 
 A beállítási munkafolyamatokról és a szerkesztő-specifikus gyorsindításokról lásd: [Élő Markdown Preview on Mac](Live_Markdown_Preview_on_Mac.html). A termék rövidebb áttekintéséért látogasson el a [markedapp.com/markdown-preview] oldalra (https://markedapp.com/markdown-preview/).
 
-A Megjelölt bármely helyileg elérhető fájllal működik, beleértve az iCloud dokumentumokat is. Csak húzzon egy szöveges dokumentumot bármelyik szerkesztő eszköztáráról a Megjelölt elemre, és az HTML-előnézetként jeleníti meg, és elkezdi követni a változásokat, és írás közben frissíti az előnézetet. Még [többfájlos dokumentumokat](Multi-File_Documents.html) is le tud fordítani egy alapvető „include” szintaxis használatával, vagy Scrivener, Leanpub és mmd_merge indexformátumokból.
+A Marked bármely helyileg elérhető fájllal működik, beleértve az iCloud dokumentumokat is. Csak húzzon egy szöveges dokumentumot bármelyik szerkesztő eszköztáráról a Marked elemre, és az HTML-előnézetként jeleníti meg, és elkezdi követni a változásokat, és írás közben frissíti az előnézetet. Még [többfájlos dokumentumokat](Multi-File_Documents.html) is le tud fordítani egy alapvető „include” szintaxis használatával, vagy Scrivener, Leanpub és mmd_merge indexformátumokból.
 
 A Marked további funkciókkal rendelkezik, beleértve a szószámot és más dokumentumstatisztikát, képes más alkalmazások felett lebegni, vagy elhalványulni a háttérben, és számos jól kidolgozott stílusban megjelenítheti a munkáit. Nyomtatható vagy PDF, Word dokumentumok, teljes HTML-dokumentumok (stílusok és képek) formájában, vagy HTML-forrás- vagy RTF-adatokat másolhat a vágólapra egy billentyűleütéssel. A Marked rendelkezik egy alapvető AppleScript szótárral és egy [URL-kezelővel](URL_Handler.html) is, amelyek megkönnyítik a munkafolyamatba való integrálását.
 
@@ -40,7 +40,7 @@ A Marked bármely szövegszerkesztőt Markdown-kompatibilis szerkesztővé vált
 * Ha kedvenc szerkesztője nem kínál élő Markdown előnézetet, nyissa meg a dokumentumot, amelyen dolgozik, a Marked alkalmazásban, és úsztassa le az ablakot oldalra a teljes értékű Markdown írási élmény érdekében.
 * Szeret írni vagy blogolni MacVim vagy más terminál alapú szerkesztőben? Most már van egy szinkronizált Markdown előnézete munka közben.
 * A Marked a meglévő Markdown előnézeten felül és azon túlmenően is kínál megjelenítési lehetőségeket, és ehelyett használható teljes szószám és dokumentumstatisztika, írási javaslatok biztosítására, és még a Markdown formázási hibáinak kiemelésére is.
-* A Marked szerkesztő nélkül is használható. Csak húzza a Markdown fájlokat az ikonra az előnézetük megtekintéséhez, kinyomtatásához és PDF, DOC, RTF vagy HTML forráskódba exportáláshoz. A megjelölt **megnyithat `.rtf` és `.rtfd` fájlokat** is forrásdokumentumként ([RTF és RTFD támogatás](RTF_Support.html)).
+* A Marked szerkesztő nélkül is használható. Csak húzza a Markdown fájlokat az ikonra az előnézetük megtekintéséhez, kinyomtatásához és PDF, DOC, RTF vagy HTML forráskódba exportáláshoz. A Marked **megnyithat `.rtf` és `.rtfd` fájlokat** is forrásdokumentumként ([RTF és RTFD támogatás](RTF_Support.html)).
 * Az automatikus mentést végző alkalmazásokban az előnézet minden segítség nélkül lépést tart az írással. Használja bármelyik szerkesztővel... vagy az összes* szerkesztővel.
 * Könyvet írni? A Marked több fájlt is összeállíthat a munkája teljes előnézetéhez, és még a mellékelt fájlok változásait is meg tudja nézni, és minden mentéskor frissíti a fő dokumentumot. Akár egy egész mappát is meg tud nézni a változások miatt, és automatikusan átváltja az előnézetet az éppen frissített fájlra. Ha készen áll, közzéteheti EPUB, DOCX vagy TextBundle formátumban.
 * AI kódoló platformmal dolgozik? Nyisson meg egy tervet vagy dokumentációs mappát a Marked alkalmazásban, és amikor a mappában lévő Markdown fájl megváltozik, a Marked megjeleníti azt, és automatikusan a legutóbbi szerkesztés pontjáig görget. A Marked Sellő diagramokat jelenít meg, és mindenféle kiterjesztett szintaxist képes kezelni. Kövesse nyomon a terveket és a dokumentációt munka közben, anélkül, hogy váltana a fájlok között.

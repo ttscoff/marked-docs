@@ -11,7 +11,7 @@ Egyetlen fájl megnyitása helyett rámutathat a Marked egy teljes mappára, ame
 
 - Tartson külön "tervek" vagy "jegyzetek" mappát a projektben.
 - Konfigurálja a kódoló ügynököt (vagy magát), hogy oda mentse a tervezési dokumentumokat, a feladatok lebontását és az állapotjegyzeteket.
-- Nyissa meg a mappát a Megjelölve.
+- Nyissa meg a mappát a Markedben.
 
 Ha a Marked egy mappát figyel, automatikusan megjeleníti a **legutóbb módosított fájlt**. Amikor az ügynök létrehozza vagy frissíti a Markdown fájlokat -- legyen szó akár friss megvalósítási tervről, akár frissített folyamatnaplóról --- A Marked átvált az új vagy módosított dokumentumra, és azonnal frissíti az előnézetet.
 
@@ -42,13 +42,13 @@ flowchart TD
 ```
 ````
 
-A Megjelölt automatikusan stílusos, interaktív diagrammá alakítja, így vizuális nézetet nyújt az olyan eszközökkel, mint a Cursor, Claude, Copilot és más ügynöki kódolási asszisztensek által létrehozott összetett munkafolyamatokról, adatfolyamokról vagy rendszertervekről.
+A Marked automatikusan stílusos, interaktív diagrammá alakítja, így vizuális nézetet nyújt az olyan eszközökkel, mint a Cursor, Claude, Copilot és más ügynöki kódolási asszisztensek által létrehozott összetett munkafolyamatokról, adatfolyamokról vagy rendszertervekről.
 
 ## Példa ügynöki kódolási munkafolyamatokra [example-agentic-coding-workflows]
 
-- **Kurzor + Megjelölt**: Tartson egy `plans/` vagy `notes/` mappát a tárhelyen, ahol a kurzor lépésről lépésre írja a megvalósítási terveket. Pont az adott mappára jelölve, hogy mindig a legújabb tervet lássa tisztán megjelenítve, amikor elfogadja és alkalmazza a szerkesztéseket a szerkesztőben.
+- **Kurzor + Marked**: Tartson egy `plans/` vagy `notes/` mappát a tárhelyen, ahol a kurzor lépésről lépésre írja a megvalósítási terveket. Irányítsa a Markedet az adott mappára, hogy mindig a legújabb tervet lássa tisztán megjelenítve, amikor elfogadja és alkalmazza a szerkesztéseket a szerkesztőben.
 
-- **Claude + Marked**: A Claude segítségével tervezési dokumentumokat, ADR-eket és átalakítási terveket hozhat létre egy megosztott projektmappában. A Markdown automatikusan megnyitja a legújabb Markdown kimenetet, így élő specifikációként olvashatja és megjegyzésekkel látja el.
+- **Claude + Marked**: A Claude segítségével tervezési dokumentumokat, ADR-eket és átalakítási terveket hozhat létre egy megosztott projektmappában. A Marked automatikusan megnyitja a legújabb Markdown kimenetet, így élő specifikációként olvashatja és megjegyzésekkel látja el.
 
 - **Copilot és más mesterséges intelligencia kódolási asszisztensek + Marked**: Akár GitHub Copilotot, Copilot Workspace-t, ChatGPT-t vagy más, Markdown-t író ügynöki eszközt használ, a kimenetüket egy figyelt mappába mentve mindig naprakész, kiváló minőségű előnézetet kaphat a Marked alkalmazásban.
 

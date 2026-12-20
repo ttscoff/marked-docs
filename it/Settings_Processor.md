@@ -20,7 +20,7 @@ Custom Regole
 : fare clic sul pulsante Regole personalizzate per aprire l'Editor delle regole, in cui è possibile specificare diversi processori e trasformazioni di documenti da eseguire in base ai criteri di corrispondenza. Vedi [Processore personalizzato](Custom_Processor.html) per i dettagli.
 
 Accesso completo al disco
-: fare clic su **Concessione** per concedere a Mark l'autorizzazione a leggere i file all'esterno della sandbox quando si utilizzano processori personalizzati o altre funzionalità che richiedono un accesso ai file più ampio.
+: fare clic su **Concessione** per concedere a Marked l'autorizzazione a leggere i file all'esterno della sandbox quando si utilizzano processori personalizzati o altre funzionalità che richiedono un accesso ai file più ampio.
 
 Per esplorare le differenze tra i processori, dai un'occhiata al [Markdown Dingus](Markdown_Dingus.html).
 

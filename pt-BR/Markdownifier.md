@@ -29,7 +29,7 @@ Para acessar o Markdownifier, abra {% appmenu File, New, Markdownify URL (@~k) %
 1. **Abra o Markdownifier** usando qualquer um dos métodos acima
 2. **Insira um URL** no campo de texto
 3. **Clique em "Automático"** ou pressione `Return` para extrair o conteúdo
-4. O conteúdo extraído será **aberto automaticamente** em um novo documento marcado
+4. O conteúdo extraído será **aberto automaticamente** em um novo documento do Marked
 
 A nova visualização guarda esse Markdown até você salvá-lo. Escolha **Copiar Markdown** ({% kbd shift opt cmd C %}) para colocá-lo na área de transferência. Consulte [Copiar Markdown](Exporting.html#copymarkdown).
 
@@ -149,15 +149,15 @@ Embora o Markdownifier processe um URL por vez, você pode:
 
 - **Enfileirar vários URLs** abrindo o Markdownifier várias vezes
 - **Use a integração de serviços** para processar URLs de outros aplicativos
-- **Copie o conteúdo extraído** e cole em documentos marcados existentes
+- **Copie o conteúdo extraído** e cole em documentos do Marked existentes
 
-### Integração com Marcado [integration-with-marked]
+### Integração com Marked [integration-with-marked]
 
-O conteúdo extraído abre em Marcado com:
+O conteúdo extraído abre em Marked com:
 
 - **Nomeação automática de arquivos** com base no título do artigo
 - **Preservação do URL de origem** nos metadados do documento
-- **Recursos totalmente marcados** para leitura e exportação)
+- **Todos os recursos do Marked** para leitura e exportação)
 
 ## Detalhes Técnicos [technical-details]
 

@@ -2,7 +2,7 @@
 
 # <%= @title %>
 
-A Megjelölt megérti az [Apple DocC](https://www.swift.org/documentation/docc/) dokumentációkatalógusait (`.docc` csomagokat). A katalóguson belül vagy mellett található Markdown előnézetének megtekintésekor a Marked fel tudja oldani a **kiterjesztés nélküli** képhivatkozásokat a katalógus `Resources` mappájában található fájlokra – beleértve a `~dark` és `@2x` változatokat is.
+A Marked megérti az [Apple DocC](https://www.swift.org/documentation/docc/) dokumentációkatalógusait (`.docc` csomagokat). A katalóguson belül vagy mellett található Markdown előnézetének megtekintésekor a Marked fel tudja oldani a **kiterjesztés nélküli** képhivatkozásokat a katalógus `Resources` mappájában található fájlokra – beleértve a `~dark` és `@2x` változatokat is.
 
 A **fájlkiterjesztésű útvonalakat** (`images/icon.png`) használó normál Markdown dokumentumokhoz lásd: [Képváltozatok](Image_Variants.html). Ez a funkció mindenhol működik; A DocC felbontás katalógus-specifikus.
 

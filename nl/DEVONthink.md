@@ -37,8 +37,8 @@ vertel applicatie-ID "DNtp"
 einde vertellen
 
 stel encodedPath in op mijn urlEncode(p)
-stel gemarkeerdURL in op "x-marked-3://" en gecodeerdpad
-open locatie gemarkeerdURL
+stel markedURL in op "x-marked-3://" en gecodeerdpad
+open locatie markedURL
 
 
 op kleine letters Extensie (posixPath)

@@ -17,10 +17,10 @@ YAML e Metadados Pandoc
 
 Remover cabeçalhos de metadados MultiMarkdown
 : se estiver ativado, os metadados do MultiMarkdown na parte superior do documento serão removidos antes da renderização.
-: isso pode ser útil se você estiver usando um processador não MultiMarkdown que, de outra forma, exibiria os metadados no documento renderizado. Os metadados ainda são lidos antes da remoção, portanto a sintaxe específica do Marcado ainda será reconhecida.
+: isso pode ser útil se você estiver usando um processador não MultiMarkdown que, de outra forma, exibiria os metadados no documento renderizado. Os metadados ainda são lidos antes da remoção, portanto a sintaxe específica do Marked ainda será reconhecida.
 
 Imagens hospedadas em cache
-: Marcado não armazena imagens em cache na visualização por padrão, porque observa essas imagens em busca de alterações e as atualiza instantaneamente. Se estiver usando imagens referenciadas por meio de um URL da Web, você poderá ativar o cache dessas imagens para acelerar a renderização em conexões mais lentas.
+: Marked não armazena imagens em cache na visualização por padrão, porque observa essas imagens em busca de alterações e as atualiza instantaneamente. Se estiver usando imagens referenciadas por meio de um URL da Web, você poderá ativar o cache dessas imagens para acelerar a renderização em conexões mais lentas.
 
 Analise estatísticas de legibilidade
 : Se você preferir não ter [estatísticas](Document_Statistics.html) calculadas, isso desativará esse processamento. Isso pode fornecer algumas melhorias de desempenho em documentos muito grandes. A contagem de caracteres, palavras e frases continuará funcionando.

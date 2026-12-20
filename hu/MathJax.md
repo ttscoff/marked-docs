@@ -44,7 +44,7 @@ Ezek az opciók megfelelnek a MathJax `tex.tags` és `tex.tagSide` beállítása
 
 ## További csomagok [additional-packages]
 
-A MathJax v3 moduláris. A Jelölve mindig engedélyezi az alapvető TeX/AMS-csomagokat, és opcionálisan bekapcsolhat továbbiakat is a {% prefspane Style %} alatt:
+A MathJax v3 moduláris. A Marked mindig engedélyezi az alapvető TeX/AMS-csomagokat, és opcionálisan bekapcsolhat továbbiakat is a {% prefspane Style %} alatt:
 
 - **Fizika** (`physics`) – a fizika jelölései és kényelmei.
 - **Kémia** (`mhchem`) – kémiai egyenletek.

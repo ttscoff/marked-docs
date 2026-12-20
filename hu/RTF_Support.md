@@ -2,9 +2,9 @@
 
 # <%= @title %>
 
-A megjelölve közvetlenül megnyithatja a Rich Text formátumú (`.rtf`) és az RTFD (`.rtfd`) dokumentumokat. Húzzon egy fájlt a Megjelölt elemre, vagy használja a {% appmenu File, Open... ({{cmd}}O) %} gombot. A dokumentumot Markdown formátumba konvertálja az előnézet és az exportálás céljából.
+A Marked közvetlenül megnyithatja a Rich Text formátumú (`.rtf`) és az RTFD (`.rtfd`) dokumentumokat. Húzzon egy fájlt a Marked elemre, vagy használja a {% appmenu File, Open... ({{cmd}}O) %} gombot. A dokumentumot Markdown formátumba konvertálja az előnézet és az exportálás céljából.
 
-Ez jól működik a **Pages**, **TextEdit**, **Word** és más RTF- vagy RTFD-mentő alkalmazások dokumentumaival. A Megjelölt továbbra is egy **előnézeti** eszköz: az eredeti alkalmazásban szerkesztheti, a Megjelölt frissítések pedig mentéskor.
+Ez jól működik a **Pages**, **TextEdit**, **Word** és más RTF- vagy RTFD-mentő alkalmazások dokumentumaival. A Marked továbbra is egy **előnézeti** eszköz: az eredeti alkalmazásban szerkesztheti, a Marked pedig mentéskor frissül.
 
 ## Hogyan működik az átalakítás [how-conversion-works]
 
@@ -23,11 +23,11 @@ Amikor egy másik alkalmazásba menti az RTF- vagy RTFD-fájlt, a Marked észlel
 
 ## Képek [images]
 
-Az RTF nem határoz meg külön "felirat" mezőt a Cocoa által HTML-be exportált módon. Ami az elrendezésben feliratnak tűnik, az általában **normál szöveg** a következő bekezdésben, és a Megjelölve ezt törzsszövegként tartja meg.
+Az RTF nem határoz meg külön "felirat" mezőt a Cocoa által HTML-be exportált módon. Ami az elrendezésben feliratnak tűnik, az általában **normál szöveg** a következő bekezdésben, és a Marked ezt törzsszövegként tartja meg.
 
 A beágyazott képek és az RTFD-kötegekben lévő képek (például `pastedGraphic.png` az oldalak exportálásánál) az `~/Library/Caches/Marked/Watchers/` alatti gyorsítótár mappájába másolódnak. Az előnézeti kép elérési útja azokra a gyorsítótárazott fájlokra mutat, amíg nem exportálja.
 
-A megjelölt **nem** használja a képfájl nevét alternatív szövegként vagy MultiMarkdown ábrafeliratként. A kép alatt nem szabad látnia a `pastedGraphic.png` jelet, hacsak nem írta be ezt a szöveget a dokumentumba.
+A Marked **nem** használja a képfájl nevét alternatív szövegként vagy MultiMarkdown ábrafeliratként. A kép alatt nem szabad látnia a `pastedGraphic.png` jelet, hacsak nem írta be ezt a szöveget a dokumentumba.
 
 ## Exportálás és egyéb funkciók [export-and-other-features]
 

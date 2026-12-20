@@ -8,7 +8,7 @@ A {% appmenu File, New, Streaming Preview %} megnyitásával a Marked élő fris
 
 ## Fejlesztők [developers]
 
-A Streaming Preview és az alkalmazás integrálásához csak el kell helyeznie a megjelölt szöveget az előnézethez egy elnevezett vágólapra. Használja a következő kódot (Objective-C) a frissítéshez, lehetőleg didEndEditing módszerrel vagy korlátozott időközönként:
+A Streaming Preview és az alkalmazás integrálásához csak el kell helyeznie a Markdown-szöveget az előnézethez egy elnevezett vágólapra. Használja a következő kódot (Objective-C) a frissítéshez, lehetőleg didEndEditing módszerrel vagy korlátozott időközönként:
 
 ```obj-c
 NSString *rawString = @"the text to process";

@@ -2,7 +2,7 @@
 
 # <%= @title %>
 
-Marcado te da opciones.
+Marked te da opciones.
 
 ## Flujo de trabajo de vista previa en vivo [live-preview-workflow]
 
@@ -14,7 +14,7 @@ Consulte [Vista previa de Live Markdown en Mac](Live_Markdown_Preview_on_Mac.htm
 
 ## Arrastrar al icono del muelle [drag-to-dock-icon]
 
-La forma más sencilla de usar Marcado en un archivo que ya estás editando es arrastrar el ícono del documento desde la barra de herramientas de tu editor o desde Finder al ícono Marcado en tu Dock. Marked comenzará inmediatamente a rastrear cualquier archivo Markdown (o archivo de texto) que se le coloque. También puedes arrastrar archivos directamente desde el Finder.
+La forma más sencilla de usar Marked en un archivo que ya estás editando es arrastrar el ícono del documento desde la barra de herramientas de tu editor o desde Finder al ícono de Marked en tu Dock. Marked comenzará inmediatamente a rastrear cualquier archivo Markdown (o archivo de texto) que se le coloque. También puedes arrastrar archivos directamente desde el Finder.
 
 ## Usando el menú [using-the-menu]
 
@@ -34,7 +34,7 @@ Si tiene texto compatible (por ejemplo, Markdown) en su portapapeles, puede abri
 
 ## Creando un nuevo documento [creating-a-new-document]
 
-Marcado le permite crear un archivo de texto nuevo y vacío con el comando {% appmenu File, New ({{cmd}}N) %}. Inmediatamente le pedirá una ubicación para guardar el archivo y puede habilitar la opción "Editar archivos nuevos automáticamente" en {% prefspane Apps %}, junto al botón Editor de texto para abrir automáticamente el archivo recién creado en su editor predeterminado.
+Marked le permite crear un archivo de texto nuevo y vacío con el comando {% appmenu File, New ({{cmd}}N) %}. Inmediatamente le pedirá una ubicación para guardar el archivo y puede habilitar la opción "Editar archivos nuevos automáticamente" en {% prefspane Apps %}, junto al botón Editor de texto para abrir automáticamente el archivo recién creado en su editor predeterminado.
 
 ## Abrir reciente [open-recent]
 

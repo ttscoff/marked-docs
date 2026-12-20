@@ -7,11 +7,11 @@ Marked é um ótimo companheiro para fluxos de trabalho modernos de "codificaç�
 
 ## Observando seu projeto ou pasta de plano [watching-your-project-or-plan-folder]
 
-Em vez de abrir um único arquivo, você pode apontar Marcado para uma pasta inteira que você usa para planos, notas de rascunho ou documentação gerada por IA:
+Em vez de abrir um único arquivo, você pode apontar Marked para uma pasta inteira que você usa para planos, notas de rascunho ou documentação gerada por IA:
 
 - Mantenha uma pasta dedicada de “planos” ou “notas” em seu projeto.
 - Configure seu agente de codificação (ou você mesmo) para salvar documentos de design, detalhamentos de tarefas e notas de status.
-- Abra essa pasta em Marcado.
+- Abra essa pasta em Marked.
 
 Assim que Marked estiver monitorando uma pasta, ele exibirá automaticamente o **arquivo modificado mais recentemente**. À medida que seu agente cria ou atualiza arquivos Markdown – seja um novo plano de implementação ou um log de progresso atualizado – o Marked muda para o documento novo ou alterado e atualiza a visualização instantaneamente.
 
@@ -42,13 +42,13 @@ flowchart TD
 ```
 ````
 
-Marcado irá transformá-lo automaticamente em um diagrama interativo e estilizado, oferecendo uma visão visual de fluxos de trabalho complexos, fluxos de dados ou designs de sistema criados por ferramentas como Cursor, Claude, Copilot e outros assistentes de codificação de agentes.
+Marked irá transformá-lo automaticamente em um diagrama interativo e estilizado, oferecendo uma visão visual de fluxos de trabalho complexos, fluxos de dados ou designs de sistema criados por ferramentas como Cursor, Claude, Copilot e outros assistentes de codificação de agentes.
 
 ## Exemplo de fluxos de trabalho de codificação agente [example-agentic-coding-workflows]
 
-- **Cursor + Marcado**: Mantenha uma pasta `plans/` ou `notes/` em seu repositório onde o Cursor escreve planos de implementação passo a passo. Ponto marcado nessa pasta para sempre ver o plano mais recente, renderizado de forma limpa, conforme você aceita e aplica edições no editor.
+- **Cursor + Marked**: Mantenha uma pasta `plans/` ou `notes/` em seu repositório onde o Cursor escreve planos de implementação passo a passo. Aponte o Marked para essa pasta para sempre ver o plano mais recente, renderizado de forma limpa, conforme você aceita e aplica edições no editor.
 
-- **Claude + Marcado**: Use Claude para gerar documentos de design, ADRs e planos de refatoração em uma pasta de projeto compartilhada. Marcado abre automaticamente a saída mais recente do Markdown para que você possa lê-la e anotá-la como uma especificação viva.
+- **Claude + Marked**: Use Claude para gerar documentos de design, ADRs e planos de refatoração em uma pasta de projeto compartilhada. Marked abre automaticamente a saída mais recente do Markdown para que você possa lê-la e anotá-la como uma especificação viva.
 
 - **Copilot e outros assistentes de codificação de IA + Marked**: se você estiver usando GitHub Copilot, Copilot Workspace, ChatGPT ou outras ferramentas de agente que gravam Markdown, salvar sua saída em uma pasta monitorada oferece uma visualização sempre atualizada e de alta qualidade no Marked.
 

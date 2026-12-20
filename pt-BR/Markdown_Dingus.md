@@ -13,7 +13,7 @@ visualização, como tratamento especial de blocos de código protegidos.
 __não__ executa [Regras Personalizadas](Custom_Processor.html)
 (Condutor). Ele usa a maioria das configurações padrão, ignorando as configurações
 como "novas linhas do GitHub" e "caixas de seleção do GitHub", então o
-O resultado pode ser diferente do que você vê em um Marcado normal
+O resultado pode ser diferente do que você vê em um Marked normal
 visualização.
 
 ## Regras personalizadas não se aplicam [custom-rules-do-not-apply]
@@ -37,10 +37,10 @@ Regras.
 
 __Open in Dingus__ a partir de uma visualização carrega o documento
 buffer Markdown atual. Se as regras personalizadas já foram executadas quando
-esse arquivo foi aberto em Marcado, você poderá ver seus efeitos em
+esse arquivo foi aberto em Marked, você poderá ver seus efeitos em
 o texto (por exemplo, texto inserido por uma regra), mas o
 Dingus não reaplicará regras enquanto você digita. Para testar personalizado
-Regras, use uma visualização marcada padrão ou salve no Dingus
+Regras, use uma visualização padrão do Marked ou salve no Dingus
 e abra o arquivo com __Open in Marked__.
 
 ## O que é um "Dingus"? [what-is-a-dingus]
@@ -237,7 +237,7 @@ descrito em [Editando no Dingus][3] se aplica aqui.
    mostra o painel Abrir.
 	- Escolha qualquer arquivo de texto simples/Markdown compatível; é
    o conteúdo substituirá o buffer Dingus atual.
-* __Abra um documento de visualização marcado no Dingus__
+* __Abra um documento de visualização do Marked no Dingus__
 	- Em uma janela de visualização normal, use __{% appmenu Preview,
    Open in Dingus %}__ (⌥⌘E).
 	- O Markdown do documento atual é carregado no Dingus
@@ -260,19 +260,19 @@ descrito em [Editando no Dingus][3] se aplica aqui.
    conteúdo atual do Dingus para um novo arquivo sem sobrescrever
    o original.
 
-### Pré-visualização em Marcado [previewing-in-marked]
+### Pré-visualização em Marked [previewing-in-marked]
 
-* __Abra o documento Dingus como uma visualização completa marcada__
+* __Abra o documento Dingus como uma visualização completa do Marked__
 	- Clique em __Open in Marked__ na barra de status do Dingus ou use
 
 __{% appmenu File, Open Dingus in Marked %}__ (⌘P).
 	- Se o documento Dingus não for salvo ou tiver alterações não salvas,
-   você será solicitado a salvar primeiro; então Marcado abre um
+   você será solicitado a salvar primeiro; então Marked abre um
    visualização padrão para esse arquivo.
 
 Usando estes comandos, você pode tratar o Dingus como um
 editor leve para soluções rápidas e experimentos, então
-pule para uma visualização completa marcada ou para seu editor normal quando
+pule para uma visualização completa do Marked ou para seu editor normal quando
 você está pronto para uma edição mais extensa.
 
 ## Seleção do processador [processor-selection]

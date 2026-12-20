@@ -82,7 +82,7 @@ Inicio del proyecto: [Descuento](https://www.pell.portland.or.us/~orc/Code/disco
 ### Fortalezas [strengths-4]
 
 - **Tablas de estilo PHP Markdown Extra** y muchas extensiones (notas a pie de página, código delimitado cuando está habilitado, etc. --- consulte la [Especificación GFM de descuento](Discount_GFM_Spec.html) de Marked para conocer lo que Marked habilita).
-- **Extras opcionales de "GitHub"** en el descuento ascendente (por ejemplo, listas de casillas de verificación cuando se crean con las banderas correctas); Marcado documenta la combinación que envía en la página de especificaciones de descuento.
+- **Extras opcionales de "GitHub"** en el descuento ascendente (por ejemplo, listas de casillas de verificación cuando se crean con las banderas correctas); Marked documenta la combinación que envía en la página de especificaciones de descuento.
 - **Tipografía estilo SmartyPants** y otras comodidades descritas en el sitio de descuentos (aunque todos los procesadores incluidos en realidad ofrecen funciones de tipografía).
 - Filosóficamente cercano a **John Gruber's Markdown** más extensiones prácticas, en lugar del conjunto de pruebas completo de CommonMark.
 

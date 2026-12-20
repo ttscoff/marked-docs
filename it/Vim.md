@@ -10,9 +10,9 @@ Installa con il tuo gestore plugin; vedere il [README del progetto] [vimrepo] pe
 
 ## macOS e nome dell'app [macos-and-app-name]
 
-Contrassegnato è solo per macOS, quindi il plug-in non viene caricato su altri sistemi. Il nome predefinito dell'app è **Contrassegnato 2**; se la tua copia di Marked è installata con un nome o percorso diverso, imposta `g:marked_app` in modo che corrisponda (ad esempio un percorso completo all'app bundle). Il README copre il comportamento di uscita, uscita automatica e messa a fuoco.
+Marked è solo per macOS, quindi il plug-in non viene caricato su altri sistemi. Il nome predefinito dell'app è **Marked 2**; se la tua copia di Marked è installata con un nome o percorso diverso, imposta `g:marked_app` in modo che corrisponda (ad esempio un percorso completo all'app bundle). Il README copre il comportamento di uscita, uscita automatica e messa a fuoco.
 
-I> Questo argomento della guida non fa parte del progetto contrassegnato da vim; per i comandi e le opzioni più recenti, utilizzare il [repository GitHub] [vimrepo].
+I> Questo argomento della guida non fa parte del progetto vim-marked; per i comandi e le opzioni più recenti, utilizzare il [repository GitHub] [vimrepo].
 
 
 [vimrepo]: https://github.com/itspriddle/vim-marked

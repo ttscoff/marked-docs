@@ -14,7 +14,7 @@ Esta preferência é separada de **Resolver referências de imagens DocC**, que 
 
 ## Convenção de nomenclatura [naming-convention]
 
-Coloque os arquivos variantes na **mesma pasta** da imagem principal. Marcado procura quatro combinações baseadas no nome base:
+Coloque os arquivos variantes na **mesma pasta** da imagem principal. Marked procura quatro combinações baseadas no nome base:
 
 | Função | Exemplo de nome de arquivo |
 |------|------------------|
@@ -29,7 +29,7 @@ Extensões suportadas: `png`, `jpg`, `jpeg`, `gif`, `svg`, `webp` e `pdf`.
 
 ## O que é reescrito [what-gets-rewritten]
 
-Marcado digitaliza seu documento **antes** da renderização da visualização final:
+Marked digitaliza seu documento **antes** da renderização da visualização final:
 
 - **Marcação:** `![Alt text](images/icon.png)`
 - **HTML:** `<img src="images/icon.png" alt="Alt text">`
@@ -50,7 +50,7 @@ A visualização (e a exportação de HTML) segue a aparência do sistema do usu
 
 ## O que é ignorado [what-is-skipped]
 
-Marcado **não** reescreve:
+Marked **não** reescreve:
 
 - URLs remotos (`http://`, `https://`, `data:`)
 - Referências que já apontam para um arquivo `~dark`
@@ -64,7 +64,7 @@ Quando variantes são detectadas, Marked adiciona **todos os arquivos de variant
 ## Dicas [tips]
 
 - Faça referência à imagem **light 1x** em sua fonte quando possível (`icon.png`, não `icon~dark.png`). Marked descobre irmãos desse caminho.
-- Se você tiver apenas ativos `@2x`, inclua pelo menos uma outra variante (normalmente `~dark`) ou Marcado deixará a referência inalterada.
+- Se você tiver apenas ativos `@2x`, inclua pelo menos uma outra variante (normalmente `~dark`) ou Marked deixará a referência inalterada.
 - A resolução variante usa caminhos **relativos ao documento** (ou à pasta do arquivo incluído para inclusões aninhadas), as mesmas regras de caminho base de [Documentos com vários arquivos](Multi-File_Documents.html).
 
 ## Tópicos relacionados [related-topics]

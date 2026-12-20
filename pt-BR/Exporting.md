@@ -16,7 +16,7 @@ O **Painel de Exportação** é um painel estilo holofote controlado por teclado
 
 ![Botão Exportar][expbut]
 
-O painel de exportação permite que você salve seu documento como HTML, PDF de página única, PDF paginado, pacote RTF ou arquivo DOC ou DOCX do Microsoft Word. Você também pode salvar em um novo arquivo Markdown (recursos específicos marcados serão renderizados e seus resultados incluídos), um documento aberto (ODT) ou como OPML para uso em outros aplicativos.
+O painel de exportação permite que você salve seu documento como HTML, PDF de página única, PDF paginado, pacote RTF ou arquivo DOC ou DOCX do Microsoft Word. Você também pode salvar em um novo arquivo Markdown (recursos específicos do Marked serão renderizados e seus resultados incluídos), um documento aberto (ODT) ou como OPML para uso em outros aplicativos.
 
 ## Copiar HTML [copyhtml]
 
@@ -62,7 +62,7 @@ Além disso, você pode optar por incorporar quaisquer imagens locais incluídas
 
 ## Exportar Markdown para PDF no Mac [export-markdown-to-pdf-on-mac]
 
-Visualização de impressão/PDF ({% kbd cmd P %}) abrirá uma caixa de diálogo de impressão padrão. Cada estilo de visualização em Marcado tem seus próprios estilos de impressão que removem fundos, modificam tamanhos de tipo e fornecem bordas. A visualização será impressa com base no estilo atualmente selecionado.
+Visualização de impressão/PDF ({% kbd cmd P %}) abrirá uma caixa de diálogo de impressão padrão. Cada estilo de visualização em Marked tem seus próprios estilos de impressão que removem fundos, modificam tamanhos de tipo e fornecem bordas. A visualização será impressa com base no estilo atualmente selecionado.
 
 Em destaque na caixa de diálogo de impressão estão os botões PDF e Visualização. O PDF oferece uma variedade de opções para exportar para PDF (com base nos aplicativos disponíveis) e o Preview exporta uma versão em PDF diretamente para Preview.app, onde você pode salvá-la ou enviá-la por e-mail.
 
@@ -129,8 +129,8 @@ Os campos **Formato de data** e **Formato de hora** em {% prefspane Export %} co
 
 **Exemplos**
 
-    %m-%d-%Y → 20/06/2026 (formato de data padrão marcado)
-    %I:%M %p → 15h45 (formato de hora padrão marcado)
+    %m-%d-%Y → 20/06/2026 (formato de data padrão do Marked)
+    %I:%M %p → 15h45 (formato de hora padrão do Marked)
     %Y-%m-%d → 20/06/2026
     %B %d, %Y → 20 de junho de 2026
     %a %H:%M → Sex 15:45
@@ -189,7 +189,7 @@ Esta opção salva sua visualização diretamente em um arquivo PDF em sua unida
 
 O Marked pode exportar dados RTF (Rich Text Format) diretamente para sua área de transferência. Escolha **Copiar Rich Text** no menu de engrenagem, ou pressione {% kbd opt cmd C %}. Se nada estiver selecionado, isso copia a visualização inteira. Selecione o texto antes para copiar só essa seleção como texto formatado. Consulte [Copiar uma seleção](#copying-a-selection).
 
-Marcado também pode salvar seu arquivo como um arquivo **RTFD** (Rich Text Format). O formato RTFD é um formato de pacote que inclui um arquivo RTF e quaisquer imagens incorporadas no documento.
+Marked também pode salvar seu arquivo como um arquivo **RTFD** (Rich Text Format). O formato RTFD é um formato de pacote que inclui um arquivo RTF e quaisquer imagens incorporadas no documento.
 
 ## Exportação DOCX [docx-export]
 

@@ -13,7 +13,7 @@ Obsidian include un'anteprima Markdown incorporata. Marked 3 è un'app di antepr
 
 Obsidian (e app come **Typora**) sono ideali quando tutto ciò di cui hai bisogno è una semplice soluzione con un'unica app.
 
-## Quando contrassegnato è la scelta migliore [when-marked-is-the-better-choice]
+## Quando Marked è la scelta migliore [when-marked-is-the-better-choice]
 
 * Vuoi un'anteprima dal vivo da **qualsiasi** editor, non solo da Obsidian
 * Hai bisogno di un'esportazione professionale (PDF, DOCX, EPUB) con CSS personalizzato
@@ -25,7 +25,7 @@ L'anteprima di Marked include molte funzionalità che le anteprime integrate in 
 
 ## Confronto affiancato [side-by-side-comparison]
 
-| Caratteristica | Contrassegnato 3 | Anteprima dell'ossidiana |
+| Caratteristica | Marked 3 | Anteprima dell'ossidiana |
 | :-- | :-- | :-- |
 | Anteprima dal vivo da qualsiasi editor Mac | Sì | Solo file ossidiana |
 | Anteprima dedicata + app di esportazione | Sì | Applicazione per appunti |
@@ -38,7 +38,7 @@ Per un confronto più ampio che includa Typora e Marked 2, consulta la [pagina d
 
 ## Usa entrambi: flusso di lavoro Obsidian + Marked [use-both-obsidian-marked-workflow]
 
-Non è necessario sostituire l'anteprima di Obsidian --- o rinunciare alla modifica a finestra singola di Typora --- per beneficiare di Marked. Molti scrittori mantengono il loro editor preferito e aggiungono le funzionalità Contrassegnato per l'anteprima e le opzioni di esportazione che l'altra app non fornisce.
+Non è necessario sostituire l'anteprima di Obsidian --- o rinunciare alla modifica a finestra singola di Typora --- per beneficiare di Marked. Molti scrittori mantengono il loro editor preferito e aggiungono le funzionalità di Marked per l'anteprima e le opzioni di esportazione che l'altra app non fornisce.
 
 1. Scrivi in ​​Obsidian (o Typora, VS Code, ecc.) come al solito.
 2. Trascina la cartella del vault su Marked o utilizza il [plug-in Marked 3 Obsidian](Obsidian.html).

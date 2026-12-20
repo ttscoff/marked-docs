@@ -9,7 +9,7 @@
 Scegli {% appmenu File, New, MarsEdit Preview %}. Marked chiede ad AppleScript di leggere il **post in primo piano in MarsEdit** (gli ID bundle di Red Sweater per direct, Mac App Store, Setapp e MarsEdit 4/5 vengono riconosciuti). Mantieni MarsEdit in esecuzione con un documento aperto mentre lavori.
 
 - **Aggiornamento manuale:** salva dall'anteprima di Marked se desideri forzare un aggiornamento.
-- **Aggiornamenti automatici:** abilita la visione in modo che ogni salvataggio automatico di MarsEdit si aggiorni Contrassegnato.
+- **Aggiornamenti automatici:** abilita la visione in modo che ogni salvataggio automatico di MarsEdit si aggiorni Marked.
 
 Se non è disponibile alcun post, Marked mostra un breve errore nell'anteprima invece del testo non aggiornato.
 
@@ -21,7 +21,7 @@ Il contenuto nel campo **esteso** di MarsEdit è separato nell'anteprima e nel s
 
 I tag e le categorie di MarsEdit sono esposti al blocco di metadati MultiMarkdown. Con il processore MultiMarkdown ({% prefspane Processor %}), puoi fare riferimento a loro come:
 
-    Contrassegnato: [%tags]
-    Inserito in: [%categorie]
+    Tagged: [%tags]
+    Posted In: [%categories]
 
 [me]: https://www.red-sweater.com/marsedit/

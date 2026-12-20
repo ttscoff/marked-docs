@@ -8,11 +8,11 @@ Per l'automazione basata su URL (script di shell, `open` comandi e callback), ve
 
 ## Visualizzazione del dizionario [viewing-the-dictionary]
 
-In **Script Editor**, scegli {% appmenu File, Open Dictionary... %} e seleziona Contrassegnato. Il dizionario elenca i comandi sugli oggetti **applicazione**, **document** e **finestra**, oltre ai comandi di esportazione nella suite Marked.
+In **Script Editor**, scegli {% appmenu File, Open Dictionary... %} e seleziona Marked. Il dizionario elenca i comandi sugli oggetti **applicazione**, **document** e **finestra**, oltre ai comandi di esportazione nella suite Marked.
 
 Su macOS puoi sfogliare le definizioni di script con **Script Editor**.
 
-## Targeting contrassegnato [targeting-marked]
+## Targeting Marked [targeting-marked]
 
 Per l'installazione standard:
 
@@ -94,7 +94,7 @@ Questi comandi si applicano all'oggetto **applicazione** (non a un documento spe
 | --- | --- |
 | `open streaming preview` | Apri una finestra [anteprima degli appunti in streaming](Streaming_Preview.html). |
 | `preview clipboard` | Apri un'[anteprima degli appunti](Opening_Files.html) del contenuto corrente degli appunti (come {% appmenu File, New, Clipboard Preview ({{shift}}{{cmd}}V) %}). |
-| `close all` | Chiudi tutti i documenti di anteprima aperti (nessuna richiesta di salvataggio; Contrassegnato non modifica i file di origine). |
+| `close all` | Chiudi tutti i documenti di anteprima aperti (nessuna richiesta di salvataggio; Marked non modifica i file di origine). |
 | `get available processors` | Elenca i nomi dei processori: `MultiMarkdown`, `Discount`, `CommonMark (GFM)`, `Kramdown`. |
 | `get preview style names` | Elenca i nomi visualizzati per gli stili di anteprima abilitati. |
 | `get_available_formats` | Elenca i nomi dei formati `convert_to` supportati. |
@@ -288,8 +288,8 @@ end tell
 ### Esporta percorsi e sandbox [export-paths-and-sandboxing]
 
 - Utilizzare un percorso POSIX completo per il file di destinazione.
-- Contrassegnato può creare cartelle intermedie quando il percorso di esportazione è **all'interno della cartella del documento aperto** (ad esempio esportando a `.../MyProject/build/output.pdf` durante l'anteprima `.../MyProject/chapter.md`).
-- Le esportazioni all'esterno della cartella del documento richiedono un percorso scrivibile a cui i contrassegni possono accedere (posizione del documento salvato, segnalibri con ambito di sicurezza o cartelle concesse tramite le finestre di dialogo Apri). Se il percorso non è scrivibile, il comando restituisce un errore prima dell'avvio dell'esportazione.
+- Marked può creare cartelle intermedie quando il percorso di esportazione è **all'interno della cartella del documento aperto** (ad esempio esportando a `.../MyProject/build/output.pdf` durante l'anteprima `.../MyProject/chapter.md`).
+- Le esportazioni all'esterno della cartella del documento richiedono un percorso scrivibile a cui Marked può accedere (posizione del documento salvato, segnalibri con ambito di sicurezza o cartelle concesse tramite le finestre di dialogo Apri). Se il percorso non è scrivibile, il comando restituisce un errore prima dell'avvio dell'esportazione.
 
 ## `with` opzioni (registro delle proprietà) [with-options-properties-record]
 

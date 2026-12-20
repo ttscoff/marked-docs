@@ -2,7 +2,7 @@
 
 # <%= @title %>
 
-[VoodooPad][vp] agrupa cada página en un único archivo de base de datos. Arrastre el `.vpdoc` a Marcado para obtener una vista previa de la página que se encuentra actualmente en primer plano en VoodooPad; use {% kbd cmd S %} en VoodooPad siempre que necesite Marked para recargar desde el disco.
+[VoodooPad][vp] agrupa cada página en un único archivo de base de datos. Arrastre el `.vpdoc` a Marked para obtener una vista previa de la página que se encuentra actualmente en primer plano en VoodooPad; use {% kbd cmd S %} en VoodooPad siempre que necesite Marked para recargar desde el disco.
 
 Marked observa el documento en el disco e intercambia la vista previa cuando cambias de página dentro de VoodooPad.
 

@@ -48,7 +48,7 @@ Puede agregar sus propios estilos de exportación incluyendo una plantilla y un 
 1. Abra un archivo DOCX generado por Marked en Word
 2. Edite los estilos allí en el editor de estilos para cada elemento, seleccionando "Agregar a plantilla" para cada uno.
 3. Guarde el archivo DOCX.
-4. Genere una plantilla yendo a **Diseño** en la barra superior y, en el menú desplegable *Plantilla* de la izquierda, haga clic en **Guardar plantilla actual**. Asígnele el nombre que desee que aparezca en el menú Estilo marcado y guárdelo en `~/Library/Application Support/Marked/Custom Word Styles/STYLENAME.thmx`, donde `STYLENAME` es el nombre de su estilo.
+4. Genere una plantilla yendo a **Diseño** en la barra superior y, en el menú desplegable *Plantilla* de la izquierda, haga clic en **Guardar plantilla actual**. Asígnele el nombre que desee que aparezca en el menú de estilos de Marked y guárdelo en `~/Library/Application Support/Marked/Custom Word Styles/STYLENAME.thmx`, donde `STYLENAME` es el nombre de su estilo.
 5. Vaya al Finder y busque el archivo DOCX que guardó desde Word. Duplíquelo y cambie el nombre de la copia a `FILENAME.zip` y haga doble clic para descomprimirlo.
 6. En el documento descomprimido, verá una carpeta "Word" que contiene un archivo estilos.xml. Copie ese archivo estilos.xml en la misma carpeta que el anterior y asígnele el nombre `STYLENAME.xml` (donde `STYLENAME` es el nombre de su estilo). Los archivos `.thmx` y `.xml` deben tener el mismo nombre base (solo extensiones diferentes).
 

@@ -5,7 +5,7 @@
 # Do NOT change page file: keys (English basenames) or build settings below.
 #
 ---
-Title: マークされたヘルプ
+Title: Marked ヘルプ
 CSS: marked.min.css
 Version: '46'
 Logo: MarkedIcon.png
@@ -24,10 +24,10 @@ Dependencies:
 - tipuesearch
 MDIndex: Overview
 MetaDescriptions:
-  Search: マークされたヘルプ ドキュメントをキーワードまたはトピックで検索します。
-  Ask: 内蔵のヘルプ アシスタントを使用して、マークされた機能について質問します。
+  Search: Marked ヘルプ ドキュメントをキーワードまたはトピックで検索します。
+  Ask: 内蔵のヘルプ アシスタントを使用して、Marked の機能について質問します。
   Changelog: Marked のリリース ノートとバージョン履歴。
-  Contents: マークされたヘルプ トピックの完全なアルファベット順のキーワード インデックス。
+  Contents: Marked ヘルプ トピックの完全なアルファベット順のキーワード インデックス。
 CDN: ''
 Sections:
 - title: はじめる
@@ -58,7 +58,7 @@ Sections:
     wiki_keywords: []
   - title: ファイルを開く
     file: Opening_Files
-    description: マークを付けるとオプションが表示されます。 Vault の監視、ストリーミング プレビュー、エディター固有のガイドについては、「Mac での Live Markdown プレビュー」を参照してください。
+    description: Marked にはオプションがあります。 Vault の監視、ストリーミング プレビュー、エディター固有のガイドについては、「Mac での Live Markdown プレビュー」を参照してください。
     keywords:
     - 開ける
     - ファイル
@@ -168,7 +168,7 @@ Sections:
   - title: プレビュー中
     sidebar_title: プレビューの外観
     file: Previewing
-    description: 組み込みおよびカスタムのスタイル、タイポグラフィ、ウィンドウ設定を使用して、マーク付きプレビューの外観をカスタマイズします。
+    description: 組み込みおよびカスタムのスタイル、タイポグラフィ、ウィンドウ設定を使用して、Marked プレビューの外観をカスタマイズします。
     keywords:
     - プレビュー
     - ライブ
@@ -205,7 +205,7 @@ Sections:
 - title: 比較とよくある質問
   folder: 比較_FAQ
   pages:
-  - title: マーク対オブシディアンのプレビュー
+  - title: Marked 対オブシディアンのプレビュー
     file: Marked_vs_Obsidian_Preview
     description: Obsidian には、Markdown プレビューが組み込まれています。 Marked 3 は、Obsidian や他の多くのエディターと連携する専用のプレビューおよび公開アプリです。このページは...
     keywords:
@@ -215,7 +215,7 @@ Sections:
     - 対
     wiki_keywords:
     - 黒曜石のプレビュー
-    - マーク対オブシディアン
+    - Marked 対オブシディアン
   - title: マークダウン プレビューに関するよくある質問
     file: Markdown_Preview_FAQ
     description: Mac での Marked for Markdown のプレビュー、エクスポート、エディター、ワークフローの使用に関するよくある質問への回答。
@@ -388,7 +388,7 @@ Sections:
     wiki_keywords: []
   - title: キーワードの強調表示
     file: Keyword_Highlighting
-    description: 厄介な言葉遣いをキャッチし、重要なフレーズにスポットライトを当てます。マーク付きのキーワード強調表示により、必要な一般的なフレーズをキャッチできます。
+    description: 厄介な言葉遣いをキャッチし、重要なフレーズにスポットライトを当てます。Marked のキーワード強調表示により、必要な一般的なフレーズをキャッチできます。
     keywords:
     - 受け身
     - 声
@@ -438,7 +438,7 @@ Sections:
     wiki_keywords: [docx, microsoft word]
   - title: HTML エクスポート
     file: HTML_Export
-    description: マークすると、ライブ プレビューから HTML がエクスポートされます。つまり、画面に表示されるのと同じレンダリングされた出力になります。ブログなどにスニペットを貼り付ける必要がある場合は、HTML エクスポートを使用します。
+    description: Marked は、ライブ プレビューから HTML をエクスポートします。つまり、画面に表示されるのと同じレンダリングされた出力になります。ブログなどにスニペットを貼り付ける必要がある場合は、HTML エクスポートを使用します。
     keywords:
     - html
     - 輸出
@@ -457,7 +457,7 @@ Sections:
     - Base64の画像
   - title: EPUB エクスポート
     file: EPUB_Export
-    description: マーク付きでは、Markdown プレビューから完全に準拠した EPUB ファイルをエクスポートします --- 画面上で使用するものと同じ組み込みテーマおよびカスタム テーマでスタイル設定され、次の形式で読み取ることができます...
+    description: Marked は、Markdown プレビューから完全に準拠した EPUB ファイルをエクスポートします --- 画面上で使用するものと同じ組み込みテーマおよびカスタム テーマでスタイル設定され、次の形式で読み取ることができます...
     keywords:
     - epub
     - 電子ブック
@@ -474,7 +474,7 @@ Sections:
   - title: RTF および RTFD のサポート
     sidebar_title: RTF / RTFD
     file: RTF_Support
-    description: Marked は、リッチ テキスト形式 (.rtf) および RTFD (.rtfd) ドキュメントを直接開くことができます。ファイルを [マーク] にドラッグするか、[ファイル] メニューの [開く...] (O) を使用します。ドキュメントが変換されました...
+    description: Marked は、リッチ テキスト形式 (.rtf) および RTFD (.rtfd) ドキュメントを直接開くことができます。ファイルを [Marked] にドラッグするか、[ファイル] メニューの [開く...] (O) を使用します。ドキュメントが変換されました...
     keywords:
     - rtf
     - rtfd
@@ -487,7 +487,7 @@ Sections:
   - title: PDF のインポートとエクスポート
     sidebar_title: PDF
     file: PDF_Support
-    description: マークを付けると、PDF ドキュメント (.pdf) を直接開くことができます。ファイルを [マーク] にドラッグするか、[ファイル] メニューの [開く...] (O) を使用します。ドキュメントはプレビュー用に Markdown に変換されます...
+    description: Marked は、PDF ドキュメント (.pdf) を直接開くことができます。ファイルを [Marked] にドラッグするか、[ファイル] メニューの [開く...] (O) を使用します。ドキュメントはプレビュー用に Markdown に変換されます...
     keywords:
     - pdf
     - 輸入
@@ -520,7 +520,7 @@ Sections:
     wiki_keywords: [validate links, validate urls]
   - title: コメントと注釈
     file: Comments_and_Annotations
-    description: 'Marked はコメントと注釈を特別に処理します。マーク付きは、次からのコメントを認識します。すべての注釈はサイドバーに表示され、...'
+    description: 'Marked はコメントと注釈を特別に処理します。Marked は、次からのコメントを認識します。すべての注釈はサイドバーに表示され、...'
     keywords:
     - コメント
     - 注釈
@@ -542,7 +542,7 @@ Sections:
     - コード
     - ハイライト
     wiki_keywords: [github tasks, github checkboxes, hard line breaks, syntax highlighting]
-  - title: エージェントティックコーディングによるマークの使用
+  - title: エージェントティックコーディングによる Marked の使用
     file: Using_Marked_with_Agentic_Coding
     description: 'Marked は、AI ツールが計画を生成し、コードをリファクタリングし、作業中にドキュメントを更新し続ける最新の「エージェント コーディング」ワークフローの強力なコンパニオンです。 ...'
     keywords:
@@ -560,7 +560,7 @@ Sections:
   pages:
   - title: クマ
     file: Bear
-    description: Bear では、[表示] メニューから [マーク付きプレビュー] を選択します (表現は Bear のバージョンによって若干異なる場合があります)。 Marked は TextBundle を受け取るため、埋め込まれた画像とアセット...
+    description: Bear では、[表示] メニューから [Marked でプレビュー] を選択します (表現は Bear のバージョンによって若干異なる場合があります)。 Marked は TextBundle を受け取るため、埋め込まれた画像とアセット...
     keywords:
     - クマ
     - クマのメモ
@@ -607,7 +607,7 @@ Sections:
     - ドラフトストリーミングプレビュー
   - title: フォルダ監視
     file: Folder_Watching
-    description: プレーンテキストのメモのフォルダーを Marked にドロップします。マークすると、そのフォルダー内で最後に編集された対象となるファイルを常に追跡するプレビュー ウィンドウが開きます。
+    description: プレーンテキストのメモのフォルダーを Marked にドロップします。Marked は、そのフォルダー内で最後に編集された対象となるファイルを常に追跡するプレビュー ウィンドウを開きます。
     keywords:
     - フォルダ
     - アンヴァルト
@@ -624,14 +624,14 @@ Sections:
     - 噴水
     - 脚本
     wiki_keywords: [highland, fountain, screenplay]
-  - title: フックマーク
+  - title: Hookmark
     file: Hookmark
-    description: 'フックマークの統合が有効になっている場合、Marked はファイル内の画像やその他のアセットのフック://リンクを解決できます。'
+    description: 'Hookmarkの統合が有効になっている場合、Marked はファイル内の画像やその他のアセットのhook://リンクを解決できます。'
     keywords:
-    - フックマーク
+    - Hookmark
     - フック
     - フックURL
-    - フック://
+    - hook://
     wiki_keywords: [hookmark, hookmark image urls]
   - title: iAライター
     file: iA_Writer
@@ -667,21 +667,21 @@ Sections:
     - microsoft word
   - title: マインドノード
     file: MindNode
-    description: [MindNode][mn] ドキュメントをマーク上にドラッグします (または、MindNode のバージョンに応じて、MindNode の [マーク済みで開く/プレビュー] コマンドを使用します)。マークはファイルを次のように扱います...
+    description: [MindNode][mn] ドキュメントを Marked 上にドラッグします (または、MindNode のバージョンに応じて、MindNode の [Marked で開く/プレビュー] コマンドを使用します)。Marked はファイルを次のように扱います...
     keywords:
     - マインドノード
     - マインドマップ
     wiki_keywords: [mindnode]
   - title: MultiMarkdown コンポーザー
     file: MultiMarkdown_Composer
-    description: Composer のプレビュー環境設定を開き、プレビュー アプリケーションとして「マーク付き」を選択するか、Opt-Cmd-P キーを押して、アクティブなドキュメントから「マーク付きで開く」を押します。
+    description: Composer のプレビュー環境設定を開き、プレビュー アプリケーションとして「Marked」を選択するか、Opt-Cmd-P キーを押して、アクティブなドキュメントから「Marked で開く」を押します。
     keywords:
     - 作曲家
     - マルチマークダウンコンポーザー
     wiki_keywords: [multimarkdown composer]
   - title: nvウルトラ
     file: nvUltra
-    description: nvUltra のフォルダー ナビゲーター (またはノートを参照している場所) で、ファイルを Control キーを押しながらクリックしてコンテキスト メニューを開き、[マークされたファイルのプレビュー] を選択します。
+    description: nvUltra のフォルダー ナビゲーター (またはノートを参照している場所) で、ファイルを Control キーを押しながらクリックしてコンテキスト メニューを開き、[Marked でファイルをプレビュー] を選択します。
     keywords:
     - 静脈瘤
     - NVウルトラ
@@ -716,7 +716,7 @@ Sections:
     wiki_keywords: [scrivener]
   - title: アーカイブ
     file: The_Archive
-    description: '他の統合アプリと同じ mkStreamingPreview クリップボード契約に従って、アーカイブに入力すると更新がマークされます。技術的な詳細を参照してください...'
+    description: '他の統合アプリと同じ mkStreamingPreview クリップボード契約に従って、アーカイブに入力すると Marked が更新されます。技術的な詳細を参照してください...'
     keywords:
     - アーカイブ
     - アーカイブ
@@ -745,7 +745,7 @@ Sections:
     - tree outliner
   - title: ユリシーズ
     file: Ulysses
-    description: 最初のセットアップの後、多くの場合、Cmd-6 に続いて Return キーを押すだけで、アクティブなシート (または選択したシート) のマーク付きプレビューを更新できます。
+    description: 最初のセットアップの後、多くの場合、Cmd-6 に続いて Return キーを押すだけで、アクティブなシート (または選択したシート) の Marked プレビューを更新できます。
     keywords:
     - ユリシーズ
     - 輸出
@@ -760,7 +760,7 @@ Sections:
     wiki_keywords: [vim]
   - title: VSコード
     file: VS_Code
-    description: '[マークされた拡張機能で開く][ext] (Visual Studio Marketplace) は、マークされた拡張機能で開くアクションを追加します: エディターのタイトル ボタン、Shift-Cmd-M、エディターのコンテキスト メニュー ...'
+    description: '[Marked で開く拡張機能][ext] (Visual Studio Marketplace) は、Marked で開くアクションを追加します: エディターのタイトル ボタン、Shift-Cmd-M、エディターのコンテキスト メニュー ...'
     keywords:
     - vscode
     - ビジュアルスタジオコード
@@ -796,7 +796,7 @@ Sections:
     wiki_keywords: [docc, apple docc, documentation catalog]
   - title: 追加のアプリ統合
     file: Additional_Application_Support
-    description: マークは多くのエディターやライティング アプリで動作します。このページでは、共有設定、クリップボード プレビュー、ストリーミング プレビューへのポインター、およびスクリプトについて説明します。
+    description: Marked は多くのエディターやライティング アプリで動作します。このページでは、共有設定、クリップボード プレビュー、ストリーミング プレビューへのポインター、およびスクリプトについて説明します。
     keywords:
     - クリップボード
     - アプリの設定
@@ -887,7 +887,7 @@ Sections:
     - URLから
   - title: カスタムプロセッサ
     file: Custom_Processor
-    description: マークを付けると、カスタム ルール、テキスト変換、および一致に基づいて独自のコマンドを実行したり、さまざまなプロセッサを実行したりする機能を完全に制御できます。
+    description: Marked では、カスタム ルール、テキスト変換、および一致に基づいて独自のコマンドを実行したり、さまざまなプロセッサを実行したりする機能を完全に制御できます。
     keywords:
     - カスタム
     - スクリプト
@@ -917,7 +917,7 @@ Sections:
     - ファイルごとのスタイル
     - ドキュメントごとの構成
     - ファイルごとの設定
-  - title: マークされた特殊な構文
+  - title: Marked の特殊な構文
     file: Special_Syntax
     description: 'Marked は、Obsidian と Bear で使用される構文 (特別にフォーマットされたブロック引用符) のコールアウトをサポートしています。[!NOTE] の \\"NOTE\\" は大文字と小文字が区別されません。'
     keywords:
@@ -958,7 +958,7 @@ Sections:
     wiki_keywords: [shortcuts, hotkey, hotkeys]
   - title: ワークフローの統合
     file: Workflow_Integration
-    description: マークには、ファイルを開く、プレビューの制御 (リロード、スクロール、ハイライト、自動スクロール、速読)、読み取りのための完全な AppleScript 辞書が含まれています...
+    description: Marked には、ファイルを開く、プレビューの制御 (リロード、スクロール、ハイライト、自動スクロール、速読)、読み取りのための完全な AppleScript 辞書が含まれています...
     keywords:
     - スクリプト
     - アップルスクリプト
@@ -997,7 +997,7 @@ Sections:
     - シェル
     - スクリプト
     - オートメーション
-    - マーク付き
+    - mkmarked
     wiki_keywords: [marked cli, mk, command line utility]
   - title: AI 連携
     file: AI_Integration
@@ -1023,7 +1023,7 @@ Sections:
     wiki_keywords: []
   - title: HTML 固有の設定
     file: HTML_Specific_Settings
-    description: マークには、ヘッダー ID の自動生成を無効にするオプションが含まれています。このオプションは にあります。
+    description: Marked には、ヘッダー ID の自動生成を無効にするオプションが含まれています。このオプションは にあります。
     keywords:
     - 脚注
     - ID
@@ -1048,7 +1048,7 @@ Sections:
   pages:
   - title: '設定: 一般'
     file: Settings_General
-    description: 一般 新しいドキュメント、更新、ブックマーク、およびデフォルトのウィンドウ動作に関するマークされた設定。
+    description: 一般 新しいドキュメント、更新、ブックマーク、およびデフォルトのウィンドウ動作に関する Marked の設定。
     keywords:
     - 一般的な
     - 設定

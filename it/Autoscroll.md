@@ -16,4 +16,4 @@ Return ({% kbd return %}) mette in pausa o riprende lo scorrimento.
 
 Premi di nuovo {% kbd s %} o Escape per uscire dalla modalità di scorrimento automatico.
 
-Quando usi Marked come un teleprompter, puoi aggiungere pause scritte nell'origine Markdown: vedi [Pause di scorrimento automatico](Special_Syntax.html#pauses) in [Sintassi speciale contrassegnato](Special_Syntax.html).
+Quando usi Marked come un teleprompter, puoi aggiungere pause scritte nell'origine Markdown: vedi [Pause di scorrimento automatico](Special_Syntax.html#pauses) in [Sintassi speciale di Marked](Special_Syntax.html).

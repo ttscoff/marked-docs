@@ -16,7 +16,7 @@ Az **Export Panel** egy billentyűzet-vezérelt, reflektorfényű panel, amely g
 
 ![Export Button][expbut]
 
-Az Exportálás panelen a dokumentumot HTML, egyoldalas PDF, oldalszámozott PDF, RTF-csomagként vagy Microsoft Word DOC- vagy DOCX-fájlként mentheti el. Menthet egy új Markdown-fájlba (a megjelölt-specifikus funkciók megjelennek, és azok eredményei is megjelennek), nyílt dokumentumba (ODT), vagy OPML-ként más alkalmazásokban való használatra.
+Az Exportálás panelen a dokumentumot HTML, egyoldalas PDF, oldalszámozott PDF, RTF-csomagként vagy Microsoft Word DOC- vagy DOCX-fájlként mentheti el. Menthet egy új Markdown-fájlba (a Marked-specifikus funkciók megjelennek, és azok eredményei is megjelennek), nyílt dokumentumba (ODT), vagy OPML-ként más alkalmazásokban való használatra.
 
 ## HTML másolása [copyhtml]
 
@@ -129,8 +129,8 @@ A {% prefspane Export %} **Dátumformátum** és **Időformátum** mezői szabá
 
 **Példák**
 
-    %m-%d-%Y → 2026-06-20 (A megjelölt alapértelmezett dátumformátuma)
-    %I:%M %p → 15:45 (a megjelölt alapértelmezett időformátuma)
+    %m-%d-%Y → 2026-06-20 (A Marked alapértelmezett dátumformátuma)
+    %I:%M %p → 15:45 (a Marked alapértelmezett időformátuma)
     %Y-%m-%d → 2026-06-20
     %B %d, %Y → 2026. június 20
     %a %H:%M → P 15:45
@@ -189,7 +189,7 @@ Ezzel a lehetőséggel az előnézetet közvetlenül egy PDF-fájlba menti a meg
 
 A Marked RTF (Rich Text Format) adatokat közvetlenül a vágólapra exportálhat. Válassza a **Rich Text másolása** parancsot a fogaskerék menüből, vagy nyomja meg a {% kbd opt cmd C %} billentyűkombinációt. Ha nincs kijelölés, a teljes előnézetet másolja. Előbb jelöljön ki szöveget, ha csak azt a kijelölést szeretné formázott szövegként másolni. Lásd: [Kijelölés másolása](#copying-a-selection).
 
-A Megjelölt **RTFD** (Rich Text Format) fájlként is mentheti a fájlt. Az RTFD formátum egy csomagformátum, amely egy RTF fájlt és a dokumentumba ágyazott képeket tartalmaz.
+A Marked **RTFD** (Rich Text Format) fájlként is mentheti a fájlt. Az RTFD formátum egy csomagformátum, amely egy RTF fájlt és a dokumentumba ágyazott képeket tartalmaz.
 
 ## DOCX export [docx-export]
 
@@ -199,7 +199,7 @@ A Word importálásával és exportálásával kapcsolatos további részleteké
 
 ## A Markdown exportálása EPUB-ba [export-markdown-to-epub]
 
-A megjelölt 100%-ban érvényes, 100%-ban hozzáférhető EPUB dokumentumokat exportálhat. Válassza ki az EPUB-exportálás típusát, adja meg a metaadatokat, például a címet, a szerzőt és a dátumot, és opcionálisan adjon hozzá egy borítóképet. A mentett fájl bármely EPUB-nézegetőben olvasható lesz.
+A Marked 100%-ban érvényes, 100%-ban hozzáférhető EPUB dokumentumokat exportálhat. Válassza ki az EPUB-exportálás típusát, adja meg a metaadatokat, például a címet, a szerzőt és a dátumot, és opcionálisan adjon hozzá egy borítóképet. A mentett fájl bármely EPUB-nézegetőben olvasható lesz.
 
 Az EPUB-exportáláshoz szükséges metaadatokat magában a fájlban lehet foglalni, legyen szó Markdown-dokumentumról, Scrivener-fájlról (`metadata` oldal) vagy más könyvformátumról. A használható kulcsok a következők:
 

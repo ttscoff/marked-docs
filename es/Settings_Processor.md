@@ -41,7 +41,7 @@ Conservar saltos de línea en los párrafos
 : Respete los saltos de línea en el texto del párrafo, reemplazándolos con saltos duros en lugar de concatenar con la línea anterior.
 
 Representar casillas de verificación GitHub
-: Renderice `- [ ]` y `- [x]` para crear casillas de verificación en listas. Las casillas de verificación se muestran para vista previa pero no funcionan dentro de Marcado.
+: Renderice `- [ ]` y `- [x]` para crear casillas de verificación en listas. Las casillas de verificación se muestran para vista previa pero no funcionan dentro de Marked.
 
 Representar GitHub :emoji:
 : Representa los códigos cortos `:name:` como emoji estilo GitHub en la vista previa.

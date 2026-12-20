@@ -45,10 +45,10 @@ Le equazioni MathJax e Katex visualizzate nel documento verranno convertite in M
 
 Puoi aggiungere i tuoi stili di esportazione includendo un modello e un file stili.xml in `~/Library/Application Support/Marked/Custom Word Styles/`. Per crearli:
 
-1. Apri un file DOCX generato da Mark in Word
+1. Apri un file DOCX generato da Marked in Word
 2. Modifica gli stili nell'editor di stili per ciascun elemento, selezionando "Aggiungi al modello" per ciascuno di essi.
 3. Salvare il file DOCX.
-4. Genera un modello andando su **Progettazione** nella barra in alto e dal menu a discesa *Modello* a sinistra, fai clic su **Salva modello corrente**. Nominalo come vuoi che appaia nel menu Stile contrassegnato e salvalo in `~/Library/Application Support/Marked/Custom Word Styles/STYLENAME.thmx`, dove `STYLENAME` è il nome del tuo stile.
+4. Genera un modello andando su **Progettazione** nella barra in alto e dal menu a discesa *Modello* a sinistra, fai clic su **Salva modello corrente**. Nominalo come vuoi che appaia nel menu Stile di Marked e salvalo in `~/Library/Application Support/Marked/Custom Word Styles/STYLENAME.thmx`, dove `STYLENAME` è il nome del tuo stile.
 5. Vai al Finder e individua il file DOCX che hai salvato da Word. Duplicalo e rinomina la copia in `FILENAME.zip` e fai doppio clic per decomprimerlo.
 6. Nel documento decompresso, vedrai una cartella "word" contenente un file stili.xml. Copia il file stili.xml nella stessa cartella di cui sopra e chiamalo `STYLENAME.xml` (dove `STYLENAME` è il nome del tuo stile). I file `.thmx` e `.xml` dovrebbero avere lo stesso nome di base (solo estensioni diverse).
 

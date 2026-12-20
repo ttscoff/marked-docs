@@ -13,7 +13,7 @@ előnézet, például az elkerített kódblokkok speciális kezelése.
 __nem__ fut [Egyéni szabályok](Custom_Processor.html)
 (Karmester). A legtöbb alapértelmezett beállítást használja, figyelmen kívül hagyva a beállításokat
 mint a „GitHub újsorok” és „GitHub jelölőnégyzetek”, így a
-az eredmény eltérhet attól, amit egy normál Megjelöltnél lát
+az eredmény eltérhet attól, amit egy normál Markednél lát
 előnézet.
 
 ## Az egyéni szabályok nem érvényesek [custom-rules-do-not-apply]
@@ -40,7 +40,7 @@ aktuális Markdown puffer. Ha az egyéni szabályok már lefutottak, amikor
 a fájlt a Marked alkalmazásban nyitották meg, akkor láthatja a hatásukat
 a szöveget (például szabály által beszúrt szöveget), de a
 A Dingus nem alkalmazza újra a szabályokat gépelés közben. Egyéni teszteléshez
-Szabályok, használjon szabványos megjelölt előnézetet, vagy mentse el a Dingusból
+Szabályok, használjon szabványos Marked előnézetet, vagy mentse el a Dingusból
 és nyissa meg a fájlt a __Open in Marked__ paranccsal.
 
 ## Mi az a "Dingus"? [what-is-a-dingus]
@@ -237,7 +237,7 @@ A [Szerkesztés a Dingusban][3] részben leírtak itt érvényesek.
    a Megnyitás panelt mutatja.
 	- Válasszon ki egy támogatott egyszerű szöveges / Markdown fájlt; annak
    tartalma felváltja a jelenlegi Dingus puffert.
-* __Megjelölt előnézeti dokumentum megnyitása a Dingusban__
+* __Marked előnézeti dokumentum megnyitása a Dingusban__
 	- Egy normál előnézeti ablakban használja a __{% appmenu Preview,
    Open in Dingus %}__ (⌥⌘E) parancsot.
 	- Az aktuális dokumentum Markdown-ja betöltődik a Dingusba
@@ -260,10 +260,10 @@ A [Szerkesztés a Dingusban][3] részben leírtak itt érvényesek.
    az aktuális Dingus tartalmat egy új fájlba felülírás nélkül
    az eredeti.
 
-### Előnézet a Megjelöltben [previewing-in-marked]
+### Előnézet a Markedben [previewing-in-marked]
 
-* __Nyissa meg a Dingus dokumentumot teljes megjelölt előnézetként__
-	- Kattintson a __Megnyitás megjelölve__ lehetőségre a Dingus állapotsorában, vagy használja
+* __Nyissa meg a Dingus dokumentumot teljes Marked előnézetként__
+	- Kattintson a __Megnyitás a Markedben__ lehetőségre a Dingus állapotsorában, vagy használja
 
 __{% appmenu File, Open Dingus in Marked %}__ (⌘P).
 	- Ha a Dingus dokumentum nincs mentve, vagy nem mentett módosításokat tartalmaz,
@@ -272,7 +272,7 @@ __{% appmenu File, Open Dingus in Marked %}__ (⌘P).
 
 Ezekkel a parancsokkal kezelheti a Dingust a
 könnyű szerkesztő a gyors javításokhoz és kísérletekhez
-ugorjon a teljes Megjelölt előnézethez vagy a szokásos szerkesztőhöz, amikor
+ugorjon a teljes Marked előnézethez vagy a szokásos szerkesztőhöz, amikor
 készen áll a bővebb szerkesztésre.
 
 ## Processzor kiválasztása [processor-selection]

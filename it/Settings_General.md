@@ -32,13 +32,13 @@ Il conteggio delle parole esclude
 Fare clic sul campo del collegamento per registrare una combinazione di tasti di scelta rapida che attiva un evento:
 
 Attiva Marked
-: Passa a Selezionato quando si preme questo tasto di scelta rapida in qualsiasi applicazione.
+: Passa a Marked quando si preme questo tasto di scelta rapida in qualsiasi applicazione.
 
 Visualizza in Marked la finestra corrente
-: porta in primo piano la finestra di anteprima contrassegnata in primo piano (ultima attiva) senza uscire dall'applicazione corrente.
+: porta in primo piano la finestra di anteprima di Marked in primo piano (ultima attiva) senza uscire dall'applicazione corrente.
 
 Apri la tavolozza delle azioni
-: apre la palette dei comandi [Azioni rapide](Quick_Actions.html) mentre è attivo Segnato. Questa scorciatoia si applica a {% appmenu File, Quick Actions… %} e funziona solo all'interno di Marked (non da altre applicazioni).
+: apre la palette dei comandi [Azioni rapide](Quick_Actions.html) mentre è attivo Marked. Questa scorciatoia si applica a {% appmenu File, Quick Actions… %} e funziona solo all'interno di Marked (non da altre applicazioni).
 
 Reimposta avvisi
 : ripristina tutte le finestre di dialogo di avviso precedentemente ignorate in modo che possano essere visualizzate nuovamente.
@@ -52,10 +52,10 @@ Riporta lo stato attivo sull'app precedente
 : se abilitato, se un'azione di aumento/avvio dell'aggiornamento fa sì che Marked venga messo a fuoco in primo piano, lo stato attivo della tastiera viene restituito all'app che era in primo piano prima dell'aggiornamento (ad esempio l'editor di testo). Quando disabilitato, Marked non esegue mai questo trasferimento del focus. Se Marked non diventa in primo piano, questa opzione non ha effetto.
 
 Porta in primo piano il documento aggiornato
-: quando un'anteprima viene aggiornata, seleziona la sua scheda o ordina la sua finestra in primo piano **all'interno di Solo contrassegnati**. Se un'altra applicazione è in primo piano (ad esempio il tuo editor di testo), Marked rimane in background: viene selezionata la scheda corretta in modo che sia pronta quando torni a Marked. Per visualizzare l'anteprima sopra tutte le applicazioni senza attivare Contrassegnate, utilizza invece **Porta in primo piano finestra durante l'aggiornamento**.
+: quando un'anteprima viene aggiornata, seleziona la sua scheda o ordina la sua finestra in primo piano **solo all'interno di Marked**. Se un'altra applicazione è in primo piano (ad esempio il tuo editor di testo), Marked rimane in background: viene selezionata la scheda corretta in modo che sia pronta quando torni a Marked. Per visualizzare l'anteprima sopra tutte le applicazioni senza attivare Marked, utilizza invece **Porta in primo piano finestra durante l'aggiornamento**.
 
 Porta in primo piano finestra durante l'aggiornamento
-: quando viene rilevata una modifica in un file controllato, la finestra di anteprima per quel documento si alzerà sopra le altre finestre sul desktop senza attivare Contrassegnato.
+: quando viene rilevata una modifica in un file controllato, la finestra di anteprima per quel documento si alzerà sopra le altre finestre sul desktop senza attivare Marked.
 
 Traslucido sullo sfondo
 : dissolve la finestra quando non è a fuoco. Utilizza il cursore **Window opacity** per impostare l'opacità.

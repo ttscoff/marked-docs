@@ -45,4 +45,4 @@ _Permitir que los temas ajusten texto dentro de bloques de código_ permite que 
 
 ## Trabajando en pantalla completa [working-full-screen]
 
-Al utilizar Marcado en modo de pantalla completa (Control-Comando-F), es posible que desee limitar el ancho del texto mostrado para crear una columna centrada de contenido legible. La casilla de verificación _Limitar ancho de texto en vista previa_ habilitará un control deslizante con el que podrá definir el ancho máximo del contenido mostrado. Esto también afecta la visualización en pantalla no completa.
+Al utilizar Marked en modo de pantalla completa (Control-Comando-F), es posible que desee limitar el ancho del texto mostrado para crear una columna centrada de contenido legible. La casilla de verificación _Limitar ancho de texto en vista previa_ habilitará un control deslizante con el que podrá definir el ancho máximo del contenido mostrado. Esto también afecta la visualización en pantalla no completa.

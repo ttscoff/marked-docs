@@ -12,7 +12,7 @@ Esta página descreve como navegar pelas visualizações longas: o [Índice](#í
 
 Se o seu documento contiver cabeçalhos, um botão de lista aparecerá na barra de ferramentas. Clique nele para expandir o Índice; clique em um título para ir para essa seção da visualização. Use {% kbd j %}/{% kbd k %} (para baixo/para cima) para percorrer a lista e {% kbd Enter %} ou {% kbd o %} para pular para o cabeçalho destacado.
 
-**Barra de filtro:** Com o Índice aberto, pressione {% kbd Space %} (barra de espaço) para abrir o campo de digitação antecipada. Digite qualquer parte do nome de um título (Marcado usa correspondência no estilo TextMate - por exemplo, você pode digitar a primeira letra de cada palavra) e pressione Tab ({% kbd ⇥ %}) ou a seta para baixo ({% kbd ↓ %}) para percorrer a lista filtrada.
+**Barra de filtro:** Com o Índice aberto, pressione {% kbd Space %} (barra de espaço) para abrir o campo de digitação antecipada. Digite qualquer parte do nome de um título (Marked usa correspondência no estilo TextMate - por exemplo, você pode digitar a primeira letra de cada palavra) e pressione Tab ({% kbd ⇥ %}) ou a seta para baixo ({% kbd ↓ %}) para percorrer a lista filtrada.
 
 Pressionar {% kbd cmd T %} também abre (ou fecha) o Índice.
 
@@ -31,7 +31,7 @@ Veja também o [vídeo Navegação de documentos no YouTube](https://www.youtube
 
 ### Modo de tela inteira para o Índice [full-screen-mode-for-the-table-of-contents]
 
-Quando uma janela de visualização marcada está em tela cheia, o Índice pode permanecer fixo à esquerda para navegação constante. Ainda alterna com {% kbd cmd T %}; clicar fora do sumário geralmente não o descartará neste layout.
+Quando uma janela de visualização do Marked está em tela cheia, o Índice pode permanecer fixo à esquerda para navegação constante. Ainda alterna com {% kbd cmd T %}; clicar fora do sumário geralmente não o descartará neste layout.
 
 Em uma janela normal, clique no ícone na parte inferior do painel TOC para encaixá-lo como barra lateral; clique no ícone na parte superior da barra lateral para retornar ao modo pop-up.
 
@@ -81,7 +81,7 @@ Se o Minimapa estiver ativado nas configurações {% prefspane Preview %}, {% kb
 
 Segure **Command** e mova sobre o Minimapa para obter uma lupa ampliada; segure **Option** e arraste para rolar como se estivesse arrastando a barra de rolagem.
 
-O mapa é regenerado quando o tamanho ou o layout da janela é alterado. Em documentos muito longos, pressionar {% kbd 0 %} uma vez pode demorar um pouco; Marcado evita construir o Minimapa automaticamente no carregamento inicial até que você o solicite.
+O mapa é regenerado quando o tamanho ou o layout da janela é alterado. Em documentos muito longos, pressionar {% kbd 0 %} uma vez pode demorar um pouco; Marked evita construir o Minimapa automaticamente no carregamento inicial até que você o solicite.
 
 Pressione {% kbd 0 %} ou Escape para fechar o Minimapa.
 

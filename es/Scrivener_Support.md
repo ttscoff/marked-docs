@@ -8,7 +8,7 @@ Utilice sus dos herramientas de escritura favoritas juntas.
 
 ## Conceptos básicos de Scrivener 3.0 [scrivener-30-basics]
 
-Arrastre un proyecto de Scrivener (.scriv) a Marcado y se compilará y obtendrá una vista previa. Si elige la opción de abrir archivos .scriv en Scrivener (arriba), Marked también iniciará Scrivener cuando arrastre el archivo a Marked.
+Arrastre un proyecto de Scrivener (.scriv) a Marked y se compilará y obtendrá una vista previa. Si elige la opción de abrir archivos .scriv en Scrivener (arriba), Marked también iniciará Scrivener cuando arrastre el archivo a Marked.
 
 Al igual que con otros documentos, los cambios en los archivos de Scrivener se actualizan en vivo al guardarlos. Además, cuando un documento de Scrivener esté en primer plano en Marked, {% kbd cmd E %} lo abrirá en Scrivener.
 
@@ -22,7 +22,7 @@ El panel de filtro enumera las secciones de carpeta de su proyecto (Borrador, In
 
 - Marque o desmarque cualquier **documento de texto** para incluirlo o excluirlo de la vista previa.
 - Haga clic en una fila de **carpeta** para seleccionar o anular la selección de todos sus descendientes. Un guión en la casilla de verificación significa que solo se seleccionan algunos descendientes.
-- Las filas con **Incluir en compilación** desactivado en Scrivener aparecen en gris, pero aún puedes verificarlas para obtener una vista previa de ellas en Marcado.
+- Las filas con **Incluir en compilación** desactivado en Scrivener aparecen en gris, pero aún puedes verificarlas para obtener una vista previa de ellas en Marked.
 - **Imágenes, archivos PDF y otros elementos de carpeta que no son texto** aparecen en la lista pero no se pueden seleccionar.
 - **Aún aparecen archivos RTF faltantes**; Si agrega contenido en Scrivener mientras Marked está abierto, la vista previa se actualiza al guardar como cualquier otro cambio de Scrivener.
 
@@ -30,7 +30,7 @@ Utilice **Seleccionar todo** y **Deseleccionar todo** en la parte superior del p
 
 Si no se selecciona nada, la vista previa muestra un mensaje corto con un enlace para abrir el panel de filtro (`x-marked://scrivenerfilter`). Puede usar esa URL en scripts u otras aplicaciones para abrir el panel del documento frontal de Scrivener en Marked.
 
-Las selecciones de sus casillas de verificación se guardan por proyecto de Scrivener (mediante el identificador del proyecto en el archivo `.scrivx`) y se restauran la próxima vez que abra ese proyecto en Marked. La primera vez que abre un proyecto, Marcado selecciona solo documentos de carpeta **Borrador** cuyo indicador **Incluir en compilación** sea Sí (o no configurado, lo que Scrivener trata como Sí). La investigación y otros obstáculos comienzan sin control; Los elementos Borrador excluidos de compilación comienzan sin marcar pero permanecen seleccionables en la lista.
+Las selecciones de sus casillas de verificación se guardan por proyecto de Scrivener (mediante el identificador del proyecto en el archivo `.scrivx`) y se restauran la próxima vez que abra ese proyecto en Marked. La primera vez que abre un proyecto, Marked selecciona solo documentos de carpeta **Borrador** cuyo indicador **Incluir en compilación** sea Sí (o no configurado, lo que Scrivener trata como Sí). La investigación y otros obstáculos comienzan sin control; Los elementos Borrador excluidos de compilación comienzan sin marcar pero permanecen seleccionables en la lista.
 
 Los proyectos de Scrivener 2 muestran solo la carpeta **Borrador** en el panel de filtro. Los proyectos de Scrivener 3 incluyen todas las carpetas excepto la Papelera.
 

@@ -4,7 +4,7 @@
 
 Marked 3 é um aplicativo macOS nativo que monitora seus arquivos Markdown e atualiza uma visualização ao vivo conforme você salva. É uma ferramenta de visualização e publicação --- não um editor Markdown --- então você continua escrevendo em VS Code, Obsidian, Scrivener, Bear, Ulysses, Word ou qualquer editor de texto.
 
-## O que Marcado faz [what-marked-does]
+## O que Marked faz [what-marked-does]
 
 * Observa arquivos no disco e renderiza novamente ao salvar (ou por meio de visualização de streaming em aplicativos compatíveis)
 * Fornece visualização, revisão e exportação de HTML tematável para PDF, DOCX, EPUB, HTML e muito mais
@@ -13,9 +13,9 @@ Marked 3 é um aplicativo macOS nativo que monitora seus arquivos Markdown e atu
 
 ## Três maneiras de visualizar [three-ways-to-preview]
 
-1. **Abra um arquivo** --- Arraste um arquivo `.md` para Marcado (ícone ou janela do Dock). Consulte [Abrindo arquivos](Opening_Files.html).
-2. **Assistir a uma pasta ou cofre** --- Arraste uma pasta de projeto ou cofre Obsidian para Marcado. Consulte [Obsidian](Obsidian.html), [Documentos com vários arquivos](Multi-File_Documents.html).
-3. **Visualização de streaming** --- Editores suportados empurram Markdown para Marcado enquanto você digita. Consulte [Visualização da transmissão](Streaming_Preview.html).
+1. **Abra um arquivo** --- Arraste um arquivo `.md` para Marked (ícone ou janela do Dock). Consulte [Abrindo arquivos](Opening_Files.html).
+2. **Assistir a uma pasta ou cofre** --- Arraste uma pasta de projeto ou cofre Obsidian para Marked. Consulte [Obsidian](Obsidian.html), [Documentos com vários arquivos](Multi-File_Documents.html).
+3. **Visualização de streaming** --- Editores suportados empurram Markdown para Marked enquanto você digita. Consulte [Visualização da transmissão](Streaming_Preview.html).
 
 ## Escolhas rápidas por editor [quick-picks-by-editor]
 
@@ -40,9 +40,9 @@ Marked 3 é um aplicativo macOS nativo que monitora seus arquivos Markdown e atu
 * [Estatísticas do Documento](Document_Statistics.html)
 * [Estilos personalizados](Custom_Styles.html) e [Gerador de estilo personalizado](Custom_Style_Generator.html)
 
-## Compare Marcado com outras ferramentas [compare-marked-to-other-tools]
+## Compare Marked com outras ferramentas [compare-marked-to-other-tools]
 
-* [Antevisão Marcada vs Obsidiana](Marked_vs_Obsidian_Preview.html)
+* [Antevisão do Marked vs Obsidiana](Marked_vs_Obsidian_Preview.html)
 * Comparação de marketing (mais curta): [Live Markdown Preview no Mac](https://markedapp.com/markdown-preview/)
 
 ## Solução de problemas [troubleshooting]

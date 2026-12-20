@@ -82,7 +82,7 @@ Projekt otthona: [Kedvezmény](https://www.pell.portland.or.us/~orc/Code/discoun
 ### Erősségek [strengths-4]
 
 - **PHP Markdown Extra stílusú táblázatok** és sok bővítmény (lábjegyzetek, elkerített kód, ha engedélyezve van, stb. --- lásd Marked [Kedvezményes GFM specifikáció](Discount_GFM_Spec.html), hogy mit engedélyez a Marked).
-- **Opcionális „GitHub” extrák** az upstream Discount szolgáltatásban (pl. jelölőnégyzetek listája, ha a megfelelő jelzőkkel készült); A megjelölt az általa szállított kombinációt dokumentálja a Kedvezmény specifikáció oldalán.
+- **Opcionális „GitHub” extrák** az upstream Discount szolgáltatásban (pl. jelölőnégyzetek listája, ha a megfelelő jelzőkkel készült); A Marked az általa szállított kombinációt dokumentálja a Kedvezmény specifikáció oldalán.
 - **SmartyPants-stílusú tipográfia** és a Kedvezmény oldalon leírt egyéb kényelmi szolgáltatások (bár az összes mellékelt processzor rendelkezik tipográfiai funkciókkal).
 - Filozófiailag közel áll a **John Gruber's Markdown**-hoz, valamint a praktikus bővítményekhez, nem pedig a teljes CommonMark tesztcsomaghoz.
 

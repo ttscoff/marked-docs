@@ -14,7 +14,7 @@ Presione el mismo atajo nuevamente o presione **Escape** para cerrar la paleta. 
 
 El acceso directo predeterminado es {% kbd shift cmd P %}. Para cambiarlo, abra {% prefspane General %} y registre una nueva combinación en **Abrir paleta de acciones** en la sección **Atajos**.
 
-A diferencia de **Activar Marcado** y **Abrir primera ventana**, el acceso directo de Acciones rápidas funciona solo cuando Marcado es la aplicación activa. Actualiza el acceso directo del menú {% appmenu File, Quick Actions… %} para que coincida con su configuración.
+A diferencia de **Activar Marked** y **Abrir primera ventana**, el acceso directo de Acciones rápidas funciona solo cuando Marked es la aplicación activa. Actualiza el acceso directo del menú {% appmenu File, Quick Actions… %} para que coincida con su configuración.
 
 ## Buscar y filtrar [search-and-filter]
 
@@ -34,7 +34,7 @@ La paleta incluye:
 - Comandos del **menú de ajustes** desde la ventana de vista previa
 - **Atajos de vista previa** desde el mapa del teclado en la vista previa (los mismos comandos que se muestran en el HUD de ayuda de vista previa), incluida navegación, desplazamiento automático, marcadores, búsqueda y otras acciones solo de vista previa
 
-Cuando el mismo comando aparece en más de un lugar, Marcado muestra la ruta de menú más corta y combina información de accesos directos de duplicados.
+Cuando el mismo comando aparece en más de un lugar, Marked muestra la ruta de menú más corta y combina información de accesos directos de duplicados.
 
 ## Navegación por teclado [keyboard-navigation]
 

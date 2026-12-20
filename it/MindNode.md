@@ -6,7 +6,7 @@ Trascina un documento [MindNode][mn] su Marked (o usa il comando **Apri in Marke
 
 ## Anteprima in streaming (MindNode 2026.3+) [streaming-preview-mindnode-20263]
 
-I> **MindNode 2026.3** e versioni successive aggiungono Marked [anteprima in streaming](Streaming_Preview.html). In MindNode, scegli **Visualizza → Anteprima in Segnato** per aprirlo; l'anteprima si aggiorna in tempo reale mentre cambi la mappa.
+I> **MindNode 2026.3** e versioni successive aggiungono Marked [anteprima in streaming](Streaming_Preview.html). In MindNode, scegli **Visualizza → Anteprima in Marked** per aprirlo; l'anteprima si aggiorna in tempo reale mentre cambi la mappa.
 
 ## MindNode Classic rispetto a MindNode 7+ [mindnode-classic-versus-mindnode-7]
 

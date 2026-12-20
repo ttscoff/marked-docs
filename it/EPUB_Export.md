@@ -38,7 +38,7 @@ Lo **stile di anteprima** selezionato per il tuo documento determina l'aspetto d
 
 1. Scegli uno stile dal menu Stile della finestra di anteprima (o imposta uno stile predefinito in {% prefspane Style %}).
 2. Controlla la tipografia, i titoli, i blocchi di codice e le immagini nell'anteprima dal vivo.
-3. Esporta in EPUB --- Contrassegnato raggruppa i CSS del tema nel pacchetto EPUB.
+3. Esporta in EPUB --- Marked raggruppa i CSS del tema nel pacchetto EPUB.
 
 Marked applica anche CSS specifici per l'esportazione sopra il tema di anteprima in modo che elementi come note a piè di pagina, tabelle e blocchi di codice evidenziati dalla sintassi vengano visualizzati correttamente negli e-reader. I documenti in modalità struttura utilizzano stili di esportazione ottimizzati per la struttura; Gli indici [Leanpub](Multi-File_Documents.html) `Book.txt` utilizzano automaticamente lo stile di esportazione orientato a Leanpub.
 
@@ -50,7 +50,7 @@ I> I lettori EPUB ignorano alcuni CSS solo web (posizionamento fisso, trucchi de
 
 * Aggiungi file CSS in {% prefspane Style %} o [Gestione stili](Custom_Styles.html).
 * Seleziona il tema personalizzato prima di esportare.
-* Contrassegnato incorpora il tuo foglio di stile nell'EPUB esportato.
+* Marked incorpora il tuo foglio di stile nell'EPUB esportato.
 
 Suggerimenti per CSS personalizzati compatibili con EPUB:
 
@@ -79,7 +79,7 @@ cover image: path/to/image.jpg
 
 ## Libri multifile [multi-file-books]
 
-Per lavori lunghi, compila capitoli con [Documenti multi-file](Multi-File_Documents.html) --- file indice, esportazioni Scrivener, Leanpub `Book.txt` o indici in stile GitBook. Gli orologi contrassegnati includono file, visualizzano l'anteprima del libro completo ed esportano un EPUB dall'HTML compilato.
+Per lavori lunghi, compila capitoli con [Documenti multi-file](Multi-File_Documents.html) --- file indice, esportazioni Scrivener, Leanpub `Book.txt` o indici in stile GitBook. Marked controlla i file inclusi, visualizza l'anteprima del libro completo ed esporta un EPUB dall'HTML compilato.
 
 I titoli nel documento compilato diventano l'EPUB [indice dei contenuti](Document_Navigation.html) per la navigazione in Apple Books e altri lettori.
 
@@ -95,7 +95,7 @@ Trascina un `.epub` esportato sull'app Libri o aggiungilo tramite **File → Imp
 
 EPUB è un formato di caricamento accettato per [Kindle Direct Publishing](https://kdp.amazon.com/). Esporta da Marked e carica il file `.epub`; Amazon lo converte per la consegna Kindle. KDP accetta anche [DOCX](Working_With_DOCX.html). Consulta i [formati di eBook supportati](https://kdp.amazon.com/en_US/help/topic/G200634390) di Amazon per i requisiti attuali.
 
-**MOBI non è richiesto** per i nuovi titoli KDP. Contrassegnato non esporta MOBI.
+**MOBI non è richiesto** per i nuovi titoli KDP. Marked non esporta MOBI.
 
 Facoltativo: visualizzare l'anteprima del layout Kindle con il [Kindle Previewer](https://kdp.amazon.com/help/topic/G202131170) gratuito di Amazon prima del caricamento.
 

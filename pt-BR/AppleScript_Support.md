@@ -8,11 +8,11 @@ Para automação baseada em URL (shell scripts, comandos `open` e retornos de ch
 
 ## Visualizando o dicionário [viewing-the-dictionary]
 
-No **Editor de Scripts**, escolha **Arquivo → Abrir Dicionário…** e selecione Marcado. O dicionário lista comandos nos objetos **application**, **document** e **window**, além de comandos de exportação no conjunto Marked.
+No **Editor de Scripts**, escolha **Arquivo → Abrir Dicionário…** e selecione Marked. O dicionário lista comandos nos objetos **application**, **document** e **window**, além de comandos de exportação no conjunto Marked.
 
 No macOS, você pode navegar pelas definições de script com o **Editor de Scripts**.
 
-## Segmentação marcada [targeting-marked]
+## Segmentação do Marked [targeting-marked]
 
 Para a instalação padrão:
 
@@ -94,13 +94,13 @@ Esses comandos se aplicam ao objeto **aplicativo** (não a um documento específ
 | --- | --- |
 | `open streaming preview` | Abra uma janela [visualização da área de transferência de streaming](Streaming_Preview.html). |
 | `preview clipboard` | Abra uma [visualização da área de transferência](Opening_Files.html) do conteúdo atual da área de transferência (igual a {% appmenu File, New, Clipboard Preview ({{shift}}{{cmd}}V) %}). |
-| `close all` | Feche todos os documentos de visualização abertos (sem solicitação para salvar; Marcado não edita arquivos de origem). |
+| `close all` | Feche todos os documentos de visualização abertos (sem solicitação para salvar; Marked não edita arquivos de origem). |
 | `get available processors` | Liste os nomes dos processadores: `MultiMarkdown`, `Discount`, `CommonMark (GFM)`, `Kramdown`. |
 | `get preview style names` | Lista os nomes de exibição dos estilos de visualização habilitados. |
 | `get_available_formats` | Lista nomes de formatos `convert_to` suportados. |
 | `get_available_profiles` | Lista os nomes dos perfis de exportação (iguais à propriedade `profiles`). |
 
-Traga Marcado para a frente com o comando padrão AppleScript **`activate`**:
+Traga Marked para a frente com o comando padrão AppleScript **`activate`**:
 
 ```applescript
 tell application "Marked"
@@ -225,7 +225,7 @@ tell application "Marked"
 end tell
 ```
 
-Os nomes dos perfis diferenciam maiúsculas de minúsculas. Após a impressão, Marcado restaura o perfil de exportação anteriormente ativo.
+Os nomes dos perfis diferenciam maiúsculas de minúsculas. Após a impressão, Marked restaura o perfil de exportação anteriormente ativo.
 
 ## Exportar perfis [export-profiles]
 
@@ -288,8 +288,8 @@ end tell
 ### Exportar caminhos e sandbox [export-paths-and-sandboxing]
 
 - Use um caminho POSIX completo para o arquivo de destino.
-- Marcado pode criar pastas intermediárias quando o caminho de exportação estiver **dentro da pasta do documento aberto** (por exemplo exportando para `.../MyProject/build/output.pdf` enquanto visualiza `.../MyProject/chapter.md`).
-- As exportações fora da pasta do documento exigem um caminho gravável que Marcado pode acessar (local do documento salvo, marcadores com escopo de segurança ou pastas que você concedeu por meio de caixas de diálogo Abrir). Se o caminho não for gravável, o comando retornará um erro antes do início da exportação.
+- Marked pode criar pastas intermediárias quando o caminho de exportação estiver **dentro da pasta do documento aberto** (por exemplo exportando para `.../MyProject/build/output.pdf` enquanto visualiza `.../MyProject/chapter.md`).
+- As exportações fora da pasta do documento exigem um caminho gravável que Marked pode acessar (local do documento salvo, marcadores com escopo de segurança ou pastas que você concedeu por meio de caixas de diálogo Abrir). Se o caminho não for gravável, o comando retornará um erro antes do início da exportação.
 
 ## `with` opções (registro de propriedades) [with-options-properties-record]
 
@@ -378,4 +378,4 @@ As exportações com falha definem a string de erro do script no comando (visív
 
 ## Integração com outras ferramentas [integration-with-other-tools]
 
-Os aplicativos podem usar a superfície AppleScript do Marked para ler metadados de documentos. Para fluxos de trabalho controlados por shell, observadores de pastas e retornos de chamada do editor, o [Manipulador de URL](URL_Handler.html) costuma ser mais simples. O [Pacote de Bônus Marcado](Workflow_Integration.html#marked-bonus-pack) inclui scripts e serviços adicionais.
+Os aplicativos podem usar a superfície AppleScript do Marked para ler metadados de documentos. Para fluxos de trabalho controlados por shell, observadores de pastas e retornos de chamada do editor, o [Manipulador de URL](URL_Handler.html) costuma ser mais simples. O [Pacote de Bônus do Marked](Workflow_Integration.html#marked-bonus-pack) inclui scripts e serviços adicionais.

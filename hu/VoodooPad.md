@@ -2,7 +2,7 @@
 
 # <%= @title %>
 
-A [VoodooPad][vp] minden oldalt egyetlen adatbázisfájlba köt. Húzza a `.vpdoc`-t a Megjelölt elemre, hogy megtekinthesse a VoodooPad aktuálisan legelső oldalát; használja a {% kbd cmd S %}-t a VoodooPadben, amikor meg kell jelölnie a lemezről való újratöltést.
+A [VoodooPad][vp] minden oldalt egyetlen adatbázisfájlba köt. Húzza a `.vpdoc`-t a Marked elemre, hogy megtekinthesse a VoodooPad aktuálisan legelső oldalát; használja a {% kbd cmd S %}-t a VoodooPadben, amikor a Markednek újra kell töltenie a lemezről.
 
 A Marked figyeli a dokumentumot a lemezen, és felcseréli az előnézetet, amikor oldalt vált a VoodooPadben.
 

@@ -30,11 +30,11 @@ Az automatikus körvonal mód bizonyos fájlkiterjesztésekhez engedélyezhető 
 
    [2]: images/textzoom.jpg @2x width=800px height=414px class=center
 
-Módosíthatja a szöveg méretét a {% kbd cmd shift + %} és a {% kbd cmd shift - %} gombokkal, vagy használja a Nagyítás menüt az Előnézet alatt a menüsorban vagy a fogaskerék menüben a dokumentumablakban. A Megjelölt emlékezni fog minden változtatásra a következő alkalommal (és minden alkalommal). Állítsa vissza a nagyítást 100%-ra a {% kbd cmd 0 %} gombbal (vagy nyissa meg a **Zoom Reset** elemet a Zoom menüből).
+Módosíthatja a szöveg méretét a {% kbd cmd shift + %} és a {% kbd cmd shift - %} gombokkal, vagy használja a Nagyítás menüt az Előnézet alatt a menüsorban vagy a fogaskerék menüben a dokumentumablakban. A Marked emlékezni fog minden változtatásra a következő alkalommal (és minden alkalommal). Állítsa vissza a nagyítást 100%-ra a {% kbd cmd 0 %} gombbal (vagy nyissa meg a **Zoom Reset** elemet a Zoom menüből).
 
 ## Sötét mód/nagy kontraszt [dark-modehigh-contrast]
 
-Ha inkább a világos szöveget részesíti előnyben a sötét háttér előtt, a Megjelölt lehetőséget nyújt Önnek. Az __Előnézet__ menüben a {% appmenu Preview, Dark Mode ({{opt}}{{cmd}}I) %} segítségével megfordíthatja a színek bármelyikét az alapértelmezett sémák közül a világos-sötét eredmény eléréséhez, és ha egy egyéni téma [megfelelően van megépítve](Writing_Custom_CSS.html), az ott is működik.
+Ha inkább a világos szöveget részesíti előnyben a sötét háttér előtt, a Marked lehetőséget nyújt Önnek. Az __Előnézet__ menüben a {% appmenu Preview, Dark Mode ({{opt}}{{cmd}}I) %} segítségével megfordíthatja a színek bármelyikét az alapértelmezett sémák közül a világos-sötét eredmény eléréséhez, és ha egy egyéni téma [megfelelően van megépítve](Writing_Custom_CSS.html), az ott is működik.
 
 ## Állapotsor megjelenítése/elrejtése [showhide-status-bar]
 

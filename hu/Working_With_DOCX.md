@@ -48,7 +48,7 @@ Felveheti saját exportálási stílusait egy sablon és egy styles.xml fájl ho
 1. Nyisson meg egy Marked-generált DOCX-fájlt a Wordben
 2. Szerkessze a stílusokat a Stílusszerkesztőben minden elemhez, és mindegyiknél válassza a "Hozzáadás a sablonhoz" lehetőséget.
 3. Mentse el a DOCX fájlt.
-4. Hozzon létre egy sablont a felső sáv **Tervezés** részében, és a bal oldali *Sablon* legördülő menüben kattintson a **Jelenlegi sablon mentése** lehetőségre. Nevezze el úgy, ahogyan szeretné, hogy megjelenjen a Megjelölt stílus menüben, és mentse a `~/Library/Application Support/Marked/Custom Word Styles/STYLENAME.thmx` helyre, ahol a `STYLENAME` a stílus neve.
+4. Hozzon létre egy sablont a felső sáv **Tervezés** részében, és a bal oldali *Sablon* legördülő menüben kattintson a **Jelenlegi sablon mentése** lehetőségre. Nevezze el úgy, ahogyan szeretné, hogy megjelenjen a Marked stílus menüben, és mentse a `~/Library/Application Support/Marked/Custom Word Styles/STYLENAME.thmx` helyre, ahol a `STYLENAME` a stílus neve.
 5. Nyissa meg a Finder alkalmazást, és keresse meg a Wordből mentett DOCX-fájlt. Másolja le és nevezze át a másolatot a következőre: `FILENAME.zip`, majd kattintson duplán a kicsomagoláshoz.
 6. A kicsomagolt dokumentumban egy styles.xml fájlt tartalmazó "word" mappa fog megjelenni. Másolja a styles.xml fájlt ugyanabba a mappába, mint fent, és nevezze el `STYLENAME.xml` (ahol `STYLENAME` a stílus neve). A `.thmx` és `.xml` fájloknak azonos alapnévvel kell rendelkezniük (csak eltérő kiterjesztéssel).
 

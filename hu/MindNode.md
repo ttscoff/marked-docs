@@ -10,7 +10,7 @@ I> **MindNode 2026.3** és újabb kiegészítők Marked [streaming előnézet](S
 
 ## MindNode Classic versus MindNode 7+ [mindnode-classic-versus-mindnode-7]
 
-W> A jelenlegi integráció a **MindNode Classic** csomagokat célozza meg. Az újabb MindNode kiadások más csomagformátumot használnak; Ha a térkép megnyitása nem sikerül, vagy a Marked egy **"Kérjük, nyissa meg a MindNode-ból"** lapot, készítse elő a térképet a MindNode **Speciális** menüjéből (gyakran **Megnyitás másik alkalmazásban** / Megjelölve), vagy exportáljon egy kompatibilis csomagot, ahelyett, hogy egy nyers `.mindnode` csomagot húzna, amely még nincs előkészítve előnézetre.
+W> A jelenlegi integráció a **MindNode Classic** csomagokat célozza meg. Az újabb MindNode kiadások más csomagformátumot használnak; Ha a térkép megnyitása nem sikerül, vagy a Marked egy **"Kérjük, nyissa meg a MindNode-ból"** lapot, készítse elő a térképet a MindNode **Speciális** menüjéből (gyakran **Megnyitás másik alkalmazásban** / Marked), vagy exportáljon egy kompatibilis csomagot, ahelyett, hogy egy nyers `.mindnode` csomagot húzna, amely még nincs előkészítve előnézetre.
 
 Mivel a fájlt a MindNode készíti elő, mielőtt a Marked beolvassa, mindig mentse a MindNode-ba, mielőtt frissítést várna a Markedben.
 

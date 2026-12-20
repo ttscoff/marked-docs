@@ -27,7 +27,7 @@ Os arquivos de mapas mentais do FreeMind usam a extensão `.mm` e armazenam dado
 
 ### OPML (.opml) [opml-opml]
 
-OPML (Outline Processor Markup Language) é um formato XML para contornos hierárquicos, amplamente utilizado por delineadores e leitores de feeds. iThoughts e outros aplicativos podem exportar para OPML. As conversões marcadas incluíam arquivos OPML em diagramas de mapas mentais Mermaid.
+OPML (Outline Processor Markup Language) é um formato XML para contornos hierárquicos, amplamente utilizado por delineadores e leitores de feeds. iThoughts e outros aplicativos podem exportar para OPML. O Marked converte arquivos OPML incluídos em diagramas de mapas mentais Mermaid.
 
 ### Bicicleta (.bike) [bike-bike]
 
@@ -39,7 +39,7 @@ Consulte [Tree Outliner](Tree_Outliner.html). A caixa **Tree Outliner outlines**
 
 ## Incorporar mapas como diagramas Mermaid [embed-maps-as-mermaid-diagrams]
 
-Quando **ativado** (o padrão), as conversões marcadas incluem mapas mentais e contornos para diagramas [Sereia](https://mermaid.js.org/):
+Quando **ativado** (o padrão), o Marked converte mapas mentais e contornos para diagramas [Sereia](https://mermaid.js.org/):
 
 **iThoughts, FerventMind, MindManager, FreeMind, OPML e Bike** — Renderizados como diagramas de mapa mental Mermaid com layout de árvore organizada. Para iThoughts e MindManager, as informações de forma (arredondado, retângulo, hexágono, etc.) são preservadas quando disponíveis. FreeMind (`.mm`) e OPML usam o mesmo formato de mapa mental. Os contornos da bicicleta (`.bike`) usam o nome do arquivo incluído (menos a extensão) como o nó raiz do mapa mental. Os rótulos dos nós são texto simples (os links se tornam texto do link; as tarefas são mostradas como prefixos ☐ / ☑). Mermaid está incluída por padrão em todas as visualizações do Markdown.
 

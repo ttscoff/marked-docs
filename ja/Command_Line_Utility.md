@@ -67,7 +67,7 @@ mk -  # Explicitly use STDIN
 
 ### 設定 [preferences]
 
-**`mk --pref`** — マークされた設定を開く ([全般] ページ)
+**`mk --pref`** — Marked の設定を開く ([全般] ページ)
 
 **`mk --pref Advanced`** — 特定のページの設定を開きます
 
@@ -81,7 +81,7 @@ mk --defaults syntaxHighlight=1 includeMathJax=0 processor=multimarkdown
 
 **`mk --style NAME`** — 開いているウィンドウのプレビュー スタイルを設定する
 
-**`mk --add-style FILE`** — CSS ファイルをカスタム スタイルとしてマーク付きに追加します
+**`mk --add-style FILE`** — CSS ファイルをカスタム スタイルとして Marked に追加します
 
 ```bash
 mk --add-style ~/Styles/custom.css
@@ -102,7 +102,7 @@ mk --dojs "alert('Hello')" all
 
 ### コンテンツの抽出とインポート [content-extraction-and-import]
 
-**`mk --extract URL`** — URL からコンテンツを抽出し、マーク付きで開きます
+**`mk --extract URL`** — URL からコンテンツを抽出し、Marked で開きます
 
 ```bash
 mk --extract https://example.com/article

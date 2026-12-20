@@ -8,7 +8,7 @@ Használja együtt két kedvenc íróeszközét.
 
 ## A Scrivener 3.0 alapjai [scrivener-30-basics]
 
-Húzzon egy Scrivener projektet (.scriv) a Marked (Megjelölt) elemre, és a rendszer lefordítja és megtekinti az előnézetet. Ha azt a lehetőséget választja, hogy .scriv fájlokat nyissa meg a Scrivenerben (fent), a Marked a Scrivener programot is elindítja, amikor a fájlt a Marked mappába húzza.
+Húzzon egy Scrivener projektet (.scriv) a Marked elemre, és a rendszer lefordítja és megtekinti az előnézetet. Ha azt a lehetőséget választja, hogy .scriv fájlokat nyissa meg a Scrivenerben (fent), a Marked a Scrivener programot is elindítja, amikor a fájlt a Marked mappába húzza.
 
 Más dokumentumokhoz hasonlóan a Scrivener-fájlok módosításai mentéskor élőben frissülnek. Továbbá, ha egy Scrivener-dokumentum az előtérben van a Marked-ben, a {% kbd cmd E %} megnyitja azt a Scrivenerben.
 
@@ -22,13 +22,13 @@ A szűrőpanel felsorolja a projekt kötőanyag-szakaszait (Vázlat, Kutatás é
 
 - Jelölje be a **szöveges dokumentumok** bejelölését, vagy törölje a jelölést, ha bele szeretné venni az előnézetbe, vagy kizárhatja azt.
 - Kattintson egy **mappa** sorra az összes leszármazottjának kijelöléséhez vagy kijelölésének megszüntetéséhez. A kötőjel a jelölőnégyzetben azt jelenti, hogy csak néhány leszármazott van kiválasztva.
-- Azok a sorok, amelyeknél a **Include in Compile** ki van kapcsolva a Scrivenerben, szürkén jelennek meg, de továbbra is ellenőrizheti őket, hogy megtekinthesse őket a Megjelölt részben.
+- Azok a sorok, amelyeknél a **Include in Compile** ki van kapcsolva a Scrivenerben, szürkén jelennek meg, de továbbra is ellenőrizheti őket, hogy megtekinthesse őket a Marked részben.
 - A **Képek, PDF-ek és egyéb, nem szöveges** kötőelemek megjelennek a listában, de nem választhatók ki.
 - A **Hiányzó RTF** fájlok továbbra is megjelennek; ha tartalmat ad hozzá a Scrivenerhez, miközben a Marked nyitva van, az előnézeti frissítés a mentéskor ugyanúgy történik, mint bármely más Scrivener-módosítás.
 
 Használja a **Select All** és **Select All** a panel tetején a teljes projekthez. Minden szakaszfejléc csak az adott szakaszhoz rendelkezik **Mind** és **Nincs** gombokkal. **Az összes kijelölésének törlése** azt jelenti, hogy a rendszer nem ellenőrzi a dokumentumokat.
 
-Ha nincs kiválasztva, az előnézetben egy rövid üzenet jelenik meg a szűrőpanel megnyitásához vezető hivatkozással (`x-marked://scrivenerfilter`). Használhatja ezt az URL-t szkriptekben vagy más alkalmazásokban, hogy megemelje az elülső Scrivener-dokumentum paneljét a Megjelölve.
+Ha nincs kiválasztva, az előnézetben egy rövid üzenet jelenik meg a szűrőpanel megnyitásához vezető hivatkozással (`x-marked://scrivenerfilter`). Használhatja ezt az URL-t szkriptekben vagy más alkalmazásokban, hogy megemelje az elülső Scrivener-dokumentum paneljét a Markedben.
 
 A jelölőnégyzetek kiválasztását a rendszer Scrivener-projektenként menti (az `.scrivx` fájlban található projektazonosítóval), és visszaállítja, amikor legközelebb megnyitja a projektet a Marked alkalmazásban. A projekt első megnyitásakor a Marked csak azokat a **Piszkozat** iratgyűjtő dokumentumokat választja ki, amelyek **Include in Compile** jelzője Igen (vagy nincs beállítva, amit a Scrivener Igenként kezel). A kutatás és egyéb kötőanyagok ellenőrzés nélkül indulnak el; compile-excluded Piszkozatelemek bejelöletlenül indulnak, de továbbra is kiválaszthatók a listában.
 

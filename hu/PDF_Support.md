@@ -2,11 +2,11 @@
 
 # <%= @title %>
 
-A megjelölt közvetlenül megnyithatja a PDF dokumentumokat (`.pdf`). Húzzon egy fájlt a Megjelölt elemre, vagy használja a {% appmenu File, Open... ({{cmd}}O) %} gombot. A dokumentumot Markdown formátumba konvertálja az előnézet és az exportálás céljából.
+A Marked közvetlenül megnyithatja a PDF dokumentumokat (`.pdf`). Húzzon egy fájlt a Marked elemre, vagy használja a {% appmenu File, Open... ({{cmd}}O) %} gombot. A dokumentumot Markdown formátumba konvertálja az előnézet és az exportálás céljából.
 
 A PDF-importálás a **kisebb, szöveges PDF-ek** (diák, cikkek, rövid jelentések) esetén működik a legjobban. A nagyméretű kézikönyvek, könyvek és beolvasott dokumentumok támogatottak, de gyakran lassan vagy tökéletlenül konvertálhatók – lásd alább a **Korlátozások** részt.
 
-A Marked továbbra is egy **előnézeti** eszköz: nem szerkesztheti a PDF-et a Markedben. Használja az {% kbd cmd E %} gombot a PDF megnyitásához az **Előnézetben** (vagy a rendszer alapértelmezett beállításában), és a Megjelölve frissíti, ha a fájl megváltozik a lemezen.
+A Marked továbbra is egy **előnézeti** eszköz: nem szerkesztheti a PDF-et a Markedben. Használja az {% kbd cmd E %} gombot a PDF megnyitásához az **Előnézetben** (vagy a rendszer alapértelmezett beállításában), és a Marked frissíti, ha a fájl megváltozik a lemezen.
 
 ## Hogyan működik az átalakítás [how-conversion-works]
 
@@ -19,7 +19,7 @@ Az átalakító:
 - Ha lehetséges, a betűméret alapján észleli a **címsorokat**
 - A **képeket** egy `assets` mappába menti a generált Markdown mellett
 
-A megjelölve **nem** teszi lehetővé a pdf22md opcionális mesterséges intelligencia-tisztítását az alkalmazásban. A konvertálás minősége a PDF létrehozásának módjától függ.
+A Marked **nem** teszi lehetővé a pdf22md opcionális mesterséges intelligencia-tisztítását az alkalmazásban. A konvertálás minősége a PDF létrehozásának módjától függ.
 
 ## Gyorsítótár és élő előnézet [cache-and-live-preview]
 
@@ -48,8 +48,8 @@ Az átalakítás után a Marked a dokumentumot más lefordított forrásokhoz ha
 
 **Méret és teljesítmény**
 
-- **A nagyméretű PDF-fájlok** (felhasználói útmutatók, tankönyvek, hosszú kézikönyvek) **nagyon hosszú ideig** konvertálhatók, jelentős memóriát igényelhetnek, vagy nem hoznak létre hasznos leértékelést. A megjelölt érzékeny marad, amíg a konverzió a háttérben fut, de nincs garancia arra, hogy az 500 oldalas kézikönyv sikeresen befejeződik
-- Ha a konverzió kevés tartalommal vagy tartalom nélkül fejeződik be, a Megjelölt hibaüzenetet jelenít meg, ahelyett, hogy üres előnézetet hagyna
+- **A nagyméretű PDF-fájlok** (felhasználói útmutatók, tankönyvek, hosszú kézikönyvek) **nagyon hosszú ideig** konvertálhatók, jelentős memóriát igényelhetnek, vagy nem hoznak létre hasznos leértékelést. A Marked érzékeny marad, amíg a konverzió a háttérben fut, de nincs garancia arra, hogy az 500 oldalas kézikönyv sikeresen befejeződik
+- Ha a konverzió kevés tartalommal vagy tartalom nélkül fejeződik be, a Marked hibaüzenetet jelenít meg, ahelyett, hogy üres előnézetet hagyna
 
 **Egyéb korlátozások**
 

@@ -2,9 +2,9 @@
 
 # <%= @title %>
 
-Marcado permitirá que ciertos atributos de un documento se establezcan en formato de metadatos MultiMarkdown (detallado a continuación). Puede usarlos para definir características y estilos que solo afectan a ese documento sin alterar la configuración predeterminada.
+Marked permitirá que ciertos atributos de un documento se establezcan en formato de metadatos MultiMarkdown (detallado a continuación). Puede usarlos para definir características y estilos que solo afectan a ese documento sin alterar la configuración predeterminada.
 
-La vista previa ignora la mayoría de los encabezados de MultiMarkdown, pero los siguientes están permitidos y afectan la representación. Puede incluir otros metadatos que se representarán en el resultado final. Marcado simplemente ignorará las claves que no se enumeran a continuación. Si guarda como HTML y *no* incluye una plantilla, Marked representará todas las claves de metadatos como se esperaba.
+La vista previa ignora la mayoría de los encabezados de MultiMarkdown, pero los siguientes están permitidos y afectan la representación. Puede incluir otros metadatos que se representarán en el resultado final. Marked simplemente ignorará las claves que no se enumeran a continuación. Si guarda como HTML y *no* incluye una plantilla, Marked representará todas las claves de metadatos como se esperaba.
 
 ## Formato de metadatos [metadata-format]
 
@@ -20,26 +20,26 @@ Varias entradas de metadatos deben estar en sus propias líneas, pero sin saltos
 
 	# El comienzo del texto del documento.
 
-## Claves de metadatos marcadas [marked-metadata-keys]
+## Claves de metadatos de Marked [marked-metadata-keys]
 
 ### Ocultar metadatos para otros procesadores [hidingmeta]
 
-**Nota:** Si está utilizando un procesador personalizado o publicando su Markdown directamente en una fuente que no procesa estos metadatos, aún puede usarlo agregando marcadores de comentarios HTML antes y después de los metadatos. A diferencia de MultiMarkdown y otros procesadores, Marked ubicará estas etiquetas en cualquier parte del documento y las procesará/eliminará de la salida. Por lo tanto, lo siguiente en el encabezado proporcionará los resultados que desea en Marcado, pero no aparecerá en ningún otro lugar:
+**Nota:** Si está utilizando un procesador personalizado o publicando su Markdown directamente en una fuente que no procesa estos metadatos, aún puede usarlo agregando marcadores de comentarios HTML antes y después de los metadatos. A diferencia de MultiMarkdown y otros procesadores, Marked ubicará estas etiquetas en cualquier parte del documento y las procesará/eliminará de la salida. Por lo tanto, lo siguiente en el encabezado proporcionará los resultados que desea en Marked, pero no aparecerá en ningún otro lugar:
 
 	<!--
-	Estilo marcado: Mi estilo personalizado
-	Procesador personalizado: verdadero
+	Marked Style: Mi estilo personalizado
+	Custom Processor: true
 	-->
 
 *Solo asegúrese de que la clave de metadatos comience al principio de la línea, sin espacios ni tabulaciones, y no coloque nada más en la línea después del valor.*
 
 ### Estilos por documento [per-document-styles]
 
-La tecla "Estilo marcado:" establecerá un estilo de vista previa para el documento. El valor puede ser el nombre de un estilo predeterminado o un nombre o ruta para cualquier [Estilo personalizado](Custom_Styles.html) que haya definido en la configuración. Si se encuentra esta clave y coincide con un estilo que Marked conoce, ese estilo se utilizará para la vista previa cada vez que se cargue el documento que la contiene.
+La tecla "Marked Style:" establecerá un estilo de vista previa para el documento. El valor puede ser el nombre de un estilo predeterminado o un nombre o ruta para cualquier [Estilo personalizado](Custom_Styles.html) que haya definido en la configuración. Si se encuentra esta clave y coincide con un estilo que Marked conoce, ese estilo se utilizará para la vista previa cada vez que se cargue el documento que la contiene.
 
 **Ejemplo**
 
-	Estilo marcado: ciudadano honrado
+	Marked Style: ciudadano honrado
 
 ### Idioma de las citas [quotes-language]
 
@@ -60,7 +60,7 @@ De forma predeterminada, Marked utiliza comillas al estilo inglés. Puede modifi
 
 ### Nivel de encabezado base [base-header-level]
 
-Puede establecer el nivel de encabezado desde el que Marcado comienza a contar con la tecla "Nivel de encabezado base:". Debe ser un número del 1 al 6 y modificará la forma en que se representan los encabezados "#". Si establece el nivel del encabezado en 3, lo que normalmente sería un encabezado de primer nivel (h1) se representa como un encabezado de tercer nivel (h3), y los encabezados posteriores en la jerarquía se desplazan hacia arriba en 2.
+Puede establecer el nivel de encabezado desde el que Marked comienza a contar con la tecla "Nivel de encabezado base:". Debe ser un número del 1 al 6 y modificará la forma en que se representan los encabezados "#". Si establece el nivel del encabezado en 3, lo que normalmente sería un encabezado de primer nivel (h1) se representa como un encabezado de tercer nivel (h3), y los encabezados posteriores en la jerarquía se desplazan hacia arriba en 2.
 
 **Ejemplo**
 
@@ -80,8 +80,8 @@ Puede establecer el nivel de encabezado desde el que Marcado comienza a contar c
 
 Como se detalla en [Procesador personalizado](Custom_Processor.html#preprocessor), puede habilitar o deshabilitar un procesador personalizado y un preprocesador personalizado utilizando metadatos:
 
-    Procesador personalizado: verdadero
-    Preprocesador personalizado: falso
+    Custom Processor: true
+    Custom Preprocessor: false
 
 "verdadero" o "falso" enciende y apaga el preprocesador.
 

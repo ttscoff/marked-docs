@@ -49,7 +49,7 @@ Se houver uma biblioteca específica que você gostaria de ver incluída por pad
 
 ## Ganchos [hooks]
 
-A partir de versões recentes, Marked não executa mais uma atualização completa da página ao atualizar o conteúdo, mas injeta o novo conteúdo no DOM sem exigir o carregamento da página. Isso significa que os scripts incluídos que são acionados no carregamento da página não serão acionados novamente quando o conteúdo for atualizado. Marcado fornece um recurso de "ganchos" para acomodar isso. Para registrar um gancho, você precisa incluir um segundo bloco de script chamando a [função `Marked.hooks.register()`](https://markedapp.com/jsapi/Marked.hooks.html#.register__anchor), que aceita um gatilho, neste caso 'update', e uma função para executar.
+A partir de versões recentes, Marked não executa mais uma atualização completa da página ao atualizar o conteúdo, mas injeta o novo conteúdo no DOM sem exigir o carregamento da página. Isso significa que os scripts incluídos que são acionados no carregamento da página não serão acionados novamente quando o conteúdo for atualizado. Marked fornece um recurso de "ganchos" para acomodar isso. Para registrar um gancho, você precisa incluir um segundo bloco de script chamando a [função `Marked.hooks.register()`](https://markedapp.com/jsapi/Marked.hooks.html#.register__anchor), que aceita um gatilho, neste caso 'update', e uma função para executar.
 
 ```html
 <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
@@ -63,7 +63,7 @@ A partir de versões recentes, Marked não executa mais uma atualização comple
 </script>
 ```
 
-Todas as [funcionalidades da API](https://markedapp.com/jsapi/) do Marked podem ser usadas neste campo. (Você também pode usar a API em qualquer script carregado.) Para depuração interativa e experimentação com a API em uma visualização ao vivo, consulte a seção [WebKit Inspector](Writing_Custom_CSS.html#webkitinspector) para obter detalhes sobre como usar o menu Desenvolver do Safari com Marcado.
+Todas as [funcionalidades da API](https://markedapp.com/jsapi/) do Marked podem ser usadas neste campo. (Você também pode usar a API em qualquer script carregado.) Para depuração interativa e experimentação com a API em uma visualização ao vivo, consulte a seção [WebKit Inspector](Writing_Custom_CSS.html#webkitinspector) para obter detalhes sobre como usar o menu Desenvolver do Safari com Marked.
 
 Agora, sempre que uma atualização for realizada (sempre que o arquivo fonte monitorado for salvo), a função passada será executada. Contanto que o script que você está executando tenha algum tipo de função init ou render, você pode chamá-lo com um gancho e renderizá-lo sempre que seu documento for salvo e uma atualização for acionada.
 

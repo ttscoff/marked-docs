@@ -18,7 +18,7 @@ Ha egy kiterjesztés gombra kattint, megnyílik egy egyéni URL, amelyet a Marke
 
 ### `Markdownify URL` [markdownify-url]
 
-A kiterjesztés előugró ablakában kattintson a **`Markdownify URL`** elemre az aktuális oldal URL-jének elküldéséhez a Megjelölt oldalra.
+A kiterjesztés előugró ablakában kattintson a **`Markdownify URL`** elemre az aktuális oldal URL-jének elküldéséhez a Marked oldalra.
 
 ### `Markdownify Selection` [markdownify-selection]
 
@@ -35,7 +35,7 @@ A Marked megkapja az aktuális kijelölés HTML-kódját, és azt Markdown-ba ko
 Kattintson a **Select Section** elemre, hogy belépjen a „szakaszkiválasztási módba”:
 
 - Vigye az egérmutatót az oldal fölé a kiválasztható blokkelemek kiemeléséhez.
-- Kattintson egy blokkra, hogy azonnal elküldje a Megjelöltnek (egyszeri küldés).
+- Kattintson egy blokkra, hogy azonnal elküldje a Markednek (egyszeri küldés).
 - Cmd-kattintás blokkok több blokk kiválasztásához (Cmd-kattintás ismételt blokk eltávolításához).
 - Nyomja meg a Vissza gombot az aktuálisan kiválasztott blokkok elküldéséhez.
 - Nyomja meg az Esc gombot a szakaszkiválasztási mód törléséhez.

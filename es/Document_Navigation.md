@@ -31,7 +31,7 @@ Consulte también el [vídeo de navegación de documentos en YouTube](https://ww
 
 ### Modo de pantalla completa para la tabla de contenidos [full-screen-mode-for-the-table-of-contents]
 
-Cuando una ventana de vista previa marcada está en pantalla completa, la tabla de contenido puede permanecer fija a la izquierda para una navegación constante. Todavía alterna con {% kbd cmd T %}; Al hacer clic fuera del TOC a menudo no se descartará mientras se encuentre en este diseño.
+Cuando una ventana de vista previa de Marked está en pantalla completa, la tabla de contenido puede permanecer fija a la izquierda para una navegación constante. Todavía alterna con {% kbd cmd T %}; Al hacer clic fuera del TOC a menudo no se descartará mientras se encuentre en este diseño.
 
 En una ventana normal, haga clic en el icono en la parte inferior del panel TOC para acoplarlo como barra lateral; haga clic en el icono en la parte superior de la barra lateral para volver al modo emergente.
 

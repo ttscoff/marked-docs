@@ -37,7 +37,7 @@ Se il tuo Mac è idoneo ma manca la voce di menu, conferma che Apple Intelligenc
 3. Attiva **Apple Intelligence** e completa tutti i passaggi di configurazione richiesti da Apple.
 4. Attendi il completamento del download del modello sul dispositivo, se richiesto. Fino a quando il modello non sarà pronto, Marked potrebbe mostrare la voce di menu ma visualizzare un messaggio che Apple Intelligence sta ancora preparando.
 
-Contrassegnato non include una preferenza separata per questa funzionalità. La disponibilità segue lo stato del modello di sistema segnalato da macOS.
+Marked non include una preferenza separata per questa funzionalità. La disponibilità segue lo stato del modello di sistema segnalato da macOS.
 
 ## Apertura del documento Chiedi informazioni [opening-ask-about-document]
 
@@ -63,7 +63,7 @@ Una volta completata la risposta, lo stato attivo torna al campo della domanda i
 | Azione | Cosa fa |
 | :-- | :-- |
 | **Riepiloga documento** | Produce un breve riassunto coerente del documento completo. I documenti lunghi vengono riepilogati in sezioni e combinati. |
-| **Riepiloga la selezione** | Riepiloga solo il testo attualmente selezionato nell'anteprima. Seleziona prima il testo; altrimenti Contrassegnato richiede di effettuare una selezione o utilizzare Riepiloga documento. |
+| **Riepiloga la selezione** | Riepiloga solo il testo attualmente selezionato nell'anteprima. Seleziona prima il testo; altrimenti Marked richiede di effettuare una selezione o utilizzare Riepiloga documento. |
 | **Schema** | Costruisce uno schema gerarchico della struttura del documento utilizzando intestazioni e punti elenco. |
 | **Punti chiave** | Elenca i punti più importanti del documento sotto forma di elenco puntato. |
 
@@ -75,7 +75,7 @@ Le azioni preimpostate non richiedono testo nel campo della domanda. Fare clic s
 2. Premi **Invio** o fai clic su **Chiedi**.
 3. Leggi la risposta mentre scorre nell'area di risposta.
 
-Per domande su un passaggio specifico, **seleziona il testo nell'anteprima** prima di chiedere. Contrassegnato invia la selezione come contesto anziché l'intero documento quando una selezione è attiva.
+Per domande su un passaggio specifico, **seleziona il testo nell'anteprima** prima di chiedere. Marked invia la selezione come contesto anziché l'intero documento quando una selezione è attiva.
 
 Fare clic su **Annulla** per interrompere una richiesta in corso.
 
@@ -83,7 +83,7 @@ Fare clic su **Annulla** per interrompere una richiesta in corso.
 
 ### Breve panoramica di un lungo articolo [quick-overview-of-a-long-article]
 
-Apri un lungo post di blog o un report in Contrassegnato, scegli **Anteprima > Chiedi informazioni sul documento…** e fai clic su **Riepiloga documento**. Utilizza il riassunto per decidere se leggere l'intero pezzo o rinfrescarti la memoria dopo un po' di tempo lontano dalla bozza.
+Apri un lungo post di blog o un report in Marked, scegli **Anteprima > Chiedi informazioni sul documento…** e fai clic su **Riepiloga documento**. Utilizza il riassunto per decidere se leggere l'intero pezzo o rinfrescarti la memoria dopo un po' di tempo lontano dalla bozza.
 
 ### Note su un paragrafo selezionato [notes-on-a-selected-paragraph]
 

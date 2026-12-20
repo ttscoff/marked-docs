@@ -2,7 +2,7 @@
 
 # <%= @title %>
 
-Obsidian inclui uma visualização Markdown integrada. Marcado 3 é um aplicativo dedicado de visualização e publicação que funciona com Obsidian e muitos outros editores. Esta página ajuda você a decidir quando cada ferramenta é adequada.
+Obsidian inclui uma visualização Markdown integrada. Marked 3 é um aplicativo dedicado de visualização e publicação que funciona com Obsidian e muitos outros editores. Esta página ajuda você a decidir quando cada ferramenta é adequada.
 
 ## Quando a visualização integrada do Obsidian é suficiente [when-obsidians-built-in-preview-is-enough]
 
@@ -13,7 +13,7 @@ Obsidian inclui uma visualização Markdown integrada. Marcado 3 é um aplicativ
 
 Obsidian (e aplicativos como **Typora**) são uma ótima opção quando uma solução simples e de aplicativo único é tudo que você precisa.
 
-##Quando Marcado é a melhor escolha
+##Quando Marked é a melhor escolha
 
 * Você deseja uma visualização ao vivo de **qualquer** editor, não apenas do Obsidian
 * Você precisa de exportação profissional (PDF, DOCX, EPUB) com CSS personalizado
@@ -25,7 +25,7 @@ A visualização do Marked inclui muitos recursos que as visualizações integra
 
 ## Comparação lado a lado [when-marked-is-the-better-choice]
 
-| Recurso | Marcado 3 | Antevisão da Obsidiana |
+| Recurso | Marked 3 | Antevisão da Obsidiana |
 | :-- | :-- | :-- |
 | Visualização ao vivo de qualquer editor Mac | Sim | Apenas arquivos obsidianos |
 | Visualização dedicada + aplicativo de exportação | Sim | Aplicativo de notas |
@@ -36,14 +36,14 @@ A visualização do Marked inclui muitos recursos que as visualizações integra
 
 Para uma comparação mais ampla, incluindo Typora e Marked 2, consulte a [página de comparação de marketing](https://markedapp.com/markdown-preview/).
 
-## Use ambos: fluxo de trabalho Obsidiana + Marcado [side-by-side-comparison]
+## Use ambos: fluxo de trabalho Obsidiana + Marked [side-by-side-comparison]
 
-Você não precisa substituir a visualização do Obsidian --- ou desistir da edição de janela única do Typora --- para se beneficiar do Marked. Muitos escritores mantêm seu editor preferido e adicionam recursos marcados para visualização e opções de exportação que outro aplicativo não oferece.
+Você não precisa substituir a visualização do Obsidian --- ou desistir da edição de janela única do Typora --- para se beneficiar do Marked. Muitos escritores mantêm seu editor preferido e adicionam o Marked para recursos de visualização e opções de exportação que outro aplicativo não oferece.
 
 1. Escreva em Obsidian (ou Typora, VS Code, etc.) como de costume.
 2. Arraste a pasta do vault para Marked ou use o [plugin Marked 3 Obsidian](Obsidian.html).
-3. Marcado observa o vault e visualiza a nota editada mais recentemente.
-4. Use Marcado para revisão, estatísticas de documentos, temas personalizados e exportação quando o rascunho estiver pronto. Consulte [Exportar](Exporting.html).
+3. Marked observa o vault e visualiza a nota editada mais recentemente.
+4. Use Marked para revisão, estatísticas de documentos, temas personalizados e exportação quando o rascunho estiver pronto. Consulte [Exportar](Exporting.html).
 
 ## Relacionado [use-both-obsidian-marked-workflow]
 

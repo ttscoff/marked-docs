@@ -29,7 +29,7 @@ A Markdownifier eléréséhez nyissa meg a {% appmenu File, New, Markdownify URL
 1. **Nyissa meg a Markdownifiert** a fenti módszerek bármelyikével
 2. **Írjon be egy URL-t** a szövegmezőbe
 3. **Kattintson az „Automatikus”** lehetőségre, vagy nyomja meg a `Return` gombot a tartalom kibontásához
-4. A kivont tartalom **automatikusan megnyílik** egy új megjelölt dokumentumban
+4. A kivont tartalom **automatikusan megnyílik** egy új Marked dokumentumban
 
 Az új előnézet addig őrzi ezt a Markdown-forrást, amíg el nem menti. A vágólapra helyezéshez válassza a **Markdown másolása** parancsot ({% kbd shift opt cmd C %}). Lásd: [Markdown másolása](Exporting.html#copymarkdown).
 
@@ -149,15 +149,15 @@ Amíg a Markdownifier egyszerre egy URL-t dolgoz fel, Ön a következőket tehet
 
 - **Várjon sorba több URL-t** a Markdownifier többszöri megnyitásával
 - **Használja a Szolgáltatások integrációját** más alkalmazásokból származó URL-ek feldolgozásához
-- **Másolja ki a kivont tartalmat** és illessze be a meglévő megjelölt dokumentumokba
+- **Másolja ki a kivont tartalmat** és illessze be a meglévő Marked dokumentumokba
 
 ### Integráció Markeddel [integration-with-marked]
 
-A kivonatolt tartalom megnyílik a következővel jelölve:
+A kivonatolt tartalom a Markedben nyílik meg a következőkkel:
 
 - **Automatikus fájlelnevezés** a cikk címe alapján
 - **Forrás URL megőrzése** a dokumentum metaadataiban
-- **Teljes megjelölt képességek** az olvasáshoz és az exportáláshoz)
+- **Teljes Marked képességek** az olvasáshoz és az exportáláshoz)
 
 ## Műszaki adatok [technical-details]
 
