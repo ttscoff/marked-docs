@@ -53,7 +53,7 @@ URLs bei Aktualisierung automatisch validieren
 : Validiert URLs beim Laden und Aktualisieren des Dokuments. Zeigt nur bei Fehlern Ergebnisse an.
 : Führt bei jeder Dokumentaktualisierung die [Link-Validierung](Link_Validation.html) aus (bei sehr vielen Links kann das langsam sein und sollte vermieden werden).
 
-### Scrollen Sie zum Bearbeiten [scroll-to-edit]
+### Zum Bearbeiten scrollen [scroll-to-edit]
 
 Zum Bearbeiten scrollen
 : Beim Aktualisieren der Vorschau kann Marked die erste Stelle bestimmen, an der sich das Dokument geändert hat, und automatisch dorthin scrollen. So bleibt die Vorschau mit Ihrer aktuellen Position im bearbeiteten Dokument synchron. Die Markierung der letzten Bearbeitung ist der erste Unterschied im Dokument seit der letzten Aktualisierung. Aktivieren Sie „Diff-Reihenfolge umkehren“, gilt stattdessen der letzte Unterschied im Dokument (von oben nach unten) als letzte Bearbeitung.
@@ -67,7 +67,7 @@ Markierung für die letzte Bearbeitung anzeigen
 Diff-Reihenfolge umkehren
 : Ist dies aktiviert, werden Unterschiede in umgekehrter Reihenfolge (von unten nach oben) markiert. Das betrifft die Navigation: <kbd>e</kbd> navigiert nach oben, {% kbd shift E %} nach unten. Die „letzte Bearbeitung“ wird zum letzten Unterschied im Dokument.
 
-„Zur Bearbeitung scrollen“ gilt für die normale Vorschau. Wenn [Deck](Deck.html) aktiviert ist, ist derselbe Menüpunkt eine eigene Einstellung für das Deck: Sie ist standardmäßig deaktiviert und wird mit dem Dokument gespeichert. Siehe [Zur Bearbeitung scrollen in einem Deck](Deck.html#deck-scroll-to-edit).
+Diese Einstellung gilt für die normale Vorschau. Ist [Deck](Deck.html) eingeschaltet, schaltet der Menüpunkt „Zur Bearbeitung scrollen“ die Funktion getrennt für das Deck. Dort ist sie zunächst aus, und Ihre Wahl wird mit dem Dokument gespeichert. Siehe [Zur Bearbeitung scrollen in einem Deck](Deck.html#deck-scroll-to-edit).
 
 ### Wiki-Verlinkung [wiki-linking]
 
@@ -80,10 +80,10 @@ Standarderweiterung
 ### Deck [deck]
 
 Standard-Deck-Theme
-: Das Theme, das [Deck](Deck.html) verwendet, wenn ein Dokument keines wählt. Standard, League, Nacht, Solarized, Papier oder Dracula.
+: Das Theme, das [Deck](Deck.html) verwendet, wenn ein Dokument keines festlegt: Standard, League, Nacht, Solarized, Papier oder Dracula.
 
 Standard-Erscheinungsbild für Deck
-: Legt fest, ob Deck standardmäßig hell oder dunkel erscheint oder macOS folgt (Automatisch). Das Front Matter eines Dokuments oder Ihre Auswahl im Deck-Menü hat Vorrang vor dieser Einstellung.
+: Ob Deck standardmäßig hell oder dunkel erscheint oder der Einstellung von macOS folgt (Automatisch). Eine Angabe im Front Matter des Dokuments oder Ihre Wahl im Menü „Vorschau“ hat Vorrang.
 
 ### Aussehen [appearance]
 

@@ -134,28 +134,28 @@ Solange Teleprompter aktiv ist, startet oder pausiert die Leertaste Bildlauf, St
 
 ### Deck [deck]
 
-Solange Deck aktiv ist und die Vorschau den Fokus hat, schalten diese Tasten durch das Deck. Im Quelltext-Editor behalten sie ihre übliche Bedeutung. Mit Esc im Präsentationsmodus kehren Sie zur Probe zurück, ohne Deck zu verlassen.
+Solange Deck eingeschaltet ist und die Vorschau den Fokus hat, blättern Sie mit diesen Tasten durch das Deck. Im Quelltext-Editor haben sie ihre gewohnte Funktion. Esc beendet eine Präsentation und kehrt zur Probeansicht zurück, Deck bleibt dabei eingeschaltet.
 
 |                                              Tastenkombination | Funktion                                      |
 | ----------------------------------------------------: | :-------------------------------------------- |
-| **{{right}}** / **{{down}}** / **Leertaste** / **Bild ab** | Nächster Schritt, danach die nächste Folie            |
-|           **{{left}}** / **{{up}}** / **Bild auf** | Vorheriger Schritt oder die vorherige Folie vollständig aufgebaut |
+| **{{right}}** / **{{down}}** / **Leertaste** / **Bild ab** | Nächster Aufbauschritt, danach die nächste Folie |
+|           **{{left}}** / **{{up}}** / **Bild auf** | Vorheriger Aufbauschritt oder die vorherige Folie vollständig aufgebaut |
 |                      **{{cmd}}{{left}}** / **Pos1** | Erste Folie                               |
 |                       **{{cmd}}{{right}}** / **Ende** | Letzte Folie, vollständig aufgebaut       |
-|                                                 **O** | Folienübersicht öffnen oder schließen              |
-|                                  **E** / **Umschalt-E** | Nächste oder vorherige Folie mit einer Änderung, wenn „Zur Bearbeitung scrollen“ für das Deck aktiviert ist |
-|                                           **{{esc}}** | Präsentationsmodus verlassen und zur Probe zurückkehren oder die Übersicht schließen |
+|                                                 **O** | [Folienübersicht](Deck.html#overview) öffnen oder schließen              |
+|                                  **E** / **Umschalt-E** | In der Probeansicht nächste oder vorherige Folie mit einer Änderung, wenn „Zur Bearbeitung scrollen“ für das Deck eingeschaltet ist |
+|                                           **{{esc}}** | Präsentation beenden und zur Probeansicht zurückkehren oder die [Übersicht](Deck.html#overview) schließen |
 [Deck]
 
-Solange die Folienübersicht geöffnet ist, gelten stattdessen diese Tasten.
+Solange die [Folienübersicht](Deck.html#overview) geöffnet ist, gelten stattdessen diese Tasten.
 
 |                                              Tastenkombination | Funktion                                      |
 | ----------------------------------------------------: | :-------------------------------------------- |
-| **{{left}}** / **{{right}}** / **{{up}}** / **{{down}}** | Markierung zwischen den Folien bewegen            |
+| **{{left}}** / **{{right}}** / **{{up}}** / **{{down}}** | Umrandung zwischen den Folien bewegen |
 |                                  **Pos1** / **Ende** | Erste oder letzte Folie                           |
 |                                  **[** / **]** | Vorheriger oder nächster Abschnitt                      |
-|                              **Return** / **Leertaste** | Zur markierten Folie wechseln                      |
-|                                      **O** / **{{esc}}** | Übersicht schließen                            |
+|                              **Return** / **Leertaste** | Zur umrandeten Folie wechseln |
+|                                      **O** / **{{esc}}** | [Übersicht](Deck.html#overview) schließen                            |
 [DeckOverview]
 
 ### Inhaltsverzeichnis-Navigation [TableofContentsNavigation]

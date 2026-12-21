@@ -348,18 +348,20 @@ Sections:
     - stimme folgen
   - title: Deck
     file: Deck
-    description: Deck zeigt ein Markdown-Dokument als Folien, mit Sprechernotizen, schrittweisen Listen und Präsentation auf einem zweiten Bildschirm.
+    description: Deck zeigt ein Markdown-Dokument als Foliensatz, mit Sprechernotizen, schrittweise aufgebauten Listen und einer Präsentation auf einem zweiten Bildschirm.
     keywords:
     - deck
     - folien
+    - präsentieren
     - präsentation
     - sprechernotizen
-    - übersicht
+    - diashow
+    - folienübersicht
     - übergänge
-    - sternwisch
+    - sternblende
     wiki_keywords:
     - deck
-    - folien
+    - foliensatz
   - title: Dokument befragen
     file: AI_Ask_About_Document
     description: Dokument befragen nutzt Apple Intelligence und das geräteinterne Sprachmodell neuerer macOS-Versionen, um Ihre Markdown-Vorschau zusammenzufassen und ...
