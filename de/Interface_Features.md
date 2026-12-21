@@ -120,7 +120,7 @@ Die Funktion „Zur Bearbeitung scrollen“ in Marked verfolgt die Unterschiede 
 
 Ist „Zur ersten Bearbeitung scrollen“ deaktiviert, können Sie in der Vorschau jederzeit die Taste „e“ drücken, um zum zuletzt gespeicherten Bearbeitungspunkt zu springen.
 
-In [Deck](Deck.html) ist „Zur Bearbeitung scrollen“ eine eigene Option. Sie ist standardmäßig deaktiviert und wird mit dem Dokument gespeichert. Ist sie aktiviert, springt das Deck zur Folie mit der ersten Änderung, und {% kbd e %} durchläuft die Folien mit Änderungen.
+In [Deck](Deck.html) schalten Sie „Zur Bearbeitung scrollen“ getrennt ein. Dort ist die Funktion zunächst aus, und Ihre Wahl wird mit dem Dokument gespeichert. Ist sie eingeschaltet, springt das Deck zur Folie mit der ersten Änderung, und mit {% kbd e %} gehen Sie die geänderten Folien der Reihe nach durch.
 
 ## Autoscroll [autoscroll]
 
