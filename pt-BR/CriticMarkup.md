@@ -6,7 +6,7 @@
 
 [1]: images/criticmarkup.jpg @2x width=683px height=384px class=center
 
-[CriticMarkup](http://criticmarkup.com/) permite que os editores forneçam feedback nos documentos Markdown. Quando habilitado em {% prefspane  Proofing %}, a visualização marcada fornecerá três guias sempre que a sintaxe do CriticMarkup for detectada: a versão do Markup mostrando inserções, exclusões e comentários embutidos, a versão original antes das edições e a versão editada como apareceria se todas as edições fossem aceitas.
+[CriticMarkup](http://criticmarkup.com/) permite que os editores forneçam feedback nos documentos Markdown. Quando habilitado em {% prefspane  Proofing %}, a visualização do Marked fornecerá três guias sempre que a sintaxe do CriticMarkup for detectada: a versão do Markup mostrando inserções, exclusões e comentários embutidos, a versão original antes das edições e a versão editada como apareceria se todas as edições fossem aceitas.
 
 Você pode alternar o suporte do CriticMarkup para qualquer documento no menu de engrenagem ou usando {% kbd ctrl shift C %}.
 

@@ -89,7 +89,7 @@ Los colores de encabezado individuales (H1–H6) se pueden configurar por separa
 
 ### Modo oscuro [dark-mode]
 
-Active el **Modo oscuro** para obtener una vista previa y configurar los colores del modo oscuro. Cuando esté habilitado, verá controles de color separados para las variantes del modo oscuro. Los estilos del modo oscuro se aplican cuando `.inverted` está configurado en el elemento del cuerpo en Marcado.
+Active el **Modo oscuro** para obtener una vista previa y configurar los colores del modo oscuro. Cuando esté habilitado, verá controles de color separados para las variantes del modo oscuro. Los estilos del modo oscuro se aplican cuando `.inverted` está configurado en el elemento del cuerpo en Marked.
 
 Utilice **Generar colores** para crear automáticamente una paleta de modo oscuro basada en los colores de su modo claro.
 
@@ -218,13 +218,13 @@ Haga clic en **Ver CSS** para ver el CSS generado completo en una ventana emerge
 
 Haga clic en **Guardar CSS** para descargar su estilo como un archivo CSS. Se le pedirá que ingrese metadatos (título, autor, descripción) antes de descargar.
 
-### Agregar a marcado [add-to-marked]
+### Agregar a Marked [add-to-marked]
 
 Haga clic en **Agregar a Marked** para agregar directamente el estilo a su instalación de Marked. Esto requiere que Marked se esté ejecutando y se abrirá un cuadro de diálogo para confirmar el nombre del estilo y la información del autor.
 
 ### Compartir estilo [share-style]
 
-Haga clic en **Compartir estilo** para publicar su estilo en la [Galería de estilos marcados](https://markedapp.com/styles) para que otros lo utilicen. Deberá proporcionar:
+Haga clic en **Compartir estilo** para publicar su estilo en la [Galería de estilos de Marked](https://markedapp.com/styles) para que otros lo utilicen. Deberá proporcionar:
 
 - Título de estilo
 - Tu nombre

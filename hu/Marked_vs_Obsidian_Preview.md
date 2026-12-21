@@ -13,7 +13,7 @@ Az Obsidian beépített Markdown előnézetet tartalmaz. A Marked 3 egy dedikál
 
 Az Obsidian (és az olyan alkalmazások, mint a **Typora**) remekül illeszkednek, ha egy egyszerű, egyalkalmazásos megoldásra van csak szüksége.
 
-## Amikor megjelölt, a jobb választás [when-marked-is-the-better-choice]
+## Amikor a Marked a jobb választás [when-marked-is-the-better-choice]
 
 * Élő előnézetet szeretne **bármely** szerkesztőből, nem csak az Obsidianból
 * Professzionális exportra van szüksége (PDF, DOCX, EPUB) egyedi CSS-sel
@@ -36,14 +36,14 @@ A Marked előnézete számos olyan funkciót tartalmaz, amelyeket az Obsidian, T
 
 A Typorát és a Marked 2-t is magában foglaló szélesebb összehasonlításért tekintse meg a [marketing-összehasonlító oldalt](https://markedapp.com/markdown-preview/).
 
-## Használja mindkettőt: Obszidián + Megjelölt munkafolyamat [use-both-obsidian-marked-workflow]
+## Használja mindkettőt: Obszidián + Marked munkafolyamat [use-both-obsidian-marked-workflow]
 
-Nem kell lecserélnie az Obsidian előnézetét --- vagy feladnia a Typora egyablakos szerkesztését --- a Marked előnyeinek kihasználásához. Sok író megtartja kedvenc szerkesztőjét, és hozzáadja a Megjelölt előnézeti funkciókat és exportálási lehetőségeket, amelyeket a másik alkalmazás nem biztosít.
+Nem kell lecserélnie az Obsidian előnézetét --- vagy feladnia a Typora egyablakos szerkesztését --- a Marked előnyeinek kihasználásához. Sok író megtartja kedvenc szerkesztőjét, és hozzáadja a Marked előnézeti funkciókat és exportálási lehetőségeket, amelyeket a másik alkalmazás nem biztosít.
 
 1. Írjon Obsidian (vagy Typora, VS Code stb.) nyelven a szokásos módon.
 2. Húzza a Vault mappát a Markedre, vagy használja a [Marked 3 Obsidian plugint](Obsidian.html).
 3. A Marked figyeli a trezort, és megtekinti a legutóbb szerkesztett jegyzet előnézetét.
-4. Használja a Megjelölt elemet lektoráláshoz, dokumentumstatisztikákhoz, egyéni témákhoz és exportáláshoz, amikor a vázlat készen áll. Lásd: [Exportálás](Exporting.html).
+4. Használja a Marked elemet lektoráláshoz, dokumentumstatisztikákhoz, egyéni témákhoz és exportáláshoz, amikor a vázlat készen áll. Lásd: [Exportálás](Exporting.html).
 
 ## Kapcsolódó [related]
 

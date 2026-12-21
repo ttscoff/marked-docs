@@ -23,7 +23,7 @@ Após baixar `mk.pkg`, clique duas vezes nele e siga as instruções do instalad
 
 ### Abrindo arquivos [opening-files]
 
-Abra um arquivo markdown em Marcado na linha de comando:
+Abra um arquivo markdown em Marked na linha de comando:
 
 ```bash
 mk file.md
@@ -67,7 +67,7 @@ A janela Streaming Preview será aberta e exibirá o conteúdo em tempo real à 
 
 ### Preferências [preferences]
 
-**`mk --pref`** — Abra as preferências marcadas (página Geral)
+**`mk --pref`** — Abra as preferências do Marked (página Geral)
 
 **`mk --pref Advanced`** — Abra as preferências em uma página específica
 
@@ -81,7 +81,7 @@ mk --defaults syntaxHighlight=1 includeMathJax=0 processor=multimarkdown
 
 **`mk --style NAME`** — Defina o estilo de visualização para janelas abertas
 
-**`mk --add-style FILE`** — Adicione um arquivo CSS como estilo personalizado ao Marcado
+**`mk --add-style FILE`** — Adicione um arquivo CSS como estilo personalizado ao Marked
 
 ```bash
 mk --add-style ~/Styles/custom.css

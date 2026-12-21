@@ -6,7 +6,7 @@ Marked funciona com muitos editores e aplicativos de escrita. Esta página abord
 
 ## Guias por aplicativo [per-app-guides]
 
-Comece com [Live Markdown Preview no Mac](Live_Markdown_Preview_on_Mac.html) para o fluxo de trabalho geral. Se você usa Obsidian, consulte [Visualização de Marcado vs Obsidian](Marked_vs_Obsidian_Preview.html) para decidir quando Marcado agrega valor junto com a visualização integrada do Obsidian.
+Comece com [Live Markdown Preview no Mac](Live_Markdown_Preview_on_Mac.html) para o fluxo de trabalho geral. Se você usa Obsidian, consulte [Visualização do Marked vs Obsidian](Marked_vs_Obsidian_Preview.html) para decidir quando Marked agrega valor junto com a visualização integrada do Obsidian.
 
 | Tópico | Página de ajuda |
 | :-- | :-- |
@@ -18,7 +18,7 @@ Comece com [Live Markdown Preview no Mac](Live_Markdown_Preview_on_Mac.html) par
 | **FerventMind** mapas `.fvmd` | [FerventMind](FerventMind.html) |
 | **Visualização de pastas** (nvALT, nvUltra, etc.) | [Assistindo Pastas](Folder_Watching.html) |
 | **Montanhas** | [Montanhas](Highland.html) |
-| **Marcador** Resolução de URL | [Marcador](Hookmark.html) |
+| **Hookmark** Resolução de URL | [Hookmark](Hookmark.html) |
 | **Eu sou um escritor** | [Escritor iA](iA_Writer.html) |
 | **iThoughtsX** `.itmz` mapas | [iPensamentosX](iThoughtsX.html) |
 | **MarsEdit** visualização ao vivo | [MarteEditar](MarsEdit.html) |
@@ -35,8 +35,8 @@ Comece com [Live Markdown Preview no Mac](Live_Markdown_Preview_on_Mac.html) par
 | **Tree Outliner** `.treeoutline` | [Tree Outliner](Tree_Outliner.html) |
 | **Traverse** (Stream to Marked) | [Traverse](Traverse.html) |
 | **Ulisses** fluxo de trabalho de exportação | [Ulisses](Ulysses.html) |
-| **Vim** (plugin marcado com vim) | [Vim](Vim.html) |
-| **Código VS** (Abrir em extensão marcada) | [Código VS](VS_Code.html) |
+| **Vim** (plugin vim-marked) | [Vim](Vim.html) |
+| **Código VS** (extensão Abrir no Marked) | [Código VS](VS_Code.html) |
 | **VoodooPad** | [VoodooPad](VoodooPad.html) |
 | **Parques Xcode** | [Parques Xcode](Xcode_Playgrounds.html) |
 

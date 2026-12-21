@@ -106,7 +106,7 @@ Syntax spec pages (`CommonMark_Spec.md`, `Kramdown_Spec.md`, …) — keep code 
 
 ### Comparaciones y preguntas frecuentes (`Comparaciones_Preguntas frecuentes/`)
 
-- [✓] **Vista previa marcada vs obsidiana** — `Marked_vs_Obsidian_Preview.md`
+- [✓] **Vista previa de Marked vs Obsidian** — `Marked_vs_Obsidian_Preview.md`
 - [✓] **Preguntas frecuentes sobre la vista previa de Markdown** — `Markdown_Preview_FAQ.md`
 
 ### Funciones de lectura (`Funciones_de_lectura/`)
@@ -137,7 +137,7 @@ Syntax spec pages (`CommonMark_Spec.md`, `Kramdown_Spec.md`, …) — keep code 
 - [✓] **Validación de enlace** — `Link_Validation.md`
 - [✓] **Comentarios y anotaciones** — `Comments_and_Annotations.md`
 - [✓] **Funciones para codificadores** — `Features_For_Coders.md`
-- [✓] **Uso de marcado con codificación agente** — `Using_Marked_with_Agentic_Coding.md`
+- [✓] **Uso de Marked con codificación agente** — `Using_Marked_with_Agentic_Coding.md`
 
 ### Aplicaciones compatibles (`Aplicaciones_compatibles/`)
 
@@ -147,7 +147,7 @@ Syntax spec pages (`CommonMark_Spec.md`, `Kramdown_Spec.md`, …) — keep code 
 - [✓] **Damas** — `Drafts.md`
 - [✓] **Vigilancia de carpetas** — `Folder_Watching.md`
 - [✓] **Tierras altas** — `Highland.md`
-- [✓] **marca de gancho** — `Hookmark.md`
+- [✓] **Hookmark** — `Hookmark.md`
 - [✓] **yo un escritor** — `iA_Writer.md`
 - [✓] **iPensamientosX** — `iThoughtsX.md`
 - [✓] **Marte** — `MarsEdit.md`
@@ -177,7 +177,7 @@ Syntax spec pages (`CommonMark_Spec.md`, `Kramdown_Spec.md`, …) — keep code 
 - [✓] **Procesador personalizado** — `Custom_Processor.md`
 - [✓] **Restricciones de la zona de pruebas** — `Sandbox_Restrictions.md`
 - [✓] **Configuración por documento** — `Per-Document_Settings.md`
-- [✓] **Sintaxis especial marcada** — `Special_Syntax.md`
+- [✓] **Sintaxis especial de Marked** — `Special_Syntax.md`
 - [✓] **Crear tablas usando archivos CSV** — `Creating_Tables_using_CSV_files.md`
 - [✓] **Incrustar mapas mentales y esquemas** — `Embedding_Mind_Maps_and_Outlines.md`
 - [✓] **Atajos de teclado** — `Keyboard_Shortcuts.md`

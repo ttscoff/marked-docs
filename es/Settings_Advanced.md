@@ -8,12 +8,14 @@ Opciones en el {% prefspane Advanced %}:
 
 [1]: images/screenshots/preferences-Advanced.jpg @2x width=689px height=1031px class=preferencepane-scroll
 
-Metadatos YAML y Pandoc
+### YAML and Metadata [yaml-and-metadata]
+
+YAML y metadatos de Pandoc
 : - __Ignorar:__ Lo deja exactamente como existe en el documento, lo que resulta útil si su procesador o preprocesador realmente usa YAML.
 : - __Eliminar antes de renderizar__: el bloque YAML se elimina
-: - __Tratar como metadatos MMD:__ Convierte el bloque de metadatos YAML o Pandoc al formato MultiMarkdown.
+: - __Convertir a metadatos MultiMarkdown:__ Convierte el bloque de metadatos YAML o Pandoc al formato MultiMarkdown.
 
-Eliminar encabezados de metadatos de MultiMarkdown
+Quitar encabezados de metadatos MultiMarkdown
 : Si esto está habilitado, los metadatos de MultiMarkdown en la parte superior del documento se eliminarán antes de procesarlos.
 : esto puede resultar útil si utiliza un procesador que no sea MultiMarkdown y que, de otro modo, mostraría los metadatos en el documento renderizado. Los metadatos aún se leen antes de la eliminación, por lo que aún se reconocerá la sintaxis específica de Marked.
 
@@ -29,9 +31,15 @@ Utilice el panel de trabajo Buscar en todo el sistema
 Utilice {% kbd cmd E %} para buscar con selección
 : De forma predeterminada, {% kbd cmd E %} abre el editor predeterminado. Si esta opción está habilitada, entonces {% kbd cmd E %} funcionará como lo hace en la mayoría de las aplicaciones de edición de texto, usando el texto seleccionado para Buscar, y Abrir en el Editor se puede activar con {% kbd opt cmd E %}.
 
+### Debug [debug]
+
 Modo de depuración
 : habilita el registro de depuración. Úselo para su propia resolución de problemas y cuando informe un problema. Seleccione __Ayuda->Abrir registro de depuración__ para ver la actividad.
-: Configurar en _Todos_ mostrará mensajes de información, advertencias y mensajes de error. También puede configurarlo para que muestre sólo errores o errores y advertencias.
 
-Copia de seguridad de configuración
-: Puede hacer una copia de seguridad de su configuración en un archivo JSON que puede usarse para restaurar la configuración o transferirla a una nueva máquina.
+Debug output level
+: Elija **Todo**, **Sólo errores** o **Errores y advertencias**. **Todo** mostrará mensajes de información, advertencias y mensajes de error. Disponible cuando **Modo de depuración** está activado.
+
+### Settings Backup [settings-backup]
+
+Import and export
+: Haga una copia de seguridad o restaure la configuración de Marked como un archivo `.markedprefs`. **Configuración de exportación** escribe un archivo JSON que puede usarse para restaurar la configuración o transferirla a una nueva máquina. **Importar configuración** lee un archivo exportado previamente.

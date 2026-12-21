@@ -12,7 +12,7 @@ Ez az oldal leírja, hogyan mozoghat a hosszú előnézetek között: a [Tartalo
 
 Ha a dokumentumban fejlécek találhatók, egy lista gomb jelenik meg az eszköztáron. Kattintson rá a tartalomjegyzék kibontásához; kattintson egy címsorra, hogy az előnézet adott részéhez ugorjon. A {% kbd j %}/{% kbd k %} (le/fel) gombbal lépkedhet a listában, a {% kbd Enter %} vagy {% kbd o %} gombbal pedig a kiemelt fejlécre ugorhat.
 
-**Szűrősáv:** Ha a tartalomjegyzék nyitva van, nyomja meg a {% kbd Space %} (szóköz) billentyűt az előre gépelés mező megnyitásához. Írja be a címsor nevének tetszőleges részét (A Jelölve TextMate-stílusú egyezést használ – például beírhatja minden szó első betűjét), majd nyomja meg a Tab ({% kbd ⇥ %}) vagy a lefelé mutató nyilat ({% kbd ↓ %}) a szűrt listán való mozgáshoz.
+**Szűrősáv:** Ha a tartalomjegyzék nyitva van, nyomja meg a {% kbd Space %} (szóköz) billentyűt az előre gépelés mező megnyitásához. Írja be a címsor nevének tetszőleges részét (A Marked TextMate-stílusú egyezést használ – például beírhatja minden szó első betűjét), majd nyomja meg a Tab ({% kbd ⇥ %}) vagy a lefelé mutató nyilat ({% kbd ↓ %}) a szűrt listán való mozgáshoz.
 
 A {% kbd cmd T %} gomb megnyomásával a tartalomjegyzék is megnyitható (vagy bezárható).
 
@@ -31,7 +31,7 @@ Lásd még a [Dokumentumnavigációs videót a YouTube-on](https://www.youtube.c
 
 ### Teljes képernyős mód a tartalomjegyzékhez [full-screen-mode-for-the-table-of-contents]
 
-Ha a Megjelölt előnézeti ablak teljes képernyős, a Tartalomjegyzék rögzítve maradhat a bal oldalon az állandó navigáció érdekében. Továbbra is a {% kbd cmd T %}-vel vált; Ha a tartalomjegyzéken kívülre kattint, gyakran nem veti el azt ebben az elrendezésben.
+Ha a Marked előnézeti ablak teljes képernyős, a Tartalomjegyzék rögzítve maradhat a bal oldalon az állandó navigáció érdekében. Továbbra is a {% kbd cmd T %}-vel vált; Ha a tartalomjegyzéken kívülre kattint, gyakran nem veti el azt ebben az elrendezésben.
 
 Normál ablakban kattintson a TOC panel alján található ikonra, hogy oldalsávként rögzítse; kattintson az oldalsáv tetején lévő ikonra az előugró módba való visszatéréshez.
 
@@ -81,7 +81,7 @@ Ha a Mini Map engedélyezve van a {% prefspane Preview %} beállításokban, a {
 
 Tartsa lenyomva a **Command** billentyűt, és mozgassa a Mini térképet a nagyított nagyítóhoz; tartsa lenyomva az **Option** gombot, és húzással görgessen, mintha a görgetősávot húzná.
 
-A térkép újragenerálódik, amikor az ablak mérete vagy elrendezése megváltozik. Nagyon hosszú dokumentumok esetén a {% kbd 0 %} egyszeri megnyomása eltarthat egy ideig; A Jelölve elkerüli a Mini Map automatikus létrehozását a kezdeti betöltéskor, amíg Ön nem kéri.
+A térkép újragenerálódik, amikor az ablak mérete vagy elrendezése megváltozik. Nagyon hosszú dokumentumok esetén a {% kbd 0 %} egyszeri megnyomása eltarthat egy ideig; A Marked elkerüli a Mini Map automatikus létrehozását a kezdeti betöltéskor, amíg Ön nem kéri.
 
 Nyomja meg a {% kbd 0 %} vagy az Escape billentyűt a minitérkép bezárásához.
 

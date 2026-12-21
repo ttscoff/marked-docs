@@ -82,7 +82,7 @@ Casa do projeto: [Desconto](https://www.pell.portland.or.us/~orc/Code/discount/)
 ### Pontos fortes [strengths-4]
 
 - **Tabelas de estilo PHP Markdown Extra** e muitas extensões (notas de rodapé, código protegido quando ativado, etc. --- consulte [Especificação GFM de desconto](Discount_GFM_Spec.html) do Marked para saber o que o Marked permite).
-- **Extras opcionais do "GitHub"** no desconto upstream (por exemplo, listas de caixas de seleção quando construídas com os sinalizadores corretos); Marcado documenta a combinação enviada na página de especificações de desconto.
+- **Extras opcionais do "GitHub"** no desconto upstream (por exemplo, listas de caixas de seleção quando construídas com os sinalizadores corretos); Marked documenta a combinação enviada na página de especificações de desconto.
 - **Tipografia estilo SmartyPants** e outras conveniências descritas no site de descontos (embora todos os processadores incluídos forneçam recursos de tipografia).
 - Filosoficamente próximo do **Markdown de John Gruber** mais extensões práticas, em vez do conjunto de testes CommonMark completo.
 

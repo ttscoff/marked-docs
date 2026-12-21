@@ -38,7 +38,7 @@ Marked gestisce anche blocchi di codice recintati rientrati in modo da poterli u
 
 L'evidenziazione della sintassi incorporata riconoscerà **256** specificatori di lingua (vedi [Lingue supportate](#supported-linguals) di seguito). Se non è specificata alcuna lingua, la rileverà automaticamente, quindi non è necessaria per l'anteprima. La stringa della lingua fornita verrà generata nell'HTML finale come classe nel tag `<code>`.
 
-Consulta la sezione su [Sintassi speciale contrassegnata](Special_Syntax.html#includingcode) per sapere come includere file di codice esterni nel tuo documento.
+Consulta la sezione su [Sintassi speciale di Marked](Special_Syntax.html#includingcode) per sapere come includere file di codice esterni nel tuo documento.
 
 ## Evidenziazione della sintassi [syntax-highlighting]
 
@@ -158,7 +158,7 @@ base16-3024, base16-apatia, base16-apprendista, base16-ceneri, base16-atelier-ca
 
 ## Interruzioni di riga su GitHub [github-line-breaks]
 
-Contrassegnato può preservare le interruzioni di riga nei paragrafi. Basta selezionare {% prefspane Processor %} e selezionare la casella per mantenere le interruzioni di riga nei paragrafi.
+Marked può preservare le interruzioni di riga nei paragrafi. Basta selezionare {% prefspane Processor %} e selezionare la casella per mantenere le interruzioni di riga nei paragrafi.
 
 ## Caselle di controllo GitHub [github-checkboxes]
 

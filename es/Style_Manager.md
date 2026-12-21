@@ -9,7 +9,7 @@ Los estilos aparecen en los menús, su orden, atajos de teclado y más.
 ## Abrir el Administrador de estilos [opening-the-style-manager]
 
 Para abrir el Administrador de estilos, haga clic en el botón **Administrar estilos...** en el {% prefspane Style %}
-panel, o use {% appmenu Style, Manage Styles (~@$m) %}. También puedes arrastrar archivos CSS directamente a la ventana de preferencias --- Marcado
+panel, o use {% appmenu Style, Manage Styles (~@$m) %}. También puedes arrastrar archivos CSS directamente a la ventana de preferencias --- Marked
 los importará, abrirá el Administrador de estilos y seleccionará la fila recién agregada para
 usted.
 
@@ -29,7 +29,7 @@ La casilla de verificación **Activada** agrega o elimina inmediatamente el esti
 menú, ventana emergente Estilo predeterminado y métodos abreviados de teclado. Cuando desactivas un estilo,
 está oculto en los menús, pero permanece en el Administrador de estilos para volver a habilitarlo fácilmente.
 
-Si desactiva el estilo actualmente activo, Marcado cambia automáticamente al estilo
+Si desactiva el estilo actualmente activo, Marked cambia automáticamente al estilo
 siguiente estilo habilitado disponible.
 
 ### Columna de nombre [name-column]
@@ -66,7 +66,7 @@ la forma recomendada de personalizar los estilos integrados.
 **Revelar**: muestra el archivo CSS en Finder, lo que facilita su localización en
 tu impulso. Este botón solo está disponible para estilos personalizados con una ruta de archivo.
 
-**Eliminar**: Elimina el estilo de Marcado. Para estilos personalizados, se le dará
+**Eliminar**: Elimina el estilo de Marked. Para estilos personalizados, se le dará
 la opción de eliminar solo la referencia (manteniendo el archivo CSS) o mover
 el archivo CSS a la Papelera. Los estilos integrados no se pueden eliminar, pero se pueden
 discapacitado.

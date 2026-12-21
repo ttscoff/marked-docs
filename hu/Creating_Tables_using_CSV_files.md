@@ -8,7 +8,7 @@ A CSV-fájlok használatának egyik előnye a Markdown táblázatok írása hely
 
 Megjegyzendő, hogy van egy kiváló [TableFlip][] alkalmazás, amely sokkal egyszerűbbé teszi a táblázatok szerkesztését a dokumentumban. Érdemes megnézni, ha gyakran dolgozik táblázatos adatokkal.
 
-A mellékelt CSV-fájlokat a rendszer figyeli a változásokra, így további szerkesztések végezhetők az eredeti CSV-fájlban, és a Megjelölt automatikusan frissíti az előnézetet mentéskor.
+A mellékelt CSV-fájlokat a rendszer figyeli a változásokra, így további szerkesztések végezhetők az eredeti CSV-fájlban, és a Marked automatikusan frissíti az előnézetet mentéskor.
 
 A konvertált táblázatok szerepelni fognak a Markdown exportban, így a Marked segítségével strukturált adatokat tartalmazó dokumentumokat lehet összeállítani és egyetlen fájlt exportálni.
 

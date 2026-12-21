@@ -99,7 +99,7 @@ Könyvekhez és fejezetgyűjteményekhez használd a [Több fájlból álló dok
 
 | Célhely | Javasolt megközelítés |
 | :-- | :-- |
-| Blog / CMS saját témával | **HTML másolás** (részlet, nincs beágyazott megjelölt CSS) |
+| Blog / CMS saját témával | **HTML másolás** (részlet, nincs beágyazott Marked CSS) |
 | Statikus webhely vagy archívum | **Mentsd el a HTML-t** a **Stílus szerepeltetésével a kimenetben** |
 | E-mail vagy fájlmegosztás (egy melléklet) | **HTML mentése** a **helyi képek beágyazásával** |
 | WordPress, Ghost, Notion stb. | **HTML másolás**; engedélyezze a **Képek beágyazását HTML másolásakor**, ha a szerkesztő nem oldja fel a helyi elérési utakat |

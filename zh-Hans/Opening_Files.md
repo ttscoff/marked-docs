@@ -2,19 +2,19 @@
 
 #<%= @title %>
 
-标记为您提供选项。
+Marked 为您提供选项。
 
 ## 实时预览工作流程 [live-preview-workflow]
 
 1. 将 Markdown 文件拖到 Marked 上（或使用 {% appmenu File, Open... ({{cmd}}O) %}）。
 2. 在您喜欢的编辑器中编辑文件。
-3. 保存---标记为自动更新预览。
+3. 保存---Marked 自动更新预览。
 
 请参阅 [Mac 上的实时 Markdown 预览](Live_Markdown_Preview_on_Mac.html) 了解 Vault 观看、流媒体预览和特定于编辑器的指南。
 
 ## 拖至 Dock 图标 [drag-to-dock-icon]
 
-在已编辑的文件上使用“标记”的最简单方法是将文档图标从编辑器的工具栏或从 Finder 拖动到 Dock 中的“标记”图标。 Marked 将立即开始跟踪放置在其上的任何 Markdown 文件（或文本文件）。您还可以直接从 Finder 中拖动文件。
+在已编辑的文件上使用“Marked”的最简单方法是将文档图标从编辑器的工具栏或从 Finder 拖动到 Dock 中的“Marked”图标。 Marked 将立即开始跟踪放置在其上的任何 Markdown 文件（或文本文件）。您还可以直接从 Finder 中拖动文件。
 
 ## 使用菜单 [using-the-menu]
 
@@ -22,11 +22,11 @@
 
    [2]: images/file_open.jpg @2x width=300px height=118px class=center
 
-当然，您可以使用 {% appmenu File, Open... ({{cmd}}O) %} 菜单选项直接打开 Markdown 文件。标记也可以在没有文本编辑器的情况下正常工作。只需单击一下即可预览和转换 Markdown。
+当然，您可以使用 {% appmenu File, Open... ({{cmd}}O) %} 菜单选项直接打开 Markdown 文件。Marked 也可以在没有文本编辑器的情况下正常工作。只需单击一下即可预览和转换 Markdown。
 
 Marked 还可以直接打开 **`.rtf` 和 `.rtfd`** 文件（例如从 Pages 或 TextEdit 导出）。当您保存在原始应用程序中时，它们会转换为 Markdown 以便预览和更新。请参阅[RTF 和 RTFD 支持](RTF_Support.html) 了解详细信息，包括图像和限制。
 
-标记可以以相同的方式打开 **`.pdf`** 文件：转换在后台运行，完成后预览会更新。这最适合较短的、基于文本的 PDF；大型手册和扫描文档速度较慢且不太准确。有关详细信息和限制，请参阅 [PDF 支持](PDF_Support.html)。
+Marked 可以以相同的方式打开 **`.pdf`** 文件：转换在后台运行，完成后预览会更新。这最适合较短的、基于文本的 PDF；大型手册和扫描文档速度较慢且不太准确。有关详细信息和限制，请参阅 [PDF 支持](PDF_Support.html)。
 
 ## 从剪贴板 [from-the-clipboard]
 
@@ -34,7 +34,7 @@ Marked 还可以直接打开 **`.rtf` 和 `.rtfd`** 文件（例如从 Pages 或
 
 ## 创建一个新文档 [creating-a-new-document]
 
-标记允许您使用 {% appmenu File, New ({{cmd}}N) %} 命令创建一个新的空文本文件。它会立即询问您保存文件的位置，您可以在“文本编辑器”按钮旁边的{% prefspane Apps %}中启用“自动编辑新文件”选项，以在默认编辑器中自动打开新创建的文件。
+Marked 允许您使用 {% appmenu File, New ({{cmd}}N) %} 命令创建一个新的空文本文件。它会立即询问您保存文件的位置，您可以在“文本编辑器”按钮旁边的{% prefspane Apps %}中启用“自动编辑新文件”选项，以在默认编辑器中自动打开新创建的文件。
 
 ## 打开最近的 [open-recent]
 

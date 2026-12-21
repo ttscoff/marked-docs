@@ -24,6 +24,8 @@ Ha az előnézet az első válaszadó:
 
 - {% kbd right %}, {% kbd down %}, {% kbd space %} vagy {% kbd pgdn %}: következő lépés, majd a következő dia.
 - {% kbd left %}, {% kbd up %} vagy {% kbd pgup %}: előző lépés. A dia első lépéséről az előző diára lép, teljesen felépített állapotban.
+- {% kbd cmd left %} vagy {% kbd home %}: első dia.
+- {% kbd cmd right %} vagy {% kbd end %}: utolsó dia, teljesen felépítve.
 - {% kbd o %}: megnyitja a [diaáttekintőt](#overview). A {% kbd o %} vagy a {% kbd esc %} újra bezárja.
 - {% kbd e %} és {% kbd shift E %}: a következő, illetve az előző olyan diára lép, amelyen változtatás történt, ha a [Görgessen a Szerkesztés lehetőséghez](#deck-scroll-to-edit) be van kapcsolva a deckhez.
 - A {% kbd esc %} nem lép ki a Deckből.
@@ -86,7 +88,7 @@ A parancsok a fájl elején állnak, soronként egy, köztük üres sor nélkül
 | `ratio` | `16:9` vagy `4:3` |
 | `theme` | `standard`, `league`, `night`, `solarized`, `paper` vagy `dracula` |
 | `appearance` | `light`, `dark` vagy `auto` |
-| `transition` | `none`, `fade`, `push`, `cover`, `zoom` vagy `star` |
+| `transition` | `none`, `fade`, `push`, `cover`, `zoom`, `star` vagy `cube` |
 
 Az értékek összehasonlításakor a kis- és nagybetű nem számít. Az ismeretlen értéket a program figyelmen kívül hagyja. Az alapértékek: a deck kikapcsolva, kivéve ha a menüből kapcsolta be, a listák lépésenkénti felépítés nélkül, 16:9, a Standard téma, a rendszert követő megjelenés, és nincs átmenet. Bármilyen más kulcsot tartalmazó sor lezárja a parancsblokkot, és a diában marad.
 
@@ -118,6 +120,21 @@ Az a bekezdés, amely `^` jellel kezdődik, előadói jegyzet. A kalapot és az 
 
 Az a sor, amely csak `. . .` jelet tartalmaz, szünetet tart a következő blokk előtt. Az a sor, amely csak `[.build-lists: notFirst]` (vagy `true`, `false` vagy `all`) jelet tartalmaz, az adott dia listáinak felépítési módját állítja be. A dián az utolsó ilyen sor érvényes, és a sor nem jelenik meg. Az a sor, amely `[fit]` jellel és egy szóközzel kezdődik, a sort a tartalomoszlop szélességére skálázza.
 
+## Dia színei [slide-colors]
+
+Egy dia saját színeket állíthat be olyan sorokkal, amelyek csak egy szögletes zárójelbe tett parancsot tartalmaznak. A sorok nem jelennek meg, és egy kulcsnál az utolsó sor érvényes.
+
+| Sor | Hatás |
+| --- | --- |
+| `[.alt]` | Az aktuális téma alternatív palettáját használja, hogy a dia kiemelkedjen a deck többi részéből. Minden témának saját van, világos és sötét változatban. |
+| `[.background: #102030]` | Beállítja a dia hátterét. |
+| `[.color: #ffffff]` | Beállítja a szöveg színét. |
+| `[.accent: #ff8800]` | Beállítja a hangsúlyszínt, amelyet a cím alatti vonal, a felsorolásjelek, a hivatkozások és az idézetsáv használ. |
+
+A színek `#rgb` vagy `#rrggbb` formátumúak. Az az érték, amely nem szín, figyelmen kívül marad. Ha háttért állít be szövegszín nélkül, a szöveg fehér vagy közel fekete lesz, attól függően, melyik olvasható jobban. A hangsúlyszínt a program sosem találgatja, ezért az a dia, amelyen csak saját háttér van, megtartja a téma hangsúlyszínét, amely esetleg rosszul olvasható rajta. A kifejezett sorok felülírják az alt palettát, így az `[.alt]` és a `[.accent: #00ff00]` együtt az alt színeket adja zöld hangsúllyal.
+
+A színek csak arra a diára vonatkoznak, beleértve az áttekintésben látható csempéjét és az előadói ablakban látható előnézetét is. A kerítéses kódblokkon belüli sorok érintetlenek maradnak.
+
 ## Átmenetek [transitions]
 
 Az átmenet animálja az egyik diáról a másikra váltást. Az egész deckhez a parancsblokkban vagy a front matterben állítsa be a `transition:` kulccsal, egy dián pedig írjon egy olyan sort, amely csak `[.transition: push]` jelet tartalmaz. A sor nem jelenik meg, és a dián az utolsó érvényes. A `[.transition: none]` az adott diánál kikapcsolja az átmeneteket.
@@ -129,6 +146,7 @@ Az átmenet animálja az egyik diáról a másikra váltást. Az egész deckhez 
 | `cover` | Az új dia becsúszik a régi fölé. |
 | `zoom` | A régi dia nagyobbodik és elhalványul, miközben az új a helyére kerül. |
 | `star` | Csillagtörlés. Az új dia egy táguló ötágú csillagon át nyílik meg. Visszalépéskor a csillag bezárul az elhagyott dia fölött. Vicc, de működik. |
+| `cube` | A dia egy kocka oldalként fordul a következőre. A keret kicsit eltávolodik, hogy a fordulás elférjen, majd visszaáll. |
 
 Egy dia átmenete az, amelyet akkor használ a program, amikor megérkezik hozzá. Visszalépéskor a mozgás fordítva játszódik le, annak a diának az átmenetével, amelyet elhagy. Mindegyik nagyjából 0,4 másodpercig tart. A listák lépésenkénti felépítése és a szünetek nem animáltak, ahogy a Deckbe való belépés, a mentés utáni újraépítés és a sorra ugrás sem. A Present közben mindkét képernyő animál. Ha a Rendszerbeállításokban be van kapcsolva a Mozgás csökkentése, a diák azonnal váltanak.
 

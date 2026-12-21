@@ -10,84 +10,137 @@ A {% prefspane Export %} opciói:
 
 [1]: images/screenshots/preferences-Export.jpg @2x width=920px height=1031px class=preferencepane-scroll
 
-### Profil exportálása [export-profile]
+### Profilok exportálása [export-profile]
 
 Profil exportálása
-: Válasszon ki egy mentett profilt a felugró menüből. A profilok az exportálási beállítások teljes készletét tárolják a munkafolyamatok közötti gyors váltáshoz (például a nyomtatott PDF vagy a webes HTML). Lásd: [Profilok exportálása](Exporting.html#export-profiles).
+: Válasszon egy mentett profilt a felugró menüből. A profilok a teljes exportbeállítás-készletet tárolják, hogy gyorsan válthasson a munkafolyamatok között (például nyomtatási PDF és webes HTML). Az aktuális profil frissül, amikor a beállítások változnak. Lásd: [Exportprofilok](Exporting.html#export-profiles).
 
 Új
-: Új profil létrehozása az aktuális beállításokból.
+: Új profilt hoz létre az aktuális beállításokból.
 
 Kezelése
-: Nyissa meg a profilkezelőt a profilok átnevezéséhez, másolásához vagy törléséhez.
+: Megnyitja a profilkezelőt az átnevezéshez, másoláshoz vagy törléshez.
 
-### Nyomtatás/PDF [printpdf]
+### Nyomtatás és PDF [printpdf]
 
-A hivatkozások/kiemelések letiltása PDF exportálásakor vagy nyomtatáskor
-: Nyomtatáskor eltávolítja a formázást (aláhúzás és színes) a hivatkozásokról.
+Linkek/kiemelések letiltása a PDF/Print
+: Nyomtatáskor eltávolítja a linkek formázását (aláhúzás és szín).
 
 Adja meg az URL-t szöveges megjegyzésként
-: PDF nyomtatásakor vagy exportálásakor a hivatkozás URL-címe a hivatkozott szöveg után jelenik meg.
+: Nyomtatáskor vagy PDF-exportáláskor a link URL-je a hivatkozott szöveg után jelenik meg.
 
-Cserélje le a vízszintes szabályokat oldaltörésekkel
-: A dokumentum vízszintes szabályait oldaltörésekké alakítja (ez ráadásul a lábjegyzeteket is új oldalra kényszeríti).
-
-Képek beágyazása HTML másolásakor
-: Ha engedélyezve van, a HTML vágólapra másolása megkeresi a helyi képeket, és a Base64 kódolja azokat, hogy adat URL-ként szerepeljen a forráskódban.
+Képek beágyazása másoláskor HTML
+: Ha be van kapcsolva, a HTML vágólapra másolásakor a helyi képeket megkeresi, és Base64 kódolással adat-URL-ként beágyazza a forrásba.
 
 Nyomtasson háttérszíneket és képeket
-: Alapértelmezés szerint a Marked fehér háttérrel nyomtat/exportál. Ha egyéni témákból szeretne háttérszíneket és képeket használni, engedélyezze ezt a lehetőséget.
+: Alapértelmezés szerint a Marked fehér háttérrel nyomtat vagy exportál. Kapcsolja be, ha az egyéni stílusok háttérszíneit és képeit is szeretné.
+
+Olvasási mód kiemeléseinek belefoglalása
+: A mentett olvasási kiemelések alapértelmezett belefoglalása nyomtatáskor vagy PDF-mentéskor.
+
+Megjegyzések megjelenítése nyomtatásban/PDF
+: A CriticMarkup, Scrivener, Word és Fountain megjegyzéseket kiemelt szövegként jeleníti meg nyomtatáskor vagy PDF-exportáláskor. A lábjegyzetek már a dokumentumban vannak, és nem változnak.
 
 Akadályozza meg az árva címsorokat
-: Ez a beállítás megakadályozza, hogy a következő szakasz címsorai megjelenjenek az oldal alján, anélkül, hogy a tartalom megjelenne.
-
-Első H1 kizárása
-: Ha H1-eket használ oldaltörésként, figyelmen kívül hagyja a dokumentum első első szintű címsorát.
+: Megakadályozza, hogy a következő szakasz címsora a lap alján, a hozzá tartozó tartalom nélkül jelenjen meg.
 
 Használja az első H1-et tartalék címként
-: Ha olyan alkalmazásokat használ, mint a Bear vagy a streaming előnézet, ez az opció lehetővé teszi a fájlnév felülírását a dokumentum első H1-jének tartalmával. Ha a "title" metaadatai meg vannak adva, az mindig elsőbbséget élvez.
+: Olyan appoknál, mint a Bear, vagy a streamelt előnézetnél ez a beállítás a fájlnevet az első H1 tartalmával helyettesítheti. Ha van „title” metaadat, az mindig elsőbbséget élvez.
 
-Előtte oldaltöréseket adjon hozzá
-: 1/2 szintű fejléceket használjon szakaszelválasztóként, mindig új oldalon kezdje. Válassza a "Lábjegyzetek" lehetőséget, ha mindig egy oldaltörést szeretne hozzáadni a lábjegyzetek elé a dokumentumban.
+Cím hozzáadása az irodalomjegyzékhez
+: Ezt a címet az irodalomjegyzék elé teszi, ha a dokumentumnak még nincs ilyen címe.
 
-Oldaltörések jelzése az előnézetben
-: Világos szaggatott vonal megjelenítése, ahol a töréseket <!\--BREAK\--> szintaxissal szúrja be, vagy az Exportálási beállításokban ellenőrizze az automatikus törés opciókat.
+Cím
+: Az irodalomjegyzék címszövege. Az alapértelmezés Irodalomjegyzék. Ez a mező akkor érhető el, ha a **Cím hozzáadása az irodalomjegyzékhez** be van kapcsolva.
 
-Egyedi betűméret az exportáláshoz/nyomtatáshoz
-: Ha be van állítva, az összes szöveg a kiválasztott pontbeállítás alapján lesz méretezve (alapértelmezés szerint 10 pontos).
+Lábjegyzetek az irodalomjegyzék előtt
+: A lábjegyzetek az irodalomjegyzék fölött maradnak. Kikapcsolva az irodalomjegyzék kerül előre, a lábjegyzetek utána. Ez akkor érvényes, amikor az Apex automatikusan helyezi el a listát. A beállítás nem érhető el, amíg a **Lábjegyzetek az oldal alján** be van kapcsolva.
 
-Margók
-: Nyomtatási margók meghatározása (pontokban megadva) a felső, az alsó, a bal és a jobb oldalon.
+Lábjegyzetek az oldal alján
+: A lábjegyzeteket annak az oldalnak az aljára teszi, amelyen megjelennek, nem a dokumentum végére. A lapokra bontott PDF és a Könyv mód ezt a elhelyezést használja. Amíg be van kapcsolva, a **Lábjegyzetek az irodalomjegyzék előtt** és a **Lábjegyzetek előtt** nem érhető el.
+
+Custom betűméret az exportáláshoz/nyomtatáshoz
+: Ha be van kapcsolva, a teljes szöveg a választott pontméret szerint méreteződik (az alapértelmezett alap 10 pont).
+
+Betűméret exportálása
+: A pontméret, amelyet a **Custom betűméret az exportáláshoz/nyomtatáshoz** bekapcsolásakor használ. A tartomány 8 és 24 között van.
+
+### Tartalomjegyzék [table-of-contents]
 
 Tartalomjegyzék nyomtatása
-: Automatikus tartalomjegyzék hozzáadása a nyomtatáshoz/PDF-hez.
+: Automatikus tartalomjegyzéket tesz a nyomtatásba vagy a PDF-be.
 
-Oldalszünet után
-: Automatikusan új oldalra törés a beszúrt tartalomjegyzék után.
+Oldaltörés után
+: A beszúrt tartalomjegyzék után új oldalra tör. Akkor érhető el, ha a **Tartalomjegyzék nyomtatása** be van kapcsolva.
 
-Tartalomjegyzék szintjelzők
-: A legördülő menük segítségével állítsa be a listaelem-jelölőt a tartalomjegyzék minden egyes behúzási szintjéhez.
+TOC szint H1 marker
+: A tartalomjegyzék H1 bejegyzéseinek listajelét választja. A **TOC szint H2 marker** és a **TOC szint H6 marker** közötti beállítások a mélyebb szintek jelét adják meg. A H6 utáni szintek a H6 jelét használják.
+
+### Margók [margins]
+
+Felső margó
+: A felső nyomtatási margó pontban. Az **Alsó margó**, a **Bal margó** és a **Jobb margó** a másik három oldalt állítja.
 
 ### Fejlécek és láblécek [headers-and-footers]
 
-Konfigurálja a betűtípust, a logót, a fejléc/lábléc mezőket, a dátum- és időformátumokat, az első oldalra való felvételt, az oldalszámozási eltolást és a szegélyeket. A mezők helyőrzői a következők: `%title`, `%logo`, `%page`, `%total`, `%date`, `%time`, `%h1`, `%h2` és mások.
+Állítsa be a betűtípust, a logót, a fejléc- és láblécmezőket, a dátum- és időformátumot, az első oldalon való megjelenést, az oldalszám-eltolást és a szegélyeket. A helyőrzők között szerepel a `%title`, `%logo`, `%page`, `%total`, `%date`, `%time`, `%h1`, `%h2` és továbbiak.
 
-Lásd: [Fejlécek és láblécek](Exporting.html#headers-and-footers) az [Exportálás](Exporting.html) helyen a helyőrző hivatkozásokért és példákért. A `%date` és `%time` formátumkódokról lásd a [Dátum- és időformátumok](Exporting.html#dateandtimeformats) részt.
+A helyőrzők leírását és példáit lásd: [Fejlécek és láblécek](Exporting.html#headers-and-footers) az [Exportálás](Exporting.html) oldalon. A `%date` és `%time` formátumkódjai: [Dátum- és időformátumok](Exporting.html#dateandtimeformats).
 
-Szerepel az első oldalon
-: Ha a fejléc és/vagy lábléc nincs bejelölve, az első oldal nem a megadott típust nyomtatja ki.
+Fejléc/lábléc betűtípus
+: A fejlécek és láblécek betűtípusa.
+
+Fejléc/lábléc betűmérete
+: A fejléc- és láblécszöveg pontmérete.
+
+Fejléc balra
+: A fejléc bal oldalának szövege vagy helyőrzői. A **Fejléc középen** és a **Fejléc jobbra** a többi fejlécmezőt állítja. A **Lábléc balra**, a **Lábléc középen** és a **Lábléc jobbra** a láblécmezőket állítja.
 
 Dátumformátum
-: strftime stílusú formátumú karakterlánc a `%date`-hez a fejlécekben és a láblécekben. Lásd: [Dátum- és időformátumok](Exporting.html#dateandtimeformats).
+: strftime jellegű formátum a `%date` helyőrzőhöz a fejlécekben és láblécekben. Az alapértelmezés `%m-%d-%Y`. Lásd: [Dátum- és időformátumok](Exporting.html#dateandtimeformats).
 
 Időformátum
-: strftime stílusú formátum karakterlánc a `%time` számára a fejlécekben és a láblécekben. Lásd: [Dátum- és időformátumok](Exporting.html#dateandtimeformats).
+: strftime jellegű formátum a `%time` helyőrzőhöz a fejlécekben és láblécekben. Az alapértelmezés `%I:%M %p`. Lásd: [Dátum- és időformátumok](Exporting.html#dateandtimeformats).
 
-Oldalszámozás eltolása
-: Az oldalszámok kezdő számának beállítására szolgál. Ha például az első oldalon van egy tartalomjegyzék, és azt szeretné, hogy a számozás a második oldalon kezdődjön, állítsa az eltolást -1-re. A 2. oldal mostantól az 1. oldal lesz, és az összes oldal ennek megfelelően módosul.
+Fejléc az első oldalon
+: Ha nincs bejelölve, az első oldalon nem nyomtatódik fejléc.
 
-Határ
-: Nyomtasson vízszintes vonalat a fejléc alá és/vagy a lábléc fölé.
+Lábléc az első oldalon
+: Ha nincs bejelölve, az első oldalon nem nyomtatódik lábléc.
 
-Alapértelmezett formátumok visszaállítása
-: A dátum- és időformátum karakterláncainak visszaállítása a Marked alapértelmezett értékére (`%m-%d-%Y` és `%I:%M %p`). Lásd: [Dátum- és időformátumok](Exporting.html#dateandtimeformats).
+Oldalszám eltolás
+: Azt állítja, milyen számmal kezdődik az oldalszámozás. Ha például a tartalomjegyzék az első oldalon van, és a számozást a második oldalon szeretné kezdeni, állítsa az eltolást -1-re. A 2. oldal így 1. oldal lesz, és az összes oldalszám ennek megfelelően módosul.
+
+Szegély a fejléc alatt
+: Vízszintes vonalat nyomtat a fejléc alá.
+
+Szegély a lábléc felett
+: Vízszintes vonalat nyomtat a lábléc fölé.
+
+Logó elérési útja
+: A `%logo` helyőrzőhöz használt kép elérési útja a fejlécben vagy a láblécben.
+
+Az **Alapértelmezett formátumok visszaállítása** a PDF-export ablakban, a Fejlécek és láblécek résznél van. A dátum- és időformátumot `%m-%d-%Y` és `%I:%M %p` értékre állítja vissza.
+
+### Oldaltörések [page-breaks]
+
+Cserélje le a vízszintes szabályokat oldaltörésekkel
+: A dokumentum vízszintes vonalait oldaltöréssé alakítja. Ez a lábjegyzeteket is új oldalra kényszeríti.
+
+Lábjegyzetek előtt
+: A lábjegyzeteket, ha vannak, saját oldalra teszi a nyomtatott dokumentum végén. Nem érhető el, amíg a **Lábjegyzetek az oldal alján** be van kapcsolva.
+
+Irodalomjegyzék előtt
+: Az irodalomjegyzéket új oldalon kezdi. A közvetlenül fölötte lévő címsor a listával együtt marad.
+
+H1s előtt
+: Az 1. szintű címsorokat szakaszelválasztóként használja, és mindig új oldalon kezdi őket.
+
+H2s előtt
+: A 2. szintű címsorokat szakaszelválasztóként használja, és mindig új oldalon kezdi őket.
+
+Csak az első félévben
+: Figyelmen kívül hagyja a dokumentum első első szintű címsorát, amikor a H1-ek oldaltörésként szolgálnak. Ez a jelölőnégyzet akkor jelenik meg, ha a **H1s előtt** be van kapcsolva.
+
+Oldaltörések megjelenítése az előnézetben
+: Halvány szaggatott vonalat mutat ott, ahol a törések az &lt;!\--BREAK\--&gt; szintaxissal vagy az Export beállítások automatikus törési jelölőivel kerülnek be.

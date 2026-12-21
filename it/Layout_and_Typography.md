@@ -12,7 +12,7 @@ L'opzione _Sillabazione automatica nei paragrafi_ consente a Marked di determina
 
 L'opzione _Previeni vedove nei titoli e nei paragrafi_, se abilitata, forzerà le interruzioni nei titoli e nei paragrafi per evitare che singole parole brevi finiscano da sole su una riga.
 
-Contrassegnato collega automaticamente i titoli con l'elemento seguente, per evitare titoli orfani durante l'esportazione in un formato impaginato (PDF, stampa).
+Marked collega automaticamente i titoli con l'elemento seguente, per evitare titoli orfani durante l'esportazione in un formato impaginato (PDF, stampa).
 
 ### Segni di punteggiatura [punctuation-marks]
 
@@ -45,4 +45,4 @@ L'opzione _Consenti ai temi di racchiudere il testo all'interno dei blocchi di c
 
 ## Funziona a schermo intero [working-full-screen]
 
-Quando utilizzi Contrassegnato in modalità a schermo intero (Control-Comando-F), potresti voler limitare la larghezza del testo visualizzato per creare una colonna centrata di contenuto leggibile. La casella di controllo _Limita larghezza del testo nell'anteprima_ abiliterà un dispositivo di scorrimento con il quale è possibile definire la larghezza massima del contenuto visualizzato. Ciò influisce anche sulla visualizzazione non a schermo intero.
+Quando utilizzi Marked in modalità a schermo intero (Control-Comando-F), potresti voler limitare la larghezza del testo visualizzato per creare una colonna centrata di contenuto leggibile. La casella di controllo _Limita larghezza del testo nell'anteprima_ abiliterà un dispositivo di scorrimento con il quale è possibile definire la larghezza massima del contenuto visualizzato. Ciò influisce anche sulla visualizzazione non a schermo intero.

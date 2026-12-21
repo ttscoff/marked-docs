@@ -6,7 +6,7 @@
 *Per la versione più recente di questa documentazione, visitare la [versione online][aiuto].*
 {% endapponly %}
 
-**Assicurati di dare un'occhiata alla crescente raccolta di [Video tutorial contrassegnati](https://www.youtube.com/playlist?list=PLNoOPRHOBV0ptk_ka386xltm3VyVw6QgZ).**
+**Assicurati di dare un'occhiata alla crescente raccolta di [Video tutorial di Marked](https://www.youtube.com/playlist?list=PLNoOPRHOBV0ptk_ka386xltm3VyVw6QgZ).**
 
 ## Cos'è il Markdown? [whats-markdown]
 
@@ -21,13 +21,13 @@ Marked funziona con GitHub Flavored Markdown, CommonMark (GFM), Kramdown e Multi
 
 Puoi utilizzare [Markdown Dingus](x-marked-3://dingus) per sperimentare le diverse versioni di Markdown supportate da Marked.
 
-## Cosa è contrassegnato? [whats-marked]
+## Cosa è Marked? [whats-marked]
 
 Marked è un'app di anteprima Markdown live per macOS --- un'applicazione di anteprima Markdown (Multi) indipendente dall'editor che controlla le modifiche di un file, aggiornando l'anteprima ogni volta che salvi. Separando e automatizzando i dettagli della formattazione ti consente di concentrarti maggiormente sulla scrittura e meno sulla presentazione, il tutto mantenendo sotto controllo il tuo prodotto finale.
 
 Per i flussi di lavoro di configurazione e gli avviamenti rapidi specifici dell'editor, consulta [Anteprima Live Markdown su Mac](Live_Markdown_Preview_on_Mac.html). Per una panoramica più breve del prodotto, visita [markedapp.com/markdown-preview](https://markedapp.com/markdown-preview/).
 
-Marked funziona con qualsiasi file accessibile localmente, inclusi i documenti iCloud. Basta trascinare un documento di testo dalla barra degli strumenti di qualsiasi editor su Contrassegnato e lo renderà come anteprima HTML e inizierà a tenere traccia delle modifiche, aggiornando l'anteprima mentre scrivi. Può anche compilare [documenti multi-file](Multi-File_Documents.html) utilizzando una sintassi di base "include" o dai formati di indice Scrivener, Leanpub e mmd_merge.
+Marked funziona con qualsiasi file accessibile localmente, inclusi i documenti iCloud. Basta trascinare un documento di testo dalla barra degli strumenti di qualsiasi editor su Marked e lo renderà come anteprima HTML e inizierà a tenere traccia delle modifiche, aggiornando l'anteprima mentre scrivi. Può anche compilare [documenti multi-file](Multi-File_Documents.html) utilizzando una sintassi di base "include" o dai formati di indice Scrivener, Leanpub e mmd_merge.
 
 Marked ha funzionalità aggiuntive, tra cui il conteggio delle parole e altre statistiche sui documenti, la possibilità di fluttuare sopra altre applicazioni o oscurarsi sullo sfondo e può visualizzare il tuo lavoro in una varietà di stili ben realizzati. Può stampare o PDF, documenti Word, documenti HTML completi (inclusi stili e immagini) o copiare dati sorgente HTML o RTF negli appunti con la semplice pressione di un tasto. Marked ha anche un dizionario AppleScript di base e un [gestore URL](URL_Handler.html) che ne facilitano l'integrazione nel tuo flusso di lavoro.
 

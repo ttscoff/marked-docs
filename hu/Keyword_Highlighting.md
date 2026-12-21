@@ -6,7 +6,7 @@ Zavarba ejtő igeragozás és fontos kifejezések kiemelése.
 
 ## Kulcsszavak kiemelése [highlighting-keywords]
 
-A Megjelölt kulcsszókiemelés lehetővé teszi, hogy elkapja azokat a gyakori kifejezéseket, amelyeket érdemes elkerülni, alternatív kifejezéseket kereshet, vagy csak általános célból kiemelhet. Az egyes kategóriáknak megfelelő kulcsszavak listája a {% prefspane Proofing %} alatt szerkeszthető.
+A Marked kulcsszókiemelés lehetővé teszi, hogy elkapja azokat a gyakori kifejezéseket, amelyeket érdemes elkerülni, alternatív kifejezéseket kereshet, vagy csak általános célból kiemelhet. Az egyes kategóriáknak megfelelő kulcsszavak listája a {% prefspane Proofing %} alatt szerkeszthető.
 
 Engedélyezze a kiemelést az {% kbd shift cmd H %} gombbal a fogaskerék menüből ({% appmenu {{gear}}, Highlight Keywords %}), vagy nyissa meg a kulcsszófiókot a bal alsó sarokban található kiemelő ikon segítségével (a fogaskerék menü közelében). A fiók a {% kbd shift cmd K %} billentyűkóddal is kinyitható. A kiemelés automatikusan engedélyezve van a fiók kinyitásakor, és a fiók bal oldalán található kapcsolóval be- és kikapcsolható.
 
@@ -52,7 +52,7 @@ Tekintse meg a ["Szóismétlés vizualizálása"][wordrep] parancsot is, hogy me
 
 ## Passzív hang [passive-voice]
 
-A megjelölve rámutat a „passzív hang” használatára az angol szövegben. Ahogy [a Wikipédia definiálja][passzív]:
+A Marked rámutat a „passzív hang” használatára az angol szövegben. Ahogy [a Wikipédia definiálja][passzív]:
 
 > a nyelvtani alany a főige témáját vagy páciensét fejezi ki – vagyis azt a személyt vagy dolgot, amely a cselekvésen megy keresztül, vagy amelynek állapota megváltozott.
 

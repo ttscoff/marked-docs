@@ -31,7 +31,7 @@ Estos crearán bloques con formato especial.
 
 Puede usar `+` o `-` para hacer que la leyenda sea plegable. Un signo más (`+`) significa que la leyenda se puede contraer pero se abre de forma predeterminada. Un signo menos (`-`) significa que la leyenda se puede contraer pero está cerrada de forma predeterminada.
 
-  ![Rótulos en Marcado][rrótulos]
+  ![Rótulos en Marked][rrótulos]
 
 [callouts]: images/callouts-800.jpg @2x width=800
 

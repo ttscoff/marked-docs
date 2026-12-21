@@ -3,7 +3,7 @@
 # <%= @title %>
 
 
-Marcado oferece controle total com regras personalizadas, texto
+Marked oferece controle total com regras personalizadas, texto
 transformações e a capacidade de executar seus próprios comandos ou executar
 processadores diferentes com base nas propriedades correspondentes do arquivo.
 
@@ -42,7 +42,7 @@ determine um nome e defina-o como um pré-processador ou processador.
 Os três pontos próximos a uma regra indicam Pré-processador, Processador e Habilitado. Apenas um Pré-processador ou Processador pode ser destacado e você pode clicar nos pontos para alterar os estados da regra.
 
 Pré-processador
-: é executado após o arquivo ser processado inicialmente, quando Marcado adiciona arquivos incluídos, lida com preferências de estilo como novas linhas do GitHub, etc., mas antes da fase de processamento. O documento ainda está Markdown bruto neste ponto e você pode fazer alterações no conteúdo para passar ao processador. Se nenhum Processador Personalizado corresponder ou nenhuma ação Executar Processador for executada em um Processador Personalizado correspondente, o processador padrão será executado.
+: é executado após o arquivo ser processado inicialmente, quando Marked adiciona arquivos incluídos, lida com preferências de estilo como novas linhas do GitHub, etc., mas antes da fase de processamento. O documento ainda está Markdown bruto neste ponto e você pode fazer alterações no conteúdo para passar ao processador. Se nenhum Processador Personalizado corresponder ou nenhuma ação Executar Processador for executada em um Processador Personalizado correspondente, o processador padrão será executado.
 
 Processador
 : Um processador personalizado substitui o processador integrado definido em {% prefspane Processor %}. Ele pode lidar com todas as ações que um pré-processador pode e adiciona ações Executar Comando e Executar Processador. Isso permite que você execute um comando personalizado, por exemplo. Pandoc ou execute um processador integrado diferente em arquivos que correspondam aos critérios.
@@ -73,8 +73,8 @@ o predicado.
   barras ao redor do valor do texto para torná-lo regular
   pesquisa de expressão.
 - _Arquivo inclui_ testa se o arquivo contém itens incluídos
-  arquivos (usando qualquer um dos [marcados incluem
-  sintaxes](Multi-File_Documents.html)).
+  arquivos (usando qualquer um dos [sintaxes de inclusão
+  do Marked](Multi-File_Documents.html)).
 - _Origem da visualização em streaming_ compara o app de origem nomeado por um comentário HTML `source` em uma [visualização em streaming](Streaming_Preview.html), como `<!--source:Bear.app-->`. O valor é livre. O Marked usa `Bear.app` e `Drafts.app` para o comportamento de visualização desses apps, e qualquer outro nome fica disponível aqui para uma regra acrescentar um tratamento para esse app. O espaço depois dos dois-pontos é opcional. Os comparadores são **é**, **não é**, **contém** e **não contém**. Isso só corresponde a uma janela de visualização em streaming.
 - _Formato da visualização em streaming_ compara o comentário HTML `format` de uma visualização em streaming, como `<!--format:fountain-->`. O valor é livre. `fountain` liga o tratamento de Fountain, e qualquer outro valor pode ser comparado por uma regra sem mudar o processador. Usa os mesmos comparadores de _Origem da visualização em streaming_ e só corresponde a uma janela de visualização em streaming.
 - _Tipo de metadados_ testa se o arquivo inclui YAML,
@@ -126,7 +126,7 @@ Quando uma regra selecionada inclui **Ativado manualmente**, um
 O campo **Atalho do acionador** aparece ao lado de **Adicionar manualmente
 Ativado**. Clique no gravador e pressione a tecla
 combinação que você deseja. Esse atalho alterna a regra para o
-visualização marcada mais à frente (ativar se estiver desativado, desativar se estiver ativado). O
+visualização do Marked mais à frente (ativar se estiver desativado, desativar se estiver ativado). O
 o atalho é armazenado com a regra e persiste durante as inicializações.
 Limpe o campo para remover o atalho.
 
@@ -211,7 +211,7 @@ Executar script incorporado
 
 Definir metadados
 : adiciona ou define metadados. Forneça uma chave e um valor. Se a chave existir, seu valor será atualizado, caso contrário, será adicionado. O tipo de metadados utilizados será determinado automaticamente pelo conteúdo do arquivo (ou pelo resultado de uma ação de conversão de metadados).
-: Se nenhum metadado existente for encontrado, os metadados serão adicionados no formato MultiMarkdown dentro de um comentário HTML. Marcado pode ler esses metadados, mas eles não aparecerão na sua visualização, independentemente do processador usado.
+: Se nenhum metadado existente for encontrado, os metadados serão adicionados no formato MultiMarkdown dentro de um comentário HTML. Marked pode ler esses metadados, mas eles não aparecerão na sua visualização, independentemente do processador usado.
 
 Excluir metadados
 : exclua metadados com base em sua chave.
@@ -253,7 +253,7 @@ Inserir arquivo
 
 Inserir texto
 : fornece um editor pop-up com o qual você pode incorporar texto diretamente na ação. As opções de posicionamento são iguais a _Inserir arquivo_.
-: Use `[%key]` em qualquer lugar do texto inserido para extrair valores de metadados de documentos, variáveis ​​de ambiente ou contexto marcado (por exemplo, `[%author]`, `[%MARKED_PATH]`). Isso funciona independentemente de qual processador você usa, portanto você não precisa do MultiMarkdown para substituição de metadados. Valores de ações anteriores na mesma regra (como **Definir metadados**) ou de uma regra anterior são incluídos. Chaves sem correspondência são substituídas por uma string vazia.
+: Use `[%key]` em qualquer lugar do texto inserido para extrair valores de metadados de documentos, variáveis ​​de ambiente ou contexto do Marked (por exemplo, `[%author]`, `[%MARKED_PATH]`). Isso funciona independentemente de qual processador você usa, portanto você não precisa do MultiMarkdown para substituição de metadados. Valores de ações anteriores na mesma regra (como **Definir metadados**) ou de uma regra anterior são incluídos. Chaves sem correspondência são substituídas por uma string vazia.
 
 Inserir arquivo CSS
 : injeta um arquivo CSS selecionado no documento. Ele será carregado após qualquer seleção de estilo e pode ser usado para substituir estilos existentes ou adicionar novos.
@@ -305,7 +305,7 @@ Executar regra
   a regra de destino ainda está em execução. Você pode adicionar várias **Regras de execução**
   ações a uma única regra e elas são executadas em ordem.
 
-  Uma regra não pode invocar a si mesma e Marcada detecta ciclos
+  Uma regra não pode invocar a si mesma e Marked detecta ciclos
   (por exemplo, Regra A invocando Regra B que invoca Regra A)
   e ignora a chamada aninhada. Consulte as [Regras Personalizadas
   Log](#customprocessorlog) para ignorar mensagens.
@@ -315,7 +315,7 @@ Continuar
 
 ### Gancho de atualização [updatehook]
 
-Marcado não faz uma atualização completa a cada atualização, então se
+Marked não faz uma atualização completa a cada atualização, então se
 você tem scripts que renderizam partes do DOM, eles precisam
 para executar sua função de renderização usando a API Hook do Marked.
 
@@ -335,7 +335,7 @@ Marked.hooks.register('update', function() {
 ```
 
 Isso fará com que `mermaid.run()` seja executado toda vez
-Marcado executa uma atualização parcial.
+Marked executa uma atualização parcial.
 
 ### Regras de teste [test-rules]
 
@@ -399,7 +399,7 @@ para STDOUT.
 
 ## Ignorando dinamicamente processadores personalizados [dynamically-bypassing-custom-processors]
 
-Se um processador personalizado retornar "NOCUSTOM" em STDOUT, marcado
+Se um processador personalizado retornar "NOCUSTOM" em STDOUT, Marked
 encerrará o processador personalizado e retornará ao
 processador interno padrão. Isso permite que você crie um
 processador personalizado que pode decidir se precisa ou não
@@ -423,14 +423,14 @@ variáveis personalizadas, Marked inclui algumas próprias.
 Marked executa o processador personalizado em seu próprio shell, o que significa
 variáveis de ambiente padrão não são passadas automaticamente.
 Você pode usar as variáveis de ambiente do Marked para aumentar seu
-possuir em seus scripts. Marcado cria as seguintes variáveis
+possuir em seus scripts. Marked cria as seguintes variáveis
 disponível para uso em seus scripts de shell:
 
 **MARKED_ORIGIN**
 : A localização (diretório base) do seu arquivo de trabalho primário (a pasta do texto de trabalho, Scrivener ou arquivo de índice).
 
 ** CAMINHO **
-: Marcado define um caminho que inclui pastas executáveis padrão e anexa o diretório no `MARKED_ORIGIN` acima. Os padrões são: `/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin`. Você pode adicionar o seu próprio definindo a variável PATH conforme necessário e anexando ou substituindo o caminho de Marked (por exemplo, `PATH=/usr/local/yourfolder:$PATH`).
+: Marked define um caminho que inclui pastas executáveis padrão e anexa o diretório no `MARKED_ORIGIN` acima. Os padrões são: `/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin`. Você pode adicionar o seu próprio definindo a variável PATH conforme necessário e anexando ou substituindo o caminho de Marked (por exemplo, `PATH=/usr/local/yourfolder:$PATH`).
 
 **CASA**
 : o diretório inicial do usuário conectado. Python e outros scripts que dependem da variável HOME definida irão capturá-la automaticamente, mas estará disponível para outros usos em seus scripts.
@@ -439,10 +439,10 @@ disponível para uso em seus scripts de shell:
 : a extensão do arquivo primário que está sendo processado. Esta variável permite criar scripts de diferentes processos com base no tipo de arquivo que está sendo visualizado. Por exemplo, se `$MARKED_EXT == "md"` execute seu processador Markdown preferido, mas se `$MARKED_EXT == "textile"` execute um processador têxtil.
 
 **MARKED_PATH**
-: Este é o caminho completo do UNIX para o arquivo principal aberto em Marcado no momento em que é carregado.
+: Este é o caminho completo do UNIX para o arquivo principal aberto em Marked no momento em que é carregado.
 
 **MARKED_INCLUDES**
-: Uma lista entre aspas e separada por vírgulas dos arquivos Marcados incluídos no texto que está sendo passado usando as várias [incluir sintaxes](Special_Syntax.html#pagebreaks).
+: Uma lista entre aspas e separada por vírgulas dos arquivos que o Marked incluiu no texto que está sendo passado usando as várias [incluir sintaxes](Special_Syntax.html#pagebreaks).
 
 **MARKED_PHASE**
 : será definido como "PROCESS" ou "PREPROCESS", permitindo que você use um único script para lidar com ambas as fases com base nesta variável.
@@ -560,14 +560,14 @@ barra de ferramentas direita da visualização.
 
 ### Pré-processador [preprocessor]
 
-Se você configurar regras de pré-processador, elas serão executadas após Marcadas
-lida com quaisquer tarefas específicas do Marked, como incluir
+Se você configurar regras de pré-processador, elas serão executadas após o Marked
+lidar com quaisquer tarefas específicas do Marked, como incluir
 documentos e código, mas antes de executar o processador
 (interno ou personalizado). Isso lhe dá a chance de renderizar
 variáveis de modelo personalizadas, lidar com substituições ou injetar
 seu próprio conteúdo por qualquer outro meio.
 
-Marcado define uma variável de ambiente para o trabalho
+Marked define uma variável de ambiente para o trabalho
 diretório (`MARKED_ORIGIN`) para o diretório pai do
 arquivo sendo visualizado. Você pode usar isso para alterar o funcionamento
 diretório de um script e incluir arquivos com caminhos relativos
@@ -594,8 +594,8 @@ ou "sim" desativará o pré/processador personalizado.
 
 Exemplo de uso:
 
-    Processador personalizado: verdadeiro
-    Pré-processador personalizado: falso
+    Custom Processor: true
+    Custom Preprocessor: false
 
 Conforme observado no [Por Documento
 Configurações](Per-Document_Settings.html#hidingmeta) página, você
@@ -604,14 +604,14 @@ do GitHub e de outros processadores que não o removem
 da saída:
 
     <!--
-    Processador personalizado: verdadeiro
-    Pré-processador personalizado: verdadeiro
+    Custom Processor: true
+    Custom Preprocessor: true
     -->
 
 ## Usando um processador Markdown alternativo [using-an-alternative-markdown-processor]
 
 Qualquer tipo de Markdown que você possa renderizar na linha de comando pode
-ser usado com Marcado. Ele precisa ser capaz de receber contribuições
+ser usado com Marked. Ele precisa ser capaz de receber contribuições
 STDIN, que é o mesmo que "canalizar" seu Markdown para ele
 linha de comando, ou seja, `cat myfile.md | myprocessor`. Precisa
 para retornar o HTML resultante em STDOUT, que cada
@@ -629,7 +629,7 @@ por exemplo `-o - -` geralmente sinaliza entrada de STDIN, saída para
 STDOUT. Consulte a documentação do seu processador para obter detalhes.
 
 Testei o recurso Processador Personalizado com Pandoc,
-Kramdown, marcado (desconto), MultiMarkdown 6, Maruku e
+Kramdown, marked (discount), MultiMarkdown 6, Maruku e
 vários outros sabores.
 
 ### Uma nota sobre Pandoc e Sandboxing [a-note-about-pandoc-and-sandboxing]
@@ -638,7 +638,7 @@ Pandoc (e algumas outras ferramentas de linha de comando) não serão executados
 a versão Mac App Store (em sandbox) do Marked.
 Se você precisar executar o Pandoc, use **Help->Crossgrade** para obter um
 licença gratuita para a versão direta (Paddle). Isso é verdade
-de qualquer processador que tenha problemas de sandbox: se marcado
+de qualquer processador que tenha problemas de sandbox: se Marked
 não puder executá-lo devido a problemas de permissão do MAS, ele irá
 ofereça as etapas para fazer crossgrade. Se você estiver enfrentando problemas
 e isso não está acontecendo, entre em contato comigo através do
@@ -681,12 +681,12 @@ a ideia.
 Como os aficionados do Pandoc saberão, o Pandoc também pode lidar com
 extensa bibliografia e cenários LaTeX. A maioria dos recursos
 você pode acessar através da linha de comando estão disponíveis apenas
-usando argumentos de passagem em Marcado.
+usando argumentos de passagem em Marked.
 
 ## Usando Têxtil [using-textile]
 
 Algumas pessoas perguntaram como fazer o Têxtil funcionar em
-Marcado. Você precisa ter um conversor têxtil disponível em
+Marked. Você precisa ter um conversor têxtil disponível em
 a linha de comando. Existem algumas opções, incluindo Pandoc
 (veja acima), mas se você ainda não tiver o Pandoc instalado,
 duas outras opções são RedCloth para Ruby e Textile para Perl

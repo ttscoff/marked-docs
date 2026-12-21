@@ -2,7 +2,7 @@
 
 # <%= @title %>
 
-[VoodooPad][vp] raggruppa ogni pagina in un singolo file di database. Trascina `.vpdoc` su Contrassegnato per visualizzare in anteprima la pagina attualmente in primo piano in VoodooPad; usa {% kbd cmd S %} in VoodooPad ogni volta che hai bisogno di Marked per ricaricare dal disco.
+[VoodooPad][vp] raggruppa ogni pagina in un singolo file di database. Trascina `.vpdoc` su Marked per visualizzare in anteprima la pagina attualmente in primo piano in VoodooPad; usa {% kbd cmd S %} in VoodooPad ogni volta che hai bisogno di Marked per ricaricare dal disco.
 
 Marked guarda il documento su disco e scambia l'anteprima quando cambi pagina all'interno di VoodooPad.
 

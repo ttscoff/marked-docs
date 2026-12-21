@@ -6,9 +6,9 @@ A [Bear][bear] élő előnézetet küldhet közvetlenül a Markednek.
 
 ## Küldés a Beartől [sending-from-bear]
 
-A Bear programban válassza az **Előnézet megjelölve** lehetőséget a **Nézet** menüből (a szöveg Medve verziónként kissé eltérhet). A Marked TextBundle-t kap, így a beágyazott képek és elemek általában a szöveggel együtt utaznak.
+A Bear programban válassza az **Előnézet a Markedben** lehetőséget a **Nézet** menüből (a szöveg Medve verziónként kissé eltérhet). A Marked TextBundle-t kap, így a beágyazott képek és elemek általában a szöveggel együtt utaznak.
 
-Az abszolút elérési utakkal vagy `https` URL-ekkel hivatkozott képek is feloldódnak, amíg a Megjelölt el tudja érni őket.
+Az abszolút elérési utakkal vagy `https` URL-ekkel hivatkozott képek is feloldódnak, amíg a Marked el tudja érni őket.
 
 ## Mac App Store megjegyzés [mac-app-store-note]
 
@@ -18,7 +18,7 @@ Ha a Marked **Mac App Store** buildjét használja, és a macOS folyamatosan eng
 
 A medve-stílusú címkék úgy jeleníthetők meg, ha a {% prefspane Processor %} alatt kapcsolja be a **#Text is tag** és a **Stíluscímkék** lehetőséget.
 
-W> Ez a beállítás megzavarhatja a Megjelölt, ha a `#` után szabályos címsorokat ír szóközök nélkül.
+W> Ez a beállítás megzavarhatja a Markedet, ha a `#` után szabályos címsorokat ír szóközök nélkül.
 
 ## Fájlnevek és exportálás [filenames-and-export]
 

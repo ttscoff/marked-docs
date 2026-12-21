@@ -4,7 +4,7 @@
 
 ## 自動ヘッダー ID を無効にする [disable-automatic-header-ids]
 
-マークには、ヘッダー ID の自動生成を無効にするオプションが含まれています。このオプションは {% prefspane Processor %} にあります。
+Marked には、ヘッダー ID の自動生成を無効にするオプションが含まれています。このオプションは {% prefspane Processor %} にあります。
 
 ## ランダムな脚注 ID [random-footnote-ids]
 

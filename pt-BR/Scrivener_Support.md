@@ -8,7 +8,7 @@ Use suas duas ferramentas de escrita favoritas juntas.
 
 ## Noções básicas do Scrivener 3.0 [scrivener-30-basics]
 
-Arraste um projeto Scrivener (.scriv) para Marcado e ele será compilado e visualizado. Se você escolher a opção de abrir arquivos .scriv no Scrivener (acima), o Marked também iniciará o Scrivener quando você arrastar o arquivo para o Marked.
+Arraste um projeto Scrivener (.scriv) para Marked e ele será compilado e visualizado. Se você escolher a opção de abrir arquivos .scriv no Scrivener (acima), o Marked também iniciará o Scrivener quando você arrastar o arquivo para o Marked.
 
 Tal como acontece com outros documentos, as alterações nos arquivos do Scrivener são atualizadas ao salvar. Além disso, quando um documento do Scrivener estiver em primeiro plano no Marked, {% kbd cmd E %} irá abri-lo no Scrivener para você.
 
@@ -22,19 +22,19 @@ O painel de filtros lista as seções do fichário do seu projeto (Rascunho, Pes
 
 - Marque ou desmarque qualquer **documento de texto** para incluí-lo ou excluí-lo da visualização.
 - Clique em uma linha de **pasta** para selecionar ou desmarcar todos os seus descendentes. Um traço na caixa de seleção significa que apenas alguns descendentes estão selecionados.
-- Linhas com **Incluir na compilação** desativadas no Scrivener aparecem acinzentadas, mas você ainda pode marcá-las para visualizá-las em Marcado.
+- Linhas com **Incluir na compilação** desativadas no Scrivener aparecem acinzentadas, mas você ainda pode marcá-las para visualizá-las em Marked.
 - **Imagens, PDFs e outros itens de fichário que não sejam de texto** aparecem na lista, mas não podem ser selecionados.
-- **Arquivos RTF ausentes** ainda aparecem; se você adicionar conteúdo no Scrivener enquanto Marcado estiver aberto, a visualização será atualizada ao salvar como qualquer outra alteração do Scrivener.
+- **Arquivos RTF ausentes** ainda aparecem; se você adicionar conteúdo no Scrivener enquanto Marked estiver aberto, a visualização será atualizada ao salvar como qualquer outra alteração do Scrivener.
 
 Use **Selecionar tudo** e **Desmarcar tudo** na parte superior do painel para todo o projeto. Cada cabeçalho de seção possui botões **Todos** e **Nenhum** somente para aquela seção. **Desmarcar tudo** significa que nenhum documento será verificado.
 
-Se nada estiver selecionado, a visualização mostra uma mensagem curta com um link para abrir o painel de filtros (`x-marked://scrivenerfilter`). Você pode usar esse URL em scripts ou outros aplicativos para aumentar o painel do documento frontal do Scrivener em Marcado.
+Se nada estiver selecionado, a visualização mostra uma mensagem curta com um link para abrir o painel de filtros (`x-marked://scrivenerfilter`). Você pode usar esse URL em scripts ou outros aplicativos para aumentar o painel do documento frontal do Scrivener em Marked.
 
-Suas seleções de caixa de seleção são salvas por projeto do Scrivener (pelo identificador do projeto no arquivo `.scrivx`) e restauradas na próxima vez que você abrir esse projeto em Marcado. Na primeira vez que você abre um projeto, Marcado seleciona apenas documentos do fichário **Rascunho** cujo sinalizador **Incluir na compilação** é Sim (ou não definido, que o Scrivener trata como Sim). A pesquisa e outras pastas começam sem controle; Os itens de rascunho excluídos da compilação começam desmarcados, mas permanecem selecionáveis ​​na lista.
+Suas seleções de caixa de seleção são salvas por projeto do Scrivener (pelo identificador do projeto no arquivo `.scrivx`) e restauradas na próxima vez que você abrir esse projeto em Marked. Na primeira vez que você abre um projeto, Marked seleciona apenas documentos do fichário **Rascunho** cujo sinalizador **Incluir na compilação** é Sim (ou não definido, que o Scrivener trata como Sim). A pesquisa e outras pastas começam sem controle; Os itens de rascunho excluídos da compilação começam desmarcados, mas permanecem selecionáveis ​​na lista.
 
 Os projetos do Scrivener 2 mostram apenas o fichário **Rascunho** no painel de filtro. Os projetos do Scrivener 3 incluem todos os fichários, exceto Lixo.
 
-O painel de filtros pode permanecer aberto junto com outras ferramentas, como **Visualizar Repetição de Palavras**. Alterar uma caixa de seleção recompila a visualização após um pequeno atraso; se um projeto grande ainda estiver sendo compilado, Marcado cancela a importação em andamento e inicia novamente com sua nova seleção.
+O painel de filtros pode permanecer aberto junto com outras ferramentas, como **Visualizar Repetição de Palavras**. Alterar uma caixa de seleção recompila a visualização após um pequeno atraso; se um projeto grande ainda estiver sendo compilado, Marked cancela a importação em andamento e inicia novamente com sua nova seleção.
 
 ## Cabeçalhos Markdown de títulos do Scrivener [markdown-headers-from-scrivener-titles]
 
@@ -50,21 +50,21 @@ Se você não usar um documento `metadata`, Marked também pode preceder os meta
 
 ##Links
 
-Para links externos (HTTP), você pode usar a sintaxe Markdown ou a formatação de link do Scrivener. Marcado converterá o formato Scrivener em Markdown antes do processamento.
+Para links externos (HTTP), você pode usar a sintaxe Markdown ou a formatação de link do Scrivener. Marked converterá o formato Scrivener em Markdown antes do processamento.
 
 ## Comentários [links]
 
-Marcado pode processar comentários e notas de rodapé criados embutidos no documento.
+Marked pode processar comentários e notas de rodapé criados embutidos no documento.
 
 ## Tabelas [comments]
 
-Marcado pode converter tabelas básicas do Scrivener. Entretanto, se você quiser incluir uma tabela em sua saída, é melhor fazê-lo em [formato de tabela MultiMarkdown](https://github.com/fletcher/MultiMarkdown/wiki/MultiMarkdown-Syntax-Guide#tables). (Um aplicativo chamado [TableFlip](http://tableflipapp.com/) pode tornar a geração deles uma tarefa simples.)
+Marked pode converter tabelas básicas do Scrivener. Entretanto, se você quiser incluir uma tabela em sua saída, é melhor fazê-lo em [formato de tabela MultiMarkdown](https://github.com/fletcher/MultiMarkdown/wiki/MultiMarkdown-Syntax-Guide#tables). (Um aplicativo chamado [TableFlip](http://tableflipapp.com/) pode tornar a geração deles uma tarefa simples.)
 
 ## Recursos adicionais do Scrivener [tables]
 
 Além dos recursos básicos de compilação e visualização, Marked também oferece suporte a algumas convenções específicas do Scrivener. Primeiro, em seu documento Scrivener, você pode usar "Preservar formatação" embutido ou em um bloco de texto independente e ele será convertido em blocos de código na visualização.
 
-Marcado também lê notas de rodapé _inline_ do Scrivener. Se você inserir uma nota de rodapé dentro ou no final de um parágrafo, ela será convertida em uma nota de rodapé MultiMarkdown na visualização.
+Marked também lê notas de rodapé _inline_ do Scrivener. Se você inserir uma nota de rodapé dentro ou no final de um parágrafo, ela será convertida em uma nota de rodapé MultiMarkdown na visualização.
 
 ## Usando imagens em seu documento Scrivener [additional-scrivener-features]
 

@@ -6,7 +6,7 @@ Capturando palavreado problemático e destacando frases importantes.
 
 ## Destacando palavras-chave [highlighting-keywords]
 
-O destaque de palavras-chave em Marcado permite capturar frases comuns que você pode querer evitar, encontrar termos alternativos ou apenas destacar para fins gerais. A lista de palavras-chave usadas para corresponder a cada categoria pode ser editada em {% prefspane Proofing %}.
+O destaque de palavras-chave em Marked permite capturar frases comuns que você pode querer evitar, encontrar termos alternativos ou apenas destacar para fins gerais. A lista de palavras-chave usadas para corresponder a cada categoria pode ser editada em {% prefspane Proofing %}.
 
 Ative o realce com {% kbd shift cmd H %}, no menu de engrenagem ({% appmenu {{gear}}, Highlight Keywords %}), ou abra a gaveta de palavras-chave usando o ícone de realce no canto inferior esquerdo (próximo ao menu de engrenagem). A gaveta também pode ser aberta com o atalho de teclado {% kbd shift cmd K %}. O realce é ativado automaticamente quando a gaveta é aberta e pode ser ativado e desativado com o interruptor no lado esquerdo da gaveta.
 
@@ -52,11 +52,11 @@ Consulte também o comando ["Visualize Word Repetition"][wordrep] para encontrar
 
 ## Voz Passiva [passive-voice]
 
-Marcado indicará o uso de "voz passiva" no texto em inglês. Conforme [definido pela Wikipedia][passivo]:
+Marked indicará o uso de "voz passiva" no texto em inglês. Conforme [definido pela Wikipedia][passivo]:
 
 > o sujeito gramatical expressa o tema ou paciente do verbo principal – ou seja, a pessoa ou coisa que sofre a ação ou tem seu estado alterado.
 
-A voz passiva não é má, como você pode ler sobre [nas postagens do linguista Geoffrey K. Pullum] [gkp]. Marcado aponta passagens usando voz passiva, mas a decisão quanto à sua validade é sua.
+A voz passiva não é má, como você pode ler sobre [nas postagens do linguista Geoffrey K. Pullum] [gkp]. Marked aponta passagens usando voz passiva, mas a decisão quanto à sua validade é sua.
 
 [passive]: https://en.wikipedia.org/wiki/Passive_voice
 [gkp]: http://languagelog.ldc.upenn.edu/nll/?cat=54

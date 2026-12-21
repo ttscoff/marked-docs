@@ -59,7 +59,7 @@ Marked lo trasformerà automaticamente in un diagramma interattivo con stile, of
 
 ## Esempio di flussi di lavoro di codifica degli agenti [example-agentic-coding-workflows]
 
-- **Cursore + Contrassegnato**: mantieni una cartella `plans/` o `notes/` nel repository in cui Cursore scrive i piani di implementazione passo passo. Punto contrassegnato in quella cartella per vedere sempre il piano più recente, reso in modo pulito, mentre accetti e applichi le modifiche nell'editor.
+- **Cursore + Marked**: mantieni una cartella `plans/` o `notes/` nel repository in cui Cursore scrive i piani di implementazione passo passo. Punta Marked a quella cartella per vedere sempre il piano più recente, reso in modo pulito, mentre accetti e applichi le modifiche nell'editor.
 
 - **Claude + Marked**: utilizza Claude per generare documenti di progettazione, ADR e piani di refactoring in una cartella di progetto condivisa. Marked apre automaticamente l'output Markdown più recente in modo da poterlo leggere e annotare come una specifica vivente.
 

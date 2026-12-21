@@ -1,0 +1,313 @@
+# Marked Localization Update
+# Locale: zh-Hant (Traditional Chinese)
+# Feature: Quick Overview splash screen
+# Generated: 2026-12-20
+#
+# HOW TO TRANSLATE
+# ----------------
+# Fill in or correct the string on each line: "key" = "your translation";
+# Keep keys unchanged. Preserve HTML tags, hrefs, {n}, {total}, and
+# keyboard labels such as Cmd, Shift, and E.
+# Do not translate product names (Marked, MultiMarkdown, GitHub, MathJax,
+# Discount, Kramdown, Scrivener) unless your locale already localizes them.
+#
+# DRAFT lines are the current splash translations for review.
+#
+# Return this file with translations filled in (same filename).
+# Merge with: python3 scripts/merge_localization_updates.py <this-file>
+#
+# SUMMARY
+# -------
+#   Overview.json: 71
+
+=== BEGIN Overview.json ===
+# Strings in this section: 71
+# Quick Overview splash, Quick Config, and window chrome.
+# Keep HTML tags, hrefs, {n}, {total}, and product names unchanged.
+# Edit the translation in place.
+
+"page.title" = "Marked 快速概覽";
+# EN: Marked Quick Overview
+# DRAFT: Marked 快速概覽
+
+"nav.aria" = "導覽導航";
+# EN: Tour navigation
+# DRAFT: 導覽導航
+
+"nav.prev" = "上一步";
+# EN: Previous step
+# DRAFT: 上一步
+
+"nav.next" = "下一步";
+# EN: Next step
+# DRAFT: 下一步
+
+"nav.quickConfig" = "快速設定";
+# EN: Quick Config
+# DRAFT: 快速設定
+
+"button.ok" = "好";
+# EN: OK
+# DRAFT: 好
+
+"button.exitSetup" = "結束設定";
+# EN: Exit setup
+# DRAFT: 結束設定
+
+"button.startOver" = "重新開始";
+# EN: Start over
+# DRAFT: 重新開始
+
+"button.applySettings" = "套用設定";
+# EN: Apply settings
+# DRAFT: 套用設定
+
+"button.openCustomRules" = "打開自訂規則";
+# EN: Open Custom Rules
+# DRAFT: 打開自訂規則
+
+"button.processorSettings" = "處理器設定";
+# EN: Processor Settings
+# DRAFT: 處理器設定
+
+"button.tryAgain" = "再試一次";
+# EN: Try again
+# DRAFT: 再試一次
+
+"button.exit" = "結束";
+# EN: Exit
+# DRAFT: 結束
+
+"button.settings" = "設定";
+# EN: Settings
+# DRAFT: 設定
+
+"step.welcome.title" = "歡迎使用 Marked";
+# EN: Welcome to Marked
+# DRAFT: 歡迎使用 Marked
+
+"step.welcome.body" = "<strong>Marked</strong> 是一款進階 Markdown 預覽應用程式（不是編輯器）。它會監看檔案變更，並在每次儲存時更新預覽，讓你可以專心寫作。";
+# EN: <strong>Marked</strong> is an advanced Markdown preview application (not an editor). It watches your file for changes and updates the preview every time you save, so you can focus on writing.
+# DRAFT: <strong>Marked</strong> 是一款進階 Markdown 預覽應用程式（不是編輯器）。它會監看檔案變更，並在每次儲存時更新預覽，讓你可以專心寫作。
+
+"step.welcome.callout" = "<strong>快速設定</strong>可在幾次點按中設定處理器、樣式和相關選項。在這次導覽中，隨時可以使用下方的<strong>快速設定</strong>按鈕。";
+# EN: <strong>Quick Config</strong> sets processor, style, and related options in a few clicks. Use the <strong>Quick Config</strong> button below anytime during this tour.
+# DRAFT: <strong>快速設定</strong>可在幾次點按中設定處理器、樣式和相關選項。在這次導覽中，隨時可以使用下方的<strong>快速設定</strong>按鈕。
+
+"step.welcome.videoAria" = "Marked 3 發表影片";
+# EN: Marked 3 launch video
+# DRAFT: Marked 3 發表影片
+
+"step.start.title" = "開始使用";
+# EN: Getting Started
+# DRAFT: 開始使用
+
+"step.start.body1" = "使用 <strong>Marked</strong> 最簡單的方法，是把文件拖到 Dock 中的 Marked 圖像上。同時在編輯器和 Marked 中打開同一份文件。你可以使用 macOS 代理圖像，從編輯器快速打開該文件。";
+# EN: The easiest way to use <strong>Marked</strong> is to drag a document to the Marked icon in your Dock. Open the same document in your editor and in Marked at the same time. You can use the macOS Proxy Icon to quickly open the document from your editor.
+# DRAFT: 使用 <strong>Marked</strong> 最簡單的方法，是把文件拖到 Dock 中的 Marked 圖像上。同時在編輯器和 Marked 中打開同一份文件。你可以使用 macOS 代理圖像，從編輯器快速打開該文件。
+
+"step.start.videoAria" = "使用 macOS 代理圖像從編輯器快速打開文件";
+# EN: Using the macOS Proxy Icon to quickly open a document from your editor
+# DRAFT: 使用 macOS 代理圖像從編輯器快速打開文件
+
+"step.start.body2" = "你也可以使用<strong>檔案 &gt; 打開</strong>。設定好 <a href=\"x-marked-3://pref/apps\" tabindex=\"0\">設定 &gt; 應用程式</a> 後，用 <kbd>Cmd</kbd>+<kbd>E</kbd> 在編輯器中打開目前檔案。";
+# EN: You can also use <strong>File &gt; Open</strong>. After configuring <a href="x-marked-3://pref/apps" tabindex="0">Settings &gt; Applications</a>, open the current file in your editor with <kbd>Cmd</kbd>+<kbd>E</kbd>.
+# DRAFT: 你也可以使用<strong>檔案 &gt; 打開</strong>。設定好 <a href="x-marked-3://pref/apps" tabindex="0">設定 &gt; 應用程式</a> 後，用 <kbd>Cmd</kbd>+<kbd>E</kbd> 在編輯器中打開目前檔案。
+
+"step.preview.title" = "預覽與樣式";
+# EN: Preview and Style
+# DRAFT: 預覽與樣式
+
+"step.preview.body1" = "每次儲存時預覽都會更新。在自動儲存的 App 中，預覽會隨輸入重新整理。";
+# EN: The preview updates every time you save. In apps that auto-save, the preview refreshes as you type.
+# DRAFT: 每次儲存時預覽都會更新。在自動儲存的 App 中，預覽會隨輸入重新整理。
+
+"step.preview.videoAria" = "來源檔案儲存時更新的 Marked 預覽視窗";
+# EN: Marked preview window updating when the source file is saved
+# DRAFT: 來源檔案儲存時更新的 Marked 預覽視窗
+
+"step.preview.body2" = "使用左下角的樣式選單更改預覽外觀。該樣式也適用於列印以及 PDF、EPUB 等輸出。可透過 <strong><a href=\"x-marked-3://stylemanager\" tabindex=\"0\">管理樣式</a></strong> 加入自己的 CSS。更多樣式可在 <strong><a href=\"x-marked-3://stylegallery\" tabindex=\"0\">自訂樣式圖庫</a></strong> 中找到。";
+# EN: Use the style menu in the lower left to change how the preview looks. That style also applies to print and exports like PDF and EPUB. Add your own CSS from the <strong><a href="x-marked-3://stylemanager" tabindex="0">Style Manager</a></strong>. Additional Styles are available in the <strong><a href="x-marked-3://stylegallery" tabindex="0">Style Gallery</a></strong>.
+# DRAFT: 使用左下角的樣式選單更改預覽外觀。該樣式也適用於列印以及 PDF、EPUB 等輸出。可透過 <strong><a href="x-marked-3://stylemanager" tabindex="0">管理樣式</a></strong> 加入自己的 CSS。更多樣式可在 <strong><a href="x-marked-3://stylegallery" tabindex="0">自訂樣式圖庫</a></strong> 中找到。
+
+"step.preview.imgAlt" = "預覽視窗底部的樣式選擇選單";
+# EN: Style picker menu in the preview window footer
+# DRAFT: 預覽視窗底部的樣式選擇選單
+
+"step.tools.title" = "工具、輸出及更多";
+# EN: Tools, Export, and More
+# DRAFT: 工具、輸出及更多
+
+"step.tools.body1" = "目錄、關鍵字標示、輸出等功能位於預覽底部。齒輪圖像可打開更多工具。";
+# EN: Table of Contents, keyword highlighting, export, and more live in the preview footer. The gear icon opens additional tools.
+# DRAFT: 目錄、關鍵字標示、輸出等功能位於預覽底部。齒輪圖像可打開更多工具。
+
+"step.tools.imgAlt" = "帶有工具和輸出控制項的預覽視窗底部";
+# EN: Preview window footer with tools and export controls
+# DRAFT: 帶有工具和輸出控制項的預覽視窗底部
+
+"step.tools.body2" = "輸出支援 HTML、PDF、DOCX、EPUB 等格式。按下 <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> 可將 HTML 拷貝到剪貼板。";
+# EN: Export supports HTML, PDF, DOCX, EPUB, and more. Press <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> to copy HTML to the clipboard.
+# DRAFT: 輸出支援 HTML、PDF、DOCX、EPUB 等格式。按下 <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> 可將 HTML 拷貝到剪貼板。
+
+"step.tools.videoAria" = "顯示可用輸出格式的輸出面板";
+# EN: Export palette showing available export formats
+# DRAFT: 顯示可用輸出格式的輸出面板
+
+"step.tools.body3" = "自訂規則、校對、統計、Scrivener 支援及其他進階功能，請查看 <strong><a href=\"x-marked-3://help\" tabindex=\"0\">輔助說明</a></strong>。所有選項都可在 <strong><a href=\"x-marked-3://pref/general\" tabindex=\"0\">Marked &gt; 設定</a></strong> 中調整。";
+# EN: Explore the <strong><a href="x-marked-3://help" tabindex="0">Help</a></strong> for Custom Rules, proofing, statistics, Scrivener support, and other advanced features. Adjust everything in <strong><a href="x-marked-3://pref/general" tabindex="0">Marked &gt; Settings</a></strong>.
+# DRAFT: 自訂規則、校對、統計、Scrivener 支援及其他進階功能，請查看 <strong><a href="x-marked-3://help" tabindex="0">輔助說明</a></strong>。所有選項都可在 <strong><a href="x-marked-3://pref/general" tabindex="0">Marked &gt; 設定</a></strong> 中調整。
+
+"config.focus.title" = "你的寫作重點是什麼？";
+# EN: What's your writing focus?
+# DRAFT: 你的寫作重點是什麼？
+
+"config.focus.subtitle" = "選擇一個重點以設定一些基本選項。<br>所有偏好設定之後都可以在 <strong><button type=\"button\" id=\"preflink\" class=\"text-button inline-link\">設定</button></strong> 中更改。";
+# EN: Choose a focus to set some basic options.<br>All preferences can be changed later in <strong><button type="button" id="preflink" class="text-button inline-link">Settings</button></strong>.
+# DRAFT: 選擇一個重點以設定一些基本選項。<br>所有偏好設定之後都可以在 <strong><button type="button" id="preflink" class="text-button inline-link">設定</button></strong> 中更改。
+
+"config.focus.note" = "需要 Discount 或 Kramdown？可隨時在設定中更改處理器。";
+# EN: Need Discount or Kramdown? Change the processor anytime in Settings.
+# DRAFT: 需要 Discount 或 Kramdown？可隨時在設定中更改處理器。
+
+"config.prose" = "散文";
+# EN: Prose
+# DRAFT: 散文
+
+"config.prose.desc" = "書籍、部落格和學術論文。通用 Markdown 設定。";
+# EN: Books, blogs, and academic papers. General-purpose Markdown settings.
+# DRAFT: 書籍、部落格和學術論文。通用 Markdown 設定。
+
+"config.prose.details" = "<li>處理器：MultiMarkdown<ul><li>標準 Markdown + 延伸功能</li><li>註腳和引用</li><li>表格</li></ul></li><li>中繼資料支援（YAML 或 MMD）</li><li>可選 MathJax</li><li>自訂規則可依文件覆寫處理器、樣式等</li>";
+# EN: <li>Processor: MultiMarkdown<ul><li>Standard Markdown + extensions</li><li>Footnotes and citations</li><li>Tables</li></ul></li><li>Metadata support (YAML or MMD)</li><li>Optional MathJax</li><li>Custom Rules can override processor, style, and more per document</li>
+# DRAFT: <li>處理器：MultiMarkdown<ul><li>標準 Markdown + 延伸功能</li><li>註腳和引用</li><li>表格</li></ul></li><li>中繼資料支援（YAML 或 MMD）</li><li>可選 MathJax</li><li>自訂規則可依文件覆寫處理器、樣式等</li>
+
+"config.code" = "程式碼";
+# EN: Code
+# DRAFT: 程式碼
+
+"config.code.desc" = "GitHub README 和技術文件。針對 GFM 工作流程調整的設定。";
+# EN: GitHub READMEs and technical docs. Settings tuned for GFM workflows.
+# DRAFT: GitHub README 和技術文件。針對 GFM 工作流程調整的設定。
+
+"config.code.details" = "<li>處理器：CommonMark (GFM)<ul><li>GitHub Flavored Markdown</li></ul></li><li>GitHub 預覽樣式</li><li>GitHub 核取方塊和表情符號</li><li>語法標示</li><li>MathJax</li><li>自訂規則可依文件覆寫處理器、樣式等</li>";
+# EN: <li>Processor: CommonMark (GFM)<ul><li>GitHub Flavored Markdown</li></ul></li><li>GitHub preview style</li><li>GitHub checkboxes and emoji</li><li>Syntax highlighting</li><li>MathJax</li><li>Custom Rules can override processor, style, and more per document</li>
+# DRAFT: <li>處理器：CommonMark (GFM)<ul><li>GitHub Flavored Markdown</li></ul></li><li>GitHub 預覽樣式</li><li>GitHub 核取方塊和表情符號</li><li>語法標示</li><li>MathJax</li><li>自訂規則可依文件覆寫處理器、樣式等</li>
+
+"config.equations.title" = "你需要方程式嗎？";
+# EN: Do you require equations?
+# DRAFT: 你需要方程式嗎？
+
+"config.no" = "否";
+# EN: No
+# DRAFT: 否
+
+"config.no.details" = "<li>關閉 MathJax 支援</li>";
+# EN: <li>Disables MathJax support</li>
+# DRAFT: <li>關閉 MathJax 支援</li>
+
+"config.yes" = "是";
+# EN: Yes
+# DRAFT: 是
+
+"config.yes.details" = "<li>開啟 MathJax 支援</li>";
+# EN: <li>Enables MathJax support</li>
+# DRAFT: <li>開啟 MathJax 支援</li>
+
+"config.confirm.title" = "這樣可以嗎？";
+# EN: Look good?
+# DRAFT: 這樣可以嗎？
+
+"config.confirm.note" = "自訂規則：可在設定 &gt; 處理器中依文件進行自動化。";
+# EN: Custom Rules: available in Settings &gt; Processor for per-document automation.
+# DRAFT: 自訂規則：可在設定 &gt; 處理器中依文件進行自動化。
+
+"config.saved.title" = "設定已儲存";
+# EN: Configuration saved
+# DRAFT: 設定已儲存
+
+"config.error.title" = "儲存設定時發生錯誤";
+# EN: Error saving configuration
+# DRAFT: 儲存設定時發生錯誤
+
+"js.quickConfig" = "快速設定";
+# EN: Quick Config
+# DRAFT: 快速設定
+
+"js.stepOf" = "第 {n} 步，共 {total} 步";
+# EN: Step {n} of {total}
+# DRAFT: 第 {n} 步，共 {total} 步
+
+"js.applySettings" = "套用設定";
+# EN: Apply settings
+# DRAFT: 套用設定
+
+"js.applying" = "正在套用...";
+# EN: Applying...
+# DRAFT: 正在套用...
+
+"js.settings" = "設定";
+# EN: Settings
+# DRAFT: 設定
+
+"js.enabled" = "已啟用";
+# EN: Enabled
+# DRAFT: 已啟用
+
+"js.disabled" = "已停用";
+# EN: Disabled
+# DRAFT: 已停用
+
+"chrome.close" = "關閉";
+# EN: Close
+# DRAFT: 關閉
+
+"chrome.closeA11y" = "關閉概覽";
+# EN: Close overview
+# DRAFT: 關閉概覽
+
+"chrome.showFuture" = "以後顯示此視窗";
+# EN: Show this window in the future
+# DRAFT: 以後顯示此視窗
+
+"chrome.showFutureA11y" = "Marked 啟動時顯示快速概覽";
+# EN: Show Quick Overview when Marked launches
+# DRAFT: Marked 啟動時顯示快速概覽
+
+"chrome.windowA11y" = "Marked 快速概覽";
+# EN: Marked Quick Overview
+# DRAFT: Marked 快速概覽
+
+"chrome.contentA11y" = "Marked 概覽內容";
+# EN: Marked overview content
+# DRAFT: Marked 概覽內容
+
+"config.processor" = "處理器";
+# EN: Processor
+# DRAFT: 處理器
+
+"config.defaultStyle" = "預設樣式";
+# EN: Default Style
+# DRAFT: 預設樣式
+
+"config.syntaxHighlighting" = "語法標示";
+# EN: Syntax Highlighting
+# DRAFT: 語法標示
+
+"config.syntaxHighlightStyle" = "語法主題";
+# EN: Syntax Highlight Style
+# DRAFT: 語法主題
+
+"config.githubCheckboxes" = "GitHub 核取方塊";
+# EN: GitHub Checkboxes
+# DRAFT: GitHub 核取方塊
+
+"config.githubEmoji" = "GitHub 表情符號";
+# EN: GitHub Emoji
+# DRAFT: GitHub 表情符號
+
+"config.mathjax" = "MathJax";
+# EN: MathJax
+# DRAFT: MathJax
+
+=== END Overview.json ===

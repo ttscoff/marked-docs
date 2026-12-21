@@ -4,7 +4,7 @@
 
 [DEVONthink](https://www.devontechnologies.com/apps/devonthink) può aprire i file Markdown selezionati direttamente in Marked utilizzando un AppleScript.
 
-## Apri Markdown selezionato in Contrassegnato [open-selected-markdown-in-marked]
+## Apri Markdown selezionato in Marked [open-selected-markdown-in-marked]
 
 Utilizza questo script in DEVONthink per inviare la selezione corrente a Marked. Verifica che tu abbia selezionato qualcosa, conferma che è Markdown, quindi lo apre utilizzando `x-marked-3://` con un percorso file con codifica URL.
 
@@ -69,4 +69,4 @@ end urlEncode
 4. Sposta `Open in Marked.scpt` nella cartella `Contextual Menu`.
 5. In DEVONthink, fare clic con il pulsante destro del mouse su un file e scegliere **Script -> Apri in Marked.scpt**.
 
-I> Marked può anche risolvere `hook://` asset se abilitato in {% prefspane Apps %}; vedere [Segno](Hookmark.html).
+I> Marked può anche risolvere `hook://` asset se abilitato in {% prefspane Apps %}; vedere [Hookmark](Hookmark.html).

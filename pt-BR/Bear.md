@@ -6,9 +6,9 @@
 
 ## Enviando do Urso [sending-from-bear]
 
-No Bear, escolha **Visualizar em Marcado** no menu **Visualizar** (o texto pode variar ligeiramente de acordo com a versão do Bear). Marked recebe um TextBundle, portanto, imagens e ativos incorporados geralmente acompanham o texto.
+No Bear, escolha **Visualizar em Marked** no menu **Visualizar** (o texto pode variar ligeiramente de acordo com a versão do Bear). Marked recebe um TextBundle, portanto, imagens e ativos incorporados geralmente acompanham o texto.
 
-Imagens referenciadas com caminhos absolutos ou URLs `https` também são resolvidas, desde que Marcadas possam alcançá-las.
+Imagens referenciadas com caminhos absolutos ou URLs `https` também são resolvidas, desde que o Marked possa alcançá-las.
 
 ## Nota da Mac App Store [mac-app-store-note]
 
@@ -18,11 +18,11 @@ Se você usa a versão **Mac App Store** do Marked e o macOS continua pedindo pe
 
 Tags estilo urso podem ser renderizadas como tal ativando **#Text is tag** e **Style tags** em {% prefspane Processor %}.
 
-W> Esta configuração pode confundir Marcado se você escrever títulos regulares sem espaços após `#`.
+W> Esta configuração pode confundir Marked se você escrever títulos regulares sem espaços após `#`.
 
 ## Nomes de arquivos e exportação [filenames-and-export]
 
-Se você ativar **Usar primeiro H1 como título alternativo** em {% prefspane Export %}, esse título poderá direcionar o nome do arquivo e o espaço reservado `%title` quando você imprimir ou exportar PDFs de Marcado.
+Se você ativar **Usar primeiro H1 como título alternativo** em {% prefspane Export %}, esse título poderá direcionar o nome do arquivo e o espaço reservado `%title` quando você imprimir ou exportar PDFs de Marked.
 
 I> Um estilo de visualização que se aproxima da aparência do Bear [está disponível emmarkedapp.com/styles](https://markedapp.com/styles/preview?style=bear).
 

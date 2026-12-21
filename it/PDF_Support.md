@@ -2,11 +2,11 @@
 
 #<%= @title %>
 
-Marked può aprire direttamente i documenti PDF (`.pdf`). Trascina un file su Contrassegnato o usa {% appmenu File, Open... ({{cmd}}O) %}. Il documento viene convertito in Markdown per l'anteprima e l'esportazione.
+Marked può aprire direttamente i documenti PDF (`.pdf`). Trascina un file su Marked o usa {% appmenu File, Open... ({{cmd}}O) %}. Il documento viene convertito in Markdown per l'anteprima e l'esportazione.
 
 L'importazione di PDF funziona meglio su **PDF più piccoli e basati su testo** (diapositive, articoli, brevi report). Sono supportati manuali di grandi dimensioni, libri e documenti scansionati, ma spesso la conversione è lenta o imperfetta. Consulta le **Limitazioni** di seguito.
 
-Marked è ancora uno strumento di **anteprima**: non puoi modificare il PDF all'interno di Marked. Utilizza {% kbd cmd E %} per aprire il PDF in **Anteprima** (o nell'impostazione predefinita del sistema) e Contrassegnato si aggiorna quando il file cambia sul disco.
+Marked è ancora uno strumento di **anteprima**: non puoi modificare il PDF all'interno di Marked. Utilizza {% kbd cmd E %} per aprire il PDF in **Anteprima** (o nell'impostazione predefinita del sistema) e Marked si aggiorna quando il file cambia sul disco.
 
 ## Come funziona la conversione [how-conversion-works]
 

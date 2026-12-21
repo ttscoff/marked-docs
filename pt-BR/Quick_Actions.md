@@ -2,7 +2,7 @@
 
 # <%= @title %>
 
-A paleta Ações Rápidas é um iniciador de comando pesquisável para Marcado. Ele coleta ações da barra de menu principal e do **menu de engrenagem** de visualização, além de comandos de teclado somente de visualização que não aparecem nos menus (como **Rolagem automática**). Use-o quando você sabe o que quer fazer, mas não consegue lembrar qual menu o contém.
+A paleta Ações Rápidas é um iniciador de comando pesquisável para Marked. Ele coleta ações da barra de menu principal e do **menu de engrenagem** de visualização, além de comandos de teclado somente de visualização que não aparecem nos menus (como **Rolagem automática**). Use-o quando você sabe o que quer fazer, mas não consegue lembrar qual menu o contém.
 
 ## Abrindo a paleta de ações rápidas [opening-the-quick-actions-palette]
 
@@ -14,7 +14,7 @@ Pressione o mesmo atalho novamente ou pressione **Escape** para fechar a paleta.
 
 O atalho padrão é {% kbd shift cmd P %}. Para alterá-lo, abra {% prefspane General %} e grave uma nova combinação em **Abrir Paleta de Ações** na seção **Atalhos**.
 
-Ao contrário de **Ativar Marcado** e **Abrir primeira janela**, o atalho de Ações Rápidas funciona apenas quando Marcado é o aplicativo ativo. Ele atualiza o atalho do menu {% appmenu File, Quick Actions… %} para corresponder à sua configuração.
+Ao contrário de **Ativar Marked** e **Abrir primeira janela**, o atalho de Ações Rápidas funciona apenas quando Marked é o aplicativo ativo. Ele atualiza o atalho do menu {% appmenu File, Quick Actions… %} para corresponder à sua configuração.
 
 ## Pesquisa e filtro [search-and-filter]
 
@@ -34,7 +34,7 @@ A paleta inclui:
 - Comandos do **menu de engrenagem** da janela de visualização
 - **Atalhos de visualização** do mapa de teclado em visualização (os mesmos comandos mostrados no HUD de ajuda de visualização), incluindo navegação, rolagem automática, marcadores, pesquisa e outras ações somente de visualização
 
-Quando o mesmo comando aparece em mais de um lugar, Marcado mostra o caminho de menu mais curto e mescla informações de atalho de duplicatas.
+Quando o mesmo comando aparece em mais de um lugar, Marked mostra o caminho de menu mais curto e mescla informações de atalho de duplicatas.
 
 ## Navegação pelo teclado [keyboard-navigation]
 

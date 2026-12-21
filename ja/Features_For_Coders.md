@@ -38,7 +38,7 @@ Marked は、インデントされたフェンスで囲まれたコード ブロ
 
 組み込みの構文強調表示は **256** 言語指定子を認識します (下記の [サポートされている言語](#supported-langages) を参照)。言語が指定されていない場合は、自動的に検出されるため、プレビューには必要ありません。指定された言語文字列は、最終的な HTML の `<code>` タグのクラスとして出力されます。
 
-文書に外部コード ファイルを含める方法については、[マークされた特殊な構文](Special_Syntax.html#includingcode) のセクションを参照してください。
+文書に外部コード ファイルを含める方法については、[Marked の特殊な構文](Special_Syntax.html#includingcode) のセクションを参照してください。
 
 ## 構文の強調表示 [syntax-highlighting]
 
@@ -62,7 +62,7 @@ Marked は [highlight.js](https://highlightjs.org/) を使用して、言語を�
 
 ### サポートされている言語 [supported-languages]
 
-マークには、[highlight.js でサポートされている言語](https://highlightjs.readthedocs.io/en/latest/supported-languages.html) リストのすべてのコア言語とサードパーティの文法を含む **highlight.js 11.11.1** が同梱されています。開始フェンスの後に、以下の主言語名 (または JavaScript の場合は `js` などの文書化された別名) を指定します。
+Marked には、[highlight.js でサポートされている言語](https://highlightjs.readthedocs.io/en/latest/supported-languages.html) リストのすべてのコア言語とサードパーティの文法を含む **highlight.js 11.11.1** が同梱されています。開始フェンスの後に、以下の主言語名 (または JavaScript の場合は `js` などの文書化された別名) を指定します。
 
 ハイライト.js サイトにリストされている 2 つの言語は、Marked のバンドルには含まれていません: **Pine Script** (アップストリーム パッケージは利用不可) と **Supercollider** (highlight.js 11 と互換性なし)。
 
@@ -158,7 +158,7 @@ Base16 テーマ (176 のバリアント、それぞれに接頭辞 `base16-` �
 
 ## GitHub の改行 [github-line-breaks]
 
-マークを付けると、段落内の改行を保持できます。段落内の改行を保持するには、{% prefspane Processor %} を選択してボックスにチェックを入れるだけです。
+Marked は、段落内の改行を保持できます。段落内の改行を保持するには、{% prefspane Processor %} を選択してボックスにチェックを入れるだけです。
 
 ## GitHub チェックボックス [github-checkboxes]
 

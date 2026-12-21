@@ -13,9 +13,9 @@ Marked 3 è un'app macOS nativa che controlla i tuoi file Markdown e aggiorna un
 
 ## Tre modi per visualizzare l'anteprima [three-ways-to-preview]
 
-1. **Apri un file** --- Trascina un file `.md` su Contrassegnato (icona o finestra del Dock). Vedere [Apertura dei file](Opening_Files.html).
-2. **Controlla una cartella o un deposito** --- Trascina una cartella di progetto o un deposito di Obsidian su Contrassegnato. Vedi [Obsidian](Obsidian.html), [Documenti multi-file](Multi-File_Documents.html).
-3. **Anteprima in streaming** --- Gli editor supportati spingono Markdown su Contrassegnato durante la digitazione. Vedi [Anteprima streaming](Streaming_Preview.html).
+1. **Apri un file** --- Trascina un file `.md` su Marked (icona o finestra del Dock). Vedere [Apertura dei file](Opening_Files.html).
+2. **Controlla una cartella o un deposito** --- Trascina una cartella di progetto o un deposito di Obsidian su Marked. Vedi [Obsidian](Obsidian.html), [Documenti multi-file](Multi-File_Documents.html).
+3. **Anteprima in streaming** --- Gli editor supportati spingono Markdown su Marked durante la digitazione. Vedi [Anteprima streaming](Streaming_Preview.html).
 
 ## Scelte rapide per editor [quick-picks-by-editor]
 

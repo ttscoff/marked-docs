@@ -126,7 +126,7 @@ Cuando una regla seleccionada incluye **Habilitado manualmente**, se
 El campo **Atajo de activación** aparece junto a **Agregar manualmente
 Habilitado**. Haga clic en la grabadora, luego presione la tecla
 combinación que quieras. Ese atajo alterna la regla para el
-Vista previa marcada en primer plano (activar si está desactivado, desactivar si está activado). el
+Vista previa de Marked en primer plano (activar si está desactivado, desactivar si está activado). el
 El acceso directo se almacena con la regla y persiste durante los lanzamientos.
 Borre el campo para eliminar el acceso directo.
 
@@ -253,7 +253,7 @@ Insertar archivo
 
 Insertar texto
 : Proporciona un editor emergente con el que puede incrustar texto directamente en la acción. Las opciones de posicionamiento son las mismas que _Insertar archivo_.
-: utilice `[%key]` en cualquier parte del texto insertado para extraer valores de los metadatos del documento, variables de entorno o contexto marcado (por ejemplo, `[%author]`, `[%MARKED_PATH]`). Esto funciona independientemente del procesador que utilice, por lo que no necesita MultiMarkdown para la sustitución de metadatos. Se incluyen los valores de acciones anteriores en la misma regla (como **Establecer metadatos**) o de una regla anterior. Las claves no coincidentes se reemplazan por una cadena vacía.
+: utilice `[%key]` en cualquier parte del texto insertado para extraer valores de los metadatos del documento, variables de entorno o contexto de Marked (por ejemplo, `[%author]`, `[%MARKED_PATH]`). Esto funciona independientemente del procesador que utilice, por lo que no necesita MultiMarkdown para la sustitución de metadatos. Se incluyen los valores de acciones anteriores en la misma regla (como **Establecer metadatos**) o de una regla anterior. Las claves no coincidentes se reemplazan por una cadena vacía.
 
 Insertar archivo CSS
 : inyecta un archivo CSS seleccionado en el documento. Esto se cargará después de cualquier selección de estilo y se puede usar para anular estilos existentes o agregar otros nuevos.
@@ -399,7 +399,7 @@ hacia STDOUT.
 
 ## Omitir dinámicamente procesadores personalizados [dynamically-bypassing-custom-processors]
 
-Si un procesador personalizado devuelve "NOCUSTOM" en STDOUT, marcado
+Si un procesador personalizado devuelve "NOCUSTOM" en STDOUT, Marked
 finalizará el procesador personalizado y volverá al
 Procesador interno predeterminado. Esto le permite crear un
 procesador personalizado que puede decidir si necesita o no
@@ -423,14 +423,14 @@ variables personalizadas, Marked incluye algunas propias.
 Marked ejecuta el procesador personalizado en su propio shell, lo que significa
 Las variables de entorno estándar no se pasan automáticamente.
 Puede utilizar las variables de entorno de Marked para aumentar su
-propio en sus guiones. Marcado hace las siguientes variables
+propio en sus guiones. Marked hace las siguientes variables
 disponible para usar en sus scripts de shell:
 
-**ORIGEN_MARCADO**
+**MARKED_ORIGIN**
 : La ubicación (directorio base) de su archivo de trabajo principal (la carpeta del texto de trabajo, Scrivener o archivo de índice).
 
 **RUTA**
-: Marcado establece una ruta que incluye carpetas ejecutables predeterminadas y agrega el directorio en el `MARKED_ORIGIN` anterior. Los valores predeterminados son: `/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin`. Puede agregar el suyo propio configurando la variable PATH según sea necesario y agregando o sobrescribiendo la ruta de Marked (por ejemplo, `PATH=/usr/local/yourfolder:$PATH`).
+: Marked establece una ruta que incluye carpetas ejecutables predeterminadas y agrega el directorio en el `MARKED_ORIGIN` anterior. Los valores predeterminados son: `/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin`. Puede agregar el suyo propio configurando la variable PATH según sea necesario y agregando o sobrescribiendo la ruta de Marked (por ejemplo, `PATH=/usr/local/yourfolder:$PATH`).
 
 **INICIO**
 : el directorio de inicio del usuario que inició sesión. Python y otros scripts que dependen de la configuración de la variable HOME la recogerán automáticamente, pero está disponible para otros usos en sus scripts.
@@ -439,7 +439,7 @@ disponible para usar en sus scripts de shell:
 : La extensión del archivo principal que se está procesando. Esta variable le permite programar diferentes procesos según el tipo de archivo que se está viendo. Por ejemplo, si `$MARKED_EXT == "md"` ejecuta su procesador Markdown preferido, pero si `$MARKED_EXT == "textile"` ejecuta un procesador Textil.
 
 **MARKED_PATH**
-: Esta es la ruta UNIX completa al archivo principal abierto en Marcado en el momento de cargarse.
+: Esta es la ruta UNIX completa al archivo principal abierto en Marked en el momento de cargarse.
 
 **MARKED_INCLUDES**
 : Una lista entre comillas y separados por comas de los archivos que Marked ha incluido en el texto que se pasa utilizando las distintas [incluir sintaxis](Special_Syntax.html#pagebreaks).
@@ -560,7 +560,7 @@ barra de herramientas derecha de la Vista previa.
 
 ### Preprocesador [preprocessor]
 
-Si configura reglas de preprocesador, se ejecutan después de Marcado
+Si configura reglas de preprocesador, se ejecutan después de Marked
 maneja cualquier tarea específica de Marked, como incluir
 documentos y código, pero antes de ejecutar el procesador
 (interno o personalizado). Esto te da la oportunidad de renderizar
@@ -594,8 +594,8 @@ o "sí" desactivará el preprocesador/preprocesador personalizado.
 
 Uso de ejemplo:
 
-    Procesador personalizado: verdadero
-    Preprocesador personalizado: falso
+    Custom Processor: true
+    Custom Preprocessor: false
 
 Como se indica en el [Por-Documento
 Configuración](Per-Document_Settings.html#hidingmeta) página, usted
@@ -604,14 +604,14 @@ desde GitHub y otros procesadores que no lo eliminan
 de la salida:
 
     <!--
-    Procesador personalizado: verdadero
-    Preprocesador personalizado: verdadero
+    Custom Processor: true
+    Custom Preprocessor: true
     -->
 
 ## Usando un procesador Markdown alternativo [using-an-alternative-markdown-processor]
 
 Cualquier versión de Markdown que puedas renderizar desde la línea de comando puede
-ser utilizado con marcado. Necesita poder recibir información sobre
+ser utilizado con Marked. Necesita poder recibir información sobre
 STDIN, que es lo mismo que "canalizar" su Markdown en
 línea de comando, es decir, `cat myfile.md | myprocessor`. necesita
 para devolver el HTML resultante en STDOUT, que cada
@@ -629,7 +629,7 @@ por ej. `-o - -` a menudo señala la entrada desde STDIN, la salida a
 SALIDA ESTÁNDAR. Consulte la documentación de su procesador para obtener más detalles.
 
 Probé la función Procesador personalizado con Pandoc,
-Kramdown, marcado (descuento), MultiMarkdown 6, Maruku y
+Kramdown, marked (discount), MultiMarkdown 6, Maruku y
 varios otros sabores.
 
 ### Una nota sobre Pandoc y Sandboxing [a-note-about-pandoc-and-sandboxing]
@@ -638,7 +638,7 @@ Pandoc (y algunas otras herramientas de línea de comandos) no se ejecutarán en
 la versión Mac App Store (en zona protegida) de Marked.
 Si necesita ejecutar Pandoc, use **Ayuda->Crossgrade** para obtener una
 Licencia gratuita para la versión directa (Paddle). esto es verdad
-de cualquier procesador que tenga problemas de espacio aislado: si está marcado
+de cualquier procesador que tenga problemas de espacio aislado: si Marked
 no puedo ejecutarlo debido a problemas de permisos MAS, lo hará
 Ofrecer los pasos para realizar crossgrade. Si tienes problemas
 y esto no sucede, por favor contáctame a través del
@@ -686,7 +686,7 @@ mediante el uso de argumentos de paso en Marked.
 ## Usando Textil [using-textile]
 
 Algunas personas han preguntado cómo hacer que Textile funcione en
-Marcado. Necesita tener un convertidor textil disponible en
+Marked. Necesita tener un convertidor textil disponible en
 la línea de comando. Hay algunas opciones, incluido Pandoc
 (ver arriba), pero si aún no tienes Pandoc instalado,
 Otras dos opciones son RedCloth para Ruby y Textile para Perl.

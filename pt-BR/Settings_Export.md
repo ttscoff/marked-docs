@@ -10,84 +10,137 @@ Opções em {% prefspane Export %}:
 
 [1]: images/screenshots/preferences-Export.jpg @2x width=920px height=1031px class=preferencepane-scroll
 
-### Exportar perfil [export-profile]
+### Perfis de exportação [export-profile]
 
-Exportar perfil
-: selecione um perfil salvo no menu pop-up. Os perfis armazenam um conjunto completo de preferências de exportação para alternar rapidamente entre fluxos de trabalho (por exemplo, impressão de PDF versus HTML da web). Consulte [Exportar perfis](Exporting.html#export-profiles).
+Perfil de exportação
+: Escolha um perfil salvo no menu. Os perfis guardam um conjunto completo de preferências de exportação para alternar entre fluxos (por exemplo, PDF de impressão ou HTML da web). O perfil atual é atualizado quando as configurações mudam. Consulte [Perfis de exportação](Exporting.html#export-profiles).
 
 Novo
-: crie um novo perfil a partir das configurações atuais.
+: Cria um novo perfil a partir das configurações atuais.
 
 Gerenciar
-: abra o gerenciador de perfis para renomear, duplicar ou excluir perfis.
+: Abre o gerenciador de perfis para renomear, duplicar ou excluir perfis.
 
-### Imprimir/PDF [printpdf]
+### Impressão e PDF [printpdf]
 
-Desative links/destaques ao exportar PDF ou imprimir
-: remove a formatação (sublinhado e cor) dos links durante a impressão.
+Desativar links/destaques para PDF/Print
+: Remove a formatação (sublinhado e cor) dos links ao imprimir.
 
 Incluir URL como anotação de texto
-: ao imprimir ou exportar PDF, o URL de um link aparecerá após o texto vinculado.
-
-Substitua regras horizontais por quebras de página
-: transforma as regras horizontais do documento em quebras de página (isso também forçará as notas de rodapé em uma nova página).
+: Ao imprimir ou exportar PDF, o URL de um link aparece depois do texto vinculado.
 
 Incorporar imagens ao copiar HTML
-: quando ativado, copiar HTML para a área de transferência irá procurar imagens locais e codificá-las em Base64 para incluí-las como URLs de dados no código-fonte.
+: Quando ativado, copiar HTML para a área de transferência procura imagens locais e as codifica em Base64 como URLs de dados no código.
 
 Imprimir cores e imagens de fundo
-: Por padrão, Marcado irá imprimir/exportar com um fundo branco. Se quiser incluir cores de fundo e imagens de temas personalizados, habilite esta opção.
+: Por padrão, o Marked imprime ou exporta com fundo branco. Ative esta opção para incluir cores e imagens de fundo dos estilos personalizados.
+
+Incluir destaques do modo de leitura
+: Incluir por padrão os destaques de leitura salvos ao imprimir ou salvar como PDF.
+
+Mostrar comentários em Print/PDF
+: Inclui comentários de CriticMarkup, Scrivener, Word e Fountain como texto destacado ao imprimir ou exportar PDF. As notas de rodapé já estão no documento e não mudam.
 
 Evite manchetes órfãs
-: esta opção evita que os títulos da próxima seção apareçam na parte inferior de uma página sem sucesso no conteúdo.
-
-Excluir primeiro H1
-: ignore o título do primeiro nível no documento ao usar H1s como quebras de página.
+: Impede que o título da seção seguinte fique no fim da página sem o conteúdo que o segue.
 
 Use o primeiro H1 como título substituto
-: ao usar aplicativos como o Bear ou a visualização de streaming, esta opção permite substituir o nome do arquivo pelo conteúdo do primeiro H1 do documento. Se os metadados para "título" forem especificados, eles sempre terão precedência.
+: Em apps como o Bear ou na pré-visualização em streaming, esta opção permite substituir o nome do arquivo pelo conteúdo do primeiro H1. Se houver metadados de "title", eles sempre têm prioridade.
 
-Adicione quebras de página antes
-: Utilize cabeçalhos de nível 1/2 como divisores de seção, sempre iniciando-os em uma nova página. Selecione “Notas de rodapé” para sempre adicionar uma quebra de página antes de qualquer nota de rodapé no documento.
+Adicionar título à seção de citações
+: Insere este título antes da lista de referências quando o documento ainda não tem um.
 
-Indicar quebras de página na visualização
-: mostra uma linha tracejada clara onde as quebras são inseridas com a sintaxe <!\--BREAK\--> ou marcando as opções de quebra automática nas configurações de exportação.
+Título
+: Texto do título da lista de referências. O padrão é Referências. Este campo fica disponível quando **Adicionar título à seção de citações** está ativado.
 
-Tamanho de fonte personalizado para exportação/impressão
-: Se definido, todo o texto será dimensionado com base na configuração de ponto selecionada (o padrão é uma base de 10 pontos).
+Notas de rodapé antes das citações
+: Mantém as notas acima da lista de referências. Desativado, a lista vem primeiro e as notas depois. Isso vale quando o Apex coloca a lista automaticamente. A opção fica indisponível enquanto **Notas de rodapé no final da página** estiver ativada.
 
-Margens
-: define as margens de impressão (especificadas em pontos) para cima, para baixo, para a esquerda e para a direita.
+Notas de rodapé no final da página
+: Coloca as notas no final da página em que aparecem, em vez do final do documento. O PDF paginado e o modo livro usam essa colocação. Enquanto estiver ativada, **Notas de rodapé antes das citações** e **Antes das notas de rodapé** ficam indisponíveis.
+
+Custom tamanho da fonte para exportação/impressão
+: Se estiver ativado, todo o texto é dimensionado conforme o tamanho em pontos escolhido (a base padrão é 10 pontos).
+
+Custom tamanho da fonte para exportação/impressão
+: Tamanho em pontos usado quando **Custom tamanho da fonte para exportação/impressão** está ativado. O intervalo vai de 8 a 24.
+
+### Índice [table-of-contents]
 
 Imprimir índice
-: Inclui índice automático em impressão/PDF.
+: Inclui um índice automático na impressão ou no PDF.
 
 Quebra de página depois
-: passa automaticamente para uma nova página após um Índice inserido.
+: Passa para uma nova página depois de um índice inserido. Disponível quando **Imprimir índice** está ativado.
 
-Marcadores de nível do índice
-: use os menus suspensos para definir o marcador de item da lista para cada nível de recuo em um sumário.
+Marcador do nível H1 do sumário
+: Escolhe o marcador de lista das entradas H1 do índice. **Marcador do nível H2 do sumário** até **Marcador do nível H6 do sumário** definem o marcador de cada nível mais profundo. Os níveis depois de H6 usam o marcador de H6.
 
-### Cabeçalhos e rodapés [headers-and-footers]
+### Definir margens de impressão (especificadas em pontos) [margins]
 
-Configure fonte, logotipo, campos de cabeçalho/rodapé, formatos de data e hora, inclusão de primeira página, deslocamento de numeração de página e bordas. Os marcadores de campo incluem `%title`, `%logo`, `%page`, `%total`, `%date`, `%time`, `%h1`, `%h2` e outros.
+Margem superior
+: Margem superior de impressão, em pontos. **Margem inferior**, **Margem esquerda** e **Margem direita** definem os outros três lados.
 
-Consulte [Cabeçalhos e Rodapés](Exporting.html#headers-and-footers) em [Exportando](Exporting.html) para referências e exemplos de espaços reservados. Consulte [Formatos de data e hora](Exporting.html#dateandtimeformats) para códigos de formato `%date` e `%time`.
+### Cabeçalhos e rodapés: [headers-and-footers]
 
-Incluir na primeira página
-: Se a opção de cabeçalho e/ou rodapé estiver desmarcada, a primeira página não imprimirá o tipo especificado.
+Configure a fonte, o logotipo, os campos de cabeçalho e rodapé, os formatos de data e hora, a inclusão na primeira página, o deslocamento da numeração e as bordas. Os marcadores incluem `%title`, `%logo`, `%page`, `%total`, `%date`, `%time`, `%h1`, `%h2` e outros.
+
+Consulte [Cabeçalhos e Rodapés](Exporting.html#headers-and-footers) em [Exportando](Exporting.html) para a referência dos marcadores e exemplos. Consulte [Formatos de data e hora](Exporting.html#dateandtimeformats) para os códigos de `%date` e `%time`.
+
+Fonte:
+: Fonte dos cabeçalhos e rodapés.
+
+Tamanho da fonte do cabeçalho/rodapé
+: Tamanho em pontos do texto de cabeçalho e rodapé.
+
+Cabeçalho esquerdo
+: Texto ou marcadores do lado esquerdo do cabeçalho. **Cabeçalho central** e **Cabeçalho direito** definem os outros campos do cabeçalho. **Rodapé esquerdo**, **Rodapé central** e **Rodapé direito** definem os campos do rodapé.
 
 Formato de data
-: string de formato no estilo strftime para `%date` em cabeçalhos e rodapés. Consulte [Formatos de data e hora](Exporting.html#dateandtimeformats).
+: Cadeia de formato no estilo strftime para `%date` em cabeçalhos e rodapés. O padrão é `%m-%d-%Y`. Consulte [Formatos de data e hora](Exporting.html#dateandtimeformats).
 
 Formato de hora
-: string de formato no estilo strftime para `%time` em cabeçalhos e rodapés. Consulte [Formatos de data e hora](Exporting.html#dateandtimeformats).
+: Cadeia de formato no estilo strftime para `%time` em cabeçalhos e rodapés. O padrão é `%I:%M %p`. Consulte [Formatos de data e hora](Exporting.html#dateandtimeformats).
 
-Deslocamento de numeração de página
-: Usado para ajustar em que número os números das páginas começam. Por exemplo, se você tiver um índice na primeira página e quiser que a numeração comece na segunda página, defina o deslocamento como -1. A página 2 agora será a página 1 e o total de páginas será ajustado de acordo.
+Cabeçalho na primeira página
+: Se estiver desmarcado, a primeira página não imprime cabeçalho.
 
-Fronteira
-: imprima uma linha horizontal abaixo do cabeçalho e/ou acima do rodapé.
+Rodapé na primeira página
+: Se estiver desmarcado, a primeira página não imprime rodapé.
 
-Restaurar formatos padrão
-: redefine as strings de formato de data e hora para os padrões de Marked (`%m-%d-%Y` e `%I:%M %p`). Consulte [Formatos de data e hora](Exporting.html#dateandtimeformats).
+Deslocamento da numeração de páginas:
+: Ajusta o número em que a numeração começa. Por exemplo, se o índice estiver na primeira página e você quiser que a numeração comece na segunda, defina o deslocamento como -1. A página 2 passa a ser a página 1 e o total de páginas é ajustado.
+
+Borda abaixo do cabeçalho
+: Imprime uma linha horizontal abaixo do cabeçalho.
+
+Borda acima do rodapé
+: Imprime uma linha horizontal acima do rodapé.
+
+Logotipo:
+: Caminho da imagem usada para `%logo` em um cabeçalho ou rodapé.
+
+**Restaurar formatos padrão** fica na janela de exportação de PDF, em Cabeçalhos e rodapés. O botão redefine as cadeias de data e hora para `%m-%d-%Y` e `%I:%M %p`.
+
+### Quebras de página: [page-breaks]
+
+Substitua regras horizontais por quebras de página
+: Transforma as regras horizontais do documento em quebras de página. Isso também força as notas para uma nova página.
+
+Antes das notas de rodapé
+: Coloca as notas de rodapé, se houver, em uma página própria no final do documento impresso. Indisponível enquanto **Notas de rodapé no final da página** estiver ativada.
+
+Antes das citações
+: Começa a lista de referências em uma nova página. Um título logo acima permanece com a lista.
+
+Antes do primeiro semestre
+: Usa os títulos de nível 1 como divisores de seção, sempre começando-os em uma nova página.
+
+Antes do H2
+: Usa os títulos de nível 2 como divisores de seção, sempre começando-os em uma nova página.
+
+Excluir primeiro H1
+: Ignora o primeiro título de nível um do documento quando os H1 servem como quebras de página. Esta caixa aparece quando **Antes do primeiro semestre** está ativado.
+
+Mostrar quebras de página na pré-visualização
+: Mostra uma linha tracejada clara onde as quebras são inseridas com a sintaxe &lt;!\--BREAK\--&gt; ou ao marcar as opções de quebra automática nas configurações de exportação.

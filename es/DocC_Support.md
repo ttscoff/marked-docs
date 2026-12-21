@@ -20,7 +20,7 @@ Dentro de un catálogo DocC, los autores suelen hacer referencia a imágenes **s
 ![Order flow](OrderStateTransitions)
 ```
 
-Marcado resuelve `OrderStateTransitions` a `Resources/OrderStateTransitions.png` (u otro tipo admitido) cuando ese archivo existe en el catálogo.
+Marked resuelve `OrderStateTransitions` a `Resources/OrderStateTransitions.png` (u otro tipo admitido) cuando ese archivo existe en el catálogo.
 
 Las referencias que ya incluyen una ruta y una extensión (`images/chart.png`) se dejan en [Variantes de imagen](Image_Variants.html) y no se reescriben mediante resolución DocC.
 

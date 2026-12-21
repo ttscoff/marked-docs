@@ -4,7 +4,7 @@
 
 ## Disabilita gli ID di intestazione automatici [disable-automatic-header-ids]
 
-Contrassegnato include un'opzione per disabilitare la generazione automatica dell'ID dell'intestazione. Puoi trovare questa opzione in {% prefspane Processor %}.
+Marked include un'opzione per disabilitare la generazione automatica dell'ID dell'intestazione. Puoi trovare questa opzione in {% prefspane Processor %}.
 
 ## ID delle note a piè di pagina casuali [random-footnote-ids]
 

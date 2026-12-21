@@ -60,7 +60,7 @@ Al seleccionar Estadísticas avanzadas en el menú de ajustes ---- o presionar {
 
 [floating]: images/floatinginfo.jpg @2x width=999px height=522px class=center
 
-Al presionar {% kbd shift cmd I %} se abrirá un panel flotante que contiene todas las estadísticas detalladas e información de legibilidad. Este panel puede permanecer en primer plano cuando cambia a su editor, para que pueda ver sus estadísticas actualizadas cada vez que guarda, ya sea que la vista previa sea visible o no. Al presionar el ícono `<`, la Vista previa marcada asociada volverá al primer plano. Si mantiene presionada la opción y hace clic en el mismo botón, se abrirá el archivo Markdown en su editor de texto predeterminado (configurado en {% prefspane Apps %}).
+Al presionar {% kbd shift cmd I %} se abrirá un panel flotante que contiene todas las estadísticas detalladas e información de legibilidad. Este panel puede permanecer en primer plano cuando cambia a su editor, para que pueda ver sus estadísticas actualizadas cada vez que guarda, ya sea que la vista previa sea visible o no. Al presionar el ícono `<`, la Vista previa de Marked asociada volverá al primer plano. Si mantiene presionada la opción y hace clic en el mismo botón, se abrirá el archivo Markdown en su editor de texto predeterminado (configurado en {% prefspane Apps %}).
 
 ### Objetivos de palabras [word-targets]
 

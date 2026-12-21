@@ -2,7 +2,7 @@
 
 # <%= @title %>
 
-A `.itmz` csomagként mentett [iThoughtsX][it] gondolattérképek előnézete közvetlenül megtekinthető a Marked (Megjelölt) menüben, miután a **Markdown Preview** engedélyezve van az iThoughtsX-ben.
+A `.itmz` csomagként mentett [iThoughtsX][it] gondolattérképek előnézete közvetlenül megtekinthető a Marked menüben, miután a **Markdown Preview** engedélyezve van az iThoughtsX-ben.
 
 A MindBuilder ugyanebben a `.itmz` formátumban menti a térképeket. Egy MindBuilder-fájlt a Markedben ugyanúgy nyithat meg, mint egy iThoughts-dokumentumot.
 

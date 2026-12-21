@@ -24,6 +24,8 @@ Wanneer de preview de first responder is:
 
 - {% kbd right %}, {% kbd down %}, {% kbd space %} of {% kbd pgdn %}: volgende stap, daarna de volgende dia.
 - {% kbd left %}, {% kbd up %} of {% kbd pgup %}: vorige stap. Vanaf de eerste stap van een dia toont dit de vorige dia volledig opgebouwd.
+- {% kbd cmd left %} of {% kbd home %}: eerste dia.
+- {% kbd cmd right %} of {% kbd end %}: laatste dia, volledig opgebouwd.
 - {% kbd o %}: open het [diaoverzicht](#overview). {% kbd o %} of {% kbd esc %} sluit het weer.
 - {% kbd e %} en {% kbd shift E %}: volgende en vorige dia met een wijziging, als [Scroll naar Bewerken](#deck-scroll-to-edit) voor het deck aan staat.
 - {% kbd esc %} verlaat Deck niet.
@@ -86,7 +88,7 @@ Commando's staan bovenaan het bestand, één per regel, zonder lege regel ertuss
 | `ratio` | `16:9` of `4:3` |
 | `theme` | `standard`, `league`, `night`, `solarized`, `paper` of `dracula` |
 | `appearance` | `light`, `dark` of `auto` |
-| `transition` | `none`, `fade`, `push`, `cover`, `zoom` of `star` |
+| `transition` | `none`, `fade`, `push`, `cover`, `zoom`, `star` of `cube` |
 
 Waarden worden hoofdletterongevoelig vergeleken. Een onbekende waarde wordt genegeerd. De standaardwaarden zijn: deck uit tenzij het menu het heeft aangezet, lijsten zonder opbouw, 16:9, het thema Standard, een weergave die het systeem volgt en geen overgang. Een regel met een andere sleutel beëindigt het commandoblok en blijft in de dia staan.
 
@@ -118,6 +120,21 @@ Een alinea die begint met `^` is een sprekersnotitie. Het dakje en één spatie 
 
 Een regel die alleen `. . .` bevat, pauzeert vóór het volgende blok. Een regel die alleen `[.build-lists: notFirst]` bevat (of `true`, `false` of `all`) stelt de lijstopbouw voor die dia in. De laatste zulke regel op de dia wint en de regel wordt niet getoond. Een regel die begint met `[fit]` gevolgd door een spatie, schaalt die regel naar de breedte van de inhoudskolom.
 
+## Diakleuren [slide-colors]
+
+Een dia kan eigen kleuren instellen met regels die alleen een commando tussen vierkante haken bevatten. De regels worden niet getoond en per sleutel wint de laatste regel.
+
+| Regel | Effect |
+| --- | --- |
+| `[.alt]` | Gebruikt het alternatieve palet van het huidige thema, zodat de dia opvalt tussen de rest van het deck. Elk thema heeft een eigen palet, in licht en donker. |
+| `[.background: #102030]` | Stelt de achtergrond van de dia in. |
+| `[.color: #ffffff]` | Stelt de tekstkleur in. |
+| `[.accent: #ff8800]` | Stelt het accent in dat wordt gebruikt voor de lijn onder een titel, opsommingstekens, links en de citaatbalk. |
+
+Kleuren zijn `#rgb` of `#rrggbb`. Een waarde die geen kleur is, wordt genegeerd. Als je een achtergrond instelt zonder tekstkleur, wordt de tekst wit of bijna zwart, afhankelijk van wat beter leesbaar is. Het accent wordt nooit geraden, dus een dia met alleen een eigen achtergrond houdt het accent van het thema, dat daarop misschien slecht leesbaar is. Expliciete regels overschrijven het alt-palet, dus `[.alt]` met `[.accent: #00ff00]` geeft de alt-kleuren met een groen accent.
+
+De kleuren gelden alleen voor die dia, ook voor de tegel in het overzicht en de voorvertoning in het presentatorvenster. Regels binnen een fenced codeblok blijven ongewijzigd.
+
 ## Overgangen [transitions]
 
 Een overgang animeert de stap van de ene dia naar de volgende. Stel er een in voor het hele deck met `transition:` in het commandoblok of de front matter, en overschrijf die voor één dia met een regel die alleen `[.transition: push]` bevat. De regel wordt niet getoond en de laatste op de dia wint. `[.transition: none]` schakelt overgangen uit voor die dia.
@@ -129,6 +146,7 @@ Een overgang animeert de stap van de ene dia naar de volgende. Stel er een in vo
 | `cover` | De nieuwe dia schuift over de oude heen. |
 | `zoom` | De oude dia wordt groter en vervaagt terwijl de nieuwe op zijn plaats komt. |
 | `star` | Een sterwisseling. De nieuwe dia opent zich door een groeiende vijfpuntige ster. Bij teruggaan sluit de ster zich over de dia die je verlaat. Een grapje, maar het werkt. |
+| `cube` | De dia draait naar de volgende als een zijde van een kubus. Het kader zoomt iets uit zodat de draai past, en daarna weer in. |
 
 De overgang van een dia is de overgang die wordt gebruikt wanneer je erop aankomt. Teruggaan speelt de beweging omgekeerd af, met de overgang van de dia die je verlaat. Elke overgang duurt ongeveer 0,4 seconde. Lijstopbouw en pauzes worden niet geanimeerd, en ook het openen van Deck, een herbouw na een bewaring of het springen naar een regel niet. Beide schermen animeren tijdens Present. Als Beweging verminderen is ingeschakeld in Systeeminstellingen, wisselen dia's direct.
 

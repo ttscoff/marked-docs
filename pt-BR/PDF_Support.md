@@ -2,15 +2,15 @@
 
 # <%= @title %>
 
-Marcado pode abrir documentos PDF (`.pdf`) diretamente. Arraste um arquivo para Marcado ou use {% appmenu File, Open... ({{cmd}}O) %}. O documento é convertido em Markdown para visualização e exportação.
+Marked pode abrir documentos PDF (`.pdf`) diretamente. Arraste um arquivo para Marked ou use {% appmenu File, Open... ({{cmd}}O) %}. O documento é convertido em Markdown para visualização e exportação.
 
 A importação de PDF funciona melhor em **PDFs menores baseados em texto** (slides, artigos, relatórios curtos). Manuais grandes, livros e documentos digitalizados são suportados, mas muitas vezes a conversão é lenta ou imperfeita. Consulte **Limitações** abaixo.
 
-Marcado ainda é uma ferramenta de **visualização**: você não edita o PDF dentro do Marcado. Use {% kbd cmd E %} para abrir o PDF em **Visualização** (ou no padrão do sistema) e Marcado como atualizado quando o arquivo é alterado no disco.
+Marked ainda é uma ferramenta de **visualização**: você não edita o PDF dentro do Marked. Use {% kbd cmd E %} para abrir o PDF em **Visualização** (ou no padrão do sistema) e o Marked é atualizado quando o arquivo é alterado no disco.
 
 ## Como funciona a conversão [how-conversion-works]
 
-A importação de PDF usa a biblioteca [pdf22md](https://github.com/twardoch/pdf22md) (Licença MIT; consulte [Licença pdf22md](PDF22MD_License.html)). Marcado executa a conversão em segundo plano enquanto mostra um breve aviso de **Conversão**.
+A importação de PDF usa a biblioteca [pdf22md](https://github.com/twardoch/pdf22md) (Licença MIT; consulte [Licença pdf22md](PDF22MD_License.html)). Marked executa a conversão em segundo plano enquanto mostra um breve aviso de **Conversão**.
 
 O conversor:
 
@@ -19,7 +19,7 @@ O conversor:
 - Detecta **títulos** do tamanho da fonte quando possível
 - Salva **imagens** em uma pasta `assets` próxima ao Markdown gerado
 
-Marcado **não** habilita a limpeza opcional de IA do pdf22md no aplicativo. A qualidade da conversão depende de como o PDF foi criado.
+Marked **não** habilita a limpeza opcional de IA do pdf22md no aplicativo. A qualidade da conversão depende de como o PDF foi criado.
 
 ## Cache e visualização ao vivo [cache-and-live-preview]
 
@@ -48,8 +48,8 @@ Defina suas expectativas de acordo – PDF-to-Markdown é útil, não perfeito.
 
 **Tamanho e desempenho**
 
-- **PDFs grandes** (guias do usuário, livros didáticos, manuais longos) podem levar **muito tempo** para serem convertidos, usar memória substancial ou não produzir Markdown útil. Marcado permanece responsivo enquanto a conversão é executada em segundo plano, mas não há garantia de que um manual de 500 páginas será concluído com sucesso
-- Se a conversão for concluída com pouco ou nenhum conteúdo, Marcado mostra um erro em vez de deixar uma visualização em branco
+- **PDFs grandes** (guias do usuário, livros didáticos, manuais longos) podem levar **muito tempo** para serem convertidos, usar memória substancial ou não produzir Markdown útil. Marked permanece responsivo enquanto a conversão é executada em segundo plano, mas não há garantia de que um manual de 500 páginas será concluído com sucesso
+- Se a conversão for concluída com pouco ou nenhum conteúdo, Marked mostra um erro em vez de deixar uma visualização em branco
 
 **Outros limites**
 

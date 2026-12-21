@@ -9,7 +9,7 @@ A stílusok a menükben, sorrendjükben, billentyűparancsokban és egyebekben j
 ## A Stíluskezelő megnyitása [opening-the-style-manager]
 
 A Stíluskezelő megnyitásához kattintson a **Stílusok kezelése…** gombra a {% prefspane Style %}
-ablaktáblát, vagy használja az {% appmenu Style, Manage Styles (~@$m) %} lehetőséget. A CSS-fájlokat közvetlenül a beállítások ablakba is húzhatja --- Megjelölve
+ablaktáblát, vagy használja az {% appmenu Style, Manage Styles (~@$m) %} lehetőséget. A CSS-fájlokat közvetlenül a beállítások ablakba is húzhatja --- Marked
 importálja őket, nyissa meg a Stíluskezelőt, és válassza ki az újonnan hozzáadott sort
 te.
 
@@ -66,7 +66,7 @@ a beépített stílusok testreszabásának ajánlott módja.
 **Reveal**: Megjeleníti a CSS-fájlt a Finderben, megkönnyítve a fájl megtalálását
 a hajtásod. Ez a gomb csak a fájl elérési úttal rendelkező egyéni stílusokhoz érhető el.
 
-**Törlés**: Eltávolítja a stílust a Megjelölt közül. Egyedi stílusok esetén megadjuk
+**Törlés**: Eltávolítja a stílust a Markedből. Egyedi stílusok esetén megadjuk
 csak a hivatkozás eltávolítása (a CSS-fájl megtartása), vagy az áthelyezés lehetősége
 a CSS-fájlt a kukába. A beépített stílusokat nem lehet törölni, de igen
 letiltva.

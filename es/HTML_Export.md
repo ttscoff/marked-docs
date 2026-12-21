@@ -99,7 +99,7 @@ Para libros y compilaciones de capítulos, usa [Documentos multiarchivo](Multi-F
 
 | Destino | Enfoque sugerido |
 | :-- | :-- |
-| Blog/CMS con temática propia | **Copiar HTML** (fragmento, sin CSS marcado incrustado) |
+| Blog/CMS con temática propia | **Copiar HTML** (fragmento, sin CSS de Marked incrustado) |
 | Sitio estático o archivo | **Guarde HTML** con **Incluir estilo en la salida** |
 | Correo electrónico o archivo compartido (un archivo adjunto) | **Guarde HTML** con **Incrustar imágenes locales** |
 | WordPress, Ghost, Noción, etc. | **Copiar HTML**; habilitar **Incrustar imágenes al copiar HTML** si el editor no resuelve las rutas locales |

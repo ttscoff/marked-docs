@@ -60,7 +60,7 @@ Selezionando Statistiche avanzate dal menu a forma di ingranaggio ---- o premend
 
 [floating]: images/floatinginfo.jpg @2x width=999px height=522px class=center
 
-Premendo {% kbd shift cmd I %} si aprirà un pannello mobile contenente tutte le statistiche dettagliate e le informazioni sulla leggibilità. Questo pannello può rimanere in primo piano quando passi al tuo editor, così puoi vedere le tue statistiche aggiornate ogni volta che salvi, indipendentemente dal fatto che l'anteprima sia visibile o meno. Premendo l'icona `<` si riporterà in primo piano l'anteprima contrassegnata associata. Se tieni premuta l'opzione e fai clic sullo stesso pulsante, si aprirà il file Markdown nel tuo editor di testo predefinito (impostato in {% prefspane Apps %}).
+Premendo {% kbd shift cmd I %} si aprirà un pannello mobile contenente tutte le statistiche dettagliate e le informazioni sulla leggibilità. Questo pannello può rimanere in primo piano quando passi al tuo editor, così puoi vedere le tue statistiche aggiornate ogni volta che salvi, indipendentemente dal fatto che l'anteprima sia visibile o meno. Premendo l'icona `<` si riporterà in primo piano l'anteprima di Marked associata. Se tieni premuta l'opzione e fai clic sullo stesso pulsante, si aprirà il file Markdown nel tuo editor di testo predefinito (impostato in {% prefspane Apps %}).
 
 ### Obiettivi di parole [word-targets]
 

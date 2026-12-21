@@ -30,11 +30,11 @@ O modo de contorno automático pode ser ativado para extensões de arquivo espec
 
    [2]: images/textzoom.jpg @2x width=800px height=414px class=center
 
-Você pode alterar o tamanho do texto usando {% kbd cmd shift + %} e {% kbd cmd shift - %} ou usar o menu Zoom em Visualização na barra de menu ou no menu de engrenagem na janela do documento. Marcado lembrará todas as alterações feitas na próxima vez (e sempre). Redefina o zoom para 100% com {% kbd cmd 0 %} (ou acesse **Zoom Reset** no menu Zoom).
+Você pode alterar o tamanho do texto usando {% kbd cmd shift + %} e {% kbd cmd shift - %} ou usar o menu Zoom em Visualização na barra de menu ou no menu de engrenagem na janela do documento. Marked lembrará todas as alterações feitas na próxima vez (e sempre). Redefina o zoom para 100% com {% kbd cmd 0 %} (ou acesse **Zoom Reset** no menu Zoom).
 
 ## Modo escuro/alto contraste [dark-modehigh-contrast]
 
-Se você preferir texto claro em um fundo escuro, Marcado tem o que você precisa. No menu __Preview__ você pode usar {% appmenu Preview, Dark Mode ({{opt}}{{cmd}}I) %} inverter as cores de qualquer um dos esquemas padrão para um resultado claro sobre escuro, e se um tema personalizado for [construído corretamente](Writing_Custom_CSS.html) ele funcionará lá também.
+Se você preferir texto claro em um fundo escuro, Marked tem o que você precisa. No menu __Preview__ você pode usar {% appmenu Preview, Dark Mode ({{opt}}{{cmd}}I) %} inverter as cores de qualquer um dos esquemas padrão para um resultado claro sobre escuro, e se um tema personalizado for [construído corretamente](Writing_Custom_CSS.html) ele funcionará lá também.
 
 ## Mostrar/ocultar barra de status [showhide-status-bar]
 

@@ -99,7 +99,7 @@ Para livros e compilações de capítulos, use [Documentos com Múltiplos Arquiv
 
 | Destino | Abordagem sugerida |
 | :-- | :-- |
-| Blog/CMS com tema próprio | **Copiar HTML** (snippet, sem CSS marcado incorporado) |
+| Blog/CMS com tema próprio | **Copiar HTML** (snippet, sem CSS do Marked incorporado) |
 | Site estático ou arquivo | **Salve HTML** com **Incluir estilo na saída** |
 | E-mail ou compartilhamento de arquivo (um anexo) | **Salve HTML** com **Incorpore imagens locais** |
 | WordPress, Ghost, Noção, etc. | **Copiar HTML**; habilite **Incorporar imagens ao copiar HTML** se o editor não resolver caminhos locais |

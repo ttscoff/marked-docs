@@ -31,7 +31,7 @@ Vedi anche il [Video di navigazione del documento su YouTube](https://www.youtub
 
 ### Modalità a schermo intero per il sommario [full-screen-mode-for-the-table-of-contents]
 
-Quando una finestra di anteprima contrassegnata è a schermo intero, il sommario può rimanere fisso a sinistra per una navigazione costante. Si alterna ancora con {% kbd cmd T %}; fare clic all'esterno del sommario spesso non lo chiuderà in questo layout.
+Quando una finestra di anteprima di Marked è a schermo intero, il sommario può rimanere fisso a sinistra per una navigazione costante. Si alterna ancora con {% kbd cmd T %}; fare clic all'esterno del sommario spesso non lo chiuderà in questo layout.
 
 In una finestra normale, fai clic sull'icona nella parte inferiore del pannello TOC per agganciarlo come barra laterale; fare clic sull'icona nella parte superiore della barra laterale per riportarla alla modalità popup.
 

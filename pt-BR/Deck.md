@@ -24,6 +24,8 @@ Quando a prévia é o primeiro respondedor:
 
 - {% kbd right %}, {% kbd down %}, {% kbd space %} ou {% kbd pgdn %}: próxima etapa e, depois, o próximo slide.
 - {% kbd left %}, {% kbd up %} ou {% kbd pgup %}: etapa anterior. Na primeira etapa de um slide, isso mostra o slide anterior totalmente construído.
+- {% kbd cmd left %} ou {% kbd home %}: primeiro slide.
+- {% kbd cmd right %} ou {% kbd end %}: último slide, totalmente construído.
 - {% kbd o %}: abre a [visão geral dos slides](#overview). {% kbd o %} ou {% kbd esc %} a fecha novamente.
 - {% kbd e %} e {% kbd shift E %}: próximo slide e slide anterior com uma edição, quando o [Role para Editar](#deck-scroll-to-edit) está ativado para o deck.
 - {% kbd esc %} não sai do Deck.
@@ -86,7 +88,7 @@ Os comandos ficam no topo do arquivo, um por linha, sem linha em branco entre el
 | `ratio` | `16:9` ou `4:3` |
 | `theme` | `standard`, `league`, `night`, `solarized`, `paper` ou `dracula` |
 | `appearance` | `light`, `dark` ou `auto` |
-| `transition` | `none`, `fade`, `push`, `cover`, `zoom` ou `star` |
+| `transition` | `none`, `fade`, `push`, `cover`, `zoom`, `star` ou `cube` |
 
 Os valores são comparados sem diferenciar maiúsculas de minúsculas. Um valor desconhecido é ignorado. Os padrões são: deck desativado, a menos que o menu o tenha ativado; listas sem construção; 16:9; tema Standard; uma aparência que segue o sistema; e nenhuma transição. Uma linha com qualquer outra chave encerra o bloco de comandos e permanece no slide.
 
@@ -118,6 +120,21 @@ Um parágrafo que começa com `^` é uma nota do apresentador. O acento circunfl
 
 Uma linha que contém apenas `. . .` faz uma pausa antes do próximo bloco. Uma linha que contém apenas `[.build-lists: notFirst]` (ou `true`, `false` ou `all`) define a construção de listas para aquele slide. A última linha desse tipo no slide prevalece, e a linha não é exibida. Uma linha que começa com `[fit]` seguido de um espaço ajusta essa linha à largura da coluna de conteúdo.
 
+## Cores do slide [slide-colors]
+
+Um slide pode definir suas próprias cores com linhas que contêm apenas um comando entre colchetes. As linhas não são exibidas, e a última linha de cada chave prevalece.
+
+| Linha | Efeito |
+| --- | --- |
+| `[.alt]` | Usa a paleta alternativa do tema atual, para que o slide se destaque do resto do deck. Cada tema tem a sua, em claro e escuro. |
+| `[.background: #102030]` | Define o fundo do slide. |
+| `[.color: #ffffff]` | Define a cor do texto. |
+| `[.accent: #ff8800]` | Define o destaque usado na linha sob um título, nos marcadores, nos links e na barra das citações. |
+
+As cores são `#rgb` ou `#rrggbb`. Um valor que não seja uma cor é ignorado. Se você definir um fundo sem cor de texto, o texto fica branco ou quase preto, o que for mais legível. O destaque nunca é deduzido, então um slide com apenas um fundo personalizado mantém o destaque do tema, que pode não ser legível sobre ele. Linhas explícitas substituem a paleta alternativa, então `[.alt]` com `[.accent: #00ff00]` dá as cores alternativas com destaque verde.
+
+As cores valem apenas para aquele slide, inclusive para sua miniatura na visão geral e sua prévia na janela do apresentador. Linhas dentro de um bloco de código delimitado ficam como estão.
+
 ## Transições [transitions]
 
 Uma transição anima a passagem de um slide para o seguinte. Defina uma para o deck inteiro com `transition:` no bloco de comandos ou no front matter, e substitua-a em um slide com uma linha que contém apenas `[.transition: push]`. A linha não é exibida, e a última no slide prevalece. `[.transition: none]` desativa as transições naquele slide.
@@ -129,6 +146,7 @@ Uma transição anima a passagem de um slide para o seguinte. Defina uma para o 
 | `cover` | O novo slide desliza para dentro, sobre o antigo. |
 | `zoom` | O slide antigo cresce e se dissolve enquanto o novo se acomoda. |
 | `star` | Uma cortina em estrela. O novo slide se abre por uma estrela de cinco pontas que cresce. Ao voltar, a estrela se fecha sobre o slide que você está deixando. Uma brincadeira, mas funciona. |
+| `cube` | O slide gira até o próximo como uma face de um cubo. O quadro recua para a volta caber e depois volta ao tamanho. |
 
 A transição de um slide é a usada quando você chega a ele. Voltar reproduz o movimento ao contrário, usando a transição do slide que você está deixando. Cada uma dura cerca de 0,4 segundo. Construções de lista e pausas não são animadas, e o mesmo vale para entrar no Deck, reconstruir após um salvamento ou pular para uma linha. As duas telas são animadas durante a apresentação (Present). Com Reduzir movimento ativado em Ajustes do Sistema, os slides mudam instantaneamente.
 

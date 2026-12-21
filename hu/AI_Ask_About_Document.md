@@ -8,7 +8,7 @@ Az Ask About Document az **Apple Intelligence** és a macOS legújabb verzióiba
 
 Az Apple Intelligence az Apple rendszere az eszközön található generatív funkciókhoz. A Marked az Apple **Foundation Models** keretrendszerét használja, hogy hozzáférjen ugyanahhoz az eszközön lévő modellhez, amely a rendszeríró eszközöket működteti, és közvetlenül a Markedben található a dokumentumközpontú feladatokhoz.
 
-A Megjelölve elküldi a dokumentum egyszerű szövegét (a jelölés szintaxisát az egyértelműség kedvéért törölve) ennek a helyi modellnek. A modell összefoglalókat, körvonalakat és válaszokat generál az előnézeti ablak melletti lebegő panelen. Mivel a modell helyben fut, offline módban működik, miután az Apple Intelligence be van állítva, és a rendszermodell letöltése befejeződött.
+A Marked elküldi a dokumentum egyszerű szövegét (a jelölés szintaxisát az egyértelműség kedvéért törölve) ennek a helyi modellnek. A modell összefoglalókat, körvonalakat és válaszokat generál az előnézeti ablak melletti lebegő panelen. Mivel a modell helyben fut, offline módban működik, miután az Apple Intelligence be van állítva, és a rendszermodell letöltése befejeződött.
 
 Az Apple Intelligence az olyan nyelvi feladatokban a legjobb, mint az összegzés, a felvázolás, a kulcsfontosságú pontok kiemelése és a megadott szöveggel kapcsolatos kérdések megválaszolása. Ez nem egy általános kódolási segéd vagy számológép, és a nagyon hosszú dokumentumokat szakaszokban kezelik, így az eredmények a modell környezeti korlátain belül maradnak.
 
@@ -37,7 +37,7 @@ Ha a Mac megfelel a feltételeknek, de a menüelem hiányzik, győződjön meg a
 3. Kapcsolja be az **Apple Intelligence** szolgáltatást, és hajtsa végre az Apple által kért beállítási lépéseket.
 4. Várja meg, amíg az eszközön lévő modell befejezi a letöltést, ha a rendszer kéri. Amíg a modell készen nem áll, a Marked megjelenítheti a menüelemet, de megjelenítheti azt az üzenetet, hogy az Apple Intelligence még készül.
 
-A Megjelölt nem tartalmaz külön beállítást ehhez a funkcióhoz. Az elérhetőség a macOS által jelentett rendszermodell-állapotot követi.
+A Marked nem tartalmaz külön beállítást ehhez a funkcióhoz. Az elérhetőség a macOS által jelentett rendszermodell-állapotot követi.
 
 ## Nyitó Kérdezzen a dokumentumról [opening-ask-about-document]
 
@@ -63,7 +63,7 @@ A válasz befejezése után a fókusz visszatér a kérdésmezőre, így kattint
 | Akció | Mit csinál |
 | :-- | :-- |
 | **Dokumentum összefoglalása** | A teljes dokumentum rövid összefoglalóját készíti. A hosszú dokumentumokat szakaszokba foglalják és kombinálják. |
-| **A kiválasztás összefoglalása** | Csak az előnézetben kiválasztott szöveget foglalja össze. Először válassza ki a szöveget; Ellenkező esetben a Megjelölt felkéri, hogy válasszon vagy használja a Dokumentum összegzése funkciót. |
+| **A kiválasztás összefoglalása** | Csak az előnézetben kiválasztott szöveget foglalja össze. Először válassza ki a szöveget; Ellenkező esetben a Marked felkéri, hogy válasszon vagy használja a Dokumentum összegzése funkciót. |
 | **Vázlat** | Hierarchikus vázlatot készít a dokumentum szerkezetéről címsorok és felsoroláspontok segítségével. |
 | **Kulcspontok** | Felsorolásos listaként felsorolja a dokumentum legfontosabb pontjait. |
 
@@ -75,7 +75,7 @@ Az előre beállított műveletekhez nincs szükség szövegre a kérdésmezőbe
 2. Nyomja meg a **Return** vagy kattintson a **Kérdés** gombra.
 3. Olvassa el a választ, ahogy az a választerületre áramlik.
 
-Ha kérdése van egy adott részlettel kapcsolatban, **jelölje ki azt a szöveget az előnézetben**, mielőtt feltenné. A Megjelölve a kijelölést kontextusként küldi el a teljes dokumentum helyett, amikor egy kijelölés aktív.
+Ha kérdése van egy adott részlettel kapcsolatban, **jelölje ki azt a szöveget az előnézetben**, mielőtt feltenné. A Marked a kijelölést kontextusként küldi el a teljes dokumentum helyett, amikor egy kijelölés aktív.
 
 A folyamatban lévő kérés leállításához kattintson a **Mégse** gombra.
 
@@ -105,7 +105,7 @@ Ha a kijelölés aktív, tegyél fel szűkebb kérdéseket, például "Mit felt�
 
 ## Tippek és korlátozások [tips-and-limitations]
 
-- **Adatvédelem:** A feldolgozás az Apple eszközön található modelljét használja. A Megjelölt továbbra is helyben olvassa be a dokumentum szövegét, hogy tartalmat biztosítson a modellnek; megfelelően kezelje az érzékeny anyagokat.
+- **Adatvédelem:** A feldolgozás az Apple eszközön található modelljét használja. A Marked továbbra is helyben olvassa be a dokumentum szövegét, hogy tartalmat biztosítson a modellnek; megfelelően kezelje az érzékeny anyagokat.
 - **Pontosság:** Ellenőrizd a fontos tényeket a forrásoddal. A mesterséges intelligencia összefoglalói kihagyhatnak részleteket, vagy félreértelmezhetik a kétértelmű részeket.
 - **Hossz:** A rendkívül hosszú dokumentumok feldolgozása darabokban történik. Az összefoglalók és válaszok közvetetten tükrözik a teljes szöveget; az egyik szakasz pontossága érdekében először válassza ki azt a szakaszt.
 - **Nyelv:** Az eredmények követik az Apple Intelligence rendszermodell nyelvi lehetőségeit a Mac számítógépen.

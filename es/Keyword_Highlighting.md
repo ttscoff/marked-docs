@@ -52,7 +52,7 @@ Consulte también el comando ["Visualizar repetición de palabras"][wordrep] par
 
 ## Voz pasiva [passive-voice]
 
-Marcado señalará el uso de "voz pasiva" en el texto en inglés. Como [definido por Wikipedia] [pasivo]:
+Marked señalará el uso de "voz pasiva" en el texto en inglés. Como [definido por Wikipedia] [pasivo]:
 
 > el sujeto gramatical expresa el tema o paciente del verbo principal, es decir, la persona o cosa que sufre la acción o cambia de estado.
 

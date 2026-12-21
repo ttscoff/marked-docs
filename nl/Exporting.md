@@ -278,7 +278,7 @@ Profielen werken voor alle exporttypen: Markdown, HTML, Continu PDF, Gepagineerd
 
 Profielen worden opgeslagen in uw map Applicatieondersteuning op:
 
-~/Bibliotheek/Applicatieondersteuning/Marked/ExportProfiles.plist
+~/Library/Application Support/Marked/ExportProfiles.plist
 
 Dit betekent dat uw profielen blijven bestaan, zelfs als u de app-voorkeuren opnieuw instelt, en dat ze app-updates overleven. U kunt een back-up van dit bestand maken om uw profielen tijdens installaties te behouden.
 

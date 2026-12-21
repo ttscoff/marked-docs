@@ -23,7 +23,7 @@ L'integrazione AppleScript consente inoltre ad applicazioni come Tags.app di fun
 {% note %}
 ## Scorciatoie
 
-Contrassegnato include [Azioni scorciatoie] native su macOS 13 o versioni successive. Utilizza **Apri ed esporta file** per flussi di lavoro dal Finder a PDF, **Esporta documento** per tutto ciò che è già aperto in Contrassegnato o **Imposta stile anteprima** per modificare i temi prima dell'esportazione. Le azioni di esportazione accettano **profili**, anteprima **stili** e opzioni come **dimensione pagina**, **margini** e **dimensione carattere** (stessa semantica dei record AppleScript `with`).
+Marked include [Azioni scorciatoie] native su macOS 13 o versioni successive. Utilizza **Apri ed esporta file** per flussi di lavoro dal Finder a PDF, **Esporta documento** per tutto ciò che è già aperto in Marked o **Imposta stile anteprima** per modificare i temi prima dell'esportazione. Le azioni di esportazione accettano **profili**, anteprima **stili** e opzioni come **dimensione pagina**, **margini** e **dimensione carattere** (stessa semantica dei record AppleScript `with`).
 
 {% endnote %}
 
@@ -32,7 +32,7 @@ Contrassegnato include [Azioni scorciatoie] native su macOS 13 o versioni succes
 
 Il [gestore URL di Marked][urlhandler] permette un'integrazione ampia semplicemente chiamando degli URL, da AppleScript o con un comando `open` in uno script di shell.
 
-## Pacchetto bonus contrassegnato [marked-bonus-pack]
+## Pacchetto bonus di Marked [marked-bonus-pack]
 
 Il Marked Bonus Pack è una raccolta di script, comandi e servizi. Alcuni funzionano con più editor, altri sono specifici per determinati editor. I Servizi generalmente funzioneranno con qualsiasi editor che disponga delle capacità necessarie. Il resto è organizzato in cartelle in base all'applicazione con cui lavorano.
 

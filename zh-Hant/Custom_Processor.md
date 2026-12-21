@@ -3,7 +3,7 @@
 #<%= @title %>
 
 
-標記讓您可以完全控制自訂規則、文本
+Marked 讓您可以完全控制自訂規則、文本
 轉換，以及運行您自己的命令或運行的能力
 基於匹配檔案屬性的不同處理器。
 
@@ -73,7 +73,7 @@
   文字值周圍有斜線以使其成為常規值
   表達式搜尋。
 -_Fileincludes_測試檔案是否包含includes
-  文件（使用任何[標記的包括
+  文件（使用任何[Marked 包含
   語法](Multi-File_Documents.html)）。
 - _串流預覽來源_ 比對[串流預覽](Streaming_Preview.html)裡 `source` HTML 註解所寫的來源 App，例如 `<!--source:Bear.app-->`。這個值是自由格式。Marked 用 `Bear.app` 和 `Drafts.app` 啟用這些 App 自己的預覽行為，其他名稱也可以在這裡用規則為該 App 加入處理。冒號後面的空格可以省略。比較方式是**是**、**不是**、**包含**和**不包含**。只符合串流預覽視窗。
 - _串流預覽格式_ 比對串流預覽裡的 `format` HTML 註解，例如 `<!--format:fountain-->`。這個值是自由格式。`fountain` 會啟用 Fountain 處理，其他值可以由規則比對，而不改變處理器。比較方式和 _串流預覽來源_ 相同，並且只符合串流預覽視窗。
@@ -126,7 +126,7 @@ PDF 導出。你不希望每個人都進行這種轉變
 **觸發快捷方式**欄位出現在**手動新增旁邊
 已啟用**。按一下錄音機，然後按 鍵
 你想要的組合。此捷徑切換規則
-最前面的標記預覽（如果關閉則啟用，如果開啟則停用）。的
+最前面的 Marked 預覽（如果關閉則啟用，如果開啟則停用）。的
 快捷方式與規則一起儲存並在啟動後持續存在。
 清除該欄位以刪除快捷方式。
 
@@ -211,7 +211,7 @@ PDF 導出。你不希望每個人都進行這種轉變
 
 設定元數據
 ：新增或設定元資料。提供一個鍵和一個值。如果該鍵存在，則更新其值，如果不存在，則新增該鍵。使用的元資料類型將由文件內容（或元資料轉換操作的結果）自動決定。
-：如果沒有找到現有元數據，元數據將以 MultiMarkdown 格式新增至 HTML 註解。標記可以讀取此元數據，但無論使用什麼處理器，它都不會出現在您的預覽中。
+：如果沒有找到現有元數據，元數據將以 MultiMarkdown 格式新增至 HTML 註解。Marked 可以讀取此元數據，但無論使用什麼處理器，它都不會出現在您的預覽中。
 
 刪除元數據
 ：根據元資料的鍵刪除元資料。
@@ -253,7 +253,7 @@ PDF 導出。你不希望每個人都進行這種轉變
 
 插入文字
 ：提供彈出編輯器，您可以使用它直接將文字嵌入到操作中。定位選項與_插入檔案_相同。
-：在插入文字中的任意位置使用`[%key]`從文檔元資料、環境變數或標記上下文中提取值（例如`[%author]`、`[%MARKED_PATH]`）。無論您使用哪種處理器，這都有效，因此您不需要 MultiMarkdown 來替換元資料。包含來自同一規則中較早操作（例如**設定元資料**）或來自先前規則的值。不匹配的鍵將替換為空字串。
+：在插入文字中的任意位置使用`[%key]`從文檔元資料、環境變數或 Marked 上下文中提取值（例如`[%author]`、`[%MARKED_PATH]`）。無論您使用哪種處理器，這都有效，因此您不需要 MultiMarkdown 來替換元資料。包含來自同一規則中較早操作（例如**設定元資料**）或來自先前規則的值。不匹配的鍵將替換為空字串。
 
 插入 CSS 文件
 ：將選定的 CSS 檔案插入到文件中。這將在選擇任何樣式後加載，並可用於覆蓋現有樣式或新增樣式。
@@ -315,7 +315,7 @@ PDF 導出。你不希望每個人都進行這種轉變
 
 ### 更新掛鉤 [updatehook]
 
-標記不會在每次更新時進行完全刷新，所以如果
+Marked 不會在每次更新時進行完全刷新，所以如果
 你有渲染 DOM 部分的腳本，它們需要
 使用 Marked 的 Hook API 運行其渲染函數。
 
@@ -335,7 +335,7 @@ Marked.hooks.register('update', function() {
 ```
 
 這會導致`mermaid.run()`每次都會被執行
-標記執行部分更新。
+Marked 執行部分更新。
 
 ### 測試規則 [test-rules]
 
@@ -399,7 +399,7 @@ Conductor 視窗支援增強的拖放功能
 
 ## 動態繞過自訂處理器 [dynamically-bypassing-custom-processors]
 
-如果自訂處理器在 STDOUT 上返回“NOCUSTOM”，則標記為
+如果自訂處理器在 STDOUT 上返回“NOCUSTOM”，則 Marked
 將終止自訂處理器並回退到
 預設內部處理器。這允許您創建一個
 可以決定是否需要的客製化處理器
@@ -423,14 +423,14 @@ Conductor 視窗支援增強的拖放功能
 Marked 在自己的 shell 中運行自訂處理器，這意味著
 標準環境變數不會自動傳遞。
 您可以使用 Marked 的環境變數來增強您的
-在你的腳本中擁有自己的。標記使以下變數
+在你的腳本中擁有自己的。Marked 使以下變數
 可在您的 shell 腳本中使用：
 
-**標記_來源**
+**MARKED_ORIGIN**
 ：主要工作文件（工作文字、Scrivener 或索引文件的資料夾）的位置（基本目錄）。
 
 **路徑**
-：標記設定包含預設可執行資料夾的路徑，並將該目錄附加到上面的`MARKED_ORIGIN`中。預設值為：`/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin`。您可以根據需要設定 PATH 變數並附加或覆寫 Marked 的路徑（例如 `PATH=/usr/local/yourfolder:$PATH`）來新增自己的路徑。
+：Marked 設定包含預設可執行資料夾的路徑，並將該目錄附加到上面的`MARKED_ORIGIN`中。預設值為：`/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin`。您可以根據需要設定 PATH 變數並附加或覆寫 Marked 的路徑（例如 `PATH=/usr/local/yourfolder:$PATH`）來新增自己的路徑。
 
 **首頁**
 ：登入使用者的主目錄。 Python 和其他依賴設定的 HOME 變數的腳本將自動選擇該變量，但它也可用於腳本中的其他用途。
@@ -438,13 +438,13 @@ Marked 在自己的 shell 中運行自訂處理器，這意味著
 **MARKED_EXT**
 ：正在處理的主檔案的副檔名。此變數可讓您根據正在查看的檔案類型編寫不同的進程腳本。例如，如果 `$MARKED_EXT == "md"` 運行您首選的 Markdown 處理器，但如果 `$MARKED_EXT == "textile"` 則執行 Textile 處理器。
 
-**標記路徑**
-：這是在載入時標記為開啟的主文件的完整 UNIX 路徑。
+**MARKED_PATH**
+：這是在載入時在 Marked 中開啟的主文件的完整 UNIX 路徑。
 
-**標記_包括**
-：使用各種 [include 語法](Special_Syntax.html#pagebreaks) 傳遞的文字中包含的已標記檔案的引用、逗號分隔清單。
+**MARKED_INCLUDES**
+：使用各種 [include 語法](Special_Syntax.html#pagebreaks) 傳遞的文字中 Marked 所包含檔案的引用、逗號分隔清單。
 
-**標記_階段**
+**MARKED_PHASE**
 ：這將設定為“PROCESS”或“PREPROCESS”，讓您可以使用單一腳本來處理基於此變數的兩個階段。
 
 **MARKED_CSS_PATH**
@@ -560,14 +560,14 @@ fi
 
 ### 預處理器 [preprocessor]
 
-如果您設定預處理器規則，它們將在標記後運行
-處理任何特定於標記的任務，例如包括外部
+如果您設定預處理器規則，它們將在 Marked 後運行
+處理任何特定於 Marked 的任務，例如包括外部
 文件和程式碼，但在運行處理器之前
 （內部或自訂）。這使您有機會渲染
 自訂模板變數，處理替換或註入
 透過任何其他方式獲取您自己的內容。
 
-標記為工作設定環境變數
+Marked 為工作設定環境變數
 目錄 (`MARKED_ORIGIN`) 到父目錄
 正在預覽文件。您可以使用它來更改工作
 腳本的目錄並包含具有相對路徑的文件
@@ -611,7 +611,7 @@ fi
 ## 使用替代 Markdown 處理器 [using-an-alternative-markdown-processor]
 
 任何可以從命令列渲染的 Markdown 風格都可以
-與標記一起使用。它需要能夠接受輸入
+與 Marked 一起使用。它需要能夠接受輸入
 STDIN，與透過「管道」將 Markdown 傳輸到它相同
 命令行，即`cat myfile.md | myprocessor`。它需要
 在 STDOUT 上傳回產生的 HTML，其中每個
@@ -629,7 +629,7 @@ STDIN，與透過「管道」將 Markdown 傳輸到它相同
 標準輸出。有關詳細信息，請參閱處理器的文檔。
 
 我已經使用 Pandoc 測試了自訂處理器功能，
-Kramdown、marked（折扣）、MultiMarkdown 6、Maruku 和
+Kramdown、marked (discount)、MultiMarkdown 6、Maruku 和
 各種其他口味。
 
 ### 關於 Pandoc 和沙盒的說明 [a-note-about-pandoc-and-sandboxing]
@@ -638,7 +638,7 @@ Pandoc（和其他一些命令列工具）將無法運行
 Marked 的 Mac App Store（沙盒）版本。
 如果您需要運行 Pandoc，請使用 **Help->Crossgrade** 獲取
 直接（Paddle）版本的免費授權。這是真的
-遇到沙箱問題的任何處理器：如果標記
+遇到沙箱問題的任何處理器：如果 Marked
 由於 MAS 權限問題無法執行它，它將
 提供跨層級的步驟。如果您遇到問題
 但這並沒有發生，請透過以下方式與我聯繫
@@ -686,7 +686,7 @@ Pandoc 愛好者都知道，Pandoc 還可以處理
 ## 使用紡織品 [using-textile]
 
 有幾個人問如何讓 Textile 工作
-標記。您需要有一個紡織轉換器，可從
+Marked。您需要有一個紡織轉換器，可從
 命令行。有幾個選項，包括 Pandoc
 （請參閱上文），但如果您還沒有安裝 Pandoc，
 另外兩個選項是用於 Ruby 的 RedCloth 和 Perl 的 Textile

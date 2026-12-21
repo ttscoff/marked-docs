@@ -27,7 +27,7 @@ Los archivos de mapas mentales de FreeMind utilizan la extensión `.mm` y almace
 
 ### OPML (.opml) [opml-opml]
 
-OPML (lenguaje de marcado del procesador de esquemas) es un formato XML para esquemas jerárquicos, ampliamente utilizado por delineadores y lectores de feeds. iThoughts y otras aplicaciones pueden exportar a OPML. Las conversiones marcadas incluyeron archivos OPML a diagramas de mapas mentales de Mermaid.
+OPML (lenguaje de marcado del procesador de esquemas) es un formato XML para esquemas jerárquicos, ampliamente utilizado por delineadores y lectores de feeds. iThoughts y otras aplicaciones pueden exportar a OPML. Marked convierte los archivos OPML incluidos a diagramas de mapas mentales de Mermaid.
 
 ### Bicicleta (.bicicleta) [bike-bike]
 

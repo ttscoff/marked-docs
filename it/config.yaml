@@ -10,7 +10,7 @@
 #
 # See README.md in the content root for wiki_keywords rules.
 ---
-Title: Aiuto contrassegnato
+Title: Aiuto di Marked
 CSS: marked.min.css
 Version: '46'
 Logo: MarkedIcon.png
@@ -29,10 +29,10 @@ Dependencies:
 - tipuesearch
 MDIndex: Overview
 MetaDescriptions:
-  Search: Cerca la documentazione della guida contrassegnata per parola chiave o argomento.
-  Ask: Poni domande sulle funzionalità contrassegnate con l'assistente integrato.
+  Search: Cerca la documentazione della guida di Marked per parola chiave o argomento.
+  Ask: Poni domande sulle funzionalità di Marked con l'assistente integrato.
   Changelog: Note sulla versione e cronologia delle versioni per Marked.
-  Contents: Indice alfabetico completo delle parole chiave degli argomenti della guida contrassegnati.
+  Contents: Indice alfabetico completo delle parole chiave degli argomenti della guida di Marked.
 CDN: ''
 Sections:
 - title: Iniziare
@@ -63,7 +63,7 @@ Sections:
     wiki_keywords: []
   - title: Apertura dei file
     file: Opening_Files
-    description: Contrassegnato ti offre opzioni. Vedi Anteprima Markdown in tempo reale su Mac per la visione del vault, l'anteprima in streaming e le guide specifiche dell'editor.
+    description: Marked ti offre opzioni. Vedi Anteprima Markdown in tempo reale su Mac per la visione del vault, l'anteprima in streaming e le guide specifiche dell'editor.
     keywords:
     - aprire
     - file
@@ -173,7 +173,7 @@ Sections:
   - title: Anteprima
     sidebar_title: Anteprima dell'aspetto
     file: Previewing
-    description: Personalizza l'aspetto dell'anteprima contrassegnata con stili, tipografia e impostazioni della finestra incorporati e personalizzati.
+    description: Personalizza l'aspetto dell'anteprima di Marked con stili, tipografia e impostazioni della finestra incorporati e personalizzati.
     keywords:
     - anteprima
     - vivere
@@ -220,7 +220,7 @@ Sections:
     - contro
     wiki_keywords:
     - anteprima dell'ossidiana
-    - segnato vs ossidiana
+    - marked vs ossidiana
   - title: Domande frequenti sull'anteprima del markdown
     file: Markdown_Preview_FAQ
     description: Risposte alle domande comuni sull'utilizzo dell'anteprima, dell'esportazione, degli editor e dei flussi di lavoro di Marked for Markdown su Mac.
@@ -479,7 +479,7 @@ Sections:
   - title: Supporto RTF e RTFD
     sidebar_title: RTF/RTFD
     file: RTF_Support
-    description: Marked può aprire direttamente documenti Rich Text Format (.rtf) e RTFD (.rtfd). Trascina un file su Contrassegnato o utilizza il menu File, Apri... (O). Il documento viene convertito...
+    description: Marked può aprire direttamente documenti Rich Text Format (.rtf) e RTFD (.rtfd). Trascina un file su Marked o utilizza il menu File, Apri... (O). Il documento viene convertito...
     keywords:
     - rtf
     - rtfd
@@ -492,7 +492,7 @@ Sections:
   - title: Importazione ed esportazione di PDF
     sidebar_title: PDF
     file: PDF_Support
-    description: Marked può aprire direttamente i documenti PDF (.pdf). Trascina un file su Contrassegnato o utilizza il menu File, Apri... (O). Il documento viene convertito in Markdown per l'anteprima e...
+    description: Marked può aprire direttamente i documenti PDF (.pdf). Trascina un file su Marked o utilizza il menu File, Apri... (O). Il documento viene convertito in Markdown per l'anteprima e...
     keywords:
     - pdf
     - importare
@@ -525,7 +525,7 @@ Sections:
     wiki_keywords: [validate links, validate urls]
   - title: Commenti e annotazioni
     file: Comments_and_Annotations
-    description: 'Marked ha una gestione speciale per commenti e annotazioni. Contrassegnato riconosce i commenti provenienti da: Tutte le annotazioni vengono visualizzate in una barra laterale e nascoste nel...'
+    description: 'Marked ha una gestione speciale per commenti e annotazioni. Marked riconosce i commenti provenienti da: Tutte le annotazioni vengono visualizzate in una barra laterale e nascoste nel...'
     keywords:
     - commenti
     - annotazioni
@@ -565,7 +565,7 @@ Sections:
   pages:
   - title: Orso
     file: Bear
-    description: In Bear scegli Anteprima in Contrassegnato dal menu Visualizza (il testo può variare leggermente in base alla versione di Bear). Marked riceve un TextBundle, quindi immagini e risorse incorporate...
+    description: In Bear scegli Anteprima in Marked dal menu Visualizza (il testo può variare leggermente in base alla versione di Bear). Marked riceve un TextBundle, quindi immagini e risorse incorporate...
     keywords:
     - orso
     - portare appunti
@@ -622,7 +622,7 @@ Sections:
     - finis
   - title: Controllo delle cartelle
     file: Folder_Watching
-    description: Rilascia una cartella di note di testo semplice su Marked. Contrassegnato apre una finestra di anteprima che tiene sempre traccia del file idoneo modificato più di recente all'interno di quella cartella...
+    description: Rilascia una cartella di note di testo semplice su Marked. Marked apre una finestra di anteprima che tiene sempre traccia del file idoneo modificato più di recente all'interno di quella cartella...
     keywords:
     - cartella
     - nvalt
@@ -639,14 +639,14 @@ Sections:
     - fontana
     - sceneggiatura
     wiki_keywords: [highland, fountain, screenplay]
-  - title: Segnapunto
+  - title: Hookmark
     file: Hookmark
     description: 'Marked può risolvere collegamenti hook:// per immagini e altre risorse in un file quando l\'integrazione Hookmark è abilitata.'
     keywords:
     - gancio
     - gancio
     - agganciare l'URL
-    - gancio://
+    - hook://
     wiki_keywords: [hookmark, hookmark image urls]
   - title: iA Scrittore
     file: iA_Writer
@@ -682,14 +682,14 @@ Sections:
     - microsoft word
   - title: MindNode
     file: MindNode
-    description: Trascina un documento [MindNode][mn] su Marked (o usa il comando Apri in Marked / anteprima di MindNode, a seconda della versione di MindNode). Contrassegnato tratta il file come...
+    description: Trascina un documento [MindNode][mn] su Marked (o usa il comando Apri in Marked / anteprima di MindNode, a seconda della versione di MindNode). Marked tratta il file come...
     keywords:
     - mindnode
     - mappa mentale
     wiki_keywords: [mindnode]
   - title: Compositore MultiMarkdown
     file: MultiMarkdown_Composer
-    description: Apri le preferenze Anteprima del compositore e scegli Contrassegnato come applicazione di anteprima oppure premi Opt-Cmd-P Apri in Contrassegnato dal documento attivo ogni volta che...
+    description: Apri le preferenze Anteprima del compositore e scegli Marked come applicazione di anteprima oppure premi Opt-Cmd-P Apri in Marked dal documento attivo ogni volta che...
     keywords:
     - compositore
     - compositore multimarkdown
@@ -709,7 +709,7 @@ Sections:
     - nvalt
   - title: nvUltra
     file: nvUltra
-    description: Nel Navigatore cartelle di nvUltra (o ovunque si sfoglino le note), fare clic tenendo premuto il tasto Control sui file per aprire il menu contestuale e scegliere Anteprima file in Contrassegnato.
+    description: Nel Navigatore cartelle di nvUltra (o ovunque si sfoglino le note), fare clic tenendo premuto il tasto Control sui file per aprire il menu contestuale e scegliere Anteprima file in Marked.
     keywords:
     - nvultra
     - nvultra
@@ -744,7 +744,7 @@ Sections:
     wiki_keywords: [scrivener]
   - title: L'Archivio
     file: The_Archive
-    description: 'Aggiornamenti contrassegnati durante la digitazione nell\'Archivio, seguendo lo stesso contratto degli appunti mkStreamingPreview di altre app integrate: vedere Dettagli tecnici...'
+    description: 'Marked si aggiorna durante la digitazione nell\'Archivio, seguendo lo stesso contratto degli appunti mkStreamingPreview di altre app integrate: vedere Dettagli tecnici...'
     keywords:
     - l'archivio
     - archivio
@@ -773,7 +773,7 @@ Sections:
     - tree outliner
   - title: Ulisse
     file: Ulysses
-    description: Dopo la prima impostazione, Cmd-6 seguito da Invio è spesso sufficiente per aggiornare l'anteprima contrassegnata per il foglio attivo (o i fogli selezionati).
+    description: Dopo la prima impostazione, Cmd-6 seguito da Invio è spesso sufficiente per aggiornare l'anteprima di Marked per il foglio attivo (o i fogli selezionati).
     keywords:
     - Ulisse
     - esportare
@@ -788,7 +788,7 @@ Sections:
     wiki_keywords: [vim]
   - title: Codice VS
     file: VS_Code
-    description: 'L\'[estensione Apri in contrassegnato] [ext] (Visual Studio Marketplace) aggiunge un\'azione Apri in contrassegnato: pulsante del titolo dell\'editor, Maiusc-Cmd-M, menu contestuali nell\'editor...'
+    description: 'L\'[estensione Apri in Marked] [ext] (Visual Studio Marketplace) aggiunge un\'azione Apri in Marked: pulsante del titolo dell\'editor, Maiusc-Cmd-M, menu contestuali nell\'editor...'
     keywords:
     - vscode
     - codice dello studio visivo
@@ -935,7 +935,7 @@ Sections:
     - limitazioni della sandbox
   - title: Impostazioni per documento
     file: Per-Document_Settings
-    description: Contrassegnato consentirà di impostare determinati attributi di un documento nel formato di metadati MultiMarkdown (dettagliato di seguito). Puoi usarli per definire le caratteristiche...
+    description: Marked consentirà di impostare determinati attributi di un documento nel formato di metadati MultiMarkdown (dettagliato di seguito). Puoi usarli per definire le caratteristiche...
     keywords:
     - processore
     - stile
@@ -945,7 +945,7 @@ Sections:
     - stile per file
     - configurazione per documento
     - impostazioni per file
-  - title: Sintassi speciale contrassegnata
+  - title: Sintassi speciale di Marked
     file: Special_Syntax
     description: 'Marked supporta i callout con la sintassi utilizzata da Obsidian e Bear, ovvero una virgoletta in blocco formattata in modo speciale: La \\"NOTA\\" in [!NOTE] non fa distinzione tra maiuscole e minuscole....'
     keywords:
@@ -1051,7 +1051,7 @@ Sections:
     wiki_keywords: []
   - title: Impostazioni specifiche HTML
     file: HTML_Specific_Settings
-    description: Contrassegnato include un'opzione per disabilitare la generazione automatica dell'ID dell'intestazione. Puoi trovare questa opzione nel file .
+    description: Marked include un'opzione per disabilitare la generazione automatica dell'ID dell'intestazione. Puoi trovare questa opzione nel file .
     keywords:
     - note a piè di pagina
     - id
@@ -1076,7 +1076,7 @@ Sections:
   pages:
   - title: 'Impostazioni: Generale'
     file: Settings_General
-    description: Generale Preferenze contrassegnate per nuovi documenti, aggiornamenti, segnalibri e comportamento predefinito delle finestre.
+    description: Generale Preferenze di Marked per nuovi documenti, aggiornamenti, segnalibri e comportamento predefinito delle finestre.
     keywords:
     - generale
     - impostazioni

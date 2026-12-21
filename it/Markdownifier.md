@@ -29,7 +29,7 @@ Per accedere al Markdownifier, apri {% appmenu File, New, Markdownify URL (@~k) 
 1. **Apri Markdownifier** utilizzando uno dei metodi sopra indicati
 2. **Inserisci un URL** nel campo di testo
 3. **Fai clic su "Automatico"** o premi `Return` per estrarre il contenuto
-4. Il contenuto estratto si aprirà **automaticamente** in un nuovo documento contrassegnato
+4. Il contenuto estratto si aprirà **automaticamente** in un nuovo documento di Marked
 
 La nuova anteprima conserva quel Markdown finché non lo salvi. Scegli **Copia Markdown** ({% kbd shift opt cmd C %}) per metterlo negli appunti. Vedi [Copia Markdown](Exporting.html#copymarkdown).
 
@@ -40,7 +40,7 @@ Se l'estrazione automatica non acquisisce il contenuto desiderato:
 1. Fare clic sul pulsante **"Manuale"** per caricare la pagina in una visualizzazione Web
 2. **Naviga e scorri** per trovare il contenuto desiderato
 3. **Fai clic sul pulsante "Estrai contenuto"** visualizzato sulla pagina web
-4. Il contenuto selezionato verrà convertito in Markdown e aperto in Contrassegnato
+4. Il contenuto selezionato verrà convertito in Markdown e aperto in Marked
 
 ### Integrazione degli appunti [clipboard-integration]
 
@@ -149,11 +149,11 @@ Mentre Markdownifier elabora un URL alla volta, puoi:
 
 - **Acconda più URL** aprendo Markdownifier più volte
 - **Utilizza l'integrazione dei servizi** per elaborare URL da altre applicazioni
-- **Copia il contenuto estratto** e incollalo nei documenti contrassegnati esistenti
+- **Copia il contenuto estratto** e incollalo nei documenti di Marked esistenti
 
 ### Integrazione con Marked [integration-with-marked]
 
-Il contenuto estratto si apre in Contrassegnato con:
+Il contenuto estratto si apre in Marked con:
 
 - **Denominazione automatica dei file** in base al titolo dell'articolo
 - **Conservazione dell'URL di origine** nei metadati del documento

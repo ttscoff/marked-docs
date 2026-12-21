@@ -20,15 +20,15 @@ Marked を使用すると、ドキュメントの特定の属性を MultiMarkdow
 
 	# 文書本文の先頭
 
-## マークされたメタデータ キー [marked-metadata-keys]
+## Marked メタデータ キー [marked-metadata-keys]
 
 ### 他のプロセッサのメタデータを非表示にする [hidingmeta]
 
 **注意:** カスタム プロセッサを使用している場合、またはこのメタデータを処理しないソースに Markdown を直接投稿している場合でも、メタデータの前後に HTML コメント マーカーを追加することで使用できます。 MultiMarkdown や他のプロセッサとは異なり、Marked はドキュメント内の任意の場所でこれらのタグを見つけて処理し、出力からそれらを削除します。したがって、ヘッダー内の次のコードは、Marked で必要な結果を提供しますが、他の場所では表示されません。
 
 	<!--
-	マークされたスタイル: 私のカスタム スタイル
-	カスタムプロセッサ: true
+	Marked Style: 私のカスタム スタイル
+	Custom Processor: true
 	-->
 
 *メタデータ キーがスペースやタブを含まない行の先頭で始まることを確認し、値の後の行には何も置かないでください。*
@@ -39,7 +39,7 @@ Marked を使用すると、ドキュメントの特定の属性を MultiMarkdow
 
 **例**
 
-	マークされたスタイル: 誠実な市民
+	Marked Style: 誠実な市民
 
 ### 引用言語 [quotes-language]
 
@@ -80,8 +80,8 @@ Marked を使用すると、ドキュメントの特定の属性を MultiMarkdow
 
 [カスタム プロセッサー](Custom_Processor.html#preprocessor) で詳しく説明されているように、メタデータを使用してカスタム プロセッサーとカスタム プリプロセッサーを有効または無効にすることができます。
 
-    カスタムプロセッサ: true
-    カスタム プリプロセッサ: false
+    Custom Processor: true
+    Custom Preprocessor: false
 
 「true」または「false」は、プリプロセッサ/プロセッサをオンまたはオフにします。
 

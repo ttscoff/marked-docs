@@ -7,11 +7,11 @@ Marked es un excelente compañero para los flujos de trabajo modernos de "codifi
 
 ## Observando la carpeta de su proyecto o plan [watching-your-project-or-plan-folder]
 
-En lugar de abrir un solo archivo, puede señalar Marcado en una carpeta completa que usa para planos, notas preliminares o documentación generada por IA:
+En lugar de abrir un solo archivo, puede señalar Marked en una carpeta completa que usa para planos, notas preliminares o documentación generada por IA:
 
 - Mantenga una carpeta dedicada a "planes" o "notas" en su proyecto.
 - Configure su agente de codificación (o usted mismo) para guardar allí documentos de diseño, desgloses de tareas y notas de estado.
-- Abre esa carpeta en Marcados.
+- Abre esa carpeta en Marked.
 
 Una vez que Marked esté observando una carpeta, mostrará automáticamente el **archivo modificado más recientemente**. A medida que su agente crea o actualiza archivos Markdown, ya sea un nuevo plan de implementación o un registro de progreso actualizado, Marked cambia al documento nuevo o modificado y actualiza la vista previa al instante.
 
@@ -59,7 +59,7 @@ Marked lo convertirá automáticamente en un diagrama interactivo con estilo, br
 
 ## Ejemplos de flujos de trabajo de codificación agente [example-agentic-coding-workflows]
 
-- **Cursor + Marcado**: mantenga una carpeta `plans/` o `notes/` en su repositorio donde Cursor escribe planes de implementación paso a paso. Apunte Marcado en esa carpeta para ver siempre el plan más reciente, renderizado de forma limpia, a medida que acepta y aplica las ediciones en el editor.
+- **Cursor + Marked**: mantenga una carpeta `plans/` o `notes/` en su repositorio donde Cursor escribe planes de implementación paso a paso. Apunte Marked en esa carpeta para ver siempre el plan más reciente, renderizado de forma limpia, a medida que acepta y aplica las ediciones en el editor.
 
 - **Claude + Marked**: utilice Claude para generar documentos de diseño, ADR y planes de refactorización en una carpeta de proyecto compartida. Marked abre automáticamente la salida de Markdown más reciente para que puedas leerla y anotarla como una especificación viva.
 

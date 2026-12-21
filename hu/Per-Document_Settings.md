@@ -2,9 +2,9 @@
 
 # <%= @title %>
 
-A Megjelölve lehetővé teszi egy dokumentum bizonyos attribútumainak MultiMarkdown metaadat formátumban történő beállítását (részletek lent). Ezekkel olyan jellemzőket és stílusokat határozhat meg, amelyek csak az adott dokumentumot érintik, az alapértelmezett beállítások módosítása nélkül.
+A Marked lehetővé teszi egy dokumentum bizonyos attribútumainak MultiMarkdown metaadat formátumban történő beállítását (részletek lent). Ezekkel olyan jellemzőket és stílusokat határozhat meg, amelyek csak az adott dokumentumot érintik, az alapértelmezett beállítások módosítása nélkül.
 
-A legtöbb MultiMarkdown fejlécet figyelmen kívül hagyja az előnézet, de a következők megengedettek, és hatással vannak a megjelenítésre. A végső kimenetben más metaadatokat is megadhat, a Megjelölve figyelmen kívül hagyja az alább nem szereplő kulcsokat. Ha HTML-ként menti, és *nem* tartalmaz sablont, a Marked az összes metaadatkulcsot a várt módon jeleníti meg.
+A legtöbb MultiMarkdown fejlécet figyelmen kívül hagyja az előnézet, de a következők megengedettek, és hatással vannak a megjelenítésre. A végső kimenetben más metaadatokat is megadhat, a Marked figyelmen kívül hagyja az alább nem szereplő kulcsokat. Ha HTML-ként menti, és *nem* tartalmaz sablont, a Marked az összes metaadatkulcsot a várt módon jeleníti meg.
 
 ## Metaadat formátum [metadata-format]
 
@@ -20,26 +20,26 @@ Több metaadat-bejegyzésnek a saját sorában kell lennie, de sortörés nélk�
 
 	# A dokumentum szövegének eleje
 
-## Megjelölt metaadatkulcsok [marked-metadata-keys]
+## Marked metaadatkulcsok [marked-metadata-keys]
 
 ### Metaadatok elrejtése más processzorok számára [hidingmeta]
 
-**Megjegyzés:** Ha egyéni processzort használ, vagy közvetlenül olyan forráshoz teszi közzé a Markdown-t, amely nem dolgozza fel ezeket a metaadatokat, továbbra is használhatja, ha HTML megjegyzésjelölőket ad hozzá a metaadatok elé és után. A MultiMarkdowntól és más processzoroktól eltérően a Marked ezeket a címkéket bárhol megtalálja a dokumentumban, és feldolgozza/eltávolítja őket a kimenetből. Így a fejlécben szereplők megadják a kívánt eredményeket a Megjelölve, de máshol nem jelennek meg:
+**Megjegyzés:** Ha egyéni processzort használ, vagy közvetlenül olyan forráshoz teszi közzé a Markdown-t, amely nem dolgozza fel ezeket a metaadatokat, továbbra is használhatja, ha HTML megjegyzésjelölőket ad hozzá a metaadatok elé és után. A MultiMarkdowntól és más processzoroktól eltérően a Marked ezeket a címkéket bárhol megtalálja a dokumentumban, és feldolgozza/eltávolítja őket a kimenetből. Így a fejlécben szereplők megadják a kívánt eredményeket a Markedben, de máshol nem jelennek meg:
 
 	<!--
-	Megjelölt stílus: Saját stílus
-	Egyedi processzor: igaz
+	Marked Style: Saját stílus
+	Custom Processor: true
 	-->
 
 *Csak győződjön meg arról, hogy a metaadatkulcs a sor elején kezdődik szóközök és tabulátorok nélkül, és ne tegyen mást az érték utáni sorba.*
 
 ### Dokumentumonkénti stílusok [per-document-styles]
 
-A "Megjelölt stílus:" gomb beállítja a dokumentum előnézeti stílusát. Az érték lehet egy alapértelmezett stílus neve, vagy bármely [Custom Style](Custom_Styles.html) neve vagy elérési útja, amelyet a beállításokban definiált. Ha ez a kulcs megtalálható, és megegyezik egy olyan stílussal, amelyről a Marked tud, akkor ezt a stílust fogja használni az előnézethez minden alkalommal, amikor az azt tartalmazó dokumentumot betölti.
+A "Marked Style:" gomb beállítja a dokumentum előnézeti stílusát. Az érték lehet egy alapértelmezett stílus neve, vagy bármely [Custom Style](Custom_Styles.html) neve vagy elérési útja, amelyet a beállításokban definiált. Ha ez a kulcs megtalálható, és megegyezik egy olyan stílussal, amelyről a Marked tud, akkor ezt a stílust fogja használni az előnézethez minden alkalommal, amikor az azt tartalmazó dokumentumot betölti.
 
 **Példa**
 
-	Jelzett stílus: előkelő polgár
+	Marked Style: előkelő polgár
 
 ### Idézetek nyelve [quotes-language]
 
@@ -80,8 +80,8 @@ Az „Alapfejléc szintje:” billentyűvel beállíthatja azt a fejlécszintet,
 
 Az [Egyéni feldolgozó](Custom_Processor.html#preprocessor) részben részletezve engedélyezheti vagy letilthatja az egyéni processzort és egyéni előfeldolgozót metaadatok használatával:
 
-    Egyedi processzor: igaz
-    Egyéni előfeldolgozó: false
+    Custom Processor: true
+    Custom Preprocessor: false
 
 "igaz" vagy "hamis" kapcsolja be és ki az elő-/feldolgozót.
 

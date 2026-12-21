@@ -60,7 +60,7 @@ Ha a fogaskerék menüből kiválasztja a Speciális statisztikákat ---- vagy m
 
 [floating]: images/floatinginfo.jpg @2x width=999px height=522px class=center
 
-A {% kbd shift cmd I %} gomb megnyomásával megnyílik egy lebegő panel, amely az összes részletes statisztikát és olvashatósági információt tartalmazza. Ez a panel továbbra is az élvonalban maradhat, amikor a szerkesztőre vált, így minden mentéskor láthatja a statisztikák frissítését, függetlenül attól, hogy az előnézet látható-e vagy sem. A `<` ikon megnyomásával visszakerül az előtérbe a hozzá tartozó Megjelölt előnézet. Ha lenyomva tartja az opciót, és ugyanarra a gombra kattint, akkor megnyílik a Markdown fájl az alapértelmezett szövegszerkesztőben (a {% prefspane Apps %}-ben van beállítva).
+A {% kbd shift cmd I %} gomb megnyomásával megnyílik egy lebegő panel, amely az összes részletes statisztikát és olvashatósági információt tartalmazza. Ez a panel továbbra is az élvonalban maradhat, amikor a szerkesztőre vált, így minden mentéskor láthatja a statisztikák frissítését, függetlenül attól, hogy az előnézet látható-e vagy sem. A `<` ikon megnyomásával visszakerül az előtérbe a hozzá tartozó Marked előnézet. Ha lenyomva tartja az opciót, és ugyanarra a gombra kattint, akkor megnyílik a Markdown fájl az alapértelmezett szövegszerkesztőben (a {% prefspane Apps %}-ben van beállítva).
 
 ### Word Targets [word-targets]
 

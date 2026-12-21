@@ -44,14 +44,14 @@ Essas opções correspondem às configurações `tex.tags` e `tex.tagSide` do Ma
 
 ## Pacotes adicionais [additional-packages]
 
-MathJax v3 é modular. Marcado sempre ativa os pacotes principais do TeX/AMS, e você pode opcionalmente ativar pacotes extras em {% prefspane Style %}:
+MathJax v3 é modular. Marked sempre ativa os pacotes principais do TeX/AMS, e você pode opcionalmente ativar pacotes extras em {% prefspane Style %}:
 
 - **Física** (`physics`) – notação física e conveniências.
 - **Química** (`mhchem`) – equações químicas.
 - **Bra–ket** (`braket`) – Notação Dirac bra–ket.
 - **Símbolos em negrito** (`boldsymbol`) – símbolos matemáticos em negrito.
 
-Clique em **Pacotes Adicionais…** para abrir uma pequena lista de verificação onde você pode ativar ou desativar esses pacotes. As alterações entrarão em vigor na próxima vez que Marcado renderizar matemática na visualização.
+Clique em **Pacotes Adicionais…** para abrir uma pequena lista de verificação onde você pode ativar ou desativar esses pacotes. As alterações entrarão em vigor na próxima vez que Marked renderizar matemática na visualização.
 
 ## Configuração avançada do MathJax [mathjax-advanced-configuration]
 

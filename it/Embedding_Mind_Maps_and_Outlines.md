@@ -27,7 +27,7 @@ I file delle mappe mentali di FreeMind utilizzano l'estensione `.mm` e memorizza
 
 ### OPML (.opml) [opml-opml]
 
-OPML (Outline Processor Markup Language) è un formato XML per profili gerarchici, ampiamente utilizzato da delineatori e lettori di feed. iThoughts e altre app possono esportare in OPML. Le conversioni contrassegnate includevano file OPML in diagrammi della mappa mentale della sirena.
+OPML (Outline Processor Markup Language) è un formato XML per profili gerarchici, ampiamente utilizzato da delineatori e lettori di feed. iThoughts e altre app possono esportare in OPML. Marked converte i file OPML inclusi in diagrammi della mappa mentale della sirena.
 
 ### Bike (.bike) [bike-bike]
 

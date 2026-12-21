@@ -27,18 +27,18 @@ Ou com crases:
     algum código Java
     `````{.java}
 
-Marcado pode detectar especificações de linguagem Markdown Extra/Python Markdown (`{.lang}` após fechar a cerca) e Desconto (`lang` após a primeira cerca). O seguinte (formato de desconto) criaria o mesmo resultado acima (formato Python Markdown):
+Marked pode detectar especificações de linguagem Markdown Extra/Python Markdown (`{.lang}` após fechar a cerca) e Desconto (`lang` após a primeira cerca). O seguinte (formato de desconto) criaria o mesmo resultado acima (formato Python Markdown):
 
     `````java
     algum código Java
     `````
 
 
-Marcado também lida com blocos de código isolados recuados para que você possa usá-los em listas aninhadas.
+Marked também lida com blocos de código isolados recuados para que você possa usá-los em listas aninhadas.
 
 O realce de sintaxe integrado reconhecerá **256** especificadores de idioma (consulte [Idiomas suportados](#idiomas suportados) abaixo). Se não houver nenhum idioma especificado, ele será detectado automaticamente, portanto não será necessário para a visualização. A string de idioma fornecida será exibida no HTML final como uma classe na tag `<code>`.
 
-Veja a seção [Sintaxe Especial Marcada](Special_Syntax.html#includingcode) para aprender como incluir arquivos de código externo em seu documento.
+Veja a seção [Sintaxe Especial do Marked](Special_Syntax.html#includingcode) para aprender como incluir arquivos de código externo em seu documento.
 
 ## Destaque de sintaxe [syntax-highlighting]
 
@@ -62,7 +62,7 @@ O realce de sintaxe aparecerá na visualização e na impressão e exportação 
 
 ### Idiomas suportados [supported-languages]
 
-Marcado vem com **highlight.js 11.11.1**, incluindo todos os idiomas principais, além de gramáticas de terceiros da lista [idiomas suportados pelo highlight.js](https://highlightjs.readthedocs.io/en/latest/supported-languages.html). Especifique qualquer nome de idioma primário abaixo (ou um alias documentado como `js` para JavaScript) após a cerca de abertura.
+Marked vem com **highlight.js 11.11.1**, incluindo todos os idiomas principais, além de gramáticas de terceiros da lista [idiomas suportados pelo highlight.js](https://highlightjs.readthedocs.io/en/latest/supported-languages.html). Especifique qualquer nome de idioma primário abaixo (ou um alias documentado como `js` para JavaScript) após a cerca de abertura.
 
 Duas linguagens listadas no site destaque.js não estão incluídas no pacote do Marked: **Pine Script** (pacote upstream indisponível) e **Supercollider** (incompatível com destaque.js 11).
 
@@ -158,7 +158,7 @@ base16-3024, base16-apatia, base16-aprendiz, base16-cinzas, base16-atelier-caver
 
 ## Quebras de linha do GitHub [github-line-breaks]
 
-Marcado pode preservar quebras de linha em seus parágrafos. Basta selecionar {% prefspane Processor %} e marcar a caixa para manter as quebras de linha nos parágrafos.
+Marked pode preservar quebras de linha em seus parágrafos. Basta selecionar {% prefspane Processor %} e marcar a caixa para manter as quebras de linha nos parágrafos.
 
 ## Caixas de seleção do GitHub [github-checkboxes]
 

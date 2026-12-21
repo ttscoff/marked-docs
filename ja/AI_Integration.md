@@ -50,4 +50,4 @@ open "x-marked-3://defaults?syntaxHighlight=0&refresh=0"
 
 ## 関連項目 [related]
 
-[エージェントティックコーディングによるマークの使用](Using_Marked_with_Agentic_Coding.html) では、エージェントが計画やメモを書いているあいだ、そのフォルダを Marked で監視する方法を説明しています。[コマンドラインユーティリティ](Command_Line_Utility.html) は、エージェントを使わず、シェルから同じ種類の操作を行います。
+[エージェントティックコーディングによる Marked の使用](Using_Marked_with_Agentic_Coding.html) では、エージェントが計画やメモを書いているあいだ、そのフォルダを Marked で監視する方法を説明しています。[コマンドラインユーティリティ](Command_Line_Utility.html) は、エージェントを使わず、シェルから同じ種類の操作を行います。

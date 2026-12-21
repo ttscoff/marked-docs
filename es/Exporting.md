@@ -231,7 +231,7 @@ Los perfiles de exportación le permiten guardar y cambiar rápidamente entre di
 
 ### Uso de perfiles de exportación [using-export-profiles]
 
-Cuando inicia Marcado por primera vez, se crea automáticamente un perfil "Predeterminado" con su configuración de exportación actual. Puede ver y seleccionar perfiles en los cuadros de diálogo de exportación (Exportar PDF, Guardar HTML, etc.) usando el menú emergente de perfil en la parte superior del cuadro de diálogo.
+Cuando inicia Marked por primera vez, se crea automáticamente un perfil "Predeterminado" con su configuración de exportación actual. Puede ver y seleccionar perfiles en los cuadros de diálogo de exportación (Exportar PDF, Guardar HTML, etc.) usando el menú emergente de perfil en la parte superior del cuadro de diálogo.
 
 **Creando un nuevo perfil:**
 
@@ -280,7 +280,7 @@ Los perfiles funcionan en todos los tipos de exportación: Markdown, HTML, PDF c
 
 Los perfiles se almacenan en su carpeta de soporte de aplicaciones en:
 
-    ~/Biblioteca/Soporte de aplicaciones/Marcado/ExportProfiles.plist
+    ~/Library/Application Support/Marked/ExportProfiles.plist
 
 Esto significa que sus perfiles persisten incluso si restablece las preferencias de la aplicación y sobreviven a las actualizaciones de la aplicación. Puede hacer una copia de seguridad de este archivo para conservar sus perfiles en todas las instalaciones.
 

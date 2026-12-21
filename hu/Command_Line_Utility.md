@@ -47,7 +47,7 @@ Megnyílik a Streaming Előnézet ablak, és valós időben jeleníti meg a tart
 
 ### Fájlműveletek [file-operations]
 
-**`mk [file]`** — Nyissa meg a Markdown fájlt a Megjelölt területen
+**`mk [file]`** — Nyissa meg a Markdown fájlt a Marked területen
 
 **`mk [file] --raise`** — Nyissa meg a fájlt, és emelje az ablakot a többi fölé
 
@@ -67,7 +67,7 @@ Megnyílik a Streaming Előnézet ablak, és valós időben jeleníti meg a tart
 
 ### Beállítások [preferences]
 
-**`mk --pref`** — Megjelölt beállítások megnyitása (Általános oldal)
+**`mk --pref`** — Marked beállítások megnyitása (Általános oldal)
 
 **`mk --pref Advanced`** — Nyissa meg a beállításokat egy adott oldalhoz
 
@@ -81,7 +81,7 @@ mk --defaults syntaxHighlight=1 includeMathJax=0 processor=multimarkdown
 
 **`mk --style NAME`** — Előnézeti stílus beállítása a nyitott ablakokhoz
 
-**`mk --add-style FILE`** — Adjon hozzá egy CSS-fájlt egyéni stílusként a Megjelölthez
+**`mk --add-style FILE`** — Adjon hozzá egy CSS-fájlt egyéni stílusként a Markedhez
 
 ```bash
 mk --add-style ~/Styles/custom.css
@@ -102,7 +102,7 @@ mk --dojs "alert('Hello')" all
 
 ### Tartalom kinyerése és importálása [content-extraction-and-import]
 
-**`mk --extract URL`** – Tartalom kinyerése az URL-ből, és megnyitása a Megjelöltben
+**`mk --extract URL`** – Tartalom kinyerése az URL-ből, és megnyitása a Markedben
 
 ```bash
 mk --extract https://example.com/article

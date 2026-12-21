@@ -5,7 +5,7 @@
 # Do NOT change page file: keys (English basenames) or build settings below.
 #
 ---
-Title: Ayuda marcada
+Title: Ayuda de Marked
 CSS: marked.min.css
 Version: '46'
 Logo: MarkedIcon.png
@@ -24,10 +24,10 @@ Dependencies:
 - tipuesearch
 MDIndex: Overview
 MetaDescriptions:
-  Search: Buscar documentación de ayuda marcada por palabra clave o tema.
-  Ask: Haga preguntas sobre las funciones marcadas con el asistente de ayuda integrado.
+  Search: Buscar documentación de ayuda de Marked por palabra clave o tema.
+  Ask: Haga preguntas sobre las funciones de Marked con el asistente de ayuda integrado.
   Changelog: Notas de la versión e historial de versiones de Marked.
-  Contents: Índice alfabético completo de palabras clave de temas de ayuda marcados.
+  Contents: Índice alfabético completo de palabras clave de temas de ayuda de Marked.
 CDN: ''
 Sections:
 - title: Empezando
@@ -58,7 +58,7 @@ Sections:
     wiki_keywords: []
   - title: Abrir archivos
     file: Opening_Files
-    description: Marcado te da opciones. Consulte Vista previa de Live Markdown en Mac para ver la bóveda, obtener una vista previa de la transmisión y guías específicas del editor.
+    description: Marked te da opciones. Consulte Vista previa de Live Markdown en Mac para ver la bóveda, obtener una vista previa de la transmisión y guías específicas del editor.
     keywords:
     - abierto
     - archivos
@@ -168,7 +168,7 @@ Sections:
   - title: Vista previa
     sidebar_title: Vista previa de apariencia
     file: Previewing
-    description: Personalice la apariencia de la vista previa de Marcado con estilos, tipografía y configuraciones de ventana integrados y personalizados.
+    description: Personalice la apariencia de la vista previa de Marked con estilos, tipografía y configuraciones de ventana integrados y personalizados.
     keywords:
     - avance
     - vivir
@@ -205,7 +205,7 @@ Sections:
 - title: Comparaciones y preguntas frecuentes
   folder: Comparaciones_Preguntas frecuentes
   pages:
-  - title: Vista previa marcada vs obsidiana
+  - title: Vista previa de Marked vs Obsidian
     file: Marked_vs_Obsidian_Preview
     description: Obsidian incluye una vista previa de Markdown incorporada. Marked 3 es una aplicación de publicación y vista previa dedicada que funciona con Obsidian y muchos otros editores. Esta página...
     keywords:
@@ -215,7 +215,7 @@ Sections:
     - vs
     wiki_keywords:
     - vista previa de obsidiana
-    - marcado vs obsidiana
+    - Marked vs Obsidian
   - title: Preguntas frecuentes sobre la vista previa de Markdown
     file: Markdown_Preview_FAQ
     description: Respuestas a preguntas comunes sobre el uso de Marked para vista previa, exportación, editores y flujos de trabajo de Markdown en Mac.
@@ -474,7 +474,7 @@ Sections:
   - title: Soporte RTF y RTFD
     sidebar_title: RTF/RTFD
     file: RTF_Support
-    description: Marked puede abrir documentos en formato de texto enriquecido (.rtf) y RTFD (.rtfd) directamente. Arrastre un archivo a Marcado o use el menú Archivo, Abrir... (O). El documento se convierte...
+    description: Marked puede abrir documentos en formato de texto enriquecido (.rtf) y RTFD (.rtfd) directamente. Arrastre un archivo a Marked o use el menú Archivo, Abrir... (O). El documento se convierte...
     keywords:
     - rtf
     - rtfd
@@ -487,7 +487,7 @@ Sections:
   - title: Importación y exportación de PDF
     sidebar_title: PDF
     file: PDF_Support
-    description: Marked puede abrir documentos PDF (.pdf) directamente. Arrastre un archivo a Marcado o use el menú Archivo, Abrir... (O). El documento se convierte a Markdown para obtener una vista previa y...
+    description: Marked puede abrir documentos PDF (.pdf) directamente. Arrastre un archivo a Marked o use el menú Archivo, Abrir... (O). El documento se convierte a Markdown para obtener una vista previa y...
     keywords:
     - pdf
     - importar
@@ -520,7 +520,7 @@ Sections:
     wiki_keywords: [validate links, validate urls]
   - title: Comentarios y anotaciones
     file: Comments_and_Annotations
-    description: 'Marked tiene un manejo especial para comentarios y anotaciones. Marcado reconoce los comentarios provenientes de: Todas las anotaciones se muestran en una barra lateral y se ocultan en...'
+    description: 'Marked tiene un manejo especial para comentarios y anotaciones. Marked reconoce los comentarios provenientes de: Todas las anotaciones se muestran en una barra lateral y se ocultan en...'
     keywords:
     - comentarios
     - anotaciones
@@ -542,7 +542,7 @@ Sections:
     - código
     - destacar
     wiki_keywords: [github tasks, github checkboxes, hard line breaks, syntax highlighting]
-  - title: Uso de marcado con codificación agente
+  - title: Uso de Marked con codificación agente
     file: Using_Marked_with_Agentic_Coding
     description: 'Marked es un excelente compañero para los flujos de trabajo modernos de \"codificación agente\" donde las herramientas de inteligencia artificial generan planes, refactorizan el código y siguen actualizando la documentación mientras trabaja. ...'
     keywords:
@@ -560,7 +560,7 @@ Sections:
   pages:
   - title: Oso
     file: Bear
-    description: En Bear, elija Vista previa en Marcado en el menú Ver (el texto puede variar ligeramente según la versión de Bear). Marked recibe un TextBundle, por lo que las imágenes y recursos incrustados...
+    description: En Bear, elija Vista previa en Marked en el menú Ver (el texto puede variar ligeramente según la versión de Bear). Marked recibe un TextBundle, por lo que las imágenes y recursos incrustados...
     keywords:
     - oso
     - notas de oso
@@ -588,7 +588,7 @@ Sections:
     wiki_keywords: [curio]
   - title: DEVONpensar
     file: DEVONthink
-    description: Utilice este script en DEVONthink para enviar la selección actual a Marcado. Comprueba que hayas seleccionado algo, confirma que es Markdown y luego lo abre usando...
+    description: Utilice este script en DEVONthink para enviar la selección actual a Marked. Comprueba que hayas seleccionado algo, confirma que es Markdown y luego lo abre usando...
     keywords:
     - devonpensar
     - AppleScript
@@ -617,7 +617,7 @@ Sections:
     - finis
   - title: Vigilancia de carpetas
     file: Folder_Watching
-    description: Coloque una carpeta de notas de texto sin formato en Marked. Marcado abre una ventana de vista previa que siempre rastrea el archivo elegible editado más recientemente dentro de esa carpeta...
+    description: Coloque una carpeta de notas de texto sin formato en Marked. Marked abre una ventana de vista previa que siempre rastrea el archivo elegible editado más recientemente dentro de esa carpeta...
     keywords:
     - carpeta
     - nvalt
@@ -634,14 +634,14 @@ Sections:
     - fuente
     - guión
     wiki_keywords: [highland, fountain, screenplay]
-  - title: marca de gancho
+  - title: Hookmark
     file: Hookmark
     description: 'Marked puede resolver enlaces hook:// para imágenes y otros recursos en un archivo cuando la integración de Hookmark está habilitada.'
     keywords:
-    - marca de gancho
+    - hookmark
     - gancho
     - URL de gancho
-    - gancho://
+    - hook://
     wiki_keywords: [hookmark, hookmark image urls]
   - title: yo un escritor
     file: iA_Writer
@@ -677,14 +677,14 @@ Sections:
     - microsoft word
   - title: Nodo mental
     file: MindNode
-    description: Arrastre un documento [MindNode][mn] a Marcado (o utilice el comando Abrir en Marcado/vista previa de MindNode, según la versión de MindNode). Marcado trata el archivo como...
+    description: Arrastre un documento [MindNode][mn] a Marked (o utilice el comando Abrir en Marked/vista previa de MindNode, según la versión de MindNode). Marked trata el archivo como...
     keywords:
     - nodo mental
     - mapa mental
     wiki_keywords: [mindnode]
   - title: Compositor MultiMarkdown
     file: MultiMarkdown_Composer
-    description: Abra las preferencias de Vista previa de Composer y elija Marcado como aplicación de vista previa, o presione Opc-Cmd-P Abrir en Marcado desde el documento activo siempre que...
+    description: Abra las preferencias de Vista previa de Composer y elija Marked como aplicación de vista previa, o presione Opc-Cmd-P Abrir en Marked desde el documento activo siempre que...
     keywords:
     - compositor
     - compositor multimarkdown
@@ -704,7 +704,7 @@ Sections:
     - nvalt
   - title: nvUltra
     file: nvUltra
-    description: En el Navegador de carpetas de nvUltra (o dondequiera que busque notas), haga clic y haga clic en los archivos para abrir el menú contextual y elija Vista previa de archivos en Marcados.
+    description: En el Navegador de carpetas de nvUltra (o dondequiera que busque notas), haga clic y haga clic en los archivos para abrir el menú contextual y elija Vista previa de archivos en Marked.
     keywords:
     - nvultra
     - nv ultra
@@ -723,7 +723,7 @@ Sections:
     wiki_keywords: [obsidian vault, obsidian plugin]
   - title: OmniOutliner y OPML
     file: OmniOutliner_and_OPML
-    description: Cualquier exportación de esquema OPML [OmniOutliner][oo] se puede arrastrar a Marked al igual que Markdown. Marcado convierte el esquema en títulos Markdown legibles y...
+    description: Cualquier exportación de esquema OPML [OmniOutliner][oo] se puede arrastrar a Marked al igual que Markdown. Marked convierte el esquema en títulos Markdown legibles y...
     keywords:
     - opml
     - omnioutliner
@@ -733,13 +733,13 @@ Sections:
   - title: Soporte de Escribano 3
     sidebar_title: Escribano 3
     file: Scrivener_Support
-    description: Utilice sus dos herramientas de escritura favoritas juntas. Arrastre un proyecto de Scrivener (.scriv) a Marcado y se compilará y obtendrá una vista previa. Si eliges la opción de...
+    description: Utilice sus dos herramientas de escritura favoritas juntas. Arrastre un proyecto de Scrivener (.scriv) a Marked y se compilará y obtendrá una vista previa. Si eliges la opción de...
     keywords:
     - amanuense
     wiki_keywords: [scrivener]
   - title: El Archivo
     file: The_Archive
-    description: 'Actualizaciones marcadas a medida que escribe en The Archive, siguiendo el mismo contrato de portapapeles mkStreamingPreview que otras aplicaciones integradas; consulte Detalles técnicos...'
+    description: 'Marked se actualiza a medida que escribe en The Archive, siguiendo el mismo contrato de portapapeles mkStreamingPreview que otras aplicaciones integradas; consulte Detalles técnicos...'
     keywords:
     - el archivo
     - archivo
@@ -768,7 +768,7 @@ Sections:
     - tree outliner
   - title: Ulises
     file: Ulysses
-    description: Después de la primera configuración, Cmd-6 seguido de Retorno suele ser suficiente para actualizar la vista previa marcada de la hoja activa (o las hojas que seleccionó).
+    description: Después de la primera configuración, Cmd-6 seguido de Retorno suele ser suficiente para actualizar la vista previa de Marked de la hoja activa (o las hojas que seleccionó).
     keywords:
     - Ulises
     - exportar
@@ -783,7 +783,7 @@ Sections:
     wiki_keywords: [vim]
   - title: Código VS
     file: VS_Code
-    description: 'La extensión [Abrir en marcado][ext] (Visual Studio Marketplace) agrega una acción Abrir en marcado: botón de título del editor, Shift-Cmd-M, menús contextuales en el editor...'
+    description: 'La extensión [Abrir en Marked][ext] (Visual Studio Marketplace) agrega una acción Abrir en Marked: botón de título del editor, Shift-Cmd-M, menús contextuales en el editor...'
     keywords:
     - código vs
     - código de estudio visual
@@ -930,7 +930,7 @@ Sections:
     - limitaciones de la zona de pruebas
   - title: Configuración por documento
     file: Per-Document_Settings
-    description: Marcado permitirá que ciertos atributos de un documento se establezcan en formato de metadatos MultiMarkdown (detallado a continuación). Puede utilizarlos para definir características...
+    description: Marked permitirá que ciertos atributos de un documento se establezcan en formato de metadatos MultiMarkdown (detallado a continuación). Puede utilizarlos para definir características...
     keywords:
     - procesador
     - estilo
@@ -940,7 +940,7 @@ Sections:
     - estilo por archivo
     - configuración por documento
     - configuración por archivo
-  - title: Sintaxis especial marcada
+  - title: Sintaxis especial de Marked
     file: Special_Syntax
     description: 'Marked admite llamadas con la sintaxis utilizada por Obsidian y Bear, que es una cita en bloque con formato especial: La \"NOTA\" en [!NOTE] no distingue entre mayúsculas y minúsculas....'
     keywords:
@@ -1020,7 +1020,7 @@ Sections:
     - caparazón
     - guion
     - automatización
-    - marcado
+    - mkmarked
     wiki_keywords: [marked cli, mk, command line utility]
   - title: Integración con IA
     file: AI_Integration
@@ -1063,7 +1063,7 @@ Sections:
     wiki_keywords: []
   - title: Documentos de la API de JavaScript
     external: true
-    description: Documentación externa para la API de JavaScript marcada utilizada por scripts de vista previa personalizados y automatización.
+    description: Documentación externa para la API de JavaScript de Marked utilizada por scripts de vista previa personalizados y automatización.
     url: "/help/jsapi/"
     wiki_keywords: [javascript api]
 - title: Ajustes
@@ -1071,7 +1071,7 @@ Sections:
   pages:
   - title: 'Configuración: General'
     file: Settings_General
-    description: Preferencias generales marcadas para nuevos documentos, actualizaciones, marcadores y comportamiento predeterminado de las ventanas.
+    description: Preferencias generales de Marked para nuevos documentos, actualizaciones, marcadores y comportamiento predeterminado de las ventanas.
     keywords:
     - general
     - ajustes

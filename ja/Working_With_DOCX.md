@@ -6,7 +6,7 @@ Marked は、Microsoft Word ファイルの操作を広範にサポートして�
 
 ## DOCX ファイルを開く [opening-docx-files]
 
-マークは DOCX ファイルを読み取り、クリーンなファイルに変換できます
+Marked は DOCX ファイルを読み取り、クリーンなファイルに変換できます
 マークダウン。見出しやリストなどの有効なスタイル要素は、
 同等のマークダウンに変換されます。
 
@@ -45,10 +45,10 @@ CriticMarkup と `<mark>` タグに変換されます
 
 `~/Library/Application Support/Marked/Custom Word Styles/` にテンプレートとstyles.xml ファイルを含めることで、独自のエクスポート スタイルを追加できます。これらを作成するには:
 
-1. マーク付きで生成された DOCX ファイルを Word で開きます
+1. Marked で生成された DOCX ファイルを Word で開きます
 2. スタイルエディターで各要素のスタイルを編集し、それぞれの「テンプレートに追加」を選択します。
 3. DOCX ファイルを保存します。
-4. 上部バーの [**デザイン**] に移動し、左側の [*テンプレート*] ドロップダウンから [**現在のテンプレートを保存**] をクリックしてテンプレートを生成します。 「マークされたスタイル」メニューに表示する名前を付けて、`~/Library/Application Support/Marked/Custom Word Styles/STYLENAME.thmx` に保存します。ここで、`STYLENAME` はスタイルの名前です。
+4. 上部バーの [**デザイン**] に移動し、左側の [*テンプレート*] ドロップダウンから [**現在のテンプレートを保存**] をクリックしてテンプレートを生成します。 「Marked のスタイル」メニューに表示する名前を付けて、`~/Library/Application Support/Marked/Custom Word Styles/STYLENAME.thmx` に保存します。ここで、`STYLENAME` はスタイルの名前です。
 5. Finder に移動し、Word から保存した DOCX ファイルを見つけます。それを複製し、コピーの名前を `FILENAME.zip` に変更し、ダブルクリックして解凍します。
 6. 解凍された文書に、styles.xml ファイルを含む「word」フォルダーが表示されます。そのstyles.xmlファイルを上記と同じフォルダーにコピーし、`STYLENAME.xml`という名前を付けます（`STYLENAME`はスタイルの名前です）。 `.thmx` と `.xml` ファイルは、同じベース名を持つ必要があります (拡張子が異なるだけです)。
 

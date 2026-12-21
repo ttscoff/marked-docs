@@ -22,7 +22,7 @@ Il pannello dei filtri elenca le sezioni del raccoglitore del tuo progetto (Bozz
 
 - Seleziona o deseleziona qualsiasi **documento di testo** per includerlo o escluderlo dall'anteprima.
 - Fare clic sulla riga di una **cartella** per selezionare o deselezionare tutti i suoi discendenti. Un trattino nella casella di controllo indica che sono selezionati solo alcuni discendenti.
-- Le righe con **Includi in compilazione** disattivate in Scrivener appaiono in grigio, ma puoi comunque selezionarle per visualizzarne l'anteprima in Contrassegnato.
+- Le righe con **Includi in compilazione** disattivate in Scrivener appaiono in grigio, ma puoi comunque selezionarle per visualizzarne l'anteprima in Marked.
 - **Immagini, PDF e altri elementi del raccoglitore non di testo** vengono visualizzati nell'elenco ma non possono essere selezionati.
 - I file **RTF mancanti** vengono ancora visualizzati; se aggiungi contenuto in Scrivener mentre Marked è aperto, l'anteprima si aggiorna al salvataggio come qualsiasi altra modifica di Scrivener.
 

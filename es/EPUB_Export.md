@@ -34,7 +34,7 @@ Marked guarda el estilo, los colores, la fuente y las imágenes con ese document
 
 ## Estilo con temas integrados [styling-with-built-in-themes]
 
-El **estilo de vista previa** seleccionado para su documento determina la apariencia del EPUB. Todos los temas marcados integrados (Swiss, GitHub, Manuscript y el resto) se pueden aplicar a la exportación a EPUB.
+El **estilo de vista previa** seleccionado para su documento determina la apariencia del EPUB. Todos los temas de Marked integrados (Swiss, GitHub, Manuscript y el resto) se pueden aplicar a la exportación a EPUB.
 
 1. Elija un estilo en el menú de estilo de la ventana Vista previa (o establezca un valor predeterminado en {% prefspane Style %}).
 2. Revise la tipografía, los títulos, los bloques de código y las imágenes en la vista previa en vivo.
@@ -50,7 +50,7 @@ I> Los lectores de EPUB ignoran algunos CSS exclusivos de la web (posicionamient
 
 * Agregue archivos CSS en {% prefspane Style %} o el [Administrador de estilos](Custom_Styles.html).
 * Seleccione el tema personalizado antes de exportar.
-* Marcado incorpora su hoja de estilo en el EPUB exportado.
+* Marked incorpora su hoja de estilo en el EPUB exportado.
 
 Consejos para CSS personalizado compatible con EPUB:
 
@@ -79,7 +79,7 @@ cover image: path/to/image.jpg
 
 ## Libros de varios archivos [multi-file-books]
 
-Para trabajos largos, compile capítulos con [Documentos de archivos múltiples](Multi-File_Documents.html) --- archivos de índice, exportaciones de Scrivener, Leanpub `Book.txt` o índices estilo GitBook. Marcado observa archivos incluidos, obtiene una vista previa del libro completo y exporta un EPUB desde el HTML compilado.
+Para trabajos largos, compile capítulos con [Documentos de archivos múltiples](Multi-File_Documents.html) --- archivos de índice, exportaciones de Scrivener, Leanpub `Book.txt` o índices estilo GitBook. Marked observa archivos incluidos, obtiene una vista previa del libro completo y exporta un EPUB desde el HTML compilado.
 
 Los títulos del documento compilado se convierten en el EPUB [tabla de contenido](Document_Navigation.html) para la navegación en Apple Books y otros lectores.
 
@@ -93,7 +93,7 @@ Arrastre un `.epub` exportado a la aplicación Libros o agréguelo a través de 
 
 ### Publicación directa de Kindle (KDP) [kindle-direct-publishing-kdp]
 
-EPUB es un formato de carga aceptado para [Kindle Direct Publishing](https://kdp.amazon.com/). Exporte desde Marcado y cargue el archivo `.epub`; Amazon lo convierte para entrega Kindle. KDP también acepta [DOCX](Working_With_DOCX.html). Consulte los [formatos de libros electrónicos admitidos] (https://kdp.amazon.com/en_US/help/topic/G200634390) de Amazon para conocer los requisitos actuales.
+EPUB es un formato de carga aceptado para [Kindle Direct Publishing](https://kdp.amazon.com/). Exporte desde Marked y cargue el archivo `.epub`; Amazon lo convierte para entrega Kindle. KDP también acepta [DOCX](Working_With_DOCX.html). Consulte los [formatos de libros electrónicos admitidos] (https://kdp.amazon.com/en_US/help/topic/G200634390) de Amazon para conocer los requisitos actuales.
 
 **No se requiere MOBI** para nuevos títulos de KDP. Marked no exporta MOBI.
 

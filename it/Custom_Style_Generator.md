@@ -89,7 +89,7 @@ I colori delle singole intestazioni (H1–H6) possono essere impostati separatam
 
 ### Modalità oscura [dark-mode]
 
-Attiva la **Modalità oscura** per visualizzare in anteprima e configurare i colori della modalità oscura. Se abilitato, vedrai controlli colore separati per le varianti della modalità oscura. Gli stili della modalità oscura si applicano quando `.inverted` è impostato sull'elemento del corpo in Contrassegnato.
+Attiva la **Modalità oscura** per visualizzare in anteprima e configurare i colori della modalità oscura. Se abilitato, vedrai controlli colore separati per le varianti della modalità oscura. Gli stili della modalità oscura si applicano quando `.inverted` è impostato sull'elemento del corpo in Marked.
 
 Utilizza **Genera colori** per creare automaticamente una tavolozza in modalità scura basata sui colori della modalità luce.
 
@@ -218,13 +218,13 @@ Fai clic su **Visualizza CSS** per vedere il CSS completo generato in un popover
 
 Fai clic su **Salva CSS** per scaricare il tuo stile come file CSS. Ti verrà richiesto di inserire i metadati (titolo, autore, descrizione) prima del download.
 
-### Aggiungi a contrassegnato [add-to-marked]
+### Aggiungi a Marked [add-to-marked]
 
 Fai clic su **Aggiungi a Marked** per aggiungere direttamente lo stile all'installazione Marked. Ciò richiede che Marked sia in esecuzione e si aprirà una finestra di dialogo per confermare il nome dello stile e le informazioni sull'autore.
 
 ### Condividi stile [share-style]
 
-Fai clic su **Condividi stile** per pubblicare il tuo stile nella [Galleria stili contrassegnati](https://markedapp.com/styles) affinché altri possano utilizzarlo. Dovrai fornire:
+Fai clic su **Condividi stile** per pubblicare il tuo stile nella [Galleria stili di Marked](https://markedapp.com/styles) affinché altri possano utilizzarlo. Dovrai fornire:
 
 - Titolo di stile
 - Il tuo nome

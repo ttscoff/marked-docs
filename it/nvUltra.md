@@ -4,13 +4,13 @@
 
 [nvUltra] [nvu] indicizza i taccuini di testo normale sul disco e può consegnare le note selezionate a Marked con una scorciatoia incorporata.
 
-## Anteprima dei file in Contrassegnato [preview-files-in-marked]
+## Anteprima dei file in Marked [preview-files-in-marked]
 
-Nel **Navigatore cartelle** di nvUltra (o ovunque si sfoglino le note), **fare clic tenendo premuto il tasto Control** sui file per aprire il menu contestuale e scegliere **Anteprima file in Contrassegnati**.
+Nel **Navigatore cartelle** di nvUltra (o ovunque si sfoglino le note), **fare clic tenendo premuto il tasto Control** sui file per aprire il menu contestuale e scegliere **Anteprima file in Marked**.
 
 ![][nvultramenu]
 
-Marked apre le normali anteprime supportate da file in modo che il tuo MultiMarkdown venga visualizzato con stili, segnalibri, attivatori della minimappa e opzioni di esportazione contrassegnati. Usalo quando vuoi passare direttamente da nvUltra senza trascinare i file sul Dock.
+Marked apre le normali anteprime supportate da file in modo che il tuo MultiMarkdown venga visualizzato con stili, segnalibri, attivatori della minimappa e opzioni di esportazione di Marked. Usalo quando vuoi passare direttamente da nvUltra senza trascinare i file sul Dock.
 
 ## Anteprima in streaming [streaming-preview]
 

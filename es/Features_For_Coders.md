@@ -38,7 +38,7 @@ Marked también maneja bloques de código delimitados con sangría para que pued
 
 El resaltado de sintaxis integrado reconocerá **256** especificadores de idioma (consulte [Idiomas admitidos](#idiomas admitidos) a continuación). Si no se especifica ningún idioma, lo detectará automáticamente, por lo que no es necesario para la vista previa. La cadena de idioma proporcionada se generará en el html final como una clase en la etiqueta `<code>`.
 
-Consulte la sección sobre [Sintaxis especial marcada](Special_Syntax.html#includingcode) para aprender cómo incluir archivos de código externo en su documento.
+Consulte la sección sobre [Sintaxis especial de Marked](Special_Syntax.html#includingcode) para aprender cómo incluir archivos de código externo en su documento.
 
 ## Resaltado de sintaxis [syntax-highlighting]
 
@@ -158,7 +158,7 @@ base16-3024, base16-apatía, base16-aprendiz, base16-cenizas, base16-atelier-cue
 
 ## Saltos de línea de GitHub [github-line-breaks]
 
-Marcado puede conservar los saltos de línea en sus párrafos. Simplemente seleccione {% prefspane Processor %} y marque la casilla para conservar los saltos de línea en los párrafos.
+Marked puede conservar los saltos de línea en sus párrafos. Simplemente seleccione {% prefspane Processor %} y marque la casilla para conservar los saltos de línea en los párrafos.
 
 ## Casillas de verificación de GitHub [github-checkboxes]
 

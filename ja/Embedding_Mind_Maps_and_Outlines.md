@@ -27,7 +27,7 @@ FreeMind マインド マップ ファイルは、`.mm` 拡張子を使用し、
 
 ### OPML (.opml) [opml-opml]
 
-OPML (Outline Processor Markup Language) は、アウトライナーやフィード リーダーで広く使用されている階層アウトラインの XML 形式です。 iThoughts およびその他のアプリは OPML にエクスポートできます。マークすると、含まれている OPML ファイルが Mermaid マインド マップ図に変換されます。
+OPML (Outline Processor Markup Language) は、アウトライナーやフィード リーダーで広く使用されている階層アウトラインの XML 形式です。 iThoughts およびその他のアプリは OPML にエクスポートできます。Marked は、含まれている OPML ファイルを Mermaid マインド マップ図に変換します。
 
 ### バイク (.bike) [bike-bike]
 
@@ -39,7 +39,7 @@ OPML (Outline Processor Markup Language) は、アウトライナーやフィー
 
 ## 地図を人魚図として埋め込む [embed-maps-as-mermaid-diagrams]
 
-**有効** (デフォルト) の場合、マークは含まれているマインド マップとアウトラインを [マーメイド](https://mermaid.js.org/) 図に変換します。
+**有効** (デフォルト) の場合、Marked は含まれているマインド マップとアウトラインを [マーメイド](https://mermaid.js.org/) 図に変換します。
 
 **iThoughts、FerventMind、MindManager、FreeMind、OPML、Bike** — 整ったツリー レイアウトを使用してマーメイド マインドマップ図としてレンダリングされます。 iThoughts および MindManager の場合、形状情報 (円形、長方形、六角形など) が利用可能な場合には保存されます。 FreeMind (`.mm`) と OPML は同じマインド マップ形式を使用します。 Bike (`.bike`) のアウトラインでは、含まれているファイル名 (拡張子を除く) がマインド マップのルート ノードとして使用されます。ノード ラベルはプレーン テキストです (リンクはリンク テキストになり、タスクは ☐ / ☑ プレフィックスとして表示されます)。 Mermaid は、すべての Markdown プレビューにデフォルトで含まれています。
 

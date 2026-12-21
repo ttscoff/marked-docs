@@ -10,7 +10,7 @@
 #
 # See README.md in the content root for wiki_keywords rules.
 ---
-Title: Megjelölve Súgó
+Title: Marked Súgó
 CSS: marked.min.css
 Version: '46'
 Logo: MarkedIcon.png
@@ -29,10 +29,10 @@ Dependencies:
 - tipuesearch
 MDIndex: Overview
 MetaDescriptions:
-  Search: Keresés a megjelölt súgódokumentációban kulcsszó vagy téma szerint.
-  Ask: Tegyen fel kérdéseket a megjelölt szolgáltatásokkal kapcsolatban a beépített súgó segítségével.
+  Search: Keresés a Marked súgódokumentációban kulcsszó vagy téma szerint.
+  Ask: Tegyen fel kérdéseket a Marked szolgáltatásokkal kapcsolatban a beépített súgó segítségével.
   Changelog: A Marked kiadási megjegyzései és verzióelőzményei.
-  Contents: A megjelölt súgótémák teljes alfabetikus kulcsszómutatója.
+  Contents: A Marked súgótémák teljes alfabetikus kulcsszómutatója.
 CDN: ''
 Sections:
 - title: Kezdő lépések
@@ -63,7 +63,7 @@ Sections:
     wiki_keywords: []
   - title: Fájlok megnyitása
     file: Opening_Files
-    description: A Megjelölt opciókat kínál. Tekintse meg az Élő Markdown előnézet Mac rendszeren a Vault megtekintését, a streaming előnézetét és a szerkesztő-specifikus útmutatókat.
+    description: A Marked opciókat kínál. Tekintse meg az Élő Markdown előnézet Mac rendszeren a Vault megtekintését, a streaming előnézetét és a szerkesztő-specifikus útmutatókat.
     keywords:
     - nyitott
     - fájlokat
@@ -173,7 +173,7 @@ Sections:
   - title: Előnézet
     sidebar_title: Megjelenés előnézete
     file: Previewing
-    description: Testreszabhatja a megjelölt előnézeti megjelenést a beépített és egyéni stílusokkal, tipográfiával és ablakbeállításokkal.
+    description: Testreszabhatja a Marked előnézeti megjelenést a beépített és egyéni stílusokkal, tipográfiával és ablakbeállításokkal.
     keywords:
     - között
     - élő
@@ -220,7 +220,7 @@ Sections:
     - vs
     wiki_keywords:
     - obszidián előzetes
-    - jelölt vs obszidián
+    - Marked vs obszidián
   - title: Markdown előnézeti GYIK
     file: Markdown_Preview_FAQ
     description: Válaszok a Marked for Markdown előnézetével, exportálásával, szerkesztőivel és munkafolyamataival kapcsolatos gyakori kérdésekre Mac rendszeren.
@@ -372,7 +372,7 @@ Sections:
     - olvashatóság
   - title: Több fájlból álló dokumentumok
     file: Multi-File_Documents
-    description: A Megjelölve többféle szintaxist tesz lehetővé az egyik fájl másikba való beillesztéséhez. Külső fájlokat egyetlen előnézeti dokumentumba foglalhat a...
+    description: A Marked többféle szintaxist tesz lehetővé az egyik fájl másikba való beillesztéséhez. Külső fájlokat egyetlen előnézeti dokumentumba foglalhat a...
     keywords:
     - könyv
     - írás
@@ -393,7 +393,7 @@ Sections:
     wiki_keywords: []
   - title: Kulcsszókiemelés
     file: Keyword_Highlighting
-    description: Zavarba ejtő igeragozás és fontos kifejezések kiemelése. A Kulcsszavak kiemelése a Megjelölt funkcióban lehetővé teszi, hogy elkapja azokat a gyakori kifejezéseket, amelyeket esetleg szeretne...
+    description: Zavarba ejtő igeragozás és fontos kifejezések kiemelése. A Kulcsszavak kiemelése a Marked funkcióban lehetővé teszi, hogy elkapja azokat a gyakori kifejezéseket, amelyeket esetleg szeretne...
     keywords:
     - passzív
     - lógni
@@ -479,7 +479,7 @@ Sections:
   - title: RTF és RTFD támogatás
     sidebar_title: RTF / RTFD
     file: RTF_Support
-    description: A megjelölve közvetlenül megnyithatja a Rich Text formátumú (.rtf) és az RTFD (.rtfd) dokumentumokat. Húzzon egy fájlt a Megjelölt elemre, vagy használja a Fájl menü Megnyitás... (O) parancsát. A dokumentum konvertálva...
+    description: A Marked közvetlenül megnyithatja a Rich Text formátumú (.rtf) és az RTFD (.rtfd) dokumentumokat. Húzzon egy fájlt a Marked elemre, vagy használja a Fájl menü Megnyitás... (O) parancsát. A dokumentum konvertálva...
     keywords:
     - rtf
     - rtfd
@@ -492,7 +492,7 @@ Sections:
   - title: PDF importálás és exportálás
     sidebar_title: PDF
     file: PDF_Support
-    description: A megjelölt közvetlenül megnyithatja a PDF dokumentumokat (.pdf). Húzzon egy fájlt a Megjelölt elemre, vagy használja a Fájl menü Megnyitás... (O) parancsát. A dokumentumot Markdown formátumba konvertálja az előnézet és...
+    description: A Marked közvetlenül megnyithatja a PDF dokumentumokat (.pdf). Húzzon egy fájlt a Marked elemre, vagy használja a Fájl menü Megnyitás... (O) parancsát. A dokumentumot Markdown formátumba konvertálja az előnézet és...
     keywords:
     - pdf
     - import
@@ -525,7 +525,7 @@ Sections:
     wiki_keywords: [validate links, validate urls]
   - title: Megjegyzések és megjegyzések
     file: Comments_and_Annotations
-    description: 'A Marked speciálisan kezeli a megjegyzéseket és megjegyzéseket. A megjelölve felismeri a innen érkező megjegyzéseket: Minden kommentár megjelenik az oldalsávban, és elrejtve a...'
+    description: 'A Marked speciálisan kezeli a megjegyzéseket és megjegyzéseket. A Marked felismeri a innen érkező megjegyzéseket: Minden kommentár megjelenik az oldalsávban, és elrejtve a...'
     keywords:
     - megjegyzéseket
     - megjegyzések
@@ -547,7 +547,7 @@ Sections:
     - kód
     - kiemelni
     wiki_keywords: [github tasks, github checkboxes, hard line breaks, syntax highlighting]
-  - title: Ügynöki kódolással jelölt használata
+  - title: A Marked használata ügynöki kódolással
     file: Using_Marked_with_Agentic_Coding
     description: 'A Marked nagyszerű társ a modern \\"ágens kódolás\\" munkafolyamatokhoz, ahol az AI-eszközök terveket generálnak, kódot szerkesztenek, és munka közben folyamatosan frissítik a dokumentációt. ...'
     keywords:
@@ -602,7 +602,7 @@ Sections:
     wiki_keywords: [devonthink]
   - title: Dámajáték
     file: Drafts
-    description: Ha ez az opció be van kapcsolva, a Piszkozatok a Markdown funkciót a Marked értékre tolja a Marked exponált integráción keresztül a streaming előnézetekhez (ahelyett, hogy egy fájl megtekintésére hagyatkozna...
+    description: Ha ez az opció be van kapcsolva, a Piszkozatok a Markdownt a Markednek küldi a Marked exponált integráción keresztül a streaming előnézetekhez (ahelyett, hogy egy fájl megtekintésére hagyatkozna...
     keywords:
     - dámajáték
     - mozgékony teknősbéka
@@ -612,7 +612,7 @@ Sections:
     - piszkozatok streaminge
   - title: Mappafigyelés
     file: Folder_Watching
-    description: Dobjon egy egyszerű szöveges jegyzetek mappáját a Megjelölt oldalra. A Megjelölve megnyit egy előnézeti ablakot, amely mindig nyomon követi a legutóbb szerkesztett megfelelő fájlt a mappában...
+    description: Dobjon egy egyszerű szöveges jegyzetek mappáját a Marked oldalra. A Marked megnyit egy előnézeti ablakot, amely mindig nyomon követi a legutóbb szerkesztett megfelelő fájlt a mappában...
     keywords:
     - mappát
     - nvalt
@@ -672,21 +672,21 @@ Sections:
     - microsoft word
   - title: MindNode
     file: MindNode
-    description: Húzzon egy [MindNode][mn] dokumentumot a Marked-re (vagy használja a MindNode Megnyitás Markedben / előnézetben parancsát, a MindNode verziójától függően). A Megjelölve úgy kezeli a fájlt, mint...
+    description: Húzzon egy [MindNode][mn] dokumentumot a Marked-re (vagy használja a MindNode Megnyitás Markedben / előnézetben parancsát, a MindNode verziójától függően). A Marked úgy kezeli a fájlt, mint...
     keywords:
     - mindnode
     - gondolattérkép
     wiki_keywords: [mindnode]
   - title: MultiMarkdown zeneszerző
     file: MultiMarkdown_Composer
-    description: Nyissa meg a Composer előnézeti beállításait, és válassza a Megjelölve lehetőséget előnézeti alkalmazásként, vagy nyomja meg az Opt-Cmd-P Megnyitás a Markedben az aktív dokumentumban, amikor...
+    description: Nyissa meg a Composer előnézeti beállításait, és válassza a Marked lehetőséget előnézeti alkalmazásként, vagy nyomja meg az Opt-Cmd-P Megnyitás a Markedben az aktív dokumentumban, amikor...
     keywords:
     - zeneszerző
     - multimarkdown zeneszerző
     wiki_keywords: [multimarkdown composer]
   - title: nvUltra
     file: nvUltra
-    description: Az nvUltra Mappanavigátorában (vagy bárhol, ahol a jegyzeteket böngészi), a Control billentyűt lenyomva tartva kattintson a fájl(ok)ra a helyi menü megnyitásához, és válassza a Fájl(ok) előnézete lehetőséget a Megjelölt területen.
+    description: Az nvUltra Mappanavigátorában (vagy bárhol, ahol a jegyzeteket böngészi), a Control billentyűt lenyomva tartva kattintson a fájl(ok)ra a helyi menü megnyitásához, és válassza a Fájl(ok) előnézete lehetőséget a Marked területen.
     keywords:
     - nvultra
     - nv ultra
@@ -715,13 +715,13 @@ Sections:
   - title: Scrivener 3 támogatás
     sidebar_title: Scrivener 3
     file: Scrivener_Support
-    description: Használja együtt két kedvenc íróeszközét. Húzzon egy Scrivener projektet (.scriv) a Marked (Megjelölt) elemre, és a rendszer lefordítja és megtekinti az előnézetet. Ha azt a lehetőséget választja, hogy...
+    description: Használja együtt két kedvenc íróeszközét. Húzzon egy Scrivener projektet (.scriv) a Marked elemre, és a rendszer lefordítja és megtekinti az előnézetet. Ha azt a lehetőséget választja, hogy...
     keywords:
     - írnok
     wiki_keywords: [scrivener]
   - title: Az archívum
     file: The_Archive
-    description: 'Megjelölt frissítések gépelés közben az Archívumban, ugyanazt az mkStreamingPreview vágólapra vonatkozó szerződést követve, mint a többi integrált alkalmazás – lásd a Műszaki részleteket...'
+    description: 'A Marked frissül, miközben gépel az Archívumban, ugyanazt az mkStreamingPreview vágólapra vonatkozó szerződést követve, mint a többi integrált alkalmazás – lásd a Műszaki részleteket...'
     keywords:
     - az archívum
     - archívum
@@ -765,7 +765,7 @@ Sections:
     wiki_keywords: [vim]
   - title: VS kód
     file: VS_Code
-    description: 'A [Megnyitás megjelölt bővítményben][ext] (Visual Studio Marketplace) hozzáad egy Megnyitás megjelöltben műveletet: szerkesztő címgombja, Shift-Cmd-M, helyi menük a szerkesztőben...'
+    description: 'A [Megnyitás Marked bővítményben][ext] (Visual Studio Marketplace) hozzáad egy Megnyitás Markedben műveletet: szerkesztő címgombja, Shift-Cmd-M, helyi menük a szerkesztőben...'
     keywords:
     - vscode
     - vizuális stúdió kódja
@@ -779,7 +779,7 @@ Sections:
     wiki_keywords: [voodoopad]
   - title: Xcode játszóterek
     file: Xcode_Playgrounds
-    description: Nyisson meg egy Swift .playground csomagot a Markedben. Megjelölve olvassa el a contents.swift-et (és a kapcsolódó oldalakat többoldalas játszótereken), és elválasztja a Markdown megjegyzéseket a...
+    description: Nyisson meg egy Swift .playground csomagot a Markedben. A Marked beolvassa a contents.swift fájlt (és a kapcsolódó oldalakat többoldalas játszótereken), és elválasztja a Markdown megjegyzéseket a...
     keywords:
     - játszótér
     - gyors
@@ -912,7 +912,7 @@ Sections:
     - sandbox korlátozások
   - title: Dokumentumonkénti beállítások
     file: Per-Document_Settings
-    description: A Megjelölve lehetővé teszi egy dokumentum bizonyos attribútumainak MultiMarkdown metaadat formátumban történő beállítását (részletek lent). Ezek segítségével meghatározhatja a jellemzőket...
+    description: A Marked lehetővé teszi egy dokumentum bizonyos attribútumainak MultiMarkdown metaadat formátumban történő beállítását (részletek lent). Ezek segítségével meghatározhatja a jellemzőket...
     keywords:
     - processzor
     - stílus
@@ -922,7 +922,7 @@ Sections:
     - fájlonkénti stílus
     - dokumentumonkénti beállítás
     - fájlonkénti beállítások
-  - title: Megjelölve speciális szintaxis
+  - title: Marked speciális szintaxis
     file: Special_Syntax
     description: 'A Marked támogatja az Obsidian és Bear által használt szintaxisú kiemeléseket, amely egy speciálisan formázott blokk idézet: A [!NOTE]-ben található \\"NOTE\\" nem különbözteti meg a kis- és nagybetűket....'
     keywords:
@@ -1028,7 +1028,7 @@ Sections:
     wiki_keywords: []
   - title: HTML-specifikus beállítások
     file: HTML_Specific_Settings
-    description: A Megjelölt lehetőséget tartalmaz az automatikus fejlécazonosító-generálás letiltására. Ezt a lehetőséget a .
+    description: A Marked lehetőséget tartalmaz az automatikus fejlécazonosító-generálás letiltására. Ezt a lehetőséget a .
     keywords:
     - lábjegyzetek
     - id
@@ -1053,7 +1053,7 @@ Sections:
   pages:
   - title: 'Beállítások: Általános'
     file: Settings_General
-    description: Általános Megjelölt beállítások az új dokumentumokhoz, frissítésekhez, könyvjelzőkhöz és alapértelmezett ablakviselkedéshez.
+    description: Általános Marked beállítások az új dokumentumokhoz, frissítésekhez, könyvjelzőkhöz és alapértelmezett ablakviselkedéshez.
     keywords:
     - általános
     - beállításokat

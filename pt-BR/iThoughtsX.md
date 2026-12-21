@@ -13,7 +13,7 @@ Nas preferências do iThoughtsX, em **Avançado**, defina **Markdown Preview** (
 - **Todos os tópicos** — extensão completa do mapa ou
 - **Tópicos visíveis** — apenas ramificações que você expandiu na tela.
 
-Marcado lê a representação Markdown do mapa empacotado e a renderiza usando sua folha de estilos ativa.
+Marked lê a representação Markdown do mapa empacotado e a renderiza usando sua folha de estilos ativa.
 
 Use os comandos do **modo de contorno** no menu {% appmenu Gear %} do Marked quando desejar numeração de contorno no estilo APA ou Decimal no contorno convertido.
 

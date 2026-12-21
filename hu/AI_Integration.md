@@ -50,4 +50,4 @@ open "x-marked-3://defaults?syntaxHighlight=0&refresh=0"
 
 ## Kapcsolódó [related]
 
-Az [Ügynöki kódolással jelölt használata](Using_Marked_with_Agentic_Coding.html) azt írja le, hogyan figyelhet egy terveket és jegyzeteket tartalmazó mappát, miközben egy ügynök írja őket. A [Command Line Utility](Command_Line_Utility.html) ugyanilyen hozzáférést ad a parancssorból, ügynök nélkül.
+A [Marked használata ügynöki kódolással](Using_Marked_with_Agentic_Coding.html) azt írja le, hogyan figyelhet egy terveket és jegyzeteket tartalmazó mappát, miközben egy ügynök írja őket. A [Command Line Utility](Command_Line_Utility.html) ugyanilyen hozzáférést ad a parancssorból, ügynök nélkül.

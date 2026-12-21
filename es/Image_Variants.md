@@ -14,7 +14,7 @@ Esta preferencia es independiente de **Resolver referencias de imágenes DocC**,
 
 ## Convención de nomenclatura [naming-convention]
 
-Coloque los archivos variantes en la **misma carpeta** que la imagen principal. Marcado busca cuatro combinaciones basadas en el nombre base:
+Coloque los archivos variantes en la **misma carpeta** que la imagen principal. Marked busca cuatro combinaciones basadas en el nombre base:
 
 | Rol | Nombre de archivo de ejemplo |
 |------|------------------|
@@ -50,7 +50,7 @@ La vista previa (y la exportación HTML) sigue la apariencia del sistema del usu
 
 ## ¿Qué se omite? [what-is-skipped]
 
-Marcado **no** reescribe:
+Marked **no** reescribe:
 
 - URL remotas (`http://`, `https://`, `data:`)
 - Referencias que ya apuntan a un archivo `~dark`
@@ -64,7 +64,7 @@ Cuando se detectan variantes, Marked agrega **todos los archivos de variantes ex
 ## Consejos [tips]
 
 - Haga referencia a la imagen **light 1x** en su fuente cuando sea posible (`icon.png`, no `icon~dark.png`). Marked descubre hermanos de ese camino.
-- Si solo tiene `@2x` activos, incluya al menos otra variante (normalmente `~dark`) o Marcado dejará la referencia sin cambios.
+- Si solo tiene `@2x` activos, incluya al menos otra variante (normalmente `~dark`) o Marked dejará la referencia sin cambios.
 - La resolución variante utiliza rutas **relativas al documento** (o la carpeta del archivo incluido para inclusiones anidadas), las mismas reglas de ruta base que [Documentos de varios archivos](Multi-File_Documents.html).
 
 ## Temas relacionados [related-topics]

@@ -2,13 +2,13 @@
 
 # <%= @title %>
 
-Coloque una **carpeta** de notas de texto sin formato en Marcado. Marked abre una ventana de vista previa que siempre rastrea el archivo elegible **editado más recientemente** dentro de esa carpeta (.md, .txt, .markdown, etc., que coincida con los filtros de tipo de archivo de Marked).
+Coloque una **carpeta** de notas de texto sin formato en Marked. Marked abre una ventana de vista previa que siempre rastrea el archivo elegible **editado más recientemente** dentro de esa carpeta (.md, .txt, .markdown, etc., que coincida con los filtros de tipo de archivo de Marked).
 
-Las actualizaciones se ejecutan cada vez que se guarda un archivo observado: si el archivo más nuevo coincide con el anterior, Marcado se desplaza hacia la región de edición detectada; cuando cambia de documento, toda la vista previa cambia al archivo activo.
+Las actualizaciones se ejecutan cada vez que se guarda un archivo observado: si el archivo más nuevo coincide con el anterior, Marked se desplaza hacia la región de edición detectada; cuando cambia de documento, toda la vista previa cambia al archivo activo.
 
 ## Funciona bien con nvUltra, nvALT y herramientas similares [works-well-with-nvultra-nvalt-and-similar-tools]
 
-Las aplicaciones de Notebook que dejan archivos individuales en el disco (las clásicas **nvALT**, **nvUltra**, bibliotecas de estilo **Notational Velocity**, carpetas Git sincronizadas, carpetas temporales de Dropbox, etc.) se combinan naturalmente con la observación de carpetas: escribes en una ventana y mantienes Marcado fijado junto a ella sin volver a abrir manualmente las vistas previas.
+Las aplicaciones de Notebook que dejan archivos individuales en el disco (las clásicas **nvALT**, **nvUltra**, bibliotecas de estilo **Notational Velocity**, carpetas Git sincronizadas, carpetas temporales de Dropbox, etc.) se combinan naturalmente con la observación de carpetas: escribes en una ventana y mantienes Marked fijado junto a ella sin volver a abrir manualmente las vistas previas.
 
 **nvUltra** también ofrece **[Vista previa de archivo(s) en Marked](nvUltra.html)** en su menú contextual cuando quiere abrir notas concretas en Marked directamente, y **[Enable Marked Streaming Preview](nvUltra.html#streaming-preview)** en el menú Vista para una vista previa en vivo mientras escribe. **nvALT** transmite automáticamente mientras está abierto; consulte [nvALT](nvALT.html).
 

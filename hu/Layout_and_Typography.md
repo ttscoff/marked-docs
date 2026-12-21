@@ -12,7 +12,7 @@ Az _Automatikus elválasztás a bekezdésekben_ beállítás lehetővé teszi, h
 
 Az _Özvegyek elkerülése a címsorokban és bekezdésekben_ beállítás, ha engedélyezve van, töréseket kényszerít a címsorokban és bekezdésekben, hogy megakadályozza, hogy egyetlen, rövid szavak maguktól egy sorba kerüljenek.
 
-A Megjelölt automatikusan összekapcsolja a címsorokat a következő elemmel, hogy elkerülje az árva címsorokat oldalszámozott formátumba (PDF, nyomtatás) történő exportáláskor.
+A Marked automatikusan összekapcsolja a címsorokat a következő elemmel, hogy elkerülje az árva címsorokat oldalszámozott formátumba (PDF, nyomtatás) történő exportáláskor.
 
 ### Írásjelek [punctuation-marks]
 
@@ -45,4 +45,4 @@ A _Témák kódblokkba tördelésének engedélyezése_ lehetővé teszi, hogy a
 
 ## Teljes képernyős működés [working-full-screen]
 
-A Megjelölve teljes képernyős módban (Control-Command-F) használatakor érdemes lehet korlátozni a megjelenített szöveg szélességét, hogy egy olvasható tartalom középső oszlopát hozzon létre. A _Szövegszélesség korlátozása az előnézetben_ jelölőnégyzet engedélyez egy csúszkát, amellyel meghatározhatja a megjelenített tartalom maximális szélességét. Ez a nem teljes képernyős megjelenítést is érinti.
+A Marked teljes képernyős módban (Control-Command-F) használatakor érdemes lehet korlátozni a megjelenített szöveg szélességét, hogy egy olvasható tartalom középső oszlopát hozzon létre. A _Szövegszélesség korlátozása az előnézetben_ jelölőnégyzet engedélyez egy csúszkát, amellyel meghatározhatja a megjelenített tartalom maximális szélességét. Ez a nem teljes képernyős megjelenítést is érinti.

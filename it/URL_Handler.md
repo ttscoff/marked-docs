@@ -2,7 +2,7 @@
 
 # <%= @title %>
 
-Il gestore URL di Marked fornisce ulteriori funzionalità di scripting e flusso di lavoro. Puoi includere un URL nelle note di un'altra applicazione, ad esempio, che aprirà un file in Contrassegnato quando viene cliccato. È possibile eseguire diverse azioni, come elencato di seguito. Per affidare gli stessi comandi a un agente LLM, vedi [Integrazione con l'IA](AI_Integration.html).
+Il gestore URL di Marked fornisce ulteriori funzionalità di scripting e flusso di lavoro. Puoi includere un URL nelle note di un'altra applicazione, ad esempio, che aprirà un file in Marked quando viene cliccato. È possibile eseguire diverse azioni, come elencato di seguito. Per affidare gli stessi comandi a un agente LLM, vedi [Integrazione con l'IA](AI_Integration.html).
 
 ## Lo schema URL [the-url-scheme]
 
@@ -14,8 +14,8 @@ Puoi prendere di mira specificamente Marked 3 usando `x-marked-3` invece di `x-m
 
 È possibile richiamare il gestore URL dalla riga di comando o da uno script utilizzando il [comando `open`](http://brettterpstra.com/2014/08/06/shell-tricks-the-os-x-open-command/) di macOS:
 
-	apri 'x-marked://open?file=nomefile.md'
-	apri 'x-marked://refresh?file=nomefile.md'
+	open 'x-marked://open?file=nomefile.md'
+	open 'x-marked://refresh?file=nomefile.md'
 
 ### Chiamata in sottofondo [calling-in-the-background]
 
@@ -52,7 +52,7 @@ Quando un'altra app è davanti, il focus della tastiera resta lì. `paste`, `cli
 
 ## Parametri facoltativi [optional-parameters]
 
-### x-successo [x-success]
+### x-success [x-success]
 
 Qualsiasi comando può fornire un parametro di query **x-success**. Impostalo su un URL da chiamare dopo aver eseguito il comando. Ad esempio: `x-marked://open/?file=filename.md&x-success=ithoughts:`. Puoi anche fornire un identificatore del bundle (come `com.googlecode.iterm`) per aprire un'applicazione che non dispone di uno schema URL.
 
@@ -60,13 +60,13 @@ Qualsiasi comando può fornire un parametro di query **x-success**. Impostalo su
 
 Facoltativo con `open`. Imposta `activate=0` per mostrare l'anteprima senza rendere Marked l'applicazione attiva. Abbinalo a `open -g`, come nell'esempio sopra. Qualsiasi altro valore, oppure omettere il parametro, attiva Marked.
 
-### rilanciare [raise]
+### raise [raise]
 
 Un parametro **raise** può essere passato con qualsiasi comando che accetti un parametro `file` o influisca su tutte le finestre. Una volta eseguita l'azione, le finestre interessate verranno sollevate sopra tutte le altre finestre (tutte le applicazioni) prima di ritornare o eseguire una richiamata.
 
 	"x-marked://refresh?file=nomefile.md&raise=true"
 
-### lettura veloce [speedread]
+### speedread [speedread]
 
 Un parametro **speedread** può essere passato con i comandi del gestore URL che aprono un documento di anteprima (`open`, `paste`, `preview` e `stream`). Imposta `speedread=1` per avviare automaticamente la lettura veloce non appena l'anteprima del target è pronta.
 
@@ -82,9 +82,9 @@ Esempi:
 
 I seguenti comandi sono disponibili per il gestore URL `x-marked`.
 
-## aggiungistile [addstyle]
+## addstyle [addstyle]
 
-Aggiungi un nuovo stile personalizzato a Contrassegnato.
+Aggiungi un nuovo stile personalizzato a Marked.
 
 ##### Parametri: [parameters]
 
@@ -92,7 +92,7 @@ Aggiungi un nuovo stile personalizzato a Contrassegnato.
 
 **file**: percorso completo (POSIX) di un file CSS da aggiungere a Marked. Obbligatorio a meno che non si passi un parametro **css**.
 
-**nome**: il nome dello stile da generare.
+**name**: il nome dello stile da generare.
 
 Con il parametro **css**, questo verrà utilizzato sia come nome del file durante la scrittura su disco, con l'aggiunta di ".css", sia come nome della voce di menu. È obbligatorio per il parametro **css** e facoltativo per **file** (il nome file verrà utilizzato come se il parametro name fosse vuoto).
 
@@ -102,7 +102,7 @@ Con il parametro **css**, questo verrà utilizzato sia come nome del file durant
 
 Se includi un nome con il parametro file, la voce di menu otterrà quel nome invece del nome file. Se utilizzi nuovamente lo stesso nome con un percorso diverso, la voce di menu verrà aggiornata con il nuovo percorso anziché aggiungere una seconda voce con lo stesso nome.
 
-## valori predefiniti [defaults]
+## defaults [defaults]
 
 Imposta le Impostazioni utente. Accetta un elenco di chiavi e valori come parametri di query. Verranno impostate solo le chiavi esistenti. Se la modifica delle preferenze richiede un aggiornamento, tutte le finestre si aggiorneranno automaticamente a meno che non venga superato `refresh=0`.
 
@@ -110,7 +110,7 @@ Utilizzare 1 per vero e 0 per falso sui valori booleani.
 
 ##### Parametri: [parameters-2]
 
-**aggiorna** _(opzionale)_: se impostato su 0, l'aggiornamento automatico delle finestre di anteprima aperte è disabilitato
+**refresh** _(opzionale)_: se impostato su 0, l'aggiornamento automatico delle finestre di anteprima aperte è disabilitato
 
 * Predefinito: 1 (vero)
 
@@ -126,22 +126,22 @@ syntaxHighlight
 includeMathJax
 : abilita o disabilita la gestione interna di MathJax
 
-processore
+processor
 : imposta su `multimarkdown` o `mmd` per cambiare il processore in MultiMarkdown, `discount` o `gfm` per utilizzare il processore Discount
 
 h1IsPageBreak, h2IsPageBreak, breakBeforeFootnotes
 : interruzioni di pagina automatiche nell'esportazione prima dei livelli di intestazione 1 e 2 e note a piè di pagina.
 
 
-## dingo [dingus]
+## dingus [dingus]
 
 Apri Markdown Dingus per testare diversi processori Markdown.
 
-	x-contrassegnato://dingus
+	x-marked://dingus
 
 ##### Parametri: [parameters-3]
 
-**processore** (opzionale): specifica quale processore selezionare per impostazione predefinita. Valori validi:
+**processor** (opzionale): specifica quale processore selezionare per impostazione predefinita. Valori validi:
 
 - `multimarkdown` - Processore MultiMarkdown
 - `commonmark` - Processore CommonMark (GFM).
@@ -155,7 +155,7 @@ Esempi:
 
 *Nota:* Si apre la finestra Markdown Dingus, che consente di testare e confrontare diversi processori Markdown (MultiMarkdown, CommonMark (GFM), Discount e Kramdown) fianco a fianco. Perfetto per sperimentare la sintassi Markdown e comprendere le differenze del processore.
 
-## stylestealer / ruba [stylestealer-steal]
+## stylestealer / steal [stylestealer-steal]
 
 Apri l'HUD di Style Stealer. Utile quando desideri acquisire CSS da una pagina live o eseguire una sessione di estrazione manuale del contenuto senza avviarla tramite l'interfaccia utente.
 
@@ -186,7 +186,7 @@ Esempi:
 - `x-marked://importurl?url=https%3A%2F%2Fexample.com%2Farticle`
 - `x-marked://markdownify/https:%2F%2Fnews.ycombinator.com`
 
-## fallo [do]
+## do [do]
 
 Esegui un comando JavaScript in una finestra del documento. L'intera API JavaScript di Marked è [documentata qui](https://markedapp.com/help/jsapi/).
 
@@ -207,7 +207,7 @@ Esegui un comando JavaScript in una finestra del documento. L'intera API JavaScr
 
 Funzionerà sulla finestra in primo piano se non viene fornito un nome file (o non viene passato "tutto")
 
-## aiuto [help]
+## help [help]
 
 Aprire il sistema di guida interno Marked, specificando facoltativamente un argomento. Questo è principalmente per uso interno, ma accessibile tramite URL. È possibile copiare l'URL di una determinata sezione facendo clic con il pulsante destro del mouse sull'icona del segnalibro a destra del titolo e selezionando __Copia collegamento__. La guida e la ricerca in-app di **Marked 3** utilizzano lo schema `x-marked-3` per questi collegamenti in modo che macOS li apra in Marked 3 quando è installato anche Marked 2; gli esempi seguenti utilizzano questo formato.
 
@@ -215,11 +215,11 @@ Aprire il sistema di guida interno Marked, specificando facoltativamente un argo
 
 Apri Markdown Dingus per testare diversi processori Markdown.
 
-	x-contrassegnato://dingus
+	x-marked://dingus
 
 ######## Parametri:
 
-**processore** (opzionale): specifica quale processore selezionare per impostazione predefinita. Valori validi:
+**processor** (opzionale): specifica quale processore selezionare per impostazione predefinita. Valori validi:
 
 - `multimarkdown` - Processore MultiMarkdown
 - `commonmark` - Processore CommonMark (GFM).
@@ -235,7 +235,7 @@ Esempi:
 
 ##### Parametri: [parameters-7]
 
-**pagina** _(facoltativo)_: il titolo esatto di una pagina esistente, con hash di ancoraggio opzionale
+**page** _(facoltativo)_: il titolo esatto di una pagina esistente, con hash di ancoraggio opzionale
 
 	x-marked-3://help?page=Document_Statistics
 
@@ -246,7 +246,7 @@ La destinazione può essere specificata solo dal percorso (senza stringa di quer
 	x-marked-3://help/Keyword_Highlighting:editingkeywords
 
 
-## estratto [extract]
+## extract [extract]
 
 Estrai il contenuto da un URL Web e aprilo come nuovo documento in Marked.
 
@@ -256,15 +256,15 @@ Estrai il contenuto da un URL Web e aprilo come nuovo documento in Marked.
 
 **url** _(obbligatorio)_: l'URL web da cui estrarre il contenuto. Deve iniziare con `http://` o `https://`
 
-**finestra** _(facoltativo)_: nome della finestra
+**window** _(facoltativo)_: nome della finestra
 
 **id** _(facoltativo)_: identificatore dello spazio dei nomi
 
 **base** _(opzionale)_: URL di base per i collegamenti relativi
 
-**alza** _(opzionale)_: imposta su `true` per alzare la finestra dopo l'apertura
+**raise** _(opzionale)_: imposta su `true` per alzare la finestra dopo l'apertura
 
-**manuale** _(opzionale)_: imposta su `true` per aprire la finestra di estrazione manuale di Style Stealer invece di eseguire l'estrazione automatica.
+**manual** _(opzionale)_: imposta su `true` per aprire la finestra di estrazione manuale di Style Stealer invece di eseguire l'estrazione automatica.
 
 - Quando `manual=true`, Marked apre Style Stealer, precompila il campo URL (se fornito), sopprime qualsiasi finestra di dialogo Apri automatica e consente di selezionare ed estrarre in modo interattivo stili/contenuti prima di salvare.
 - Se omesso o `false`, Marked esegue l'estrattore automatico (Markdownifier) ​​e apre il risultato direttamente come un nuovo documento temporaneo.
@@ -281,9 +281,9 @@ Estrai il contenuto da un URL Web e aprilo come nuovo documento in Marked.
 
 *Nota:* questo comando utilizza il servizio di estrazione dei contenuti di Marked per recuperare pagine Web, estrarre contenuti puliti utilizzando Leggibilità, convertirli nel formato Markdown e aprire il risultato in un nuovo documento temporaneo. Il contenuto estratto include metadati (titolo, URL di origine, data) ed è formattato come Markdown pulito. Perfetto per acquisire e modificare rapidamente contenuti web.
 
-## aperto [open]
+## open [open]
 
-Apre il documento specificato in Contrassegnato.
+Apre il documento specificato in Marked.
 
 	x-marked://open?file=/Users/nomeutente/Desktop/report.md
 
@@ -301,13 +301,13 @@ Apre il documento specificato in Contrassegnato.
 
 Se il percorso del file fornito non esiste o non può essere aperto, Marked verrà comunque in primo piano. L'esecuzione senza il parametro *file* o con un valore vuoto aprirà semplicemente Marked.
 
-Contrassegnato aprirà i file anche se sul gestore URL viene chiamato solo il percorso di un file, ad es. `x-marked:///Users/username/Desktop/report.md`.
+Marked aprirà i file anche se sul gestore URL viene chiamato solo il percorso di un file, ad es. `x-marked:///Users/username/Desktop/report.md`.
 
-## incolla [paste]
+## paste / clipboard [paste]
 
 Crea un nuovo documento dal contenuto corrente degli appunti. `clipboard` è un sinonimo di `paste`.
 
-	x-contrassegnato://paste
+	x-marked://paste
 
 	x-marked://clipboard
 
@@ -315,9 +315,9 @@ Crea un nuovo documento dal contenuto corrente degli appunti. `clipboard` è un 
 
 **speedread** *(opzionale)*: imposta su `1` per avviare automaticamente la lettura veloce dopo aver aperto l'anteprima degli appunti.
 
-*Nota:* Questo crea un documento temporaneo utilizzando il comando "Anteprima Appunti". Qualsiasi testo negli appunti viene aggiunto a un nuovo documento vuoto, che viene quindi aperto in Contrassegnato. Se chiuso senza salvare, viene scartato.
+*Nota:* Questo crea un documento temporaneo utilizzando il comando "Anteprima Appunti". Qualsiasi testo negli appunti viene aggiunto a un nuovo documento vuoto, che viene quindi aperto in Marked. Se chiuso senza salvare, viene scartato.
 
-## anteprima [preview]
+## preview [preview]
 
 Visualizza l'anteprima del testo specificato in un nuovo documento.
 
@@ -325,33 +325,33 @@ Visualizza l'anteprima del testo specificato in un nuovo documento.
 
 ##### Parametri: [parameters-11]
 
-**testo** *(obbligatorio)*: il testo da inserire nell'anteprima. Il testo codificato in percentuale non verrà codificato prima della visualizzazione del documento.
+**text** *(obbligatorio)*: il testo da inserire nell'anteprima. Il testo codificato in percentuale non verrà codificato prima della visualizzazione del documento.
 
 **speedread** *(opzionale)*: imposta su `1` per avviare automaticamente la lettura veloce dopo aver aperto il testo di anteprima.
 
-## flusso [stream]
+## stream [stream]
 
 Apri una finestra di anteprima degli appunti in streaming.
 
-	x-contrassegnato://stream
+	x-marked://stream
 
 ##### Parametri: [parameters-12]
 
 **speedread** *(opzionale)*: imposta su `1` per avviare automaticamente la lettura veloce dopo aver aperto l'anteprima dello streaming.
 
-*Nota:* Questo crea un documento temporaneo utilizzando il comando "Anteprima Appunti". Il testo passato viene aggiunto a un nuovo documento vuoto, che viene quindi aperto in Contrassegnato. Se chiuso senza salvare, viene scartato.
+*Nota:* Questo crea un documento temporaneo utilizzando il comando "Anteprima Appunti". Il testo passato viene aggiunto a un nuovo documento vuoto, che viene quindi aperto in Marked. Se chiuso senza salvare, viene scartato.
 
-## aggiorna [refresh]
+## refresh [refresh]
 
 Aggiorna l'anteprima di un documento o tutte le anteprime aperte.
 
 ##### Parametri: [parameters-13]
 
-**file**: parametro di query contenente percorsi/nomi file separati da virgole (i file devono essere attualmente aperti in Contrassegnato). La chiamata senza il parametro `file` o `?file=all` aggiornerà tutte le finestre aperte.
+**file**: parametro di query contenente percorsi/nomi file separati da virgole (i file devono essere attualmente aperti in Marked). La chiamata senza il parametro `file` o `?file=all` aggiornerà tutte le finestre aperte.
 
 Il parametro *file* può essere parziale, Marked aggiornerà tutte le finestre aperte con una corrispondenza parziale nel *nomefile* (non nel percorso completo). Passando "all" si aggiorneranno tutte le finestre.
 
-	x-contrassegnato://refresh
+	x-marked://refresh
 
 	x-marked://refresh?file=/Users/nomeutente/Desktop/report.md
 
@@ -361,7 +361,7 @@ Se chiamato senza il parametro `file` ma i percorsi dei documenti specificati ne
 
 	x-marked://refresh/nomefile1/nomefile2
 
-## stile [style]
+## style [style]
 
 Imposta lo stile di anteprima (CSS) per uno o più documenti.
 
@@ -373,7 +373,7 @@ Imposta lo stile di anteprima (CSS) per uno o più documenti.
 * I percorsi divisi per / cercheranno più file
 * I nomi file parziali completeranno la migliore corrispondenza
 
-		x-marked://stile/nomefile1/nomefile2?css=...
+		x-marked://style/nomefile1/nomefile2?css=...
 		x-marked://style/all?css=...
 
 **file**: parametro di query contenente percorsi/nomi file separati da virgole

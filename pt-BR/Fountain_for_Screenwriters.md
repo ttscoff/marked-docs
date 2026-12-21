@@ -2,7 +2,7 @@
 
 # <%= @title %>
 
-[Fonte](http://fountain.io/) é uma linguagem de marcação de texto especializada projetada para escrever roteiros. Roteiristas que escrevem usando a sintaxe do Fountain podem usar Marcado para visualizar seu trabalho. 
+[Fonte](http://fountain.io/) é uma linguagem de marcação de texto especializada projetada para escrever roteiros. Roteiristas que escrevem usando a sintaxe do Fountain podem usar Marked para visualizar seu trabalho. 
 
 Abrir qualquer arquivo com extensão “.fountain” ativará automaticamente o suporte do Fountain para a janela. Uma folha de estilo Fountain padrão será aplicada para visualização e exportação.
 
@@ -18,7 +18,7 @@ Você também pode usar "scriptpets" em um documento normal para que seções in
     O texto do seu roteiro...
     [/script]
 
-Você também pode usar tags de estilo marcado padrão:
+Você também pode usar tags padrão no estilo do Marked:
 
     <!--SCRIPPET-->
     O texto do seu roteiro...

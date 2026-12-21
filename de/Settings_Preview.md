@@ -8,36 +8,20 @@ Optionen unter {% prefspane Preview %}:
 
 ### Vorschauverhalten [preview-behavior]
 
-Navigation für die Mini-Übersicht aktivieren
-: Erzeugt eine visuelle Übersicht des Dokuments, die beim Drücken von „0“ erscheint. Bei großen Dokumenten kann das Rendern kurz verzögert sein.
-
 Überschriften klappen Abschnitte ein
 : Ein Klick auf ein Überschriftenelement klappt den Abschnitt zwischen ihm und der nächsten Überschrift ein.
 
-{% kbd cmd %}&#8209;Klick erforderlich
+Erfordert ⌘-Klick
 : Ist dies aktiviert, klappen Überschriften nur ein oder aus, wenn Sie bei gedrückter Befehlstaste darauf klicken.
+
+Navigation für die Mini-Übersicht aktivieren
+: Erzeugt eine visuelle Übersicht des Dokuments, die beim Drücken von „0“ erscheint. Bei großen Dokumenten kann das Rendern kurz verzögert sein.
 
 Vorschau- und Quelltext-Scrollen synchronisieren
 : Sofern Ihr Editor das unterstützt, hält Marked die Vorschau an der entsprechenden Stelle im Quelldokument.
 
 Geschwindigkeitsablesung mit Scrollposition synchronisieren
 : Hält das [Speed Reading](Speed_Reading.html)-Overlay an der Scrollposition der Vorschau ausgerichtet. Das lässt sich auch über das Speed-Read-Overlay umschalten.
-
-### Zum Bearbeiten scrollen [scroll-to-edit]
-
-Zum Bearbeiten scrollen
-: Beim Aktualisieren der Vorschau kann Marked die erste Stelle bestimmen, an der sich das Dokument geändert hat, und automatisch dorthin scrollen. So bleibt die Vorschau mit Ihrer aktuellen Position im bearbeiteten Dokument synchron. Die Markierung der letzten Bearbeitung ist der erste Unterschied im Dokument seit der letzten Aktualisierung. Aktivieren Sie „Diff-Reihenfolge umkehren“, gilt stattdessen der letzte Unterschied im Dokument (von oben nach unten) als letzte Bearbeitung.
-
-Markierung für die letzte Bearbeitung anzeigen
-: An der Stelle der ersten erkannten Bearbeitung erscheint eine kleine rote Markierung. Schalten Sie sie aus, um sie unsichtbar zu machen. (Erfordert **Zum Bearbeiten scrollen**.)
-
-Alle Diff-Marker anzeigen
-: Ist dies aktiviert, werden alle Unterschiede zwischen der letzten Aktualisierung und dem aktuellen Inhalt am Rand hervorgehoben. Sie können mit <kbd>e</kbd> (vorwärts) und {% kbd shift E %} (rückwärts) durch die Änderungen navigieren; sie werden dabei in die Mitte der Ansicht gescrollt.
-
-Diff-Reihenfolge umkehren
-: Ist dies aktiviert, werden Unterschiede in umgekehrter Reihenfolge (von unten nach oben) markiert. Das betrifft die Navigation: <kbd>e</kbd> navigiert nach oben, {% kbd shift E %} nach unten. Die „letzte Bearbeitung“ wird zum letzten Unterschied im Dokument.
-
-„Zur Bearbeitung scrollen“ gilt für die normale Vorschau. Wenn [Deck](Deck.html) aktiviert ist, ist derselbe Menüpunkt eine eigene Einstellung für das Deck: Sie ist standardmäßig deaktiviert und wird mit dem Dokument gespeichert. Siehe [Zur Bearbeitung scrollen in einem Deck](Deck.html#deck-scroll-to-edit).
 
 ### Zusätzliche Funktionen [additional-features]
 
@@ -47,15 +31,43 @@ Das Inhaltsverzeichnis verfolgt die Scrollposition
 Aktuelle Überschrift oben in der Vorschau anzeigen
 : Zeigt über der Vorschau einen kleinen Überschriften-Pfad. Er wird beim Scrollen aktualisiert. Ein Klick auf eine Überschrift im Pfad springt dorthin.
 
-Popup-Statistiken zur Textauswahl
-: Zeigt bei jeder Auswahl ein Popup mit der Wortanzahl für den ausgewählten Text an.
+Link-Symbole an Überschriften anzeigen
+: Zeigt neben Überschriften ein Link-Symbol, wenn der Mauszeiger darauf zeigt. Ein Klick kopiert einen Marked-Link zu dieser Überschrift.
+
+Hervorhebungen anzeigen, wenn der Lesemodus aus ist
+: Lässt gespeicherte Lesehervorhebungen auch außerhalb des Lesemodus sichtbar.
+
+Hervorhebungssignatur
+: Name zur Zuordnung exportierter Lesehervorhebungen.
 
 Link-Popover aktivieren
 : Zeigt ein Popup-Menü, wenn externe Links angeklickt und vor dem Loslassen gehalten werden.
 
+Links immer im Hintergrund öffnen
+: Öffnet Weblinks im Standardbrowser, ohne von Marked wegzuschalten. Befehlstaste-Klick öffnet den Link im Hintergrund.
+
+Popup-Statistiken zur Textauswahl
+: Zeigt bei jeder Auswahl ein Popup mit der Wortanzahl für den ausgewählten Text an.
+
 URLs bei Aktualisierung automatisch validieren
 : Validiert URLs beim Laden und Aktualisieren des Dokuments. Zeigt nur bei Fehlern Ergebnisse an.
 : Führt bei jeder Dokumentaktualisierung die [Link-Validierung](Link_Validation.html) aus (bei sehr vielen Links kann das langsam sein und sollte vermieden werden).
+
+### Scrollen Sie zum Bearbeiten [scroll-to-edit]
+
+Zum Bearbeiten scrollen
+: Beim Aktualisieren der Vorschau kann Marked die erste Stelle bestimmen, an der sich das Dokument geändert hat, und automatisch dorthin scrollen. So bleibt die Vorschau mit Ihrer aktuellen Position im bearbeiteten Dokument synchron. Die Markierung der letzten Bearbeitung ist der erste Unterschied im Dokument seit der letzten Aktualisierung. Aktivieren Sie „Diff-Reihenfolge umkehren“, gilt stattdessen der letzte Unterschied im Dokument (von oben nach unten) als letzte Bearbeitung.
+
+Alle Diff-Marker anzeigen
+: Ist dies aktiviert, werden alle Unterschiede zwischen der letzten Aktualisierung und dem aktuellen Inhalt am Rand hervorgehoben. Sie können mit <kbd>e</kbd> (vorwärts) und {% kbd shift E %} (rückwärts) durch die Änderungen navigieren; sie werden dabei in die Mitte der Ansicht gescrollt.
+
+Markierung für die letzte Bearbeitung anzeigen
+: An der Stelle der ersten erkannten Bearbeitung erscheint eine kleine rote Markierung. Schalten Sie sie aus, um sie unsichtbar zu machen. (Erfordert **Alle Diff-Marker anzeigen**.)
+
+Diff-Reihenfolge umkehren
+: Ist dies aktiviert, werden Unterschiede in umgekehrter Reihenfolge (von unten nach oben) markiert. Das betrifft die Navigation: <kbd>e</kbd> navigiert nach oben, {% kbd shift E %} nach unten. Die „letzte Bearbeitung“ wird zum letzten Unterschied im Dokument.
+
+„Zur Bearbeitung scrollen“ gilt für die normale Vorschau. Wenn [Deck](Deck.html) aktiviert ist, ist derselbe Menüpunkt eine eigene Einstellung für das Deck: Sie ist standardmäßig deaktiviert und wird mit dem Dokument gespeichert. Siehe [Zur Bearbeitung scrollen in einem Deck](Deck.html#deck-scroll-to-edit).
 
 ### Wiki-Verlinkung [wiki-linking]
 
@@ -67,15 +79,15 @@ Standarderweiterung
 
 ### Deck [deck]
 
-Default deck theme
-: Der Stil, den [Deck](Deck.html) verwendet, wenn ein Dokument keinen eigenen wählt. Standard, League, Night, Solarized, Paper oder Dracula.
+Standard-Deck-Theme
+: Das Theme, das [Deck](Deck.html) verwendet, wenn ein Dokument keines wählt. Standard, League, Nacht, Solarized, Papier oder Dracula.
 
-Default deck appearance
-: Legt fest, ob Deck standardmäßig hell oder dunkel erscheint oder dem System (Automatisch) folgt. Das Front Matter eines Dokuments oder Ihre Auswahl im Deck-Menü hat Vorrang vor dieser Einstellung.
+Standard-Erscheinungsbild für Deck
+: Legt fest, ob Deck standardmäßig hell oder dunkel erscheint oder macOS folgt (Automatisch). Das Front Matter eines Dokuments oder Ihre Auswahl im Deck-Menü hat Vorrang vor dieser Einstellung.
 
 ### Aussehen [appearance]
 
-Dunkelmodus
+Dunkler Modus
 : Zeigt alle Fenster im Modus „Hoher Kontrast“ – mit dunkler Oberfläche und, falls vorhanden, der invertierten Version des aktuellen Stils (gilt möglicherweise nicht für Eigene Stile).
 
 Systemeinstellung anpassen

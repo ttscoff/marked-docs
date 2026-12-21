@@ -24,6 +24,8 @@ Quando l'anteprima è il first responder:
 
 - {% kbd right %}, {% kbd down %}, {% kbd space %} o {% kbd pgdn %}: passo successivo, poi diapositiva successiva.
 - {% kbd left %}, {% kbd up %} o {% kbd pgup %}: passo precedente. Dal primo passo di una diapositiva, mostra la diapositiva precedente completamente costruita.
+- {% kbd cmd left %} o {% kbd home %}: prima diapositiva.
+- {% kbd cmd right %} o {% kbd end %}: ultima diapositiva, completamente costruita.
 - {% kbd o %}: apre la [panoramica delle diapositive](#overview). {% kbd o %} o {% kbd esc %} la chiude di nuovo.
 - {% kbd e %} e {% kbd shift E %}: diapositiva successiva e precedente con una modifica, quando [Scorri fino a Modifica](#deck-scroll-to-edit) è attivo per il deck.
 - {% kbd esc %} non esce da Deck.
@@ -86,7 +88,7 @@ I comandi stanno in cima al file, uno per riga, senza righe vuote fra loro. Una 
 | `ratio` | `16:9` o `4:3` |
 | `theme` | `standard`, `league`, `night`, `solarized`, `paper` o `dracula` |
 | `appearance` | `light`, `dark` o `auto` |
-| `transition` | `none`, `fade`, `push`, `cover`, `zoom` o `star` |
+| `transition` | `none`, `fade`, `push`, `cover`, `zoom`, `star` o `cube` |
 
 I valori vengono confrontati senza distinzione tra maiuscole e minuscole. Un valore sconosciuto viene ignorato. I valori predefiniti sono: deck disattivato a meno che il menu non lo abbia attivato, elenchi senza costruzione progressiva, 16:9, tema Standard, un aspetto che segue il sistema e nessuna transizione. Una riga con qualsiasi altra chiave termina il blocco dei comandi e resta nella diapositiva.
 
@@ -118,6 +120,21 @@ Un paragrafo che inizia con `^` è una nota del relatore. Il simbolo ^ e un even
 
 Una riga che contiene solo `. . .` crea una pausa prima del blocco successivo. Una riga che contiene solo `[.build-lists: notFirst]` (oppure `true`, `false` o `all`) imposta la costruzione progressiva degli elenchi per quella diapositiva. Vale l'ultima riga di questo tipo nella diapositiva e la riga non viene mostrata. Una riga che inizia con `[fit]` seguito da uno spazio scala quella riga alla larghezza della colonna del contenuto.
 
+## Colori della diapositiva [slide-colors]
+
+Una diapositiva può impostare colori propri con righe che contengono solo un comando tra parentesi quadre. Le righe non vengono mostrate e, per ogni chiave, vale l'ultima.
+
+| Riga | Effetto |
+| --- | --- |
+| `[.alt]` | Usa la tavolozza alternativa del tema corrente, così la diapositiva si distingue dal resto del deck. Ogni tema ha la propria, in chiaro e in scuro. |
+| `[.background: #102030]` | Imposta lo sfondo della diapositiva. |
+| `[.color: #ffffff]` | Imposta il colore del testo. |
+| `[.accent: #ff8800]` | Imposta l'accento usato per la linea sotto un titolo, gli elenchi puntati, i link e la barra delle citazioni. |
+
+I colori sono `#rgb` o `#rrggbb`. Un valore che non è un colore viene ignorato. Se imposti uno sfondo senza colore del testo, il testo diventa bianco o quasi nero, a seconda di quale si legge meglio. L'accento non viene mai dedotto, quindi una diapositiva con solo uno sfondo personalizzato mantiene l'accento del tema, che potrebbe non leggersi bene su di esso. Le righe esplicite sostituiscono la tavolozza alternativa, quindi `[.alt]` con `[.accent: #00ff00]` dà i colori alternativi con un accento verde.
+
+I colori valgono solo per quella diapositiva, compresa la sua miniatura nella panoramica e la sua anteprima nella finestra del relatore. Le righe all'interno di un blocco di codice delimitato non vengono toccate.
+
 ## Transizioni [transitions]
 
 Una transizione anima il passaggio da una diapositiva alla successiva. Impostane una per l'intero deck con `transition:` nel blocco dei comandi o nel front matter, e sostituiscila per una singola diapositiva con una riga che contiene solo `[.transition: push]`. La riga non viene mostrata e vale l'ultima nella diapositiva. `[.transition: none]` disattiva le transizioni per quella diapositiva.
@@ -129,6 +146,7 @@ Una transizione anima il passaggio da una diapositiva alla successiva. Impostane
 | `cover` | La nuova diapositiva scorre sopra la vecchia. |
 | `zoom` | La vecchia diapositiva si ingrandisce e svanisce mentre la nuova si assesta. |
 | `star` | Una tendina a stella. La nuova diapositiva si apre attraverso una stella a cinque punte che cresce. Tornando indietro, la stella si chiude sulla diapositiva che lasci. Uno scherzo, ma funziona. |
+| `cube` | La diapositiva ruota verso la successiva come la faccia di un cubo. Il riquadro si allontana perché il giro ci stia, poi torna. |
 
 La transizione di una diapositiva è quella usata quando ci arrivi. Tornando indietro, il movimento viene riprodotto al contrario, usando la transizione della diapositiva che lasci. Ciascuna dura circa 0,4 secondi. Le costruzioni degli elenchi e le pause non sono animate, e non lo sono nemmeno l'ingresso in Deck, una ricostruzione dopo un salvataggio o il salto a una riga. Durante Present si animano entrambi gli schermi. Con Riduci movimento attivo in Impostazioni di Sistema, le diapositive cambiano all'istante.
 

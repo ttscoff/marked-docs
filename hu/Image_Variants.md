@@ -50,7 +50,7 @@ Az előnézet (és a HTML-exportálás) ezután követi a felhasználó rendszer
 
 ## Ami kimaradt [what-is-skipped]
 
-A megjelölt **nem** írja át:
+A Marked **nem** írja át:
 
 - Távoli URL-ek (`http://`, `https://`, `data:`)
 - Hivatkozások, amelyek már egy `~dark` fájlra mutatnak
@@ -64,7 +64,7 @@ Változatok észlelésekor a Marked felveszi **minden létező változatfájlt**
 ## Tippek [tips]
 
 - Ha lehetséges, hivatkozzon a **light 1x** képre a forrásban (`icon.png`, nem `icon~dark.png`). Marked testvéreket fedez fel ezen az úton.
-- Ha csak `@2x` eleme van, vegyen fel legalább egy másik változatot (általában `~dark`), különben a Megjelölt változat változatlanul hagyja a hivatkozást.
+- Ha csak `@2x` eleme van, vegyen fel legalább egy másik változatot (általában `~dark`), különben a Marked változat változatlanul hagyja a hivatkozást.
 - A változatfelbontás a **dokumentumhoz viszonyított** elérési utat használja (vagy a beágyazott tartalmak esetén a mellékelt fájl mappáját), ugyanazokat az alapelérési szabályokat, mint a [Többfájlos dokumentumok](Multi-File_Documents.html).
 
 ## Kapcsolódó témák [related-topics]

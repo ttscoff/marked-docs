@@ -137,7 +137,7 @@ Syntax spec pages (`CommonMark_Spec.md`, `Kramdown_Spec.md`, …) — keep code 
 - [✓] **Link érvényesítése** — `Link_Validation.md`
 - [✓] **Megjegyzések és megjegyzések** — `Comments_and_Annotations.md`
 - [✓] **Funkciók kódolók számára** — `Features_For_Coders.md`
-- [✓] **Ügynöki kódolással jelölt használata** — `Using_Marked_with_Agentic_Coding.md`
+- [✓] **A Marked használata ügynöki kódolással** — `Using_Marked_with_Agentic_Coding.md`
 
 ### Támogatott alkalmazások (`Támogatott_alkalmazások/`)
 
@@ -177,7 +177,7 @@ Syntax spec pages (`CommonMark_Spec.md`, `Kramdown_Spec.md`, …) — keep code 
 - [✓] **Egyedi processzor** — `Custom_Processor.md`
 - [✓] **Sandbox korlátozások** — `Sandbox_Restrictions.md`
 - [✓] **Dokumentumonkénti beállítások** — `Per-Document_Settings.md`
-- [✓] **Megjelölve speciális szintaxis** — `Special_Syntax.md`
+- [✓] **Marked speciális szintaxis** — `Special_Syntax.md`
 - [✓] **Táblázatok létrehozása CSV-fájlok használatával** — `Creating_Tables_using_CSV_files.md`
 - [✓] **Gondolattérképek és körvonalak beágyazása** — `Embedding_Mind_Maps_and_Outlines.md`
 - [✓] **Billentyűparancsok** — `Keyboard_Shortcuts.md`

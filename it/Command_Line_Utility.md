@@ -23,7 +23,7 @@ Dopo aver scaricato `mk.pkg`, fai doppio clic su di esso e segui le istruzioni d
 
 ### Apertura dei file [opening-files]
 
-Apri un file di markdown in Contrassegnato dalla riga di comando:
+Apri un file di markdown in Marked dalla riga di comando:
 
 ```bash
 mk file.md
@@ -67,7 +67,7 @@ La finestra Anteprima streaming si aprirà e visualizzerà il contenuto in tempo
 
 ### Preferenze [preferences]
 
-**`mk --pref`** — Apri le preferenze selezionate (pagina Generale)
+**`mk --pref`** — Apri le preferenze di Marked (pagina Generale)
 
 **`mk --pref Advanced`** — Apre le preferenze su una pagina specifica
 

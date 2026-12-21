@@ -2,9 +2,9 @@
 
 # <%= @title %>
 
-A Megjelölve többféle szintaxist tesz lehetővé az egyik fájl másikba való beillesztéséhez.
+A Marked többféle szintaxist tesz lehetővé az egyik fájl másikba való beillesztéséhez.
 
-## Megjelölt szintaxis [marked-syntax]
+## Marked szintaxis [marked-syntax]
 
 Egyetlen előnézeti dokumentumba külső fájlokat is beilleszthet a sor elején található speciális szintaxis `<<[path/file]` használatával. A sorban üres soroknak kell lenniük felette és alatta, és az útvonalat a fő dokumentumhoz viszonyítottnak kell tekinteni, hacsak nem perjellel (`/`) vagy hullámvonallal (`~`) kezdődik. A perjel (gyökérkönyvtár) és a tilde (home könyvtár) használható a fájlok abszolút elérési útjainak meghatározására. Nincs szükség elérési útra, ha a külső fájlok ugyanabban a mappában vannak, mint a fő dokumentum, csak tegye a fájlnevet (a kis- és nagybetűket megkülönböztetve, a kiterjesztést is beleértve) a szögletes zárójelbe.
 
@@ -56,9 +56,9 @@ Az elkerített kód szintaxisa, amelyet a MultiMarkdown biztosít a fájlok feld
 
 ## IA Writer Block szintaxis [ia-writer-block-syntax]
 
-A megjelölt 2.5.11+ támogatja az IA Writer [Content Block][ia] szintaxisát. Ez egy hivatkozás, amely egy perjellel (`/`) kezdődik a saját sorában. Ez lehet kódminta, kép, leértékelési fájl vagy CSV-fájl. Mindent megfelelően kezelünk a mellékelt fájl kiterjesztésének megfelelően, és a CSV-ket lehetőség szerint [Konvertáljuk Markdown][csv] táblákká.
+A Marked 2.5.11+ támogatja az IA Writer [Content Block][ia] szintaxisát. Ez egy hivatkozás, amely egy perjellel (`/`) kezdődik a saját sorában. Ez lehet kódminta, kép, leértékelési fájl vagy CSV-fájl. Mindent megfelelően kezelünk a mellékelt fájl kiterjesztésének megfelelően, és a CSV-ket lehetőség szerint [Konvertáljuk Markdown][csv] táblákká.
 
-Az IA-íróban a mellékelt fájlok az iCloud-tárolóba kerülnek, és nem mindig igényelnek „tényleges” elérési utat. Ha a Megjelölt fájlok már nem léteznek ugyanabban a mappában, mint a megtekintett fájl, akkor ezt a szintaxist abszolút vagy relatív elérési úttal kell használni. Az első perjelet figyelmen kívül hagyja, ezért ha ez egy abszolút elérési út, akkor két perjellel kezdje.
+Az IA-íróban a mellékelt fájlok az iCloud-tárolóba kerülnek, és nem mindig igényelnek „tényleges” elérési utat. A Markedben, hacsak a mellékelt fájlok már nem léteznek ugyanabban a mappában, mint a megtekintett fájl, akkor ezt a szintaxist abszolút vagy relatív elérési úttal kell használni. Az első perjelet figyelmen kívül hagyja, ezért ha ez egy abszolút elérési út, akkor két perjellel kezdje.
 
 Egy kódrészlet ugyanabban a mappában, mint a megtekintett dokumentum:
 

@@ -12,7 +12,7 @@ Questa pagina riassume le differenze tra i quattro processori principali. Per i 
 
 **Ideale per:** Prosa di lunga durata, scrittura accademica o tecnica e tutto ciò che si basa su **metadati**, **citazioni** e funzionalità **specifiche di MultiMarkdown**.
 
-Contrassegnato viene fornito con **MultiMarkdown 5** (consultare la [Guida dell'utente di MultiMarkdown](https://fletcher.github.io/MultiMarkdown-5/) per la documentazione upstream).
+Marked viene fornito con **MultiMarkdown 5** (consultare la [Guida dell'utente di MultiMarkdown](https://fletcher.github.io/MultiMarkdown-5/) per la documentazione upstream).
 
 ### Punti di forza [strengths]
 
@@ -82,7 +82,7 @@ Casa del progetto: [Sconto](https://www.pell.portland.or.us/~orc/Code/discount/)
 ### Punti di forza [strengths-4]
 
 - **Tabelle in stile PHP Markdown Extra** e molte estensioni (note a piè di pagina, codice protetto quando abilitato, ecc. --- vedere le [Specifiche GFM sconti](Discount_GFM_Spec.html) di Marked per ciò che Marked abilita).
-- **Extra "GitHub" facoltativi** nello sconto upstream (ad esempio elenchi di caselle di controllo se compilati con i flag giusti); Contrassegnato documenta la combinazione fornita nella pagina delle specifiche di sconto.
+- **Extra "GitHub" facoltativi** nello sconto upstream (ad esempio elenchi di caselle di controllo se compilati con i flag giusti); Marked documenta la combinazione fornita nella pagina delle specifiche di sconto.
 - **Tipografia in stile SmartyPants** e altre comodità descritte sul sito Discount (sebbene tutti i processori inclusi forniscano effettivamente funzionalità tipografiche).
 - Filosoficamente vicino a **Markdown di John Gruber** più estensioni pratiche, piuttosto che alla suite completa di test CommonMark.
 

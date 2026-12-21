@@ -128,6 +128,8 @@ Mientras Deck está activado y la vista previa es el primer respondedor, estas t
 | ----------------------------------------------------: | :-------------------------------------------- |
 | **{{right}}** / **{{down}}** / **Espacio** / **Re Pág** | Paso siguiente y, después, la diapositiva siguiente |
 |           **{{left}}** / **{{up}}** / **Av Pág** | Paso anterior, o la diapositiva anterior completamente construida |
+|                      **{{cmd}}{{left}}** / **Inicio** | Primera diapositiva                       |
+|                       **{{cmd}}{{right}}** / **Fin** | Última diapositiva, completamente construida |
 |                                                 **O** | Abrir o cerrar la vista general de diapositivas |
 |                                  **E** / **Shift-E** | Diapositiva siguiente o anterior con una edición, cuando Desplazarse para editar está activado para el deck |
 |                                           **{{esc}}** | Salir de Present y volver al ensayo, o cerrar la vista general |

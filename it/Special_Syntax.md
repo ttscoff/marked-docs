@@ -31,7 +31,7 @@ Questi creeranno blocchi appositamente formattati.
 
 Puoi utilizzare `+` o `-` per rendere il callout comprimibile. Un segno più (`+`) indica che il callout è comprimibile ma per impostazione predefinita si apre. Un segno meno (`-`) indica che il callout è comprimibile ma per impostazione predefinita è chiuso.
 
-  ![Callout in Contrassegnato][callout]
+  ![Callout in Marked][callout]
 
 [callouts]: images/callouts-800.jpg @2x width=800
 
@@ -148,7 +148,7 @@ Per ulteriori informazioni, vedere ["Documenti con più file"][ext].
 
 ## Incluso il codice [includingcode]
 
-Contrassegnato può includere file esterni come codice utilizzando una sintassi simile a file include sopra:
+Marked può includere file esterni come codice utilizzando una sintassi simile a file include sopra:
 
 	<<(nome cartella/file)
 

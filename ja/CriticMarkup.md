@@ -6,7 +6,7 @@
 
 [1]: images/criticmarkup.jpg @2x width=683px height=384px class=center
 
-[CriticMarkup](http://criticmarkup.com/) により、編集者は Markdown ドキュメント内でフィードバックを提供できます。 {% prefspane  Proofing %} で有効にすると、CriticMarkup 構文が検出されるたびにマーク付きプレビューに 3 つのタブが表示されます。挿入、削除、コメントをインラインで表示するマークアップ バージョン、編集前の元のバージョン、およびすべての編集が受け入れられた場合に表示される編集済みバージョンです。
+[CriticMarkup](http://criticmarkup.com/) により、編集者は Markdown ドキュメント内でフィードバックを提供できます。 {% prefspane  Proofing %} で有効にすると、CriticMarkup 構文が検出されるたびに Marked プレビューに 3 つのタブが表示されます。挿入、削除、コメントをインラインで表示するマークアップ バージョン、編集前の元のバージョン、およびすべての編集が受け入れられた場合に表示される編集済みバージョンです。
 
 歯車メニューから、または {% kbd ctrl shift C %} を使用して、ドキュメントの CriticMarkup サポートを切り替えることができます。
 

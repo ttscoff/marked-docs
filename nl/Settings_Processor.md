@@ -8,16 +8,17 @@ Opties in de {% prefspane Processor %}:
 
 ### Verwerk Markdown met [process-markdown-with]
 
-Standaard Markdown-processor. De CommonMark-processor heeft de voorkeur voor GitHub-gebruikers, MultiMarkdown is ideaal voor schrijvers, en Discount en Kramdown hebben gespecialiseerde doeleinden. Marked compenseert enkele verschillen tussen de syntaxis. Zie __Help->Markdown Referentie__ voor aanvullende informatie.
+Verwerk Markdown met
+: De CommonMark-processor heeft de voorkeur voor GitHub-gebruikers, MultiMarkdown is ideaal voor schrijvers, en Discount en Kramdown hebben gespecialiseerde doeleinden. **Apex (bèta)** dekt de functies waarvoor mensen meestal CommonMark, GitHub Flavored Markdown, MultiMarkdown of Kramdown kiezen. Zie [Apex (bèta)](Apex.html). Marked compenseert enkele verschillen tussen de syntaxis. Zie __Help->Markdown Referentie__ voor aanvullende informatie.
+
+Apex-opties
+: Wanneer **Apex (bèta)** de standaardprocessor is, klikt u op **Configure Apex** om syntaxis, citatiebestanden en indexopties in te stellen. Zie [Apex-configuratie](Apex_Configuration.html).
 
 Custom Regels
 : Klik op de knop Custom Regels om de Regeleditor te openen, waar u verschillende processors en documenttransformaties kunt opgeven die moeten worden uitgevoerd op basis van overeenkomende criteria. Zie [Custom Processor](Custom_Processor.html) voor details.
 
-Nieuwe documenten gebruiken custom
-: Indien aangevinkt, gebruiken nieuwe documenten automatisch uw opgeslagen **preprocessor** en/of **processor** van Custom Regels zonder dat instellingen per document nodig zijn.
-
 Volledige schijftoegang
-: Klik op **Grant** om Marked toestemming te geven om bestanden buiten de sandbox te lezen bij gebruik van aangepaste processors of andere functies die bredere bestandstoegang nodig hebben.
+: Klik op **Studiebeurs** om Marked toestemming te geven om bestanden buiten de sandbox te lezen bij gebruik van aangepaste processors of andere functies die bredere bestandstoegang nodig hebben.
 
 Om de verschillen tussen de processors te ontdekken, bekijk de [Markdown Dingus](Markdown_Dingus.html).
 
@@ -53,20 +54,23 @@ Stijltags
 
 [textistag]: images/textistag.jpg @2x width=896px height=274px class=center
 
-Geef `==highlight==` en `~~delete~~` weer
+Render ==highlight== en ~~delete~~
 : Als deze optie is ingeschakeld, wordt `==highlight==` tekst weergegeven als een HTML `<mark>` tag, die als een gele markering verschijnt, tenzij anders gewijzigd door een stijl. Bovendien wordt de syntaxis `~~delete~~` weergegeven met een tag `<del>`.
 
-: Als __Render as CriticMarkup__ is ingeschakeld, wordt de syntaxis `==highlight==` en `~~delete~~` geconverteerd naar CriticMarkup, die vervolgens kan worden weergegeven in de originele, opmaak- en bewerkte weergaven.
+Renderen als CriticMarkup
+: Als deze optie is ingeschakeld, wordt de syntaxis `==highlight==` en `~~delete~~` geconverteerd naar CriticMarkup, die vervolgens kan worden weergegeven in de originele, opmaak- en bewerkte weergaven. Beschikbaar wanneer **Render ==highlight== en ~~delete~~** aan staat.
 
-Geef `~text~` weer als onderstrepingsteken
+Geef ~tekst~ weer als onderstrepingsteken
 : Als deze optie is ingeschakeld, wordt `~text~` omgeven door enkele tildes onderstreept weergegeven. Dit is in strijd met de MultiMarkdown-syntaxis voor subscript en is standaard uitgeschakeld.
+
+Behandel +++ als pagina-einden
+: Indien ingeschakeld, wordt een regel van drie of meer `+`-tekens behandeld als een pagina-einde (hetzelfde als `<!--BREAK-->`). Compatibel met iA Writer. Standaard uitgeschakeld.
+
+Converteer // regels naar commentaar
+: Indien ingeschakeld, worden regels die beginnen met `//` geconverteerd naar CriticMarkup-opmerkingen. Compatibel met iA Writer. Standaard uitgeschakeld.
 
 iA Writer-annotaties verwijderen
 : Als dit aan staat, verwijdert Marked het iA Writer-annotatieblok aan het einde van een bestand vóór het voorbeeld. Dat blok is een `Annotations:`-regel met een SHA-256-hash, daarna `@naam`- en `&naam`-bereikregels, vaak met een losse `---` er net boven. Standaard uit. Als gewone tekst de `Annotations:`-regel volgt, blijft het bestand ongewijzigd.
 
-### Apex [apex]
-
-**Apex (bèta)** is een van de ingebouwde processors. Het dekt de functies waarvoor mensen meestal CommonMark, GitHub Flavored Markdown, MultiMarkdown of Kramdown kiezen. Zie [Apex (bèta)](Apex.html).
-
-Apex configureren
-: Wanneer **Apex (bèta)** de standaardprocessor is, opent **Apex configureren** het optieblad. Zie [Apex-configuratie](Apex_Configuration.html).
+iA Writer-compatibiliteit
+: Indien ingeschakeld ondersteunt Marked de inhoudsblokken van iA Writer. Een regel die begint met `/` gevolgd door een bestandspad (maximaal drie spaties aan het begin toegestaan) voegt dat bestand in: tekst- en Markdown-bestanden worden ingevoegd, codebestanden worden codeblokken en afbeeldingen worden weergegeven. Een optionele titel kan na het pad tussen aanhalingstekens of haakjes volgen. Een regel met alleen een afbeeldings-URL toont de afbeelding. Regels binnen omheinde codeblokken en `<pre>`-blokken worden nooit omgezet. Schakel dit uit als regels die met een pad beginnen onverwacht worden vervangen. Standaard ingeschakeld.

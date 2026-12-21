@@ -37,8 +37,8 @@ Inizia con [Anteprima Live Markdown su Mac](Live_Markdown_Preview_on_Mac.html) p
 | **Tree Outliner** `.treeoutline` | [Tree Outliner](Tree_Outliner.html) |
 | **Traverse** (Stream to Marked) | [Traverse](Traverse.html) |
 | Flusso di lavoro di esportazione di **Ulysses** | [Ulysses](Ulysses.html) |
-| **Vim** (plugin contrassegnato con vim) | [Vim](Vim.html) |
-| **VS_Code** (Apri nell'estensione contrassegnata) | [VS_Code](VS_Code.html) |
+| **Vim** (plugin vim-marked) | [Vim](Vim.html) |
+| **VS_Code** (estensione Apri in Marked) | [VS_Code](VS_Code.html) |
 | **VoodooPad** | [VoodooPad](VoodooPad.html) |
 | **Xcode Playgrounds** | [Xcode Playgrounds](Xcode_Playgrounds.html) |
 

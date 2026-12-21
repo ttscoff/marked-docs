@@ -6,10 +6,12 @@ Opties in de {% prefspane Advanced %}:
 
 [1]: images/screenshots/preferences-Advanced.jpg @2x width=689px height=1031px class=preferencepane-scroll
 
+### YAML and Metadata [yaml-and-metadata]
+
 YAML en Pandoc-metagegevens
 : - __Negeren:__ Laat het precies zoals het in het document staat, handig als uw processor of preprocessor daadwerkelijk de YAML gebruikt.
-: - __Verwijderen vóór weergave__: het blok YAML wordt gestript
-: - __Behandelen als MMD metadata:__ Converteert het YAML of Pandoc metadatablok naar het MultiMarkdown formaat.
+: - __Verwijderen vóór renderen__: het blok YAML wordt gestript
+: - __Converteren naar MultiMarkdown Metagegevens:__ Converteert het YAML of Pandoc metadatablok naar het MultiMarkdown formaat.
 
 Strip MultiMarkdown Metagegevenskoppen
 : Als dit is ingeschakeld, worden de MultiMarkdown-metagegevens bovenaan het document verwijderd voordat het wordt weergegeven.
@@ -27,9 +29,15 @@ Gebruik het hele systeem Zoek plakbord
 Gebruik {% kbd cmd E %} voor Zoeken met selectie
 : Standaard opent {% kbd cmd E %} de standaardeditor. Als deze optie is ingeschakeld, zal {% kbd cmd E %} functioneren zoals in de meeste tekstbewerkingsprogramma's, waarbij de geselecteerde tekst wordt gebruikt voor Zoeken, en Openen in Editor kan worden geactiveerd met {% kbd opt cmd E %}.
 
+### Debug [debug]
+
 Debug-modus
 : Schakelt logboekregistratie voor foutopsporing in. Gebruik dit voor uw eigen probleemoplossing en bij het melden van een probleem. Selecteer __Help->Debug Log openen__ om de activiteit te bekijken.
-: Als u _All_ instelt, worden infoberichten, waarschuwingen en foutmeldingen weergegeven. U kunt ook instellen dat alleen fouten of fouten en waarschuwingen worden weergegeven.
 
-Instellingen Back-up
-: u kunt een back-up van uw instellingen maken in een JSON-bestand dat kan worden gebruikt om instellingen te herstellen of over te zetten naar een nieuwe machine.
+Debug output level
+: Kies **Alle**, **Alleen fouten** of **Fouten en waarschuwingen**. **Alle** toont infoberichten, waarschuwingen en foutmeldingen. Beschikbaar wanneer **Debug-modus** aan staat.
+
+### Settings Backup [settings-backup]
+
+Import and export
+: Maak een back-up van Marked-instellingen of herstel ze als een `.markedprefs`-bestand. **Instellingen exporteren** schrijft een JSON-bestand dat kan worden gebruikt om instellingen te herstellen of over te zetten naar een nieuwe machine. **Instellingen importeren** leest een eerder geëxporteerd bestand.

@@ -10,7 +10,7 @@ A wikihivatkozás használatához engedélyezze a **Convert `[[wiki links]]`** l
 
 A legjobb élmény érdekében állítsa a **"A szövegfájlokra mutató hivatkozásoknak meg kell nyílniuk:"** beállítást *"az aktuális ablakban"* az {% prefspane Apps %}-ben. Ez biztosítja, hogy a navigáció természetesnek tűnik, és a történelem megmarad.
 
-Ha a **A szintaktikai hibák kiemelése** engedélyezve van a {% prefspane Proofing %} alatt, akkor az aktuális könyvtárban lévő fájlnévvel nem egyező `[[wiki link]]` szintaxis piros színnel lesz kiemelve, jelezve, hogy a hivatkozott fájl nem létezik. Ezek a kiemelések a fájlok hozzáadásával frissülnek, de csak az aktuális fájl mentése vagy újratöltése után. Ha rákattint egy kiemelt hiányzó fájlhivatkozásra, a rendszer felajánlja egy új fájl létrehozását, szükség esetén hozzáfűzve az alapértelmezett kiterjesztést. Az új üres fájl megnyílik a Megjelölt mappában, és ha az Új dokumentumok szerkesztése engedélyezve van, a szerkesztő megnyílik az új fájllal.
+Ha a **A szintaktikai hibák kiemelése** engedélyezve van a {% prefspane Proofing %} alatt, akkor az aktuális könyvtárban lévő fájlnévvel nem egyező `[[wiki link]]` szintaxis piros színnel lesz kiemelve, jelezve, hogy a hivatkozott fájl nem létezik. Ezek a kiemelések a fájlok hozzáadásával frissülnek, de csak az aktuális fájl mentése vagy újratöltése után. Ha rákattint egy kiemelt hiányzó fájlhivatkozásra, a rendszer felajánlja egy új fájl létrehozását, szükség esetén hozzáfűzve az alapértelmezett kiterjesztést. Az új üres fájl megnyílik a Marked mappában, és ha az Új dokumentumok szerkesztése engedélyezve van, a szerkesztő megnyílik az új fájllal.
 
 ## Hogyan működnek a Wiki hivatkozások [how-wiki-links-work]
 

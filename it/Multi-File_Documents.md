@@ -4,7 +4,7 @@
 
 Marked consente diverse sintassi diverse per includere un file all'interno di un altro.
 
-## Sintassi contrassegnata [marked-syntax]
+## Sintassi di Marked [marked-syntax]
 
 Puoi includere file esterni in un singolo documento di anteprima utilizzando la sintassi speciale `<<[path/file]` all'inizio di una riga. La riga dovrebbe avere righe vuote sopra e sotto e si presuppone che il percorso sia relativo al documento principale a meno che non inizi con una barra (`/`) o una tilde (`~`). La barra (directory root) e la tilde (directory home) possono essere utilizzate per definire percorsi assoluti ai file. Non è necessario alcun percorso se i file esterni si trovano nella stessa cartella del documento principale, è sufficiente inserire il nome del file (con distinzione tra maiuscole e minuscole e inclusa l'estensione) tra parentesi quadre.
 

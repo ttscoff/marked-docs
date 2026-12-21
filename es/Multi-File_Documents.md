@@ -4,7 +4,7 @@
 
 Marked permite varias sintaxis diferentes para incluir un archivo dentro de otro.
 
-## Sintaxis marcada [marked-syntax]
+## Sintaxis de Marked [marked-syntax]
 
 Puede incluir archivos externos en un único documento de vista previa utilizando la sintaxis especial `<<[path/file]` al principio de una línea. La línea debe tener líneas en blanco encima y debajo, y se supone que la ruta es relativa al documento principal a menos que comience con una barra (`/`) o una tilde (`~`). Se pueden utilizar barra diagonal (directorio raíz) y tilde (directorio de inicio) para definir rutas absolutas a los archivos. No se necesita ninguna ruta si los archivos externos están en la misma carpeta que el documento principal, simplemente coloque el nombre del archivo (distingue entre mayúsculas y minúsculas e incluye la extensión) entre corchetes.
 
@@ -14,7 +14,7 @@ Puede utilizar los encabezados de metadatos "Incluir base" o "Transcluir base" p
 
 *Tenga en cuenta que al visualizar documentos con archivos incluidos, puede escribir "I" (shift-i) para ver qué archivo incluido está en el área visible. Al presionar Enter mientras se muestra la ruta del archivo incluido, se abrirá el archivo incluido en el editor predeterminado.*
 
-Con esta función, puede crear documentos/libros grandes utilizando varios archivos (por ejemplo, un archivo para cada capítulo) y luego especificar el orden de los documentos en un único archivo de índice. No importa cómo se nombren los archivos ni cómo estén organizadas las carpetas; el archivo que abra en Marcado se considerará el índice y se incluirán los archivos enumerados en su interior. Un ejemplo de un archivo de índice para un documento de tres partes:
+Con esta función, puede crear documentos/libros grandes utilizando varios archivos (por ejemplo, un archivo para cada capítulo) y luego especificar el orden de los documentos en un único archivo de índice. No importa cómo se nombren los archivos ni cómo estén organizadas las carpetas; el archivo que abra en Marked se considerará el índice y se incluirán los archivos enumerados en su interior. Un ejemplo de un archivo de índice para un documento de tres partes:
 
 Estructura de carpetas:
 
@@ -58,7 +58,7 @@ La sintaxis de código delimitado que proporciona MultiMarkdown para incluir arc
 
 Marked 2.5.11+ admite la sintaxis de IA Writer [Bloque de contenido][ia]. Esta es una referencia que comienza con una barra diagonal (`/`) en su propia línea. Puede ser un ejemplo de código, una imagen, un archivo de rebajas o un archivo CSV. Todo se manejará adecuadamente según la extensión del archivo incluido y los CSV se [convertirán en tablas Markdown][csv] si es posible.
 
-En IA Writer, los archivos incluidos se llevan al contenedor de iCloud y no siempre requieren rutas "reales". En Marcado, a menos que los archivos incluidos ya existan en la misma carpeta que el archivo que se está viendo, esta sintaxis debe usarse con una ruta, ya sea absoluta o relativa. La primera barra se ignorará, por lo que si es una ruta absoluta, comience con dos barras.
+En IA Writer, los archivos incluidos se llevan al contenedor de iCloud y no siempre requieren rutas "reales". En Marked, a menos que los archivos incluidos ya existan en la misma carpeta que el archivo que se está viendo, esta sintaxis debe usarse con una ruta, ya sea absoluta o relativa. La primera barra se ignorará, por lo que si es una ruta absoluta, comience con dos barras.
 
 Un fragmento de código en la misma carpeta que el documento que se está obteniendo en vista previa:
 
@@ -121,7 +121,7 @@ Ejemplo de libro Leanpub.txt:
 
 ### mmd_merge [mmdmerge]
 
-Para mmd\_merge, Marked requiere que la primera línea sea "#merge" (un activador marcado especial para mmd\_merge, tratado como un comentario e ignorado por otros procesadores).
+Para mmd\_merge, Marked requiere que la primera línea sea "#merge" (un activador especial de Marked para mmd\_merge, tratado como un comentario e ignorado por otros procesadores).
 
 [documentación mmd_merge.][mmdm]
 

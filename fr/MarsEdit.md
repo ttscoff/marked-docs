@@ -19,7 +19,7 @@ Le contenu du champ **étendu** de MarsEdit est séparé dans l'aperçu et la so
 
 Les balises et catégories de MarsEdit sont exposées dans le bloc de métadonnées MultiMarkdown. Avec le processeur MultiMarkdown ({% prefspane Processor %}), vous pouvez les référencer comme :
 
-    Étiqueté : [%tags]
-    Publié dans : [%categories]
+    Tagged: [%tags]
+    Posted In: [%categories]
 
 [me]: https://www.red-sweater.com/marsedit/

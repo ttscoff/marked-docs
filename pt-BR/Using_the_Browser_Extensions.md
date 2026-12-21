@@ -2,7 +2,7 @@
 
 # <%= @title %>
 
-Marcado inclui extensões de navegador que permitem enviar URLs de páginas ou conteúdo selecionado diretamente para Marcado 3.
+Marked inclui extensões de navegador que permitem enviar URLs de páginas ou conteúdo selecionado diretamente para Marked 3.
 
 ## Instalar [install]
 
@@ -14,11 +14,11 @@ Baixe e instale em [https://markedapp.com/extensions](https://markedapp.com/exte
 
 ## Como funciona a extensão [how-the-extension-works]
 
-Quando você clica em um botão de extensão, ele abre um URL personalizado tratado pelo Marcado 3 usando o esquema `x-marked-3://markdownify`.
+Quando você clica em um botão de extensão, ele abre um URL personalizado tratado pelo Marked 3 usando o esquema `x-marked-3://markdownify`.
 
 ### `Markdownify URL` [markdownify-url]
 
-No pop-up da extensão, clique em **`Markdownify URL`** para enviar o URL da página atual para Marcado.
+No pop-up da extensão, clique em **`Markdownify URL`** para enviar o URL da página atual para Marked.
 
 ### `Markdownify Selection` [markdownify-selection]
 
@@ -35,7 +35,7 @@ Marked recebe o HTML da seleção atual e o converte em Markdown.
 Clique em **Selecionar seção** para entrar no “modo de seleção de seção”:
 
 - Passe o mouse sobre a página para destacar os elementos do bloco que você pode selecionar.
-- Clique em um bloco para enviá-lo imediatamente para Marcado (envio único).
+- Clique em um bloco para enviá-lo imediatamente para Marked (envio único).
 - Clique com a tecla Cmd nos blocos para selecionar vários blocos (clique com a tecla Cmd novamente para remover um bloco).
 - Pressione Return para enviar os blocos atualmente selecionados.
 - Pressione Esc para cancelar o modo de seleção de seção.

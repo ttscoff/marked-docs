@@ -2,13 +2,13 @@
 
 # <%= @title %>
 
-Contrassegnato ti offre opzioni.
+Marked ti offre opzioni.
 
 ## Flusso di lavoro dell'anteprima dal vivo [live-preview-workflow]
 
 1. Trascina un file Markdown su Marked (o usa {% appmenu File, Open... ({{cmd}}O) %}).
 2. Modifica il file nel tuo editor preferito.
-3. Salva --- Contrassegnato aggiorna automaticamente l'anteprima.
+3. Salva --- Marked aggiorna automaticamente l'anteprima.
 
 Vedi [Anteprima Live Markdown su Mac](Live_Markdown_Preview_on_Mac.html) per la visione del vault, l'anteprima in streaming e le guide specifiche dell'editor.
 

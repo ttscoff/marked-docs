@@ -2,15 +2,15 @@
 
 # <%= @title %>
 
-Marked puede abrir documentos PDF (`.pdf`) directamente. Arrastre un archivo a Marcado o use {% appmenu File, Open... ({{cmd}}O) %}. El documento se convierte a Markdown para obtener una vista previa y exportar.
+Marked puede abrir documentos PDF (`.pdf`) directamente. Arrastre un archivo a Marked o use {% appmenu File, Open... ({{cmd}}O) %}. El documento se convierte a Markdown para obtener una vista previa y exportar.
 
 La importación de PDF funciona mejor en **PDF más pequeños basados ​​en texto** (diapositivas, artículos, informes breves). Se admiten manuales, libros y documentos escaneados de gran tamaño, pero a menudo se convierten de forma lenta o imperfecta; consulte **Limitaciones** a continuación.
 
-Marked sigue siendo una herramienta de **vista previa**: no editas el PDF dentro de Marked. Utilice {% kbd cmd E %} para abrir el PDF en **Vista previa** (o el valor predeterminado de su sistema) y Marcado se actualiza cuando el archivo cambia en el disco.
+Marked sigue siendo una herramienta de **vista previa**: no editas el PDF dentro de Marked. Utilice {% kbd cmd E %} para abrir el PDF en **Vista previa** (o el valor predeterminado de su sistema) y Marked se actualiza cuando el archivo cambia en el disco.
 
 ## Cómo funciona la conversión [how-conversion-works]
 
-La importación de PDF utiliza la biblioteca [pdf22md](https://github.com/twardoch/pdf22md) (Licencia MIT; consulte [Licencia pdf22md](PDF22MD_License.html)). La conversión ejecutada marcada en segundo plano mientras muestra un breve aviso de **Conversión**.
+La importación de PDF utiliza la biblioteca [pdf22md](https://github.com/twardoch/pdf22md) (Licencia MIT; consulte [Licencia pdf22md](PDF22MD_License.html)). Marked ejecuta la conversión en segundo plano mientras muestra un breve aviso de **Conversión**.
 
 El convertidor:
 
@@ -49,7 +49,7 @@ Establezca sus expectativas en consecuencia: PDF-to-Markdown es útil, no perfec
 **Tamaño y rendimiento**
 
 - **Los PDF de gran tamaño** (guías de usuario, libros de texto, manuales extensos) pueden tardar **mucho tiempo** en convertirse, consumir mucha memoria o no producir Markdown útil. Marked sigue respondiendo mientras la conversión se ejecuta en segundo plano, pero no hay garantía de que un manual de 500 páginas finalice correctamente
-- Si la conversión se completa con poco o ningún contenido, Marcado muestra un error en lugar de dejar una vista previa en blanco.
+- Si la conversión se completa con poco o ningún contenido, Marked muestra un error en lugar de dejar una vista previa en blanco.
 
 **Otros límites**
 

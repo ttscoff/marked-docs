@@ -60,11 +60,11 @@ Selecionar Estatísticas Avançadas no menu de engrenagem ---- ou pressionar {% 
 
 [floating]: images/floatinginfo.jpg @2x width=999px height=522px class=center
 
-Pressionar {% kbd shift cmd I %} abrirá um painel flutuante contendo todas as estatísticas detalhadas e informações de legibilidade. Este painel pode permanecer em primeiro plano quando você muda para o seu editor, para que você possa ver suas estatísticas atualizadas sempre que salvar, esteja a visualização visível ou não. Pressionar o ícone `<` retornará a visualização marcada associada ao primeiro plano. Se você segurar a opção e clicar no mesmo botão, o arquivo Markdown será aberto em seu editor de texto padrão (definido em {% prefspane Apps %}).
+Pressionar {% kbd shift cmd I %} abrirá um painel flutuante contendo todas as estatísticas detalhadas e informações de legibilidade. Este painel pode permanecer em primeiro plano quando você muda para o seu editor, para que você possa ver suas estatísticas atualizadas sempre que salvar, esteja a visualização visível ou não. Pressionar o ícone `<` retornará a visualização do Marked associada ao primeiro plano. Se você segurar a opção e clicar no mesmo botão, o arquivo Markdown será aberto em seu editor de texto padrão (definido em {% prefspane Apps %}).
 
 ### Alvos de palavras [word-targets]
 
-Se você tiver uma meta específica para contagem de palavras enquanto escreve, poderá adicionar uma chave de metadados "target:" na parte superior do documento e Marcado acompanhará seu progresso, exibindo um indicador de conclusão no painel Estatísticas detalhadas ({% kbd cmd I %}) e nas Estatísticas flutuantes ({% kbd shift cmd I %}).
+Se você tiver uma meta específica para contagem de palavras enquanto escreve, poderá adicionar uma chave de metadados "target:" na parte superior do documento e Marked acompanhará seu progresso, exibindo um indicador de conclusão no painel Estatísticas detalhadas ({% kbd cmd I %}) e nas Estatísticas flutuantes ({% kbd shift cmd I %}).
 
 ![][targetwordcount]
 

@@ -128,7 +128,7 @@ A [Teleprompter](Teleprompter.html) görgeti Ön helyett az előnézetet. Haszn�
 <!--PAUSE:X-->
 ```
 
-Ahol `X` az a másodpercek száma, ameddig a Megjelöltnek szünetet kell tartania. Tehát a `<!--PAUSE:15-->` beillesztése 15 másodperces szünetet ad, amikor a dokumentum adott pontja eléri a képernyő közepét.
+Ahol `X` az a másodpercek száma, ameddig a Markednek szünetet kell tartania. Tehát a `<!--PAUSE:15-->` beillesztése 15 másodperces szünetet ad, amikor a dokumentum adott pontja eléri a képernyő közepét.
 
 ## A fájl tartalmazza [file-includes]
 
@@ -148,7 +148,7 @@ További információért lásd a ["Többfájlos dokumentumok"][ext] részt.
 
 ## Kóddal együtt [includingcode]
 
-A megjelölt tartalmazhat külső fájlokat kódként, a fenti fájlokhoz hasonló szintaxissal:
+A Marked tartalmazhat külső fájlokat kódként, a fenti fájlokhoz hasonló szintaxissal:
 
 	<<(mappa/fájlnév)
 

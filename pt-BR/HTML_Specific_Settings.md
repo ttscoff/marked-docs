@@ -4,7 +4,7 @@
 
 ## Desativar IDs de cabeçalho automáticos [disable-automatic-header-ids]
 
-Marcado inclui uma opção para desativar a geração automática de ID de cabeçalho. Você pode encontrar esta opção em {% prefspane Processor %}.
+Marked inclui uma opção para desativar a geração automática de ID de cabeçalho. Você pode encontrar esta opção em {% prefspane Processor %}.
 
 ## IDs aleatórios de notas de rodapé [random-footnote-ids]
 

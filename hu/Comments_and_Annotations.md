@@ -6,7 +6,7 @@ A Marked speciálisan kezeli a megjegyzéseket és megjegyzéseket.
 
 ## Annotációs források [annotation-sources]
 
-Megjelölve felismeri a következőtől érkező megjegyzéseket:
+Marked felismeri a következőtől érkező megjegyzéseket:
 
 - Markdown lábjegyzetek
 - A CriticMarkup megjegyzései

@@ -2,7 +2,7 @@
 
 #<%= @title %>
 
-Contrassegnato consentirà di impostare determinati attributi di un documento nel formato di metadati MultiMarkdown (dettagliato di seguito). Puoi usarli per definire caratteristiche e stili che influiscono solo su quel documento senza alterare le impostazioni predefinite.
+Marked consentirà di impostare determinati attributi di un documento nel formato di metadati MultiMarkdown (dettagliato di seguito). Puoi usarli per definire caratteristiche e stili che influiscono solo su quel documento senza alterare le impostazioni predefinite.
 
 La maggior parte delle intestazioni MultiMarkdown vengono ignorate dall'anteprima, ma le seguenti sono consentite e influiscono sul rendering. Puoi includere altri metadati di cui eseguire il rendering nell'output finale, Marked ignorerà semplicemente le chiavi non elencate di seguito. Se salvi come HTML e *non* includi un modello, Marked renderà tutte le chiavi di metadati come previsto.
 
@@ -20,26 +20,26 @@ Più voci di metadati devono trovarsi su righe separate, ma senza interruzioni d
 
 	# L'inizio del testo del documento
 
-## Chiavi di metadati contrassegnate [marked-metadata-keys]
+## Chiavi di metadati di Marked [marked-metadata-keys]
 
 ### Nascondere i metadati per altri processori [hidingmeta]
 
-**Nota:** se utilizzi un processore personalizzato o pubblichi il tuo Markdown direttamente su una fonte che non elabora questi metadati, puoi comunque utilizzarlo aggiungendo marcatori di commento HTML prima e dopo i metadati. A differenza di MultiMarkdown e di altri processori, Marked individuerà questi tag ovunque nel documento e li elaborerà/rimuoverà dall'output. Pertanto, quanto segue nell'intestazione fornirà i risultati desiderati in Contrassegnato, ma non verrà visualizzato altrove:
+**Nota:** se utilizzi un processore personalizzato o pubblichi il tuo Markdown direttamente su una fonte che non elabora questi metadati, puoi comunque utilizzarlo aggiungendo marcatori di commento HTML prima e dopo i metadati. A differenza di MultiMarkdown e di altri processori, Marked individuerà questi tag ovunque nel documento e li elaborerà/rimuoverà dall'output. Pertanto, quanto segue nell'intestazione fornirà i risultati desiderati in Marked, ma non verrà visualizzato altrove:
 
 	<!--
-	Stile contrassegnato: il mio stile personalizzato
-	Processore personalizzato: vero
+	Marked Style: il mio stile personalizzato
+	Custom Processor: true
 	-->
 
 *Assicurati solo che la chiave dei metadati inizi all'inizio della riga senza spazi o tabulazioni e non inserire nient'altro sulla riga dopo il valore.*
 
 ### Stili per documento [per-document-styles]
 
-Il tasto "Stile contrassegnato:" imposterà uno stile di anteprima per il documento. Il valore può essere il nome di uno stile predefinito o un nome o percorso per qualsiasi [Stile personalizzato](Custom_Styles.html) definito nelle impostazioni. Se questa chiave viene trovata e corrisponde a uno stile conosciuto da Marked, quello stile verrà utilizzato per l'anteprima ogni volta che viene caricato il documento che la contiene.
+Il tasto "Marked Style:" imposterà uno stile di anteprima per il documento. Il valore può essere il nome di uno stile predefinito o un nome o percorso per qualsiasi [Stile personalizzato](Custom_Styles.html) definito nelle impostazioni. Se questa chiave viene trovata e corrisponde a uno stile conosciuto da Marked, quello stile verrà utilizzato per l'anteprima ogni volta che viene caricato il documento che la contiene.
 
 **Esempio**
 
-	Stile contrassegnato: Cittadino onesto
+	Marked Style: Cittadino onesto
 
 ### Linguaggio delle citazioni [quotes-language]
 
@@ -80,8 +80,8 @@ Per impostazione predefinita, Marked utilizza virgolette in stile inglese. Puoi 
 
 Come dettagliato in [Processore personalizzato](Custom_Processor.html#preprocessor), puoi abilitare o disabilitare un processore personalizzato e un preprocessore personalizzato utilizzando i metadati:
 
-    Processore personalizzato: vero
-    Preprocessore personalizzato: falso
+    Custom Processor: true
+    Custom Preprocessor: false
 
 "true" o "false" attiva e disattiva il pre/processore.
 

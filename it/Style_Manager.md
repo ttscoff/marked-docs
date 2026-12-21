@@ -9,7 +9,7 @@ Gli stili vengono visualizzati nei menu, nel loro ordine, nelle scorciatoie da t
 ## Apertura della Gestione stili [opening-the-style-manager]
 
 Per aprire Gestione stili, fai clic sul pulsante **Gestisci stili…** nella {% prefspane Style %}
-riquadro o utilizzare {% appmenu Style, Manage Styles (~@$m) %}. Puoi anche trascinare i file CSS direttamente nella finestra delle preferenze --- Contrassegnato
+riquadro o utilizzare {% appmenu Style, Manage Styles (~@$m) %}. Puoi anche trascinare i file CSS direttamente nella finestra delle preferenze --- Marked
 li importerà, aprirà Gestione stili e selezionerà la riga appena aggiunta per
 tu.
 
@@ -66,7 +66,7 @@ il modo consigliato per personalizzare gli stili incorporati.
 **Rivela**: mostra il file CSS nel Finder, semplificando l'individuazione del file
 la tua guida. Questo pulsante è disponibile solo per gli stili personalizzati con un percorso file.
 
-**Elimina**: rimuove lo stile da Contrassegnato. Per gli stili personalizzati, ti verranno forniti
+**Elimina**: rimuove lo stile da Marked. Per gli stili personalizzati, ti verranno forniti
 l'opzione per rimuovere solo il riferimento (mantenendo il file CSS) o spostare
 il file CSS nel Cestino. Gli stili incorporati non possono essere eliminati, ma sì
 disabilitato.

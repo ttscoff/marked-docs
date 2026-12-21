@@ -14,7 +14,7 @@ Premi di nuovo la stessa scorciatoia o premi **Esc** per chiudere la tavolozza. 
 
 La scorciatoia predefinita è {% kbd shift cmd P %}. Per modificarlo, apri {% prefspane General %} e registra una nuova combinazione in **Apri tavolozza azioni** nella sezione **Scorciatoie**.
 
-A differenza di **Attiva contrassegnata** e **Alza prima finestra**, il collegamento Azioni rapide funziona solo quando Contrassegnato è l'applicazione attiva. Aggiorna il collegamento del menu {% appmenu File, Quick Actions… %} in modo che corrisponda alle tue impostazioni.
+A differenza di **Attiva Marked** e **Alza prima finestra**, il collegamento Azioni rapide funziona solo quando Marked è l'applicazione attiva. Aggiorna il collegamento del menu {% appmenu File, Quick Actions… %} in modo che corrisponda alle tue impostazioni.
 
 ## Cerca e filtra [search-and-filter]
 

@@ -13,8 +13,7 @@ vista previa, como el tratamiento especial de bloques de código vallados.
 __No__ ejecuta [Reglas personalizadas](Custom_Processor.html)
 (Director de orquesta). Utiliza la mayoría de las configuraciones predeterminadas, ignorando las configuraciones.
 como "nuevas líneas de GitHub" y "casillas de verificación de GitHub", por lo que
-El resultado puede diferir de lo que se ve en un marcado normal.
-vista previa.
+El resultado puede diferir de lo que se ve en una vista previa normal de Marked.
 
 ## Las reglas personalizadas no se aplican [custom-rules-do-not-apply]
 
@@ -37,11 +36,11 @@ Reglas.
 
 __Abrir en Dingus__ desde una vista previa carga el documento
 búfer de Markdown actual. Si las reglas personalizadas ya se ejecutaron cuando
-ese archivo se abrió en Marcado, puede ver sus efectos en
+ese archivo se abrió en Marked, puede ver sus efectos en
 el texto (por ejemplo, texto insertado por una regla), pero el
 Dingus no volverá a aplicar las reglas mientras escribe. Para probar personalizado
-Reglas, use una vista previa marcada estándar o guarde desde Dingus
-y abra el archivo con __Abrir en Marcado__.
+Reglas, use una vista previa estándar de Marked o guarde desde Dingus
+y abra el archivo con __Abrir en Marked__.
 
 ## ¿Qué es un "Dingus"? [what-is-a-dingus]
 
@@ -246,7 +245,7 @@ descrito en [Edición en Dingus][3] se aplica aquí.
    muestra el panel Abrir.
 	- Elija cualquier archivo de texto sin formato/Markdown compatible; es
    Los contenidos reemplazarán el buffer de Dingus actual.
-* __Abrir un documento de vista previa marcado en el Dingus__
+* __Abrir un documento de vista previa de Marked en el Dingus__
 	- Desde una ventana de vista previa normal, use __{% appmenu Preview,
    Open in Dingus %}__ (⌥⌘E).
 	- El Markdown del documento actual se carga en Dingus
@@ -269,19 +268,19 @@ descrito en [Edición en Dingus][3] se aplica aquí.
    contenidos actuales de Dingus a un nuevo archivo sin sobrescribir
    el original.
 
-### Vista previa en marcado [previewing-in-marked]
+### Vista previa en Marked [previewing-in-marked]
 
-* __Abrir el documento de Dingus como vista previa marcada completa__
-	- Haga clic en __Abrir en Marcado__ en la barra de estado de Dingus, o use
+* __Abrir el documento de Dingus como vista previa completa de Marked__
+	- Haga clic en __Abrir en Marked__ en la barra de estado de Dingus, o use
 
 __{% appmenu File, Open Dingus in Marked %}__ (⌘P).
 	- Si el documento de Dingus no está guardado o tiene cambios no guardados,
-   se le pedirá que guarde primero; luego Marcado abre un
+   se le pedirá que guarde primero; luego Marked abre un
    vista previa estándar para ese archivo.
 
 Usando estos comandos, puedes tratar al Dingus como un
 editor liviano para soluciones rápidas y experimentos, luego
-salte a una vista previa marcada completa o a su editor habitual cuando
+salte a una vista previa completa de Marked o a su editor habitual cuando
 estás listo para una edición más extensa.
 
 ## Selección del procesador [processor-selection]

@@ -9,9 +9,9 @@
 Choose {% appmenu File, New, MarsEdit Preview %}. Marked asks AppleScript to read the **front post in MarsEdit** (Red Sweater's bundle IDs for direct, Mac App Store, Setapp, and MarsEdit 4/5 are recognized).作業中はドキュメントを開いた状態で MarsEdit を実行し続けてください。
 
 - **手動更新:** 強制的に更新する場合は、Marked のプレビューから保存します。
-- **自動更新:** 監視が有効になり、MarsEdit の自動保存が更新されるたびにマークが付けられます。
+- **自動更新:** 監視が有効になり、MarsEdit の自動保存が更新されるたびに Marked が更新されます。
 
-利用可能な投稿がない場合、「マーク付き」では、古いテキストの代わりに短いエラーがプレビューに表示されます。
+利用可能な投稿がない場合、Marked では、古いテキストの代わりに短いエラーがプレビューに表示されます。
 
 ### Extended posts [extended-posts]
 

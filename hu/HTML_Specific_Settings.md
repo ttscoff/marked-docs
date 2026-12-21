@@ -4,7 +4,7 @@
 
 ## Az automatikus fejlécazonosítók letiltása [disable-automatic-header-ids]
 
-A Megjelölt lehetőséget tartalmaz az automatikus fejlécazonosító-generálás letiltására. Ezt a lehetőséget a {% prefspane Processor %} oldalon találja.
+A Marked lehetőséget tartalmaz az automatikus fejlécazonosító-generálás letiltására. Ezt a lehetőséget a {% prefspane Processor %} oldalon találja.
 
 ## Véletlenszerű lábjegyzetazonosítók [random-footnote-ids]
 

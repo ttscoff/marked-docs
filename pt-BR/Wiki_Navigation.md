@@ -10,7 +10,7 @@ Para usar links wiki, habilite **Convert `[[wiki links]]`** em {% prefspane Prev
 
 Para obter a melhor experiência, defina **"Links para arquivos de texto devem abrir em:"** para *"a janela atual"* em {% prefspane Apps %}. Isso garante que a navegação pareça natural e a história seja preservada.
 
-Se **Realçar erros de sintaxe do Markdown** estiver habilitado em {% prefspane Proofing %}, a sintaxe `[[wiki link]]` que não corresponde a um nome de arquivo no diretório atual será destacada em vermelho para indicar que um arquivo referenciado não existe. Esses destaques serão atualizados à medida que os arquivos forem adicionados, mas somente depois que o arquivo atual for salvo ou recarregado. Clicar em um link de arquivo ausente destacado oferecerá a criação de um novo arquivo para você, acrescentando a extensão padrão, se necessário. O novo arquivo vazio será aberto em Marcado, e se Editar Novos Documentos estiver habilitado, seu editor será aberto com o novo arquivo.
+Se **Realçar erros de sintaxe do Markdown** estiver habilitado em {% prefspane Proofing %}, a sintaxe `[[wiki link]]` que não corresponde a um nome de arquivo no diretório atual será destacada em vermelho para indicar que um arquivo referenciado não existe. Esses destaques serão atualizados à medida que os arquivos forem adicionados, mas somente depois que o arquivo atual for salvo ou recarregado. Clicar em um link de arquivo ausente destacado oferecerá a criação de um novo arquivo para você, acrescentando a extensão padrão, se necessário. O novo arquivo vazio será aberto em Marked, e se Editar Novos Documentos estiver habilitado, seu editor será aberto com o novo arquivo.
 
 ## Como funcionam os links Wiki [how-wiki-links-work]
 
@@ -35,7 +35,7 @@ Quando você usa um link como `[[wiki link]]`, Marked irá procurar por um arqui
 - (e outras combinações de espaços, travessões, sublinhados e InterCaps)
 
 **Todas as correspondências não diferenciam maiúsculas de minúsculas e são flexíveis com separadores.**
-Se você especificar uma extensão no link (por exemplo, `[[notes.txt]]`), Marcado procurará exatamente esse arquivo.
+Se você especificar uma extensão no link (por exemplo, `[[notes.txt]]`), Marked procurará exatamente esse arquivo.
 
 ## Backlinks [backlinks]
 
@@ -44,7 +44,7 @@ Quando um arquivo de texto é aberto e a navegação wiki está habilitada, o re
 
 ## Histórico de navegação [navigation-history]
 
-Marcado rastreia sua navegação por meio de links wiki, permitindo que você retroceda e avance** no histórico de arquivos, como um navegador da web.
+Marked rastreia sua navegação por meio de links wiki, permitindo que você retroceda e avance** no histórico de arquivos, como um navegador da web.
 
 - **Voltar:** {% kbd @[ %}
 - **Avançar:** {% kbd @] %}

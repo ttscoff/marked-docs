@@ -2,13 +2,13 @@
 
 # <%= @title %>
 
-Gemarkeerd geeft je opties.
+Marked geeft je opties.
 
 ## Live voorbeeldworkflow [live-preview-workflow]
 
 1. Sleep een Markdown-bestand naar Marked (of gebruik {% appmenu File, Open... ({{cmd}}O) %}).
 2. Bewerk het bestand in de editor van uw voorkeur.
-3. Opslaan --- Gemarkeerd werkt het voorbeeld automatisch bij.
+3. Opslaan --- Marked werkt het voorbeeld automatisch bij.
 
 Zie [Live Markdown Preview op Mac](Live_Markdown_Preview_on_Mac.html) voor kluisweergave, streamingvoorbeeld en editorspecifieke handleidingen.
 
@@ -22,11 +22,11 @@ De eenvoudigste manier om Marked te gebruiken voor een bestand dat je al aan het
 
    [2]: images/file_open.jpg @2x width=300px height=118px class=center
 
-U kunt Markdown-bestanden uiteraard rechtstreeks openen via de menuoptie {% appmenu File, Open... ({{cmd}}O) %}. Gemarkeerd werkt ook prima _zonder_ een teksteditor. U kunt uw Markdown met slechts één klik bekijken en converteren.
+U kunt Markdown-bestanden uiteraard rechtstreeks openen via de menuoptie {% appmenu File, Open... ({{cmd}}O) %}. Marked werkt ook prima _zonder_ een teksteditor. U kunt uw Markdown met slechts één klik bekijken en converteren.
 
-Gemarkeerd kan ook **`.rtf` en `.rtfd`** bestanden rechtstreeks openen (bijvoorbeeld exports vanuit Pages of Teksteditor). Ze worden geconverteerd naar Markdown voor een voorbeeld en update wanneer u ze opslaat in de oorspronkelijke app. Zie [RTF- en RTFD-ondersteuning](RTF_Support.html) voor details, inclusief afbeeldingen en beperkingen.
+Marked kan ook **`.rtf` en `.rtfd`** bestanden rechtstreeks openen (bijvoorbeeld exports vanuit Pages of Teksteditor). Ze worden geconverteerd naar Markdown voor een voorbeeld en update wanneer u ze opslaat in de oorspronkelijke app. Zie [RTF- en RTFD-ondersteuning](RTF_Support.html) voor details, inclusief afbeeldingen en beperkingen.
 
-Gemarkeerd kan **`.pdf`** bestanden op dezelfde manier openen: de conversie wordt op de achtergrond uitgevoerd en het voorbeeld wordt bijgewerkt als het klaar is. Dit werkt het beste voor kortere, op tekst gebaseerde PDF's; grote handleidingen en gescande documenten zijn langzamer en minder nauwkeurig. Zie [PDF-ondersteuning](PDF_Support.html) voor details en beperkingen.
+Marked kan **`.pdf`** bestanden op dezelfde manier openen: de conversie wordt op de achtergrond uitgevoerd en het voorbeeld wordt bijgewerkt als het klaar is. Dit werkt het beste voor kortere, op tekst gebaseerde PDF's; grote handleidingen en gescande documenten zijn langzamer en minder nauwkeurig. Zie [PDF-ondersteuning](PDF_Support.html) voor details en beperkingen.
 
 ## Vanaf het klembord [from-the-clipboard]
 
@@ -34,7 +34,7 @@ Als er compatibele tekst (bijvoorbeeld Markdown) op uw klembord staat, kunt u di
 
 ## Een nieuw document maken [creating-a-new-document]
 
-Met Gemarkeerd kunt u een nieuw, leeg tekstbestand maken met de opdracht {% appmenu File, New ({{cmd}}N) %}. Het zal u onmiddellijk vragen om een ​​locatie om het bestand op te slaan, en u kunt de optie "Nieuwe bestanden automatisch bewerken" inschakelen in {% prefspane Apps %}, naast de knop Teksteditor om het nieuw gemaakte bestand automatisch in uw standaardeditor te openen.
+Met Marked kunt u een nieuw, leeg tekstbestand maken met de opdracht {% appmenu File, New ({{cmd}}N) %}. Het zal u onmiddellijk vragen om een ​​locatie om het bestand op te slaan, en u kunt de optie "Nieuwe bestanden automatisch bewerken" inschakelen in {% prefspane Apps %}, naast de knop Teksteditor om het nieuw gemaakte bestand automatisch in uw standaardeditor te openen.
 
 ## Recent geopend [open-recent]
 

@@ -38,7 +38,7 @@ A Marked kezeli a behúzott elkerített kódblokkokat is, így beágyazott list�
 
 A beépített szintaktikai kiemelés felismeri a **256** nyelvi specifikációkat (lásd alább a [Támogatott nyelvek](#supported-languages) részt). Ha nincs megadva nyelv, akkor azt automatikusan észleli, így nem szükséges az előnézethez. A megadott nyelvi karakterlánc a végső html-ben jelenik meg a `<code>` címke osztályaként.
 
-Tekintse meg a [Megjelölt speciális szintaxis](Special_Syntax.html#includingcode) részt, hogy megtudja, hogyan lehet külső kódfájlokat belefoglalni a dokumentumba.
+Tekintse meg a [Marked speciális szintaxis](Special_Syntax.html#includingcode) részt, hogy megtudja, hogyan lehet külső kódfájlokat belefoglalni a dokumentumba.
 
 ## Szintaxis kiemelés [syntax-highlighting]
 
@@ -62,7 +62,7 @@ A szintaxis kiemelése megjelenik az előnézetben, valamint a nyomtatásban és
 
 ### Támogatott nyelvek [supported-languages]
 
-A **highlight.js 11.11.1**-el van megjelölve, beleértve az összes alapvető nyelvet, valamint a [highlight.js támogatott nyelvek](https://highlightjs.readthedocs.io/en/latest/supported-languages.html) listán szereplő harmadik felek nyelvtanait. Adjon meg bármely elsődleges nyelvnevet alább (vagy egy dokumentált álnevet, például `js` a JavaScripthez) a nyitó kerítés után.
+A Marked a **highlight.js 11.11.1** verzióval érkezik, beleértve az összes alapvető nyelvet, valamint a [highlight.js támogatott nyelvek](https://highlightjs.readthedocs.io/en/latest/supported-languages.html) listán szereplő harmadik felek nyelvtanait. Adjon meg bármely elsődleges nyelvnevet alább (vagy egy dokumentált álnevet, például `js` a JavaScripthez) a nyitó kerítés után.
 
 A highlight.js webhelyen felsorolt ​​két nyelv nem szerepel a Marked csomagjában: a **Pine Script** (az upstream csomag nem érhető el) és a **Supercollider** (nem kompatibilis a highlight.js 11-el).
 
@@ -158,7 +158,7 @@ base16-3024, base16-apátia, base16-tanonc, base16-hamu, base16-atelier-cave,
 
 ## GitHub vonalszakadások [github-line-breaks]
 
-A Megjelölve megőrizheti a sortöréseket a bekezdésekben. Csak válassza ki a {% prefspane Processor %}-t, és jelölje be a jelölőnégyzetet a sortörések megőrzéséhez a bekezdésekben.
+A Marked megőrizheti a sortöréseket a bekezdésekben. Csak válassza ki a {% prefspane Processor %}-t, és jelölje be a jelölőnégyzetet a sortörések megőrzéséhez a bekezdésekben.
 
 ## GitHub jelölőnégyzetek [github-checkboxes]
 

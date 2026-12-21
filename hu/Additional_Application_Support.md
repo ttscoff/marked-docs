@@ -35,8 +35,8 @@ Kezdje a [Live Markdown Preview on Mac](Live_Markdown_Preview_on_Mac.html) elemm
 | **Tree Outliner** `.treeoutline` | [Tree Outliner](Tree_Outliner.html) |
 | **Traverse** (Stream to Marked) | [Traverse](Traverse.html) |
 | **Ulysses** export munkafolyamat | [Ulysses](Ulysses.html) |
-| **Vim** (vim-jelölésű bővítmény) | [Vim](Vim.html) |
-| **VS Code** (Megjelölt bővítményben nyitva) | [VS kód](VS_Code.html) |
+| **Vim** (vim-marked bővítmény) | [Vim](Vim.html) |
+| **VS Code** (Marked bővítményben nyitva) | [VS kód](VS_Code.html) |
 | **VoodooPad** | [VoodooPad](VoodooPad.html) |
 | **Xcode játszóterek** | [Xcode Playgrounds](Xcode_Playgrounds.html) |
 

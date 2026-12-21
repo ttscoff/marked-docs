@@ -2,7 +2,7 @@
 
 # <%= @title %>
 
-マークは [Apple DocC](https://www.swift.org/documentation/docc/) ドキュメント カタログ (`.docc` バンドル) を理解しています。カタログ内またはカタログの横にある Markdown をプレビューすると、Marked は、カタログの `Resources` フォルダー内のファイル (`~dark` および `@2x` バリアントを含む) への **拡張子なし** の画像参照を解決できます。
+Marked は [Apple DocC](https://www.swift.org/documentation/docc/) ドキュメント カタログ (`.docc` バンドル) を理解しています。カタログ内またはカタログの横にある Markdown をプレビューすると、Marked は、カタログの `Resources` フォルダー内のファイル (`~dark` および `@2x` バリアントを含む) への **拡張子なし** の画像参照を解決できます。
 
 **ファイル拡張子付きのパス** (`images/icon.png`) を使用する通常の Markdown ドキュメントについては、[画像バリアント](Image_Variants.html) を参照してください。この機能はどこでも機能します。 DocC の解決策はカタログ固有です。
 
@@ -20,7 +20,7 @@ DocC カタログ内では、作成者は通常、パスや拡張子を**付け�
 ![Order flow](OrderStateTransitions)
 ```
 
-マーク付きは、そのファイルがカタログに存在する場合、`OrderStateTransitions` から `Resources/OrderStateTransitions.png` (または別のサポートされているタイプ) を解決します。
+Marked は、そのファイルがカタログに存在する場合、`OrderStateTransitions` から `Resources/OrderStateTransitions.png` (または別のサポートされているタイプ) を解決します。
 
 パスと拡張子 (`images/chart.png`) が既に含まれている参照は、代わりに [Image Variants](Image_Variants.html) に残され、DocC 解像度によって書き換えられません。
 

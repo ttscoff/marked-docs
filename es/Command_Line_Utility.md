@@ -47,7 +47,7 @@ La ventana Vista previa de transmisión se abrirá y mostrará el contenido en t
 
 ### Operaciones de archivos [file-operations]
 
-**`mk [file]`** — Abrir un archivo de rebajas en Marcado
+**`mk [file]`** — Abrir un archivo de rebajas en Marked
 
 **`mk [file] --raise`** — Abra el archivo y levante la ventana por encima de todas las demás
 
@@ -67,7 +67,7 @@ La ventana Vista previa de transmisión se abrirá y mostrará el contenido en t
 
 ### Preferencias [preferences]
 
-**`mk --pref`** — Abrir preferencias marcadas (página General)
+**`mk --pref`** — Abrir preferencias de Marked (página General)
 
 **`mk --pref Advanced`** — Abrir preferencias en una página específica
 
@@ -81,7 +81,7 @@ mk --defaults syntaxHighlight=1 includeMathJax=0 processor=multimarkdown
 
 **`mk --style NAME`** — Establecer estilo de vista previa para ventanas abiertas
 
-**`mk --add-style FILE`** — Agrega un archivo CSS como estilo personalizado a Marcado
+**`mk --add-style FILE`** — Agrega un archivo CSS como estilo personalizado a Marked
 
 ```bash
 mk --add-style ~/Styles/custom.css
@@ -102,7 +102,7 @@ mk --dojs "alert('Hello')" all
 
 ### Extracción e importación de contenido [content-extraction-and-import]
 
-**`mk --extract URL`** — Extrae contenido de la URL y ábrelo en Marcado
+**`mk --extract URL`** — Extrae contenido de la URL y ábrelo en Marked
 
 ```bash
 mk --extract https://example.com/article

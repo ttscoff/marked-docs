@@ -37,7 +37,7 @@ Si su Mac califica pero falta el elemento del menú, confirme que Apple Intellig
 3. Active **Apple Intelligence** y complete los pasos de configuración que Apple solicite.
 4. Espere a que el modelo del dispositivo termine de descargarse si se le solicita. Hasta que el modelo esté listo, Marked puede mostrar el elemento del menú pero mostrar un mensaje de que Apple Intelligence aún se está preparando.
 
-Marcado no incluye una preferencia separada para esta característica. La disponibilidad sigue el estado del modelo del sistema informado por macOS.
+Marked no incluye una preferencia separada para esta característica. La disponibilidad sigue el estado del modelo del sistema informado por macOS.
 
 ## Abrir documento de pregunta sobre [opening-ask-about-document]
 
@@ -63,7 +63,7 @@ Una vez completada una respuesta, el foco vuelve al campo de preguntas para que 
 | Acción | Qué hace |
 | :-- | :-- |
 | **Resumir documento** | Produce un breve resumen coherente del documento completo. Los documentos extensos se resumen en secciones y se combinan. |
-| **Resumir selección** | Resume solo el texto actualmente seleccionado en la vista previa. Seleccione el texto primero; de lo contrario, Marcado le solicita que haga una selección o utilice Resumir documento. |
+| **Resumir selección** | Resume solo el texto actualmente seleccionado en la vista previa. Seleccione el texto primero; de lo contrario, Marked le solicita que haga una selección o utilice Resumir documento. |
 | **Esquema** | Crea un esquema jerárquico de la estructura del documento utilizando títulos y viñetas. |
 | **Puntos clave** | Enumera los puntos más importantes del documento como una lista con viñetas. |
 
@@ -75,7 +75,7 @@ Las acciones preestablecidas no requieren texto en el campo de pregunta. Haga cl
 2. Presione **Volver** o haga clic en **Preguntar**.
 3. Lea la respuesta a medida que llega al área de respuestas.
 
-Si tiene preguntas sobre un pasaje específico, **seleccione ese texto en la vista previa** antes de preguntar. Marcado envía la selección como contexto en lugar de todo el documento cuando una selección está activa.
+Si tiene preguntas sobre un pasaje específico, **seleccione ese texto en la vista previa** antes de preguntar. Marked envía la selección como contexto en lugar de todo el documento cuando una selección está activa.
 
 Haga clic en **Cancelar** para detener una solicitud en curso.
 
@@ -83,7 +83,7 @@ Haga clic en **Cancelar** para detener una solicitud en curso.
 
 ### Descripción rápida de un artículo extenso [quick-overview-of-a-long-article]
 
-Abra una publicación de blog extensa o un informe en Marcado, elija **Vista previa > Preguntar sobre el documento...** y haga clic en **Resumir documento**. Utilice el resumen para decidir si leer el artículo completo o refrescar su memoria después de un tiempo sin leer el borrador.
+Abra una publicación de blog extensa o un informe en Marked, elija **Vista previa > Preguntar sobre el documento...** y haga clic en **Resumir documento**. Utilice el resumen para decidir si leer el artículo completo o refrescar su memoria después de un tiempo sin leer el borrador.
 
 ### Notas sobre un párrafo seleccionado [notes-on-a-selected-paragraph]
 

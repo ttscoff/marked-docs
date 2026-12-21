@@ -34,13 +34,13 @@ O Marked guarda o estilo, as cores, a fonte e as imagens com aquele documento. N
 
 ## Estilo com temas integrados [styling-with-built-in-themes]
 
-O **estilo de visualização** selecionado para o seu documento gera a aparência do EPUB. Cada tema marcado integrado --- Swiss, GitHub, Manuscript e o resto --- pode ser aplicado à exportação de EPUB.
+O **estilo de visualização** selecionado para o seu documento gera a aparência do EPUB. Cada tema integrado do Marked --- Swiss, GitHub, Manuscript e o resto --- pode ser aplicado à exportação de EPUB.
 
 1. Escolha um estilo no menu Estilo da janela de visualização (ou defina um padrão em {% prefspane Style %}).
 2. Revise tipografia, títulos, blocos de código e imagens na visualização ao vivo.
-3. Exportar para EPUB --- Marcado agrupa o CSS do tema no pacote EPUB.
+3. Exportar para EPUB --- Marked agrupa o CSS do tema no pacote EPUB.
 
-Marcado também aplica CSS específico de exportação sobre seu tema de visualização para que elementos como notas de rodapé, tabelas e blocos de código realçados por sintaxe sejam renderizados corretamente em leitores eletrônicos. Documentos no modo de estrutura de tópicos usam estilos de exportação otimizados para estrutura de tópicos; Os índices [Leanpub](Multi-File_Documents.html) `Book.txt` usam o estilo de exportação orientado ao Leanpub automaticamente.
+Marked também aplica CSS específico de exportação sobre seu tema de visualização para que elementos como notas de rodapé, tabelas e blocos de código realçados por sintaxe sejam renderizados corretamente em leitores eletrônicos. Documentos no modo de estrutura de tópicos usam estilos de exportação otimizados para estrutura de tópicos; Os índices [Leanpub](Multi-File_Documents.html) `Book.txt` usam o estilo de exportação orientado ao Leanpub automaticamente.
 
 I> Os leitores de EPUB ignoram alguns CSS somente da web (posicionamento fixo, truques de janela de visualização, etc.). O que você vê na visualização do Marked é o objetivo, mas os mecanismos de layout do e-reader podem simplificar o espaçamento e as fontes. Teste no Apple Books ou no seu leitor alvo antes de publicar.
 
@@ -50,7 +50,7 @@ I> Os leitores de EPUB ignoram alguns CSS somente da web (posicionamento fixo, t
 
 * Adicione arquivos CSS em {% prefspane Style %} ou no [Style Manager](Custom_Styles.html).
 * Selecione o tema personalizado antes de exportar.
-* Marcado incorpora sua folha de estilo no EPUB exportado.
+* Marked incorpora sua folha de estilo no EPUB exportado.
 
 Dicas para CSS personalizado compatível com EPUB:
 
@@ -79,7 +79,7 @@ cover image: path/to/image.jpg
 
 ## Livros com vários arquivos [multi-file-books]
 
-Para trabalhos longos, compile capítulos com [Documentos Multi-Arquivos](Multi-File_Documents.html) --- arquivos de índice, exportações do Scrivener, Leanpub `Book.txt` ou índices estilo GitBook. Marcado observa arquivos incluídos, visualiza o livro completo e exporta um EPUB do HTML compilado.
+Para trabalhos longos, compile capítulos com [Documentos Multi-Arquivos](Multi-File_Documents.html) --- arquivos de índice, exportações do Scrivener, Leanpub `Book.txt` ou índices estilo GitBook. Marked observa arquivos incluídos, visualiza o livro completo e exporta um EPUB do HTML compilado.
 
 Os títulos do documento compilado tornam-se o EPUB [índice](Document_Navigation.html) para navegação no Apple Books e outros leitores.
 
@@ -89,13 +89,13 @@ Os EPUBs exportados abrem diretamente no **Apple Books** (clique duas vezes no a
 
 ### Apple Livros [apple-books]
 
-Arraste um `.epub` exportado para o aplicativo Livros ou adicione-o através de **Arquivo → Importar**. A tipografia personalizada e a arte da capa do seu tema marcado são executadas. Use o Apple Books no Mac, iPad ou iPhone para verificar o layout antes de compartilhar.
+Arraste um `.epub` exportado para o aplicativo Livros ou adicione-o através de **Arquivo → Importar**. A tipografia personalizada e a arte da capa do seu tema do Marked são executadas. Use o Apple Books no Mac, iPad ou iPhone para verificar o layout antes de compartilhar.
 
 ### Publicação direta Kindle (KDP) [kindle-direct-publishing-kdp]
 
 EPUB é um formato de upload aceito para [Kindle Direct Publishing](https://kdp.amazon.com/). Exporte de Marked e carregue o arquivo `.epub`; A Amazon o converte para entrega no Kindle. O KDP também aceita [DOCX](Working_With_DOCX.html). Consulte [formatos de e-books suportados](https://kdp.amazon.com/en_US/help/topic/G200634390) da Amazon para obter os requisitos atuais.
 
-**MOBI não é necessário** para novos títulos KDP. Marcado não exporta MOBI.
+**MOBI não é necessário** para novos títulos KDP. Marked não exporta MOBI.
 
 Opcional: visualize o layout do Kindle com o [Kindle Previewer](https://kdp.amazon.com/help/topic/G202131170) gratuito da Amazon antes de fazer o upload.
 

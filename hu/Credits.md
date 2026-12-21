@@ -80,4 +80,4 @@ A Marked több nyelven is elérhető önkéntes fordítóknak köszönhetően:
 
 ## Köszönetnyilvánítás [acknowledgments]
 
-Köszönet Daniel Jalkutnak is az évekig tartó útmutatásért, és Felippe van Eekhoutnak a Megjelölt ikonért.
+Köszönet Daniel Jalkutnak is az évekig tartó útmutatásért, és Felippe van Eekhoutnak a Marked ikonért.

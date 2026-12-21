@@ -2,7 +2,7 @@
 
 # <%= @title %>
 
-A Marked URL-kezelője további szkriptelési és munkafolyamat-képességeket biztosít. Felvehet egy URL-t egy másik alkalmazás jegyzeteibe, például, amely kattintásra megnyit egy fájlt a Megjelölt mappában. Több műveletet is végrehajthat az alábbiak szerint. Ha ugyanezeket a parancsokat egy LLM-ügynöknek szeretné átadni, lásd: [AI-integráció](AI_Integration.html).
+A Marked URL-kezelője további szkriptelési és munkafolyamat-képességeket biztosít. Felvehet egy URL-t egy másik alkalmazás jegyzeteibe, például, amely kattintásra megnyit egy fájlt a Marked mappában. Több műveletet is végrehajthat az alábbiak szerint. Ha ugyanezeket a parancsokat egy LLM-ügynöknek szeretné átadni, lásd: [AI-integráció](AI_Integration.html).
 
 ## Az URL-séma [the-url-scheme]
 
@@ -14,8 +14,8 @@ Kifejezetten megcélozhatja a Marked 3-at a `x-marked-3` használatával a `x-ma
 
 Az URL-kezelő parancssorból vagy szkriptből hívható a macOS [`open` parancs](http://brettterpstra.com/2014/08/06/shell-tricks-the-os-x-open-command/) segítségével:
 
-	nyissa meg az "x-marked://open?file=filename.md" fájlt
-	nyissa meg az "x-marked://refresh?file=filename.md" fájlt
+	open 'x-marked://open?file=filename.md'
+	open 'x-marked://refresh?file=filename.md'
 
 ### Hívás a háttérben [calling-in-the-background]
 
@@ -52,7 +52,7 @@ Ha egy másik app van elöl, a billentyűfókusz ott marad. A `paste`, a `clipbo
 
 ## Választható paraméterek [optional-parameters]
 
-### x-siker [x-success]
+### x-success [x-success]
 
 Bármely parancs megadhat egy **x-success** lekérdezési paramétert. Állítsa be a parancs végrehajtása után meghívandó URL-t. Például: `x-marked://open/?file=filename.md&x-success=ithoughts:`. Megadhat egy csomagazonosítót is (például `com.googlecode.iterm`) olyan alkalmazás megnyitásához, amely nem rendelkezik URL-sémával.
 
@@ -60,13 +60,13 @@ Bármely parancs megadhat egy **x-success** lekérdezési paramétert. Állítsa
 
 Az `open` parancsnál opcionális. Az `activate=0` beállítással az előnézet megjelenik anélkül, hogy a Marked lenne az aktív app. Használja együtt az `open -g` kapcsolóval, ahogy a fenti példában. Bármely más érték, vagy a paraméter elhagyása, aktiválja a Markedet.
 
-### emelni [raise]
+### raise [raise]
 
 A **emelés** paraméter bármely paranccsal átadható, amely elfogad egy `file` paramétert, vagy minden ablakra hatással van. A művelet végrehajtása után az érintett ablak(ok) az összes többi ablak (minden alkalmazás) fölé emelkednek, mielőtt visszatérnek vagy visszahívást hajtanak végre.
 
 	"x-marked://refresh?file=filename.md&raise=true"
 
-### gyorsolvasás [speedread]
+### speedread [speedread]
 
 A **speedread** paraméter átadható URL-kezelő parancsokkal, amelyek megnyitják az előnézeti dokumentumot (`open`, `paste`, `preview` és `stream`). Állítsa be a `speedread=1` beállítást, hogy a Speed ​​Read automatikusan elinduljon, amint a cél előnézet készen áll.
 
@@ -84,15 +84,15 @@ A következő parancsok érhetők el a `x-marked` URL-kezelő számára.
 
 ## addstyle [addstyle]
 
-Adjon hozzá új egyéni stílust a Megjelölthez.
+Adjon hozzá új egyéni stílust a Markedhez.
 
 ##### Paraméterek: [parameters]
 
 **css**: URL-kódolású CSS-szöveg egyéni stílusba írható. Kötelező, hacsak nem adunk át egy **file** paramétert.
 
-**fájl**: A CSS-fájl teljes elérési útja (POSIX), amelyet a Marked-hez kell hozzáadni. Kötelező, hacsak nem adunk át egy **css** paramétert.
+**file**: A CSS-fájl teljes elérési útja (POSIX), amelyet a Marked-hez kell hozzáadni. Kötelező, hacsak nem adunk át egy **css** paramétert.
 
-**név**: A létrehozandó stílus neve.
+**name**: A létrehozandó stílus neve.
 
 A **css** paraméterrel ez mind a fájlnév, mind a menüelem neve lesz a lemezre írásakor, a ".css" hozzáadásával. Kötelező a **css** paraméterhez, és nem kötelező a **file** esetén (a fájlnév úgy lesz használva, mintha a név paraméter üres lenne).
 
@@ -102,7 +102,7 @@ A **css** paraméterrel ez mind a fájlnév, mind a menüelem neve lesz a lemezr
 
 Ha nevet ad meg a fájl paraméterben, akkor a menüelem ezt a nevet kapja a fájlnév helyett. Ha ugyanazt a nevet használja újra egy másik elérési úttal, akkor a menüelem az új elérési úttal frissül, ahelyett, hogy hozzáadna egy másik, azonos nevű elemet.
 
-## alapértelmezett [defaults]
+## defaults [defaults]
 
 Felhasználói beállítások megadása. Elfogadja a kulcsok és értékek listáját lekérdezési paraméterként. Csak a meglévő kulcsok lesznek beállítva. Ha a beállítás módosítása frissítést igényel, az összes ablak automatikusan frissül, kivéve, ha a `refresh=0` áthalad.
 
@@ -110,7 +110,7 @@ Logikai értékek esetén használjon 1-et igaz, 0-t hamishoz.
 
 ##### Paraméterek: [parameters-2]
 
-**frissítés** _(opcionális)_: ha 0-ra van állítva, a megnyitott előnézeti ablakok automatikus frissítése le van tiltva
+**refresh** _(opcionális)_: ha 0-ra van állítva, a megnyitott előnézeti ablakok automatikus frissítése le van tiltva
 
 * Alapértelmezett: 1 (igaz)
 
@@ -137,11 +137,11 @@ h1IsPageBreak, h2IsPageBreak, breakBeforeFootnotes
 
 Nyissa meg a Markdown Dingust a különböző Markdown processzorok teszteléséhez.
 
-	x-jellel:://dingus
+	x-marked://dingus
 
 ##### Paraméterek: [parameters-3]
 
-**processzor** (opcionális): adja meg, hogy melyik processzort válassza ki alapértelmezés szerint. Érvényes értékek:
+**processor** (opcionális): adja meg, hogy melyik processzort válassza ki alapértelmezés szerint. Érvényes értékek:
 
 - `multimarkdown` - MultiMarkdown processzor
 - `commonmark` - CommonMark (GFM) processzor
@@ -155,11 +155,11 @@ Példák:
 
 *Megjegyzés:* Megnyílik a Markdown Dingus ablak, amely lehetővé teszi a különböző Markdown processzorok (MultiMarkdown, CommonMark (GFM), Discount és Kramdown) egymás melletti tesztelését és összehasonlítását. Tökéletes a Markdown szintaxissal való kísérletezéshez és a processzorok közötti különbségek megértéséhez.
 
-## stíluslopás / lopás [stylestealer-steal]
+## stylestealer / steal [stylestealer-steal]
 
 Nyissa meg a Style Stealer HUD-ot. Hasznos, ha CSS-t szeretne rögzíteni egy élő oldalról, vagy manuális tartalomkivonási munkamenetet szeretne futtatni anélkül, hogy a felhasználói felületen keresztül elindítaná.
 
-	Szinonimák: x-jelölt://stylestealer … , x-marked://steal …
+	Szinonimák: x-marked://stylestealer … , x-marked://steal …
 
 ##### Paraméterek: [parameters-4]
 
@@ -186,7 +186,7 @@ Példák:
 - `x-marked://importurl?url=https%3A%2F%2Fexample.com%2Farticle`
 - `x-marked://markdownify/https:%2F%2Fnews.ycombinator.com`
 
-## csináld [do]
+## do [do]
 
 Futtasson JavaScript parancsot egy dokumentumablakban. A Marked teljes JavaScript API-ja [itt dokumentálva](https://markedapp.com/help/jsapi/).
 
@@ -207,19 +207,19 @@ Futtasson JavaScript parancsot egy dokumentumablakban. A Marked teljes JavaScrip
 
 A legelső ablakban fog működni, ha nincs megadva fájlnév (vagy nincs megadva az "összes")
 
-## segítség [help]
+## help [help]
 
-Nyissa meg a Megjelölt belső súgórendszert, adott esetben adjon meg egy témát. Ez elsősorban belső használatra szolgál, de URL-en keresztül érhető el. Egy adott szakaszhoz tartozó URL-cím másolható, ha jobb gombbal kattint a címsortól jobbra található könyvjelző ikonra, és kiválasztja a __Hivatkozás másolása__ lehetőséget. A **Marked 3** alkalmazáson belüli súgó és keresés a `x-marked-3` sémát használja ezekhez a hivatkozásokhoz, így a macOS megnyitja őket Marked 3-ban, amikor a Marked 2 is telepítve van; az alábbi példák ezt az űrlapot használják.
+Nyissa meg a Marked belső súgórendszert, adott esetben adjon meg egy témát. Ez elsősorban belső használatra szolgál, de URL-en keresztül érhető el. Egy adott szakaszhoz tartozó URL-cím másolható, ha jobb gombbal kattint a címsortól jobbra található könyvjelző ikonra, és kiválasztja a __Hivatkozás másolása__ lehetőséget. A **Marked 3** alkalmazáson belüli súgó és keresés a `x-marked-3` sémát használja ezekhez a hivatkozásokhoz, így a macOS megnyitja őket Marked 3-ban, amikor a Marked 2 is telepítve van; az alábbi példák ezt az űrlapot használják.
 
 ##### dingus [dingus-2]
 
 Nyissa meg a Markdown Dingust a különböző Markdown processzorok teszteléséhez.
 
-	x-jellel:://dingus
+	x-marked://dingus
 
 ######## Paraméterek:
 
-**processzor** (opcionális): adja meg, hogy melyik processzort válassza ki alapértelmezés szerint. Érvényes értékek:
+**processor** (opcionális): adja meg, hogy melyik processzort válassza ki alapértelmezés szerint. Érvényes értékek:
 
 - `multimarkdown` - MultiMarkdown processzor
 - `commonmark` - CommonMark (GFM) processzor
@@ -235,18 +235,18 @@ Példák:
 
 ##### Paraméterek: [parameters-7]
 
-**oldal** _(nem kötelező)_: Egy meglévő oldal pontos címe, opcionális horgonykivonattal
+**page** _(nem kötelező)_: Egy meglévő oldal pontos címe, opcionális horgonykivonattal
 
 	x-marked-3://help?page=Document_Statistics
 
-A szóközöket aláhúzásjelek helyettesítik, a Megjelölt súgófájl elnevezési konvenciója szerint. A horgony megadásakor kettőspont (:) használható a hash (#) helyett.
+A szóközöket aláhúzásjelek helyettesítik, a Marked súgófájl elnevezési konvenciója szerint. A horgony megadásakor kettőspont (:) használható a hash (#) helyett.
 
 A cél megadható egyedül elérési úton (lekérdezési karakterlánc nélkül):
 
 	x-marked-3://help/Keyword_Highlighting:editingkeywords
 
 
-## kivonat [extract]
+## extract [extract]
 
 Csomagoljon ki tartalmat egy webes URL-ből, és nyissa meg új dokumentumként a Marked alkalmazásban.
 
@@ -256,15 +256,15 @@ Csomagoljon ki tartalmat egy webes URL-ből, és nyissa meg új dokumentumként 
 
 **url** _(kötelező)_: A web URL-címe, ahonnan tartalom kinyerhető. `http://` vagy `https://` karakterekkel kell kezdődnie
 
-**ablak** _(nem kötelező)_: Az ablak neve
+**window** _(nem kötelező)_: Az ablak neve
 
 **id** _(nem kötelező)_: Névtér azonosító
 
-**alap** _(nem kötelező)_: Alap URL a relatív linkekhez
+**base** _(nem kötelező)_: Alap URL a relatív linkekhez
 
-**emelés** _(opcionális)_: Állítsa `true` értékre az ablak felemeléséhez kinyitás után
+**raise** _(opcionális)_: Állítsa `true` értékre az ablak felemeléséhez kinyitás után
 
-**manuális** _(opcionális)_: Állítsa `true` értékre a Style Stealer manuális kibontási ablakának megnyitásához az automatikus kibontás helyett.
+**manual** _(opcionális)_: Állítsa `true` értékre a Style Stealer manuális kibontási ablakának megnyitásához az automatikus kibontás helyett.
 
 - Amikor `manual=true`, a Marked megnyitja a Stíluslopót, előre kitölti az URL mezőt (ha van), letilt minden automatikus Megnyitás párbeszédpanelt, és lehetővé teszi a stílusok/tartalom interaktív kiválasztását és kibontását a mentés előtt.
 - Ha kihagyja vagy `false`, a Marked futtatja az automatikus kivonatot (Markdownifier), és az eredményt közvetlenül új ideiglenes dokumentumként nyitja meg.
@@ -281,15 +281,15 @@ Csomagoljon ki tartalmat egy webes URL-ből, és nyissa meg új dokumentumként 
 
 *Megjegyzés:* Ez a parancs a Marked tartalomkivonó szolgáltatását használja a weboldalak lekérésére, a tiszta tartalom kibontására az olvashatóság segítségével, a Markdown formátumba konvertálására, és az eredmény megnyitására egy új ideiglenes dokumentumban. A kivont tartalom metaadatokat (cím, forrás URL, dátum) tartalmaz, és tiszta Markdown formátumú. Tökéletes webtartalom gyors rögzítésére és szerkesztésére.
 
-## nyitva [open]
+## open [open]
 
-Megnyitja a megadott dokumentumot a Megjelölve.
+Megnyitja a megadott dokumentumot a Markedben.
 
 	x-marked://open?file=/Users/username/Desktop/report.md
 
 ##### Paraméterek: [parameters-9]
 
-**fájl** *(kötelező)*: A megnyitandó dokumentum teljes POSIX elérési útja vagy az elérési utak vesszővel elválasztott listája
+**file** *(kötelező)*: A megnyitandó dokumentum teljes POSIX elérési útja vagy az elérési utak vesszővel elválasztott listája
 
 **speedread** *(opcionális)*: Állítsa `1` értékre a Speed Read automatikus elindításához a megnyitás után.
 
@@ -297,17 +297,17 @@ Megnyitja a megadott dokumentumot a Megjelölve.
 
 Az `open` olyan elérési utat is elfogad, amelynek összetevői egyetlen URL-be kerülnek
 
-	x-jelölt://open/~/nvALT2.2
+	x-marked://open/~/nvALT2.2
 
 Ha a megadott fájl elérési útja nem létezik vagy nem nyitható meg, a Marked továbbra is előtérbe kerül. A *file* paraméter nélkül vagy üres értékkel futtatva egyszerűen megnyílik a Marked.
 
 A Marked akkor is megnyitja a fájlokat, ha csak a fájl elérési útját hívja meg az URL-kezelő, pl. `x-marked:///Users/username/Desktop/report.md`.
 
-## paszta [paste]
+## paste / clipboard [paste]
 
 Hozzon létre egy új dokumentumot a vágólap jelenlegi tartalmából. A `clipboard` a `paste` szinonimája.
 
-	x-jel:://paste
+	x-marked://paste
 
 	x-marked://clipboard
 
@@ -315,9 +315,9 @@ Hozzon létre egy új dokumentumot a vágólap jelenlegi tartalmából. A `clipb
 
 **speedread** *(opcionális)*: Állítsa `1` értékre a Gyorsolvasás automatikus elindításához a vágólap előnézetének megnyitása után.
 
-*Megjegyzés:* Ez ideiglenes dokumentumot hoz létre a "Vágólap előnézete" paranccsal. A vágólapon lévő bármely szöveg hozzáadódik egy új, üres dokumentumhoz, amely ezután megnyílik a Megjelölt mappában. Ha mentés nélkül zárja be, a rendszer eldobja.
+*Megjegyzés:* Ez ideiglenes dokumentumot hoz létre a "Vágólap előnézete" paranccsal. A vágólapon lévő bármely szöveg hozzáadódik egy új, üres dokumentumhoz, amely ezután megnyílik a Marked mappában. Ha mentés nélkül zárja be, a rendszer eldobja.
 
-## előnézet [preview]
+## preview [preview]
 
 Meghatározott szöveg előnézete egy új dokumentumban.
 
@@ -325,23 +325,23 @@ Meghatározott szöveg előnézete egy új dokumentumban.
 
 ##### Paraméterek: [parameters-11]
 
-**szöveg** *(kötelező)*: Az előnézetbe beszúrandó szöveg. A százalékos kódolású szöveg kódolatlan lesz a dokumentum megtekintése előtt.
+**text** *(kötelező)*: Az előnézetbe beszúrandó szöveg. A százalékos kódolású szöveg kódolatlan lesz a dokumentum megtekintése előtt.
 
 **speedread** *(opcionális)*: Állítsa `1` értékre a gyorsolvasás automatikus elindításához az előnézeti szöveg megnyitása után.
 
-## folyam [stream]
+## stream [stream]
 
 Nyissa meg a streaming vágólap előnézeti ablakát.
 
-	x-jellel:://stream
+	x-marked://stream
 
 ##### Paraméterek: [parameters-12]
 
 **speedread** *(opcionális)*: Állítsa `1` értékre a Speed Read automatikus elindításához a streaming előnézetének megnyitása után.
 
-*Megjegyzés:* Ez ideiglenes dokumentumot hoz létre a "Vágólap előnézete" paranccsal. Az átadott szöveg hozzáadódik egy új, üres dokumentumhoz, amely ezután megnyílik a Megjelölve. Ha mentés nélkül zárja be, a rendszer eldobja.
+*Megjegyzés:* Ez ideiglenes dokumentumot hoz létre a "Vágólap előnézete" paranccsal. Az átadott szöveg hozzáadódik egy új, üres dokumentumhoz, amely ezután megnyílik a Markedben. Ha mentés nélkül zárja be, a rendszer eldobja.
 
-## frissítés [refresh]
+## refresh [refresh]
 
 Egy dokumentum előnézetének vagy az összes megnyitott előnézetnek frissítése.
 
@@ -351,7 +351,7 @@ Egy dokumentum előnézetének vagy az összes megnyitott előnézetnek frissít
 
 A *file* paraméter lehet részleges is, a Marked minden nyitott ablakot frissít a *fájlnévben* részleges egyezéssel (nem a teljes elérési úttal). Az "összes" megadása az összes ablakot frissíti.
 
-	x-jellel /refresh
+	x-marked://refresh
 
 	x-marked://refresh?file=/Users/username/Desktop/report.md
 
@@ -361,7 +361,7 @@ Ha nem `file` paraméterrel hívjuk meg, de az url-ben megadott dokumentumútvon
 
 	x-marked://refresh/filename1/filename2
 
-## stílus [style]
+## style [style]
 
 Állítsa be egy vagy több dokumentum előnézeti stílusát (CSS).
 
@@ -373,7 +373,7 @@ Ha nem `file` paraméterrel hívjuk meg, de az url-ben megadott dokumentumútvon
 * A / által felosztott útvonalak több fájlban is keresnek
 * A részleges fájlnevek illeszkednek a legjobban
 
-		x-marked://stílus/fájlnév1/fájlnév2?css=...
+		x-marked://style/fájlnév1/fájlnév2?css=...
 		x-marked://style/all?css=...
 
 **file**: vesszővel elválasztott útvonalakat/fájlneveket tartalmazó lekérdezési paraméter

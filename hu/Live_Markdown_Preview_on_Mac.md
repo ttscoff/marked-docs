@@ -13,9 +13,9 @@ A Marked 3 egy natív macOS-alkalmazás, amely figyeli Markdown fájljait, és m
 
 ## Három módja az előnézetnek [three-ways-to-preview]
 
-1. **Nyissa meg a fájlt** --- Húzzon egy `.md` fájlt a Megjelölt elemre (Dokk ikon vagy ablak). Lásd: [Fájlok megnyitása](Opening_Files.html).
+1. **Nyissa meg a fájlt** --- Húzzon egy `.md` fájlt a Marked elemre (Dokk ikon vagy ablak). Lásd: [Fájlok megnyitása](Opening_Files.html).
 2. **Mappa vagy trezor megtekintése** --- Húzzon egy projektmappát vagy Obsidian vaultot a Marked-re. Lásd: [Obszidián](Obsidian.html), [Többfájlos dokumentumok](Multi-File_Documents.html).
-3. **A streamelés előnézete** --- A támogatott szerkesztők gépelés közben a Markdown elemet Megjelölve értékre állítják. Lásd: [Streaming előnézet](Streaming_Preview.html).
+3. **A streamelés előnézete** --- A támogatott szerkesztők gépelés közben a Markdownt a Markednek küldik. Lásd: [Streaming előnézet](Streaming_Preview.html).
 
 ## Gyors választás a szerkesztőtől [quick-picks-by-editor]
 

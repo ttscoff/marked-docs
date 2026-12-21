@@ -13,7 +13,7 @@ Obsidian incluye una vista previa de Markdown incorporada. Marked 3 es una aplic
 
 Obsidian (y aplicaciones como **Typora**) son ideales cuando todo lo que necesitas es una solución simple de una sola aplicación.
 
-## Cuando Marcado es la mejor opción [when-marked-is-the-better-choice]
+## Cuando Marked es la mejor opción [when-marked-is-the-better-choice]
 
 * Quieres una vista previa en vivo de **cualquier** editor, no solo de Obsidian
 * Necesita exportación profesional (PDF, DOCX, EPUB) con CSS personalizado
@@ -25,7 +25,7 @@ La vista previa de Marked incluye muchas funciones que las vistas previas integr
 
 ## Comparación lado a lado [side-by-side-comparison]
 
-| Característica | Marcado 3 | Vista previa de obsidiana |
+| Característica | Marked 3 | Vista previa de obsidiana |
 | :-- | :-- | :-- |
 | Vista previa en vivo desde cualquier editor de Mac | Sí | Sólo limas de obsidiana |
 | Vista previa dedicada + aplicación de exportación | Sí | Aplicación de notas |
@@ -36,14 +36,14 @@ La vista previa de Marked incluye muchas funciones que las vistas previas integr
 
 Para obtener una comparación más amplia que incluya Typora y Marked 2, consulte la [página de comparación de marketing](https://markedapp.com/markdown-preview/).
 
-## Utilice ambos: Obsidiana + Flujo de trabajo marcado [use-both-obsidian-marked-workflow]
+## Utilice ambos: Obsidian + flujo de trabajo de Marked [use-both-obsidian-marked-workflow]
 
-No es necesario reemplazar la vista previa de Obsidian (ni renunciar a la edición de ventana única de Typora) para beneficiarse de Marked. Muchos escritores mantienen su editor preferido y agregan Marcado para funciones de vista previa y opciones de exportación que la otra aplicación no ofrece.
+No es necesario reemplazar la vista previa de Obsidian (ni renunciar a la edición de ventana única de Typora) para beneficiarse de Marked. Muchos escritores mantienen su editor preferido y agregan Marked para funciones de vista previa y opciones de exportación que la otra aplicación no ofrece.
 
 1. Escriba en Obsidian (o Typora, VS Code, etc.) como de costumbre.
 2. Arrastre la carpeta de su bóveda a Marked o use el [complemento Marked 3 Obsidian](Obsidian.html).
 3. Marked observa la bóveda y obtiene una vista previa de la nota editada más recientemente.
-4. Utilice Marcado para revisión, estadísticas de documentos, temas personalizados y exportación cuando el borrador esté listo. Consulte [Exportar](Exporting.html).
+4. Utilice Marked para revisión, estadísticas de documentos, temas personalizados y exportación cuando el borrador esté listo. Consulte [Exportar](Exporting.html).
 
 ## Relacionado [related]
 
