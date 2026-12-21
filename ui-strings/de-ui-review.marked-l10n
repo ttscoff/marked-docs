@@ -2359,7 +2359,7 @@ Schreibe alle Antworten auf %@.";
 "990.title" = "Standard Ausdrücke wiederherstellen";
 # EN: Restore Default Phrases
 
-"9Cx-rV-3Ib.title" = "Zum Bearbeiten scrollen:";
+"9Cx-rV-3Ib.title" = "Zur Bearbeitung scrollen:";
 # EN: Scroll to edit:
 
 "9Yl-2p-W4T.title" = "In MultiMarkdown-Metadaten konvertieren";
@@ -2823,7 +2823,7 @@ Schreibe alle Antworten auf %@.";
 "TPp-Ke-U9k.title" = "APA-Stil verwenden";
 # EN: Use APA Style
 
-"TcW-Xs-Ysi.ibExternalAccessibilityDescription" = "Zum Bearbeiten scrollen";
+"TcW-Xs-Ysi.ibExternalAccessibilityDescription" = "Zur Bearbeitung scrollen";
 # EN: Scroll to edit
 
 "TcW-Xs-Ysi.ibExternalAccessibilityHelp" = "Beim Aktualisieren der Vorschau kann Marked feststellen, wo sich das Dokument geändert hat, und automatisch dorthin scrollen. Verwenden Sie die Optionsfelder, um auszuwählen, ob die erste oder letzte Bearbeitung als Ziel ausgewählt werden soll.";
@@ -3261,7 +3261,7 @@ Schreibe alle Antworten auf %@.";
 "n6M-g3-8qL.ibShadowedToolTip" = "Weitere Informationen";
 # EN: More info
 
-"n9f-sf-kcj.title" = "Zum Bearbeiten scrollen";
+"n9f-sf-kcj.title" = "Zur Bearbeitung scrollen";
 # EN: Scroll to edit
 
 "nFn-GQ-2Jj.title" = "Logo:";

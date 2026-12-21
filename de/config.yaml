@@ -1185,7 +1185,7 @@ Sections:
     - 'einstellungen: allgemein'
   - title: 'Einstellungen: Vorschau'
     file: Settings_Preview
-    description: "Einstellungen im Bereich Vorschau: Navigation und Scrollverhalten, Zum Bearbeiten scrollen, Diff-Markierungen, Wiki-Verlinkung und das Aussehen des Vorschaufensters."
+    description: "Einstellungen im Bereich Vorschau: Navigation und Scrollverhalten, Zur Bearbeitung scrollen, Diff-Markierungen, Wiki-Verlinkung und das Aussehen des Vorschaufensters."
     keywords:
     - vorschau
     - einklappen

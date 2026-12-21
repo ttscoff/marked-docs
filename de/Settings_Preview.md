@@ -53,9 +53,9 @@ URLs bei Aktualisierung automatisch validieren
 : Validiert URLs beim Laden und Aktualisieren des Dokuments. Zeigt nur bei Fehlern Ergebnisse an.
 : Führt bei jeder Dokumentaktualisierung die [Link-Validierung](Link_Validation.html) aus (bei sehr vielen Links kann das langsam sein und sollte vermieden werden).
 
-### Zum Bearbeiten scrollen [scroll-to-edit]
+### Zur Bearbeitung scrollen [scroll-to-edit]
 
-Zum Bearbeiten scrollen
+Zur Bearbeitung scrollen
 : Beim Aktualisieren der Vorschau kann Marked die erste Stelle bestimmen, an der sich das Dokument geändert hat, und automatisch dorthin scrollen. So bleibt die Vorschau mit Ihrer aktuellen Position im bearbeiteten Dokument synchron. Die Markierung der letzten Bearbeitung ist der erste Unterschied im Dokument seit der letzten Aktualisierung. Aktivieren Sie „Diff-Reihenfolge umkehren“, gilt stattdessen der letzte Unterschied im Dokument (von oben nach unten) als letzte Bearbeitung.
 
 Alle Diff-Marker anzeigen

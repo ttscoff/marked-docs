@@ -30,7 +30,7 @@ Weitere Details finden Sie unter [Einen Ordner durchsehen](Folder_Watching.html#
 
 ## Scrollen zur ersten Änderung [scrolling-to-the-first-change]
 
-Wenn in den Einstellungen von Marked *Zum Bearbeiten scrollen* aktiviert ist, lädt die Vorschau nicht nur neu, sondern **scrollt direkt zum ersten geänderten Bereich** der Datei.
+Wenn in den Einstellungen von Marked *Zur Bearbeitung scrollen* aktiviert ist, lädt die Vorschau nicht nur neu, sondern **scrollt direkt zum ersten geänderten Bereich** der Datei.
 
 Damit können Sie:
 
@@ -63,7 +63,7 @@ wandelt Marked ihn automatisch in ein gestaltetes, interaktives Diagramm um. So 
 
 - **Copilot und andere KI-Coding-Assistenten + Marked**: Ob Sie GitHub Copilot, Copilot Workspace, ChatGPT oder andere agentenbasierte Werkzeuge verwenden, die Markdown schreiben – speichern diese ihre Ausgabe in einem überwachten Ordner, zeigt Marked stets eine aktuelle, hochwertige Vorschau.
 
-Durch die Kombination der Ordnerüberwachung mit *Zum Bearbeiten scrollen* macht Marked KI-generierte Pläne und Notizen zu einer schnellen, übersichtlichen Schaltzentrale für Ihre Coding-Sitzungen – besonders bei agentenbasierten Workflows und fortlaufender Unterstützung durch Werkzeuge wie Cursor, Claude und Copilot.
+Durch die Kombination der Ordnerüberwachung mit *Zur Bearbeitung scrollen* macht Marked KI-generierte Pläne und Notizen zu einer schnellen, übersichtlichen Schaltzentrale für Ihre Coding-Sitzungen – besonders bei agentenbasierten Workflows und fortlaufender Unterstützung durch Werkzeuge wie Cursor, Claude und Copilot.
 
 Damit der Agent diese Dateien selbst öffnet, installieren Sie den Skill, der unter [KI-Integration](AI_Integration.html) beschrieben ist.
 

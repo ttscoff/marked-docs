@@ -30,7 +30,7 @@ Markeds URL-Handler bietet zusätzliche Skripting- und Workflow-Möglichkeiten. 
 To hand the same commands to an LLM agent, see [AI Integration](AI_Integration.md).
 
 === CURRENT GERMAN (agentic coding; keep the page, paragraph added at the end) ===
-Durch die Kombination der Ordnerüberwachung mit *Zum Bearbeiten scrollen* macht Marked KI-generierte Pläne und Notizen zu einer schnellen, übersichtlichen Schaltzentrale für Ihre Coding-Sitzungen – besonders bei agentenbasierten Workflows und fortlaufender Unterstützung durch Werkzeuge wie Cursor, Claude und Copilot.
+Durch die Kombination der Ordnerüberwachung mit *Zur Bearbeitung scrollen* macht Marked KI-generierte Pläne und Notizen zu einer schnellen, übersichtlichen Schaltzentrale für Ihre Coding-Sitzungen – besonders bei agentenbasierten Workflows und fortlaufender Unterstützung durch Werkzeuge wie Cursor, Claude und Copilot.
 
 === ENGLISH TARGET (new paragraph after that one) ===
 To have the agent open those files itself, install the skill described in [AI Integration](AI_Integration.md).
