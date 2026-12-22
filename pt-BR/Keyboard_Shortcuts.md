@@ -108,6 +108,16 @@ Pressione "?" a qualquer momento para visualizar os seguintes atalhos na janela 
 |        **{{shift}}{{cmd}}F** | Visualização de foco |
 [Visualizar navegação]
 
+### Teleprompter [teleprompter]
+
+Enquanto o Teleprompter estiver ativo, a barra de espaço reproduz ou pausa a rolagem, Seguir a voz e uma gravação juntas.
+
+| Atalho | Função |
+| ---: | :--- |
+| **Espaço** | Reproduzir ou pausar a rolagem, Seguir a voz e uma gravação |
+| **{{esc}}** | Sair do Teleprompter |
+[Teleprompter]
+
 ### Deck [deck]
 
 Enquanto o Deck estiver ativado e a prévia for o first responder, estas teclas percorrem o deck. No editor de código-fonte, elas mantêm o significado habitual. Esc durante o Present volta ao ensaio e não sai do Deck.

@@ -312,6 +312,20 @@ Sections:
     - criticmarkup
     - atalhos
     wiki_keywords: [modo de leitura, destaques de leitura, retomar leitura]
+  - title: Teleprompter
+    file: Teleprompter
+    description: O Teleprompter é um modo de pré-visualização com tema integrado em letras grandes, reproduzir e pausar, voltar ao início, Seguir a voz e gravação de voz.
+    keywords:
+    - teleprompter
+    - seguir a voz
+    - microfone
+    - fala
+    - rolagem automática
+    - leitura
+    - rolagem
+    wiki_keywords:
+    - teleprompter
+    - seguir a voz
   - title: Deck
     file: Deck
     description: Deck apresenta um documento Markdown como slides, com notas do apresentador, entrada de listas e Present em outra tela.
