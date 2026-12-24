@@ -152,9 +152,10 @@ Sections:
     - スポットライト
   - title: プロセッサの選択
     file: Choosing_a_Processor
-    description: Marked は、複数の組み込み Markdown プロセッサを使用して同じファイルをプレビューできます。それぞれが、執筆ワークフロー (書籍、ブログなど) の間に異なるトレードオフをもたらします。
+    description: CommonMark、GitHub Flavored Markdown、MultiMarkdown、Kramdown の機能を 1 つのプロセッサでまとめて使いたい場合、Apex が第一の選択です。組み込みプロセッサと Apex の設定を比較します。
     keywords:
     - プロセッサー
+    - apex
     - マルチマークダウン
     - クラムダウン
     - コモンマーク

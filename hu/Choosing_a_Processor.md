@@ -2,110 +2,149 @@
 
 # <%= @title %>
 
-A Marked meg tudja tekinteni ugyanazt a fájlt több beépített Markdown processzorral. Mindegyik más-más kompromisszumot köt az **írási munkafolyamat** (könyvek, blogok, GitHub README-k) és a **kimenet-vezérlés** (azonosítók, osztályok, metaadatok) között. Az alapértelmezettet a {% prefspane Processor %}-ben választhatja ki; a processzort dokumentumonként is felülírhatja.
+A Marked ugyanazt a fájlt több beépített Markdown-processzorral is meg tudja jeleníteni. Mindegyik más kompromisszumot köt az **írási munkafolyamat** (könyvek, blogok, GitHub README-k) és a **kimenet vezérlése** (azonosítók, osztályok, metaadatok) között. Az alapértelmezettet a {% prefspane Processor %} panelen választod ki; a processzort dokumentumonként is felülírhatod.
 
-Ez az oldal összefoglalja, hogy miben különbözik a négy fő processzor. A teljes szintaktikai részletekért tekintse meg a **Súgó → Markdown-referencia** hivatkozási oldalait (pl. [MultiMarkdown v5 specifikáció](MultiMarkdown_v5_Spec.html), [Kramdown specifikáció](Kramdown_Spec.html), [CommonMark specifikáció](CommonMark_Spec.html), [Kedvezményes GFM-specifikáció]⧟22).
+Ha egyetlen processzort szeretnél, amely lefedi azokat a funkciókat, amelyek miatt az emberek általában a többit választják, kezdd az **Apex**-szel. A Markedben egységesített módban fut, így egy dokumentumban a CommonMark és a GitHub Flavored Markdown szokásai együtt használhatók a MultiMarkdown és a Kramdown funkcióival. Az Apexnek kiterjedt beállítási lehetőségei is vannak a szintaxishoz, a hivatkozásokhoz, az indexekhez és a kapcsolódó kimenethez.
+
+Ez az oldal összefoglalja, miben különböznek a beépített processzorok. A szintaxis részleteihez lásd az [Apex (béta)](Apex.html) oldalt és a **Segítség → Markdown Hivatkozás** alatti referenciaoldalakat (például [MultiMarkdown v5 specifikáció](MultiMarkdown_v5_Spec.html), [Kramdown specifikáció](Kramdown_Spec.html), [CommonMark specifikáció](CommonMark_Spec.html), [Discount GFM specifikáció](Discount_GFM_Spec.html)).
+
+---
+
+## Apex (béta) [apex]
+
+**A legjobb választás:** a legtöbb dokumentumhoz. Az Apex az első választás, ha nem akarod feladni az egyik processzor szintaxisát azért, hogy a másikét használd.
+
+W> **Az Apex támogatása a Markedben béta állapotban van.** A viselkedés változhat, ahogy az integráció érik.
+
+Az Apex egy **egységesített Markdown-feldolgozó**. A Markedben gyakorlatilag mindent megcsinál, amit a többi processzor, egyszerre: a CommonMark és a GitHub Flavored Markdown, a MultiMarkdown és a Kramdown funkciói együtt elérhetők. A Markeden belül nem váltod át az Apexet külön CommonMark-módra vagy Kramdown-módra.
+
+A Markedben naponta használt szintaxishoz lásd az [Apex (béta)](Apex.html) oldalt, a teljes upstream dokumentációhoz pedig az [Apex wikit](https://github.com/ApexMarkdown/apex/wiki).
+
+### Erősségek [strengths-apex]
+
+- **Egy dokumentum, több változat:** a kerített kód, a feladatlisták, az áthúzás és a GFM-táblázatok együtt állnak a lábjegyzetekkel, a rövidítésekkel, a metaadatokkal, a definíciós listákkal, a matematikával és az attribútumlistákkal.
+- **Metaadatok és hivatkozások:** a YAML front matter, a MultiMarkdown-stílusú `Key: Value` fejlécek és a Pandoc címblokkjai felismerésre kerülnek. Az értékek `[%key]` segítségével beszúrhatók. A hivatkozások és az irodalomjegyzékek támogatottak, beleértve a Pandoc `[@key]` és a MultiMarkdown `[#key]` stílusát.
+- **A kimenet vezérlése:** Kramdown-stílusú soron belüli attribútumlisták (`{: #id .class}`), Pandoc-stílusú attribútumok (`{#id .class}`), szögletes zárójeles spanek és kerített divek.
+- **A Marked kényelmi funkciói:** a kiemelések, a Critic Markup és a tartalomjegyzék-jelölők működnek az előnézetben.
+
+### Beállítások [apex-configuration]
+
+Az Apexnek **kiterjedt beállítási lehetőségei** vannak. Ha az Apex az alapértelmezett processzor, nyisd meg az **Apex beállítása** lapot a {% prefspane Processor %} panelről, hogy a szintaxisfunkciókat be- vagy kikapcsold, és megadd a hivatkozási fájlokat, az irodalomjegyzék stílusát, az indexeket, a táblázatokat, a kiemeléseket és az akadálymentességi beállításokat. Ezek a beállítások csak az Apexre vonatkoznak. Lásd: [Apex beállítások](Apex_Configuration.html).
+
+A processzort dokumentumonként is felülírhatod olyan metaadatokkal, mint a `Processor: apex`.
+
+### Azonosítók és kézi címsorok [apex-ids]
+
+- Az automatikusan generált címsorazonosítók alapértelmezés szerint **kisbetűs, kötőjellel elválasztott** szavak, ugyanabban az általános stílusban, mint a GitHub. A többi azonosítóformátum az Apex wiki [Header IDs](https://github.com/ApexMarkdown/apex/wiki/Header-IDs) oldalán van dokumentálva.
+- A kézi címsorazonosítók használhatják a MultiMarkdown záró formáját, a `## Headline Text [my-id]` alakot, vagy attribútumformákat, például `## Headline Text {#my-id}` és `## Headline Text {: #my-id}`.
+
+### Mikor válassz valami mást [when-to-pick-something-else-apex]
+
+Akkor válassz egyetlen változatú processzort, ha annak szűkebb viselkedésére van szükséged, és nem akarod az Apex kombinált funkciókészletét. Ha csak a GitHub jelenlegi elemzőjéhez a lehető legközelebb akarsz kerülni, használd a **CommonMark (GFM)** processzort. Egy klasszikus Markdown-motorhoz, kisebb bővítménykészlettel, használd a **Discount** processzort.
 
 ---
 
 ## MultiMarkdown (v5) [multimarkdown-v5]
 
-**A legalkalmasabb a következőkhöz:** Hosszú próza, tudományos vagy műszaki írások, valamint bármi, ami **metaadatokra**, **idézetekre** és **MultiMarkdown-specifikus** funkciókra támaszkodik.
+**A legalkalmasabb a következőkhöz:** hosszú próza, tudományos vagy műszaki írás, és bármi, ami **metaadatokra**, **hivatkozásokra** és **MultiMarkdown-specifikus** funkciókra támaszkodik.
 
-A **MultiMarkdown 5** jelöléssel ellátva (lásd a [MultiMarkdown felhasználói kézikönyv](https://fletcher.github.io/MultiMarkdown-5/) az upstream dokumentációt).
+A Marked a **MultiMarkdown 5** változatot tartalmazza (az upstream dokumentációhoz lásd a [MultiMarkdown felhasználói útmutatót](https://fletcher.github.io/MultiMarkdown-5/)). A v6 és v7 funkcióihoz használd az Apexet.
 
 ### Erősségek [strengths]
 
-- **Narratív és hivatkozásokat tartalmazó dokumentumok:** A lábjegyzetek, az irodalomjegyzék/idézetek és a táblázatok első osztályúak.
-- **Metaadatok:** Szabványos MultiMarkdown metaadatblokkok (`Key: Value` fejléc), valamint **átvétel** és egyéb MMD-kényelmek, amelyeket a v5-ös útmutató ismertet.
-- **Metaadatok helyettesítése:** A metaadatokból származó kulcsok `[%key]`-stílusú helyettesítéssel illeszthetők be a törzsbe, így a címek, szerzői karakterláncok és hasonló értékek szinkronban maradnak a fejléccel.
-- **Táblázatok, képek és kereszthivatkozások:** A MultiMarkdown 5-höz dokumentált jellemzőkkel összhangban.
+- **Elbeszélő és hivatkozásokban gazdag dokumentumok:** a lábjegyzetek, az irodalomjegyzék és a hivatkozások, valamint a táblázatok első osztályúak.
+- **Metaadatok:** szabványos MultiMarkdown metaadatblokkok (`Key: Value` fejlécek), valamint **transzklúzió** és egyéb MMD-kényelmi funkciók a v5-ös útmutatóból.
+- **Metaadat-helyettesítés:** a metaadatok kulcsai `[%key]` stílusú helyettesítéssel beszúrhatók a törzsbe, így a címek, a szerzőnevek és a hasonló értékek szinkronban maradnak a fejléccel.
+- **Táblázatok, képek és kereszthivatkozások:** összhangban a MultiMarkdown 5-höz dokumentált funkciókkal.
 
-### Azonosítók és kézi fejlécek [ids-and-manual-headings]
+### Azonosítók és kézi címsorok [ids-and-manual-headings]
 
-- A címsorazonosítók **normalizáltak** oly módon, hogy hajlamosak **kisbetűs, összefűzött** csigák létrehozására (nincs szóköz – a szavak összefutnak).
-- A **kézi fejlécazonosítókhoz** a MultiMarkdown a következő űrlapot használja: `## Headline Text [my-id]` (a zárójelben lévő azonosító a címsor szövege után).
+- A címsorazonosítók úgy vannak **normalizálva**, hogy általában **kisbetűs, összefűzött** slugok jönnek létre (szóköz nélkül: a szavak összefutnak).
+- A **kézi címsorazonosítókhoz** a MultiMarkdown a `## Headline Text [my-id]` formát használja (a szögletes zárójeles azonosító a címsor szövege után).
 
 ### Mikor válassz valami mást [when-to-pick-something-else]
 
-Ha **GitHub-ízű** feladatlistákra és a GitHub jelenlegi elemzőjének pontos viselkedésére van szüksége, válassza a **CommonMark (GFM)** lehetőséget. Ha **finomszemcsés HTML-osztályokra/azonosítókra** van szüksége tetszőleges elemekhez, fontolja meg a **Kramdown** lehetőséget.
+Ha MultiMarkdown-funkciókat **és** GitHub-stílusú feladatlistákat vagy Kramdown attribútumlistákat szeretnél ugyanabban a dokumentumban, kezdd az **Apex**-szel. Ha **GitHub-stílusú** feladatlistákra és a GitHub jelenlegi elemzőjének pontos viselkedésére van szükséged, válaszd a **CommonMark (GFM)** processzort. Ha tetszőleges elemeken **részletes HTML-osztályokra és -azonosítókra** van szükséged, fontold meg a **Kramdown** használatát.
 
 ---
 
 ## Kramdown [kramdown]
 
-**A legjobb a következőhöz:** Olyan dokumentumokhoz, ahol **pontos vezérlést kíván a HTML-kimenet felett** — egyéni **osztályok**, **azonosítók** és attribútumok, így a CSS meghatározott blokkokat és szakaszokat célozhat meg.
+**A legjobb a következőhöz:** olyan dokumentumokhoz, ahol **pontos vezérlést szeretnél a HTML-kimenet felett**: saját **osztályok**, **azonosítók** és attribútumok, hogy a CSS konkrét blokkokat és spaneket célozhasson meg.
 
-A [kramdown szintaxis hivatkozás] (https://kramdown.gettalong.org/syntax.html) a mérvadó útmutató.
+A mérvadó útmutató a [kramdown szintaxisreferenciája](https://kramdown.gettalong.org/syntax.html).
 
 ### Erősségek [strengths-2]
 
-- **Többnyire kompatibilis** a MultiMarkdown-stílusú szokásokkal a mindennapi Markdown-hoz, miközben saját bővítményekkel is rendelkezik.
-- **Inline és blokk attribútumlisták (IAL):** `{: #id .class key="value"}` csatolása bekezdésekhez, fejlécekhez, kódblokkokhoz, hivatkozásokhoz, képekhez és egyebekhez --- ideális Jekyll-stílusú webhelyekhez és egyéni stíluslapokhoz.
-- **Fejlécazonosítók:** A kramdown normalizálja az automatikusan generált fejlécazonosítókat **kisbetűs, kötőjellel elválasztott** szavakra (pl. `my-section-title`). A **kézi azonosítók** esetén használja a `{#id}` űrlapot a címsor szövege után – pl. Szöveg: `My Section {#my-section}`, majd az aláhúzás, vagy ATX: `# My Section {#my-section}` (a pontos elhelyezést és az IAL-szabályokat lásd a kramdown [fejléceiben](https://kramdown.gettalong.org/syntax.html#headers)).
-- **Definíciós listák, lábjegyzetek, intelligens tipográfia, matematikai blokkok:** Gazdag funkciókészlet olyan folyamatok közzétételéhez, amelyeknek többre van szükségük, mint az „egyszerű” jelölésen.
+- **Többnyire kompatibilis** a MultiMarkdown-stílusú szokásokkal a mindennapi Markdownhoz, és saját bővítményeket is ad hozzá.
+- **Soron belüli és blokk-attribútumlisták (IAL):** csatold a `{: #id .class key="value"}` jelölést bekezdésekhez, címsorokhoz, kódblokkokhoz, hivatkozásokhoz, képekhez és egyebekhez. Ideális Jekyll-stílusú oldalakhoz és saját stíluslapokhoz.
+- **Címsorazonosítók:** a kramdown az automatikusan generált címsorazonosítókat **kisbetűs, kötőjellel elválasztott** szavakra normalizálja (például `my-section-title`). A **kézi azonosítókhoz** használd a `{#id}` formát a címsor szövege után; például Setext esetén: `My Section {#my-section}`, majd az aláhúzás, vagy ATX esetén: `# My Section {#my-section}` (a pontos elhelyezéshez és az IAL-szabályokhoz lásd a kramdown [headers](https://kramdown.gettalong.org/syntax.html#headers) oldalát).
+- **Definíciós listák, lábjegyzetek, intelligens tipográfia, matematikai blokkok:** gazdag funkciókészlet olyan kiadási folyamatokhoz, amelyeknek több kell a „sima” Markdownnál.
 
 ### Mikor válassz valami mást [when-to-pick-something-else-2]
 
-Ha a **MultiMarkdown-only** metaadat-helyettesítésre (`[%key]`) vagy MMD-specifikus hivatkozási munkafolyamatokra támaszkodik, a **MultiMarkdown** jobban megfelelhet. Azon **README- és repodokumentumok** esetében, amelyeknek meg kell egyeznie az online GitHub-val, a **CommonMark (GFM)** általában közelebb áll.
+Ha a Kramdown attribútumlistáit **és** GitHub-feladatlistákat vagy MultiMarkdown-metaadatokat szeretnél ugyanabban a dokumentumban, kezdd az **Apex**-szel. Ha a **csak MultiMarkdownra jellemző** metaadat-helyettesítésre (`[%key]`) vagy MMD-specifikus hivatkozási folyamatokra támaszkodsz, a **MultiMarkdown** jobban megfelelhet. Azoknak a **README- és tárolódokumentumoknak**, amelyeknek online egyezniük kell a GitHubbal, általában a **CommonMark (GFM)** áll közelebb.
 
 ---
 
-## CommonMark (GitHub ízesítésű Markdown / cmark-gfm) [commonmark-github-flavored-markdown-cmark-gfm]
+## CommonMark (GitHub Flavored Markdown / cmark-gfm) [commonmark-github-flavored-markdown-cmark-gfm]
 
-**A legjobb:** **README-fájlok**, **probléma/PR-leírások** és **projektdokumentáció**, amelyeknek a lehető legjobban meg kell felelniük a **GitHub jelenlegi Markdown viselkedésének**.
+**A legjobb:** **README-fájlokhoz**, **issue- vagy PR-leírásokhoz** és **projektdokumentációhoz**, amelyeknek a lehető legjobban meg kell felelniük a **GitHub jelenlegi Markdown-viselkedésének**.
 
-A Marked **GFM**-orientált motort használ (cmark-gfm). A formális specifikáció a [GitHub Flavored Markdown Spec](https://github.github.com/gfm/), amely a [CommonMark]-ra (https://commonmark.org/) épül.
+A Marked **GFM**-orientált motort használ (cmark-gfm). A formális specifikáció a [GitHub Flavored Markdown Spec](https://github.github.com/gfm/), amely a [CommonMark](https://commonmark.org/) fölé épül.
 
 ### Erősségek [strengths-3]
 
-- **A GitHubhoz legközelebbi egyezés:** A táblázatok, az áthúzások, a feladatlista-elemek, a nyelvi címkékkel ellátott kódblokkok és az automatikus linkek úgy viselkednek, mint a modern GitHub-megjelenítés.
-- **Egyértelmű elemzés:** A CommonMark pontosan meghatározza a blokk/soron belüli elsőbbséget és a listaszabályokat – bizonyos éles esetekben szigorúbb, mint a „klasszikus” Markdown.pl viselkedés, de **megjósolhatóbb**, ha megtanulja a szabályokat.
-- **Gyakorlati a burkolt szöveghez:** A bekezdés- és listaszabályokat úgy alakították ki, hogy jól viselkedjenek a tömörített prózában (lásd a specifikáció lusta folytatásokról és listákról szóló szakaszait).
+- **A GitHubhoz legközelebbi egyezés:** a táblázatok, az áthúzások, a feladatlista-elemek, a nyelvcímkés kerített kódblokkok és az automatikus hivatkozások úgy viselkednek, mint a modern GitHub-megjelenítés.
+- **Egyértelmű elemzés:** a CommonMark pontosan meghatározza a blokk- és soron belüli elsőbbséget, valamint a listasabályokat. Néhány szélső esetben szigorúbb, mint a „klasszikus” Markdown.pl viselkedése, de **kiszámíthatóbb**, ha megtanulod a szabályokat.
+- **Gyakorlati a tördelt szöveghez:** a bekezdés- és listasabályok úgy készültek, hogy jól működjenek a keményen tördelt prózával (lásd a specifikáció lusta folytatásokról és listákról szóló szakaszait).
 
-### Fejlécazonosítók [header-ids]
+### Címsorazonosítók [header-ids]
 
-Az automatikusan generált fejléchorgonyok jellemzően **kisbetűkkel és kötőjellel elválasztottak**, összhangban a szokásos GitHub-stílusú csúszásokkal.
+Az automatikusan generált címsorhorgonyok jellemzően **kisbetűsek és kötőjellel elválasztottak**, összhangban a szokásos GitHub-stílusú slugképzéssel.
 
 ### Mikor válassz valami mást [when-to-pick-something-else-3]
 
-A GFM nem replikálja a **MultiMarkdown metaadatok**, **kramdown IAL-ek** vagy **MMD hivatkozás** munkafolyamatokat. Könyvek, szakdolgozatok vagy súlyos metaadatok esetén használja a **MultiMarkdown** vagy **Kramdown** beállítást.
+Ha GitHub-stílusú Markdownt **és** MultiMarkdown-metaadatokat, hivatkozásokat vagy Kramdown attribútumlistákat szeretnél, kezdd az **Apex**-szel. A GFM önmagában nem reprodukálja ezeket a folyamatokat. Könyvekhez, szakdolgozatokhoz vagy sok metaadathoz használd a **MultiMarkdown** vagy a **Kramdown** processzort, ahogy az eset kívánja.
 
 ---
 
-## Kedvezmény [discount]
+## Discount [discount]
 
-**A legjobb:** Egy **gyors, C-alapú** processzor, amely követi a **klasszikus Markdownt** és egy **régebbi GitHub-ízű** funkciókészletet – akkor hasznos, ha az **eredeti Markdown**-hoz, valamint táblázatokhoz, lábjegyzetekhez és kapcsolódó kiterjesztésekhez közelebbi viselkedést szeretne a CommonMark teljes szabálykönyve nélkül.
+**A legjobb:** egy **gyors, C-alapú** processzor, amely a **klasszikus Markdownt** és egy **régebbi GitHub-ízű** funkciókészletet követ. Akkor hasznos, ha az **eredeti Markdownhoz** közelebbi viselkedést szeretnél, plusz táblázatokat, lábjegyzeteket és kapcsolódó bővítményeket, a teljes CommonMark-szabálykönyv nélkül.
 
-Projekt otthona: [Kedvezmény](https://www.pell.portland.or.us/~orc/Code/discount/).
+A projekt oldala: [Discount](https://www.pell.portland.or.us/~orc/Code/discount/).
 
 ### Erősségek [strengths-4]
 
-- **PHP Markdown Extra stílusú táblázatok** és sok bővítmény (lábjegyzetek, elkerített kód, ha engedélyezve van, stb. --- lásd Marked [Kedvezményes GFM specifikáció](Discount_GFM_Spec.html), hogy mit engedélyez a Marked).
-- **Opcionális „GitHub” extrák** az upstream Discount szolgáltatásban (pl. jelölőnégyzetek listája, ha a megfelelő jelzőkkel készült); A Marked az általa szállított kombinációt dokumentálja a Kedvezmény specifikáció oldalán.
-- **SmartyPants-stílusú tipográfia** és a Kedvezmény oldalon leírt egyéb kényelmi szolgáltatások (bár az összes mellékelt processzor rendelkezik tipográfiai funkciókkal).
-- Filozófiailag közel áll a **John Gruber's Markdown**-hoz, valamint a praktikus bővítményekhez, nem pedig a teljes CommonMark tesztcsomaghoz.
+- **PHP Markdown Extra stílusú táblázatok** és sok bővítmény (lábjegyzetek, kerített kód, ha engedélyezve van, és így tovább; hogy a Marked mit kapcsol be, azt a Marked [Discount GFM specifikációja](Discount_GFM_Spec.html) írja le).
+- **Opcionális „GitHub” extrák** az upstream Discountban (például jelölőnégyzetes listák, ha a megfelelő jelzőkkel készült); a Marked az általa szállított kombinációt a Discount specifikációs oldalán dokumentálja.
+- **SmartyPants-stílusú tipográfia** és egyéb kényelmi funkciók a Discount oldalán (bár a mellékelt processzorok mindegyike kínál tipográfiai funkciókat).
+- Filozófiailag közel áll a **John Gruber Markdownjához**, praktikus bővítményekkel, nem pedig a teljes CommonMark tesztcsomaghoz.
 
 ### Mikor válassz valami mást [when-to-pick-something-else-4]
 
-Ha **pixel-tökéletes paritást szeretne elérni a mai github.com-mal**, válassza a **CommonMark (GFM)** lehetőséget. A **MultiMarkdown metaadatokhoz és hivatkozásokhoz** használja a **MultiMarkdown** lehetőséget.
+Ha klasszikus Markdownt szeretnél a többi processzor szélesebb funkciókészletével, kezdd az **Apex**-szel. Ha **képpontpontos egyezést szeretnél a mai github.com-mal**, válaszd a **CommonMark (GFM)** processzort. A **MultiMarkdown-metaadatokhoz és hivatkozásokhoz** használd a **MultiMarkdown** processzort.
 
 ---
 
 ## Gyors összehasonlítás [quick-comparison]
 
-| Aggodalom | MultiMarkdown | Kramdown | CommonMark (GFM) | Kedvezmény |
-|--------|----------------|--------|-------------------|----------|
-| **Elsődleges felhasználás** | Próza, dolgozatok, könyvek | Stílusos HTML, Jekyll-szerű webhelyek | README-k, GitHub-szerű dokumentumok | Classic MD + bővítmények |
-| **Idézetek / MMD-metaadatok** | Erős | Különböző szintaxison keresztül | Nem | Nem |
-| **Kézi címsorazonosító stílus** | `## Title [id]` | `## Title {: #id }` (IAL) | Spec / GitHub slug szabályok | Nincs |
-| **Automatikus címsorazonosítók** | Kisbetűk összefűzve | Kisbetűk kötőjellel | Kisbetűk kötőjellel | Kisbetűs kötőjeles |
-| **Extra attribútumok (osztályok/azonosítók)** | Korlátozott MMD-mechanizmusok | **IAL-ok** – nagyon erős | Korlátozott | Korlátozott |
+| Szempont | Apex | MultiMarkdown | Kramdown | CommonMark (GFM) | Discount |
+|--------|------|---------------|--------|------------------|----------|
+| **Elsődleges használat** | Egy processzor vegyes dokumentumokhoz | Próza, dolgozatok, könyvek | Formázott HTML, Jekyll-szerű oldalak | README-k, GitHub-szerű dokumentumok | Klasszikus MD + bővítmények |
+| **Hivatkozások / metaadatok** | Erős, beleértve az MMD- és Pandoc-stílusokat | Erős | Más szintaxison keresztül | Nincs | Nincs |
+| **Kézi címsorazonosító stílusa** | `## Title [id]`, `{#id}`, `{: #id }` | `## Title [id]` | `## Title {: #id }` (IAL) | A specifikáció és a GitHub slugszabályai | Nincs |
+| **Automatikus címsorazonosítók** | Alapértelmezés szerint kisbetűs, kötőjeles | Kisbetűs, összefűzött | Kisbetűs, kötőjeles | Kisbetűs, kötőjeles | Kisbetűs, kötőjeles |
+| **Extra attribútumok (osztályok/azonosítók)** | IAL-ok, spanek és kerített divek | Korlátozott MMD-mechanizmusok | **IAL-ok**, nagyon erősek | Korlátozott | Korlátozott |
+| **Beállítások** | Kiterjedt Apex-beállítások | A Marked processzorbeállításai | A Marked processzorbeállításai | A Marked processzorbeállításai | A Marked processzorbeállításai |
 
 ---
 
 ## Lásd még [see-also]
 
-- [Beállítások: Processzor](Settings_Processor.html) – alapértelmezett processzor és kapcsolódó opciók
-- [Markdown Dingus](Markdown_Dingus.html) — próbálja ki a processzorokat egymás mellett a Markedben
-- [Egyedi processzor](Custom_Processor.html) – szükség esetén csatlakoztassa saját eszközláncát
+- [Apex (béta)](Apex.html): a Markedben használt egységesített processzor szintaxisa
+- [Apex beállítások](Apex_Configuration.html): szintaxis-, hivatkozás-, index- és egyéb Apex-beállítások
+- [Beállítások: Processzor](Settings_Processor.html): alapértelmezett processzor és kapcsolódó beállítások
+- [Markdown Dingus](Markdown_Dingus.html): a processzorok kipróbálása egymás mellett a Markedben
+- [Egyedi processzor](Custom_Processor.html): szükség esetén a saját eszközlánc beillesztése

@@ -157,9 +157,10 @@ Sections:
     - spotlight
   - title: Choosing a Processor
     file: Choosing_a_Processor
-    description: Marked can preview the same file with several built-in Markdown processors. Each one makes different tradeoffs between writing workflow (books, blogs,...
+    description: Apex is de eerste keuze wanneer één processor de functies van CommonMark, GitHub Flavored Markdown, MultiMarkdown en Kramdown samen moet dekken. Vergelijk de ingebouwde processors en de Apex-configuratie.
     keywords:
     - processor
+    - apex
     - multimarkdown
     - kramdown
     - commonmark

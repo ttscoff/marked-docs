@@ -157,9 +157,10 @@ Sections:
     - riflettore
   - title: Scelta di un processore
     file: Choosing_a_Processor
-    description: Marked può visualizzare in anteprima lo stesso file con diversi processori Markdown integrati. Ognuno fa diversi compromessi tra il flusso di lavoro di scrittura (libri, blog,...
+    description: Apex è la prima scelta quando un solo processore deve coprire insieme le funzioni di CommonMark, GitHub Flavored Markdown, MultiMarkdown e Kramdown. Confronta i processori integrati e la configurazione di Apex.
     keywords:
     - processore
+    - apex
     - multiribasso
     - kramdown
     - segno comune

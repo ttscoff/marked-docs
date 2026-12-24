@@ -157,9 +157,10 @@ Sections:
     - reflektorfény
   - title: Processzor kiválasztása
     file: Choosing_a_Processor
-    description: A Marked meg tudja tekinteni ugyanazt a fájlt több beépített Markdown processzorral. Mindegyik más-más kompromisszumot köt az írási munkafolyamatok között (könyvek, blogok,...
+    description: Az Apex az első választás, ha egy processzornak együtt kell lefednie a CommonMark, a GitHub Flavored Markdown, a MultiMarkdown és a Kramdown funkcióit. Hasonlítsd össze a beépített processzorokat és az Apex beállításait.
     keywords:
     - processzor
+    - apex
     - multimarkdown
     - kramdown
     - közjegy
