@@ -46,7 +46,7 @@ Choose a single-flavor processor when you need that processor's narrower behavio
 
 **Best for:** Long-form prose, academic or technical writing, and anything that relies on **metadata**, **citations**, and **MultiMarkdown-specific** features.
 
-Marked ships with **MultiMarkdown 5** (see the [MultiMarkdown User's Guide](https://fletcher.github.io/MultiMarkdown-5/) for the upstream documentation).
+Marked ships with **MultiMarkdown 5** (see the [MultiMarkdown User's Guide](https://fletcher.github.io/MultiMarkdown-5/) for the upstream documentation). For features from v6 and v7, use Apex.
 
 ### Strengths [strengths]
 

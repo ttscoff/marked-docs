@@ -195,7 +195,7 @@ Choose a single-flavor processor when you need that processor's narrower behavio
 
 **Best for:** Long-form prose, academic or technical writing, and anything that relies on **metadata**, **citations**, and **MultiMarkdown-specific** features.
 
-Marked ships with **MultiMarkdown 5** (see the [MultiMarkdown User's Guide](https://fletcher.github.io/MultiMarkdown-5/) for the upstream documentation).
+Marked ships with **MultiMarkdown 5** (see the [MultiMarkdown User's Guide](https://fletcher.github.io/MultiMarkdown-5/) for the upstream documentation). For features from v6 and v7, use Apex.
 
 ### Strengths [strengths]
 
@@ -298,6 +298,7 @@ If you want classic Markdown plus the broader feature set of the other processor
 
 === NOTES ===
 - Put Apex first. Say that in Marked it does pretty much everything the other processors do, all at once.
+- In the MultiMarkdown section, after the MultiMarkdown 5 sentence, add the German for: For features from v6 and v7, use Apex. Suggested wording: Für Funktionen aus v6 und v7 verwenden Sie Apex.
 - Mention the extensive configuration options and link Apex_Configuration.html.
 - Add Apex as the first column of the comparison table.
 - Update the later "when to pick something else" paragraphs so they point to Apex when a document needs more than one flavor.
