@@ -12,4 +12,4 @@ MultiMarkdown extensions are documented by Fletcher Penney in [this document](ht
 
 ## Alternative rendering [alternative-rendering]
 
-You can choose between MultiMarkdown, Kramdown, CommonaMark, and Discount in the {% prefspane Processor %}. Each offers additional features with a slightly different syntax (see {% appmenu Help, Markdown Reference %} for more details). In most cases, MultiMarkdown is preferred, but if you have files already using processor-specific syntax or you run into trouble rendering a Markdown file with MultiMarkdown, select Commonmark as your default processor.
+You can choose between MultiMarkdown, Kramdown, CommonMark, Discount, and Apex in the {% prefspane Processor %}. Each offers additional features with a slightly different syntax (see {% appmenu Help, Markdown Reference %} for more details). In most cases, MultiMarkdown is preferred, but if you have files already using processor-specific syntax or you run into trouble rendering a Markdown file with MultiMarkdown, select Commonmark as your default processor.
