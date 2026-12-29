@@ -41,6 +41,16 @@ The "Marked Style:" key will set a preview style for the document. The value can
 
 	Marked Style: Upstanding Citizen
 
+### Document language [document-language]
+
+Marked sets the language of the preview and of exported HTML and EPUB files from your Mac's language and region, such as `en-US`. VoiceOver and other screen readers use this to choose a voice.
+
+To set a different language for one document, use the `Lang:` or `Language:` key with a language tag such as `fr`, `de-CH`, or `pt-BR`.
+
+**Example**
+
+	Lang: fr
+
 ### Quotes language [quotes-language]
 
 By default, Marked uses English-style quotation marks. You can modify this on a per-document basis with the "Quotes Language:" key. Available languages are:

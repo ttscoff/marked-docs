@@ -1,0 +1,43 @@
+# Help translation gap — de — Per-Document_Settings.md
+# Feature: Document language metadata (Lang / Language)
+# Generated: 2026-12-29
+#
+# German help for this page is finished. Do not machine-overwrite de/Per-Document_Settings.md.
+# Add a German translation of the new section below.
+# No de/config.yaml change is required. You may add sprache or voiceover as keywords.
+#
+# Return: PR to ttscoff/marked-docs on a de/ branch, or reply with the German section.
+#
+# Glossary: keep Marked, HTML, EPUB, VoiceOver, Mac.
+# Keep the metadata keys `Lang:` and `Language:` in English, and keep the
+# language tags `en-US`, `fr`, `de-CH`, and `pt-BR` unchanged.
+# Keep the anchor [document-language].
+# Use Schlüssel for a metadata key and Vorschau for the preview.
+# Keep Sie.
+
+=== LOCATION ===
+File: de/Per-Document_Settings.md
+Insert the new section after the Stile pro Dokument example and before
+### Sprache der Anführungszeichen [quotes-language]. Keep the rest of the page.
+
+=== CURRENT GERMAN (insertion point; keep both lines) ===
+	Marked Style: Upstanding Citizen
+
+### Sprache der Anführungszeichen [quotes-language]
+
+=== ENGLISH TARGET (insert between those lines) ===
+### Document language [document-language]
+
+Marked sets the language of the preview and of exported HTML and EPUB files from your Mac's language and region, such as `en-US`. VoiceOver and other screen readers use this to choose a voice.
+
+To set a different language for one document, use the `Lang:` or `Language:` key with a language tag such as `fr`, `de-CH`, or `pt-BR`.
+
+**Example**
+
+	Lang: fr
+
+=== NOTES ===
+- Suggested heading: Dokumentsprache [document-language]
+- Use **Beispiel** for **Example**, as elsewhere on the page.
+- Leave the example line `Lang: fr` unchanged and indented as a code block.
+- Keep Sie. Use „…“ quotes and the en dash – if you rephrase.
