@@ -1321,6 +1321,7 @@ Sections:
     - kramdown
     - commonmark
     - discount
+    - apex
     - prozessor
     - auswahl
     - markdown-syntax

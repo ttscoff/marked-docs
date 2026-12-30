@@ -6,10 +6,10 @@
 
 ## Syntax [syntax]
 
-Im Hilfemenü finden Sie eine Markdown-Syntaxanleitung oder Sie können auf [John Gruber's original documentation](http://daringfireball.net/projects/markdown/syntax) verweisen.
+Im Hilfemenü finden Sie eine Markdown-Syntaxanleitung oder Sie lesen [die Originaldokumentation von John Gruber](http://daringfireball.net/projects/markdown/syntax).
 
-MultiMarkdown-Erweiterungen werden von Fletcher Penney in [this document](https://github.com/fletcher/MultiMarkdown/blob/master/Documentation/MultiMarkdown%20User%27s%20Guide.md) dokumentiert.
+Fletcher Penney beschreibt die MultiMarkdown-Erweiterungen in [diesem Dokument](https://github.com/fletcher/MultiMarkdown/blob/master/Documentation/MultiMarkdown%20User%27s%20Guide.md).
 
 ## Alternatives Rendering [alternative-rendering]
 
-Sie können im {% prefspane Processor %} zwischen MultiMarkdown, Kramdown, CommonaMark und Discount wählen. Jedes bietet zusätzliche Funktionen mit einer etwas anderen Syntax (siehe {% appmenu Hilfe, Markdown-Referenz %} für weitere Details). In den meisten Fällen wird MultiMarkdown bevorzugt. Wenn Sie jedoch über Dateien verfügen, die bereits eine prozessorspezifische Syntax verwenden, oder Probleme beim Rendern einer Markdown-Datei mit MultiMarkdown auftreten, wählen Sie Commonmark als Standardprozessor aus.
+Sie können im {% prefspane Processor %} zwischen MultiMarkdown, Kramdown, CommonMark, Discount und Apex wählen. Jeder dieser Prozessoren bietet zusätzliche Funktionen mit einer etwas anderen Syntax (siehe {% appmenu Hilfe, Markdown-Referenz %} für weitere Details). In den meisten Fällen ist MultiMarkdown die beste Wahl. Wenn Sie jedoch Dateien haben, die bereits eine prozessorspezifische Syntax verwenden, oder beim Rendern einer Markdown-Datei mit MultiMarkdown Probleme auftreten, wählen Sie CommonMark als Standardprozessor.
