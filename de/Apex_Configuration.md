@@ -1,6 +1,6 @@
 # <%= @title %>
 
-Diese Optionen finden Sie im Dialogblatt **Apex konfigurieren**. Sie öffnen es unter {% prefspane Processor %}, wenn **Apex (beta)** der Standardprozessor ist. Alle Optionen hier gelten ausschließlich für Apex. Mathematik, CriticMarkup, Hashtags, Dateieinbindungen und Überschriften-IDs bleiben in Markeds übrigen Einstellungen.
+Diese Optionen finden Sie im Dialogblatt **Apex konfigurieren**. Sie öffnen es unter {% prefspane Processor %}, wenn **Apex (Beta)** der Standardprozessor ist. Alle Optionen hier gelten ausschließlich für Apex. Mathematik, CriticMarkup, Hashtags, Dateieinbindungen und Überschriften-IDs bleiben in Markeds übrigen Einstellungen.
 
 Was Apex ist und welche Syntax es abdeckt, steht unter [Apex (Beta)](Apex.html).
 

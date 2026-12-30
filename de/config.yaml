@@ -157,9 +157,10 @@ Sections:
     - schnellaktionen
   - title: Prozessor wählen
     file: Choosing_a_Processor
-    description: Marked kann dieselbe Datei mit mehreren integrierten Markdown-Prozessoren darstellen. Jeder wägt anders ab zwischen Schreibablauf (Bücher, Blogs, ...
+    description: Apex ist die erste Wahl, wenn ein Prozessor die Funktionen von CommonMark, GitHub Flavored Markdown, MultiMarkdown und Kramdown zusammen abdecken soll. Vergleich der integrierten Prozessoren und der Apex-Konfiguration.
     keywords:
     - prozessor
+    - apex
     - multimarkdown
     - kramdown
     - commonmark
