@@ -38,7 +38,7 @@ Mit dem Kreis neben Zurückspulen nehmen Sie Ihre Stimme auf, während Sie lesen
 Bevor die Aufnahme beginnt, öffnet **Aufnehmen** ein Fenster mit Einstellungen:
 
 - **Mikrofon**: der Systemstandard oder ein Mikrofon Ihrer Wahl.
-- **Starten mit**: Autoscroll, Stimme folgen oder **Sonst nichts**. Bei **Sonst nichts** wartet die Aufnahme, bis Sie Wiedergabe drücken oder Stimme folgen einschalten.
+- **Starten mit**: Automatisch scrollen, Stimme folgen oder **Sonst nichts**. Bei **Sonst nichts** wartet die Aufnahme, bis Sie Wiedergabe drücken oder Stimme folgen einschalten.
 - **Countdown**: keiner, 3, 5 oder 10 Sekunden. Der Countdown läuft in der Vorschau ab, danach beginnt die Aufnahme.
 - **Aufnahme sichern**: Marked fragt beim Beenden, wo die Datei gespeichert werden soll, oder sichert sie in einem Ordner, den Sie festlegen.
 - **Aufnahme am Ende des Skripts beenden** beendet die Aufnahme, sobald Bildlauf oder Stimme folgen das Ende erreichen. Die Option ist eingeschaltet, solange Sie sie nicht ausschalten.
