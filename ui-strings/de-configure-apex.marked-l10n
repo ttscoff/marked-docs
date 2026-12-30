@@ -210,7 +210,7 @@
 # EN: Tables & images
 # DRAFT: Tabellen & Bilder
 
-"setting.configureApex.intro" = "Diese Optionen betreffen nur Apex. Mathematik, CriticMarkup, Hashtags, Dateieinbindungen und Überschriften-IDs bleiben in Markeds übrigen Einstellungen. Sind Apex-Wiki-Links aktiviert, wandelt Apex [[wiki]]-Links um und Markeds Vorschau-Durchlauf „[[Wiki-Links]] konvertieren\" wird übersprungen; Apex löst Dateien unter Umständen anders auf als Marked.";
+"setting.configureApex.intro" = "Diese Optionen betreffen nur Apex. Mathematik, CriticMarkup, Hashtags, Dateieinbindungen und Überschriften-IDs bleiben in Markeds übrigen Einstellungen. Sind Apex-Wiki-Links aktiviert, wandelt Apex [[wiki]]-Links um und Markeds Vorschau-Durchlauf „[[Wiki-Links]] konvertieren“ wird übersprungen; Apex löst Dateien unter Umständen anders auf als Marked.";
 # EN: These options affect Apex only. Math, Critic Markup, hashtags, file includes, and header IDs stay in Marked’s other settings. When Apex wiki links are enabled, Apex converts [[wiki]] links and Marked’s Preview “Convert wiki links” pass is skipped; Apex file resolution may differ from Marked’s.
 # DRAFT: Diese Optionen betreffen nur Apex. Mathe, CriticMarkup, Hashtags, Datei-Includes und Überschriften-IDs verbleiben in den anderen Einstellungen von Marked. Wenn Apex-Wiki-Links aktiviert sind, konvertiert Apex [[wiki]]-Links und der Vorschau-Pass „[[Wiki-Links]] konvertieren“ von Marked wird übersprungen; die Dateiauflösung von Apex kann von der von Marked abweichen.
 

@@ -2,7 +2,43 @@
 
 Marked kann dieselbe Datei mit mehreren integrierten Markdown-Prozessoren in der Vorschau anzeigen. Jeder wägt anders ab zwischen **Schreibworkflow** (Bücher, Blogs, GitHub-READMEs) und **Ausgabekontrolle** (IDs, Klassen, Metadaten). Den Standard wählen Sie unter {% prefspane Processor %}; den Prozessor können Sie auch pro Dokument überschreiben.
 
-Diese Seite fasst zusammen, wie sich die vier Hauptprozessoren unterscheiden. Ausführliche Syntaxdetails finden Sie auf den Referenzseiten unter **Hilfe → Markdown-Referenz** (z. B. [MultiMarkdown-v5-Spezifikation](MultiMarkdown_v5_Spec.html), [Kramdown-Spezifikation](Kramdown_Spec.html), [CommonMark-Spezifikation](CommonMark_Spec.html), [Discount-GFM-Spezifikation](Discount_GFM_Spec.html)).
+Wenn ein einziger Prozessor die Funktionen abdecken soll, derentwegen man sonst einen der anderen wählt, beginnen Sie mit **Apex**. Apex läuft in Marked im vereinheitlichten Modus: Ein Dokument kann CommonMark- und GitHub-Flavored-Markdown-Schreibweisen zusammen mit Funktionen von MultiMarkdown und Kramdown verwenden. Außerdem bietet Apex umfangreiche Optionen für Syntax, Zitate, Indizes und die zugehörige Ausgabe.
+
+Diese Seite fasst zusammen, wie sich die integrierten Prozessoren unterscheiden. Ausführliche Syntaxdetails finden Sie unter [Apex (Beta)](Apex.html) und auf den Referenzseiten unter **Hilfe → Markdown-Referenz** (z. B. [MultiMarkdown-v5-Spezifikation](MultiMarkdown_v5_Spec.html), [Kramdown-Spezifikation](Kramdown_Spec.html), [CommonMark-Spezifikation](CommonMark_Spec.html), [Discount-GFM-Spezifikation](Discount_GFM_Spec.html)).
+
+---
+
+## Apex (Beta) [apex]
+
+**Am besten geeignet für:** die meisten Dokumente. Apex ist die erste Wahl, wenn Sie nicht auf die Syntax eines Prozessors verzichten wollen, nur um die eines anderen zu nutzen.
+
+W> **Die Apex-Unterstützung in Marked ist in der Beta-Phase.** Das Verhalten kann sich ändern, während die Integration reift.
+
+Apex ist ein **vereinheitlichter Markdown-Prozessor**. In Marked kann er so gut wie alles, was die anderen Prozessoren können, und zwar gleichzeitig: Funktionen von CommonMark und GitHub Flavored Markdown, MultiMarkdown und Kramdown stehen zusammen zur Verfügung. Einen eigenen CommonMark- oder Kramdown-Modus von Apex schalten Sie in Marked nicht ein.
+
+Die Syntax für den Alltag in Marked beschreibt [Apex (Beta)](Apex.html), die vollständige Upstream-Dokumentation steht im [Apex-Wiki](https://github.com/ApexMarkdown/apex/wiki).
+
+### Stärken [strengths-apex]
+
+- **Ein Dokument, mehrere Varianten:** Abgegrenzter Code, Aufgabenlisten, Durchstreichung und GFM-Tabellen stehen neben Fußnoten, Abkürzungen, Metadaten, Definitionslisten, Mathematik und Attributlisten.
+- **Metadaten und Zitate:** YAML-Front-Matter, Kopfzeilen im MultiMarkdown-Stil (`Key: Value`) und Pandoc-Titelblöcke werden erkannt. Werte fügen Sie mit `[%key]` ein. Zitate und Literaturverzeichnisse werden unterstützt, auch in den Schreibweisen `[@key]` von Pandoc und `[#key]` von MultiMarkdown.
+- **Ausgabekontrolle:** Inline-Attributlisten im Kramdown-Stil (`{: #id .class}`), Attribute im Pandoc-Stil (`{#id .class}`), Spans in eckigen Klammern und abgegrenzte Divs.
+- **Komfortfunktionen von Marked:** Callouts, Critic Markup und Inhaltsverzeichnis-Marker funktionieren in der Vorschau.
+
+### Konfiguration [apex-configuration]
+
+Apex hat **umfangreiche Konfigurationsoptionen**. Ist Apex der Standardprozessor, öffnen Sie unter {% prefspane Processor %} **Apex konfigurieren**. Dort schalten Sie Syntaxfunktionen ein oder aus und legen Zitationsdateien, Literaturstil, Indizes, Tabellen, Callouts und Optionen zur Barrierefreiheit fest. Diese Einstellungen gelten nur für Apex. Siehe [Apex-Konfiguration](Apex_Configuration.html).
+
+Den Prozessor können Sie auch pro Dokument über Metadaten überschreiben, etwa mit `Processor: apex`.
+
+### IDs und manuelle Überschriften [apex-ids]
+
+- Automatisch erzeugte Überschriften-IDs bestehen standardmäßig aus **klein geschriebenen, per Bindestrich getrennten** Wörtern, im Großen und Ganzen wie bei GitHub. Weitere ID-Formate beschreibt die Apex-Wiki-Seite [Header IDs](https://github.com/ApexMarkdown/apex/wiki/Header-IDs).
+- Manuelle Überschriften-IDs können die nachgestellte Form von MultiMarkdown verwenden, `## Headline Text [my-id]`, oder Attributformen wie `## Headline Text {#my-id}` und `## Headline Text {: #my-id}`.
+
+### Wann etwas anderes besser passt [when-to-pick-something-else-apex]
+
+Wählen Sie einen Prozessor mit nur einer Variante, wenn Sie gerade dessen engeres Verhalten brauchen und den kombinierten Funktionsumfang von Apex nicht möchten. Am nächsten am aktuellen Parser von GitHub allein ist **CommonMark (GFM)**. Für eine klassische Markdown-Engine mit weniger Erweiterungen nehmen Sie **Discount**.
 
 ---
 
@@ -10,7 +46,7 @@ Diese Seite fasst zusammen, wie sich die vier Hauptprozessoren unterscheiden. Au
 
 **Am besten geeignet für:** Lange Prosa, akademisches oder technisches Schreiben und alles, was auf **Metadaten**, **Zitate** und **MultiMarkdown-spezifische** Funktionen baut.
 
-Marked wird mit **MultiMarkdown 5** geliefert (die Upstream-Dokumentation finden Sie im [MultiMarkdown-Benutzerhandbuch](https://fletcher.github.io/MultiMarkdown-5/)).
+Marked wird mit **MultiMarkdown 5** geliefert (die Upstream-Dokumentation finden Sie im [MultiMarkdown-Benutzerhandbuch](https://fletcher.github.io/MultiMarkdown-5/)). Für Funktionen aus v6 und v7 nehmen Sie Apex.
 
 ### Stärken [strengths]
 
@@ -26,7 +62,7 @@ Marked wird mit **MultiMarkdown 5** geliefert (die Upstream-Dokumentation finden
 
 ### Wann etwas anderes besser passt [when-to-pick-something-else]
 
-Wenn Sie Aufgabenlisten im **GitHub-Stil** und das exakte Verhalten von GitHubs aktuellem Parser brauchen, nehmen Sie **CommonMark (GFM)**. Wenn Sie **feingranulare HTML-Klassen/-IDs** auf beliebigen Elementen brauchen, ziehen Sie **Kramdown** in Betracht.
+Wenn Sie MultiMarkdown-Funktionen **und** Aufgabenlisten im GitHub-Stil oder Kramdown-Attributlisten im selben Dokument möchten, beginnen Sie mit **Apex**. Wenn Sie Aufgabenlisten im **GitHub-Stil** und das exakte Verhalten von GitHubs aktuellem Parser brauchen, nehmen Sie **CommonMark (GFM)**. Wenn Sie **feingranulare HTML-Klassen/-IDs** auf beliebigen Elementen brauchen, ziehen Sie **Kramdown** in Betracht.
 
 ---
 
@@ -45,7 +81,7 @@ Maßgeblich ist die [kramdown-Syntaxreferenz](https://kramdown.gettalong.org/syn
 
 ### Wann etwas anderes besser passt [when-to-pick-something-else-2]
 
-Wenn Sie auf die **MultiMarkdown-eigene** Metadaten-Ersetzung (`[%key]`) oder MMD-spezifische Zitier-Workflows angewiesen sind, ist **MultiMarkdown** womöglich die bessere Wahl. Für **README- und Repo-Dokumente**, die online mit GitHub übereinstimmen müssen, liegt **CommonMark (GFM)** meist näher.
+Wenn Sie die Attributlisten von Kramdown **und** GitHub-Aufgabenlisten oder MultiMarkdown-Metadaten im selben Dokument möchten, beginnen Sie mit **Apex**. Wenn Sie auf die **MultiMarkdown-eigene** Metadaten-Ersetzung (`[%key]`) oder MMD-spezifische Zitier-Workflows angewiesen sind, ist **MultiMarkdown** womöglich die bessere Wahl. Für **README- und Repo-Dokumente**, die online mit GitHub übereinstimmen müssen, liegt **CommonMark (GFM)** meist näher.
 
 ---
 
@@ -67,7 +103,7 @@ Automatisch erzeugte Überschriftenanker sind in der Regel **klein geschrieben u
 
 ### Wann etwas anderes besser passt [when-to-pick-something-else-3]
 
-GFM bildet weder **MultiMarkdown-Metadaten** noch **kramdown-IALs** oder **MMD-Zitier-Workflows** nach. Für Bücher, Dissertationen oder umfangreiche Metadaten nehmen Sie je nach Bedarf **MultiMarkdown** oder **Kramdown**.
+Wenn Sie Markdown im GitHub-Stil **und** MultiMarkdown-Metadaten, Zitate oder Kramdown-Attributlisten möchten, beginnen Sie mit **Apex**. GFM allein bildet diese Workflows nicht nach. Für Bücher, Dissertationen oder umfangreiche Metadaten nehmen Sie je nach Bedarf **MultiMarkdown** oder **Kramdown**.
 
 ---
 
@@ -79,31 +115,34 @@ Projektseite: [Discount](https://www.pell.portland.or.us/~orc/Code/discount/).
 
 ### Stärken [strengths-4]
 
-- **Tabellen im Stil von PHP Markdown Extra** und viele Erweiterungen (Fußnoten, abgegrenzter Code, wenn aktiviert, usw. – was Marked davon aktiviert, steht in Marks [Discount-GFM-Spezifikation](Discount_GFM_Spec.html)).
+- **Tabellen im Stil von PHP Markdown Extra** und viele Erweiterungen (Fußnoten, abgegrenzter Code, wenn aktiviert, usw. – was Marked davon aktiviert, steht in der [Discount-GFM-Spezifikation](Discount_GFM_Spec.html)).
 - **Optionale „GitHub“-Extras** im Upstream-Discount (z. B. Checkbox-Listen, wenn mit den richtigen Flags gebaut); die ausgelieferte Kombination dokumentiert Marked auf der Discount-Spezifikationsseite.
 - **Typografie im SmartyPants-Stil** und weitere Annehmlichkeiten von der Discount-Website (Typografiefunktionen bieten allerdings alle enthaltenen Prozessoren).
 - Philosophisch nah an **John Grubers Markdown** plus praktischer Erweiterungen, statt an der vollständigen CommonMark-Testsuite.
 
 ### Wann etwas anderes besser passt [when-to-pick-something-else-4]
 
-Für **pixelgenaue Übereinstimmung mit dem heutigen github.com** nehmen Sie **CommonMark (GFM)**. Für **MultiMarkdown-Metadaten und Zitate** nehmen Sie **MultiMarkdown**.
+Wenn Sie klassisches Markdown plus den breiteren Funktionsumfang der anderen Prozessoren möchten, beginnen Sie mit **Apex**. Für **pixelgenaue Übereinstimmung mit dem heutigen github.com** nehmen Sie **CommonMark (GFM)**. Für **MultiMarkdown-Metadaten und Zitate** nehmen Sie **MultiMarkdown**.
 
 ---
 
 ## Schneller Vergleich [quick-comparison]
 
-| Kriterium | MultiMarkdown | Kramdown | CommonMark (GFM) | Discount |
-|--------|---------------|--------|------------------|----------|
-| **Hauptzweck** | Prosa, Aufsätze, Bücher | Gestyltes HTML, Jekyll-artige Websites | READMEs, GitHub-artige Dokumente | Klassisches MD + Erweiterungen |
-| **Zitate / MMD-Metadaten** | Stark | Über andere Syntax | Nein | Nein |
-| **Stil manueller Überschriften-IDs** | `## Title [id]` | `## Title {: #id }` (IAL) | Spec-/GitHub-Slug-Regeln | Keine |
-| **Automatische Überschriften-IDs** | klein, verkettet | klein, per Bindestrich | klein, per Bindestrich | klein, per Bindestrich |
-| **Zusätzliche Attribute (Klassen/IDs)** | begrenzte MMD-Mechanismen | **IALs** – sehr stark | begrenzt | begrenzt |
+| Kriterium | Apex | MultiMarkdown | Kramdown | CommonMark (GFM) | Discount |
+|--------|------|---------------|--------|------------------|----------|
+| **Hauptzweck** | Ein Prozessor für gemischte Dokumente | Prosa, Aufsätze, Bücher | Gestyltes HTML, Jekyll-artige Websites | READMEs, GitHub-artige Dokumente | Klassisches MD + Erweiterungen |
+| **Zitate / Metadaten** | Stark, auch im MMD- und Pandoc-Stil | Stark | Über andere Syntax | Nein | Nein |
+| **Stil manueller Überschriften-IDs** | `## Title [id]`, `{#id}`, `{: #id }` | `## Title [id]` | `## Title {: #id }` (IAL) | Spec-/GitHub-Slug-Regeln | Keine |
+| **Automatische Überschriften-IDs** | standardmäßig klein, per Bindestrich | klein, verkettet | klein, per Bindestrich | klein, per Bindestrich | klein, per Bindestrich |
+| **Zusätzliche Attribute (Klassen/IDs)** | IALs, Spans und abgegrenzte Divs | begrenzte MMD-Mechanismen | **IALs** – sehr stark | begrenzt | begrenzt |
+| **Konfiguration** | Umfangreiche Apex-Optionen | Prozessoreinstellungen von Marked | Prozessoreinstellungen von Marked | Prozessoreinstellungen von Marked | Prozessoreinstellungen von Marked |
 
 ---
 
 ## Siehe auch [see-also]
 
+- [Apex (Beta)](Apex.html) – vereinheitlichte Prozessorsyntax in Marked
+- [Apex-Konfiguration](Apex_Configuration.html) – Optionen für Syntax, Zitate, Indizes und mehr
 - [Einstellungen: Verarbeitung](Settings_Processor.html) – Standardprozessor und zugehörige Optionen
 - [Markdown Dingus](Markdown_Dingus.html) – Prozessoren in Marked nebeneinander ausprobieren
 - [Benutzerdefinierter Prozessor](Custom_Processor.html) – bei Bedarf Ihre eigene Toolchain einbinden
