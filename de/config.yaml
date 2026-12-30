@@ -1028,6 +1028,8 @@ Sections:
     - stil
     - metadaten
     - dokumentspezifisch
+    - sprache
+    - voiceover
     wiki_keywords:
     - pro dokument
     - metadaten

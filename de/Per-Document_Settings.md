@@ -39,6 +39,16 @@ Der Schlüssel `Marked Style:` legt einen Vorschaustil für das Dokument fest. D
 
 	Marked Style: Upstanding Citizen
 
+### Dokumentsprache [document-language]
+
+Marked legt die Sprache der Vorschau und der exportierten HTML- und EPUB-Dateien anhand der Sprache und Region Ihres Mac fest, zum Beispiel `en-US`. VoiceOver und andere Bildschirmleser wählen danach die Stimme aus.
+
+Um für ein einzelnes Dokument eine andere Sprache festzulegen, verwenden Sie den Schlüssel `Lang:` oder `Language:` mit einem Sprachkürzel wie `fr`, `de-CH` oder `pt-BR`.
+
+**Beispiel**
+
+	Lang: fr
+
 ### Sprache der Anführungszeichen [quotes-language]
 
 Standardmäßig verwendet Marked Anführungszeichen im englischen Stil. Pro Dokument ändern Sie das mit dem Schlüssel `Quotes Language:`. Verfügbare Sprachen sind:
