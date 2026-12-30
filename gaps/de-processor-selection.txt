@@ -1,0 +1,32 @@
+# Help translation gap — de — Processor_Selection.md
+# Feature: Fix CommonMark spelling and add Apex to the processor list
+# Generated: 2026-12-24
+#
+# German help for this page is finished. Do not machine-overwrite de/Processor_Selection.md.
+# Post-edit the CURRENT GERMAN paragraph so it matches the ENGLISH TARGET.
+# de/config.yaml already lists CommonMark and Discount. No YAML change is required
+# unless you also want to add the keyword apex.
+#
+# Return: PR to ttscoff/marked-docs on a de/ branch, or reply with the updated German paragraph.
+#
+# Glossary: keep Marked, Markdown, MultiMarkdown, Kramdown, CommonMark, Discount, Apex.
+# Processor pane id in {% prefspane Processor %} stays English.
+# Keep the existing menu path {% appmenu Hilfe, Markdown-Referenz %}.
+# Keep Sie.
+
+=== LOCATION ===
+File: de/Processor_Selection.md
+Replace only the Alternative rendering paragraph. Keep the rest of the page.
+
+=== CURRENT GERMAN (replace this paragraph) ===
+Sie können im {% prefspane Processor %} zwischen MultiMarkdown, Kramdown, CommonaMark und Discount wählen. Jedes bietet zusätzliche Funktionen mit einer etwas anderen Syntax (siehe {% appmenu Hilfe, Markdown-Referenz %} für weitere Details). In den meisten Fällen wird MultiMarkdown bevorzugt. Wenn Sie jedoch über Dateien verfügen, die bereits eine prozessorspezifische Syntax verwenden, oder Probleme beim Rendern einer Markdown-Datei mit MultiMarkdown auftreten, wählen Sie Commonmark als Standardprozessor aus.
+
+=== ENGLISH TARGET ===
+You can choose between MultiMarkdown, Kramdown, CommonMark, Discount, and Apex in the {% prefspane Processor %}. Each offers additional features with a slightly different syntax (see {% appmenu Help, Markdown Reference %} for more details). In most cases, MultiMarkdown is preferred, but if you have files already using processor-specific syntax or you run into trouble rendering a Markdown file with MultiMarkdown, select Commonmark as your default processor.
+
+=== NOTES ===
+- Spell the processor CommonMark in the list. The earlier German text copied the English misspelling CommonaMark.
+- Add Apex to the list of processors you can choose.
+- Suggested list wording: zwischen MultiMarkdown, Kramdown, CommonMark, Discount und Apex wählen.
+- The last sentence still says Commonmark in the English source. Leave that fallback sentence unless you are matching a later English correction.
+- Keep Sie. Use „…“ quotes and the en dash – if you rephrase.
