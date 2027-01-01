@@ -39,10 +39,10 @@
 # Strings in this section: 175
 # Pre-filled from Marked/hu.lproj. Edit values to fix inconsistencies; unchanged entries are left as-is on merge.
 
-"124.title" = "Nyissa meg a Legutóbbi lehetőséget";
+"124.title" = "Legutóbbiak megnyitása";
 # EN: Open Recent
 
-"125.title" = "Nyissa meg a Legutóbbi lehetőséget";
+"125.title" = "Legutóbbiak megnyitása";
 # EN: Open Recent
 
 "126.title" = "Menü törlése";
@@ -60,31 +60,31 @@
 "134.title" = "Marked elrejtése";
 # EN: Hide Marked
 
-"136.title" = "Kilépés Marked";
+"136.title" = "Kilépés a Markedből";
 # EN: Quit Marked
 
 "145.title" = "Mások elrejtése";
 # EN: Hide Others
 
-"150.title" = "Összes megjelenítése";
+"150.title" = "Mind megjelenítése";
 # EN: Show All
 
 "19.title" = "Ablak";
 # EN: Window
 
-"195.title" = "Hagyd abba a beszédet";
+"195.title" = "Felolvasás leállítása";
 # EN: Stop Speaking
 
-"196.title" = "Kezdj el beszélni";
+"196.title" = "Felolvasás indítása";
 # EN: Start Speaking
 
-"197.title" = "Másolat";
+"197.title" = "Másolás";
 # EN: Copy
 
-"198.title" = "Válassza az Összes lehetőséget";
+"198.title" = "Mind kijelölése";
 # EN: Select All
 
-"199.title" = "Vágott";
+"199.title" = "Kivágás";
 # EN: Cut
 
 "1P0-XX-a8Q.title" = "Részletes statisztika";
@@ -93,10 +93,10 @@
 "1sQ-Wu-ydd.title" = "Stílus";
 # EN: Style
 
-"1ty-3j-Uao.title" = "Közeli";
+"1ty-3j-Uao.title" = "Bezárás";
 # EN: Close
 
-"203.title" = "Paszta";
+"203.title" = "Beillesztés";
 # EN: Paste
 
 "205.title" = "Szerkesztés";
@@ -117,10 +117,10 @@
 "217.title" = "Szerkesztés";
 # EN: Edit
 
-"23.title" = "Minimalizálja";
+"23.title" = "Minimalizálás";
 # EN: Minimize
 
-"239.title" = "Zoom ablak";
+"239.title" = "Ablak nagyítása";
 # EN: Zoom Window
 
 "24.title" = "Ablak";
@@ -137,62 +137,62 @@
 "298.title" = "Frissítés";
 # EN: Refresh
 
-"2b4-iW-Kkq.title" = "Érvényesítse a külső hivatkozásokat";
+"2b4-iW-Kkq.title" = "Külső hivatkozások ellenőrzése";
 # EN: Validate External Links
 
-"3JZ-gc-2WZ.title" = "Kulcsszó fiók";
+"3JZ-gc-2WZ.title" = "Kulcsszavak panelje";
 # EN: Keyword Drawer
 
-"3va-8G-noL.title" = "Megnyitás a Szerkesztőben";
+"3va-8G-noL.title" = "Megnyitás szerkesztőben";
 # EN: Open in Editor
 
 "47i-id-uZs.title" = "Streaming előnézet";
 # EN: Streaming Preview
 
-"491.title" = "Segítség";
+"491.title" = "Súgó";
 # EN: Help
 
-"492.title" = "Segítség";
+"492.title" = "Súgó";
 # EN: Help
 
 "493.title" = "Marked Súgó";
 # EN: Marked Help
 
-"5.title" = "Vigyen mindenkit előre";
+"5.title" = "Mind előtérbe";
 # EN: Bring All to Front
 
 "56.title" = "Marked";
 
 "57.title" = "Marked";
 
-"58.title" = "Körülbelül Marked";
+"58.title" = "A Marked névjegye";
 # EN: About Marked
 
 "5kY-OB-B1R.title" = "Új";
 # EN: New
 
-"610.title" = "Nyissa meg újra az utolsó fájlt";
+"610.title" = "Utolsó fájl újranyitása";
 # EN: Reopen Last File
 
-"MkC-Ed-001.ibShadowedToolTip" = "Másolja a Markdown forrást a vágólapra";
+"MkC-Ed-001.ibShadowedToolTip" = "Markdown-forrás másolása a vágólapra";
 # EN: Copy Markdown source to the clipboard
 
 "MkC-Ed-001.title" = "Markdown másolása";
 # EN: Copy Markdown
 
-"625.ibShadowedToolTip" = "Másolja a HTML forrást a vágólapra";
+"625.ibShadowedToolTip" = "HTML-forrás másolása a vágólapra";
 # EN: Copy HTML source to the clipboard
 
-"625.title" = "HTML Forrás másolása";
+"625.title" = "HTML-forrás másolása";
 # EN: Copy HTML Source
 
-"636.title" = "Zoomolás";
+"636.title" = "Nagyítás";
 # EN: Zoom
 
-"637.title" = "Zoomolás";
+"637.title" = "Nagyítás";
 # EN: Zoom
 
-"638.title" = "Zoom Reset";
+"638.title" = "Nagyítás visszaállítása";
 
 "639.title" = "Kicsinyítés";
 # EN: Zoom Out
@@ -200,34 +200,34 @@
 "640.title" = "Nagyítás";
 # EN: Zoom In
 
-"647.title" = "Fedezd fel a Finderben";
+"647.title" = "Megjelenítés a Finderben";
 # EN: Reveal in Finder
 
-"650.title" = "Marked Webhely";
+"650.title" = "Marked webhelye";
 # EN: Marked Website
 
-"653.title" = "Probléma bejelentése";
+"653.title" = "Hiba bejelentése";
 # EN: Report an Issue
 
 "664.title" = "Gyors áttekintés";
 # EN: Quick Overview
 
-"672.title" = "Teljes képernyő";
+"672.title" = "Teljes képernyős mód";
 # EN: Full Screen
 
 "705.title" = "Frissítések keresése…";
 # EN: Check for Updates…
 
-"72.title" = "Nyitott…";
+"72.title" = "Megnyitás…";
 # EN: Open…
 
 "720.title" = "Sötét mód";
 # EN: Dark Mode
 
-"73.title" = "Közeli";
+"73.title" = "Bezárás";
 # EN: Close
 
-"738.ibShadowedToolTip" = "Másolja a RTF adatokat a vágólapra";
+"738.ibShadowedToolTip" = "RTF-adatok másolása a vágólapra";
 # EN: Copy RTF data to the clipboard
 
 "738.title" = "Rich Text másolása";
@@ -236,7 +236,7 @@
 "748.title" = "Billentyűparancsok";
 # EN: Keyboard Shortcuts
 
-"752.title" = "Markdown Hivatkozás";
+"752.title" = "Markdown-referencia";
 # EN: Markdown Reference
 
 "78.title" = "Nyomtatás…";
@@ -248,7 +248,7 @@
 "804.title" = "Összes szakasz összecsukása";
 # EN: Collapse All Sections
 
-"809.title" = "Bontsa ki az összes szakaszt";
+"809.title" = "Összes szakasz kibontása";
 # EN: Expand All Sections
 
 "81.title" = "Fájl";
@@ -257,7 +257,7 @@
 "83.title" = "Fájl";
 # EN: File
 
-"83f-Dd-1dW.title" = "Történeti elemek";
+"83f-Dd-1dW.title" = "Előzményelemek";
 # EN: History Items
 
 "860.title" = "Exportálás másként";
@@ -269,13 +269,13 @@
 "862.title" = "Keresés";
 # EN: Search
 
-"863.title" = "Keresse meg az Előnézetben";
+"863.title" = "Keresés az előnézetben";
 # EN: Find in Preview
 
-"864.title" = "Keresse meg az Előzőt";
+"864.title" = "Előző találat";
 # EN: Find Previous
 
-"865.title" = "Keresse meg a Tovább lehetőséget";
+"865.title" = "Következő találat";
 # EN: Find Next
 
 "866.title" = "Exportálás másként";
@@ -296,19 +296,19 @@
 "880.title" = "ODT mentése";
 # EN: Save ODT
 
-"891.title" = "Tartsa az ablakot felül";
+"891.title" = "Ablak mindig felül";
 # EN: Keep Window on Top
 
-"895.title" = "Kapcsolja be a Forrásnézetet";
+"895.title" = "Forrásnézet be-/kikapcsolása";
 # EN: Toggle Source View
 
-"927.title" = "Bejegyzés";
+"927.title" = "Regisztráció";
 # EN: Registration
 
-"936.title" = "Vásároljon most";
+"936.title" = "Vásárlás most";
 # EN: Buy Now
 
-"AqK-WG-cNa.title" = "Export…";
+"AqK-WG-cNa.title" = "Exportálás…";
 
 "BXl-6w-6Wq.title" = "Statisztika";
 # EN: Statistics
@@ -316,22 +316,22 @@
 "CIg-C0-cyi.title" = "Átmeneti előnézet mentése";
 # EN: Save Transient Preview
 
-"CN7-Sb-D7R.title" = "Történelem";
+"CN7-Sb-D7R.title" = "Előzmények";
 # EN: History
 
 "DIf-TG-OVh.title" = "Előző lap";
 # EN: Previous Tab
 
-"DJl-cP-TQ7.title" = "Azonosítók a címsorokon";
+"DJl-cP-TQ7.title" = "Azonosítók a címsoroknál";
 # EN: IDs on Headlines
 
-"ETD-cp-9aR.title" = "Custom Stílusgaléria";
+"ETD-cp-9aR.title" = "Egyéni stílusgaléria";
 # EN: Custom Style Gallery
 
 "GM7-yN-MML.title" = "OPML mentése";
 # EN: Save OPML
 
-"H7d-wy-m4y.title" = "Oszd meg a Custom stílust";
+"H7d-wy-m4y.title" = "Egyéni stílus megosztása";
 # EN: Share a Custom Style
 
 "IrK-Ww-b88.title" = "Előre";
@@ -343,22 +343,22 @@
 "KEL-uP-OUf.title" = "Vissza";
 # EN: Back
 
-"KSt-Nd-YfH.title" = "Görgessen a Szerkesztés lehetőséghez";
+"KSt-Nd-YfH.title" = "Görgetés a szerkesztési ponthoz";
 # EN: Scroll to Edit
 
 "KSx-g2-ZbD.title" = "Gyors kapcsolók";
 # EN: Quick Toggles
 
-"LQM-ZA-NNG.title" = "Gyors nyitás";
+"LQM-ZA-NNG.title" = "Gyors megnyitás";
 # EN: Quick Open
 
-"MkF-AI-Ask-Doc.title" = "Kérdezzen a dokumentumról…";
+"MkF-AI-Ask-Doc.title" = "Kérdezés a dokumentumról…";
 # EN: Ask About Document…
 
-"MkF-Scriv-Filter.title" = "Szűrés Scrivener Dokumentumok";
+"MkF-Scriv-Filter.title" = "Scrivener-dokumentumok szűrése";
 # EN: Filter Scrivener Documents
 
-"MkP-ddl-reset.title" = "Reset Paddle Purchase State";
+"MkP-ddl-reset.title" = "Paddle-vásárlás állapotának visszaállítása";
 
 "MkQA-Direct-File.title" = "Gyors műveletek…";
 # EN: Quick Actions…
@@ -366,12 +366,12 @@
 "MkSR-Pvw-Main.title" = "Gyorsolvasás";
 # EN: Speed Read
 
-"Mwq-QT-Bmh.title" = "UNREGISTERED";
+"Mwq-QT-Bmh.title" = "NEM REGISZTRÁLT";
 
 "NDL-kl-PNM.title" = "Alapvető statisztika";
 # EN: Basic Statistics
 
-"OL2-Ac-Bn0.title" = "Marked Támogatás";
+"OL2-Ac-Bn0.title" = "Marked-támogatás";
 # EN: Marked Support
 
 "PeV-43-fB3.title" = "Hibakeresési szint";
@@ -386,7 +386,7 @@
 "Qu4-zo-UZD.title" = "CriticMarkup Mindig";
 # EN: CriticMarkup Always
 
-"RNo-hM-GDD.title" = "Jelölje ki a Kulcsszavakat";
+"RNo-hM-GDD.title" = "Kulcsszavak kiemelése";
 # EN: Highlight Keywords
 
 "RQz-jL-0su.title" = "Statisztika";
@@ -395,9 +395,9 @@
 "U1Z-Qd-4vA.title" = "Stílusok kezelése";
 # EN: Manage Styles
 
-"UZu-Dm-vBa.title" = "Reset Trial";
+"UZu-Dm-vBa.title" = "Próbaidőszak visszaállítása";
 
-"UaE-ot-pay.title" = "Custom Szabályok szerkesztése";
+"UaE-ot-pay.title" = "Egyéni szabályok szerkesztése";
 # EN: Edit Custom Rules
 
 "UyV-DY-t88.title" = "RTF mentése";
@@ -406,24 +406,24 @@
 "W6E-8x-C5a.title" = "Böngészőbővítmények";
 # EN: Browser Extensions
 
-"Wvp-Ur-n4w.title" = "MarkdownURL megadása";
+"Wvp-Ur-n4w.title" = "URL Markdownná alakítása";
 # EN: Markdownify URL
 
-"XFm-VF-DYu.title" = "Használja a kijelölést a kereséshez";
+"XFm-VF-DYu.title" = "Kijelölés használata kereséshez";
 # EN: Use Selection for Find
 
 "XFp-PM-jld.title" = "Hibakeresési szint";
 # EN: Debug Level
 
-"YH9-Y0-j4I.title" = "Le";
+"YH9-Y0-j4I.title" = "Ki";
 # EN: Off
 
-"YaF-0Z-jJf.title" = "Strip YAML";
+"YaF-0Z-jJf.title" = "YAML eltávolítása";
 
 "Z7o-lz-0ji.title" = "Intelligens tipográfia";
 # EN: Smart Typography
 
-"aAF-xy-JDM.title" = "Diff Markerek megjelenítése";
+"aAF-xy-JDM.title" = "Eltérésjelölők megjelenítése";
 # EN: Show Diff Markers
 
 "agK-GD-zld.title" = "TextBundle mentése";
@@ -432,25 +432,25 @@
 "bCP-12-gmy.title" = "Lektorálás";
 # EN: Proofing
 
-"cIb-71-34e.title" = "Telepítse a Command Line Tool eszközt";
+"cIb-71-34e.title" = "Parancssori eszköz telepítése";
 # EN: Install Command Line Tool
 
-"dingus-bold-menu-item.title" = "Bátor";
+"dingus-bold-menu-item.title" = "Félkövér";
 # EN: Bold
 
 "dingus-italic-menu-item.title" = "Dőlt";
 # EN: Italic
 
-"dingus-load-menu-item.title" = "Nyitás: Dingus…";
+"dingus-load-menu-item.title" = "Megnyitás Dingusban…";
 # EN: Open in Dingus…
 
-"dingus-menu.title" = "Megnyitás Markdown Dingus";
+"dingus-menu.title" = "Markdown Dingus megnyitása";
 # EN: Open Markdown Dingus
 
-"dingus-open-marked-menu-item.title" = "Dingus megnyitása itt: Marked";
+"dingus-open-marked-menu-item.title" = "Dingus megnyitása a Markedben";
 # EN: Open Dingus in Marked
 
-"dingus-open-preview-item.title" = "Megnyitás: Dingus";
+"dingus-open-preview-item.title" = "Megnyitás Dingusban";
 # EN: Open in Dingus
 
 "dingus-save-as-menu-item.title" = "Dingus mentése másként…";
@@ -468,7 +468,7 @@
 "gfe-v6-IFX.title" = "Markdown mentése";
 # EN: Save Markdown
 
-"hGc-gR-14i.title" = "Vásárlás Marked";
+"hGc-gR-14i.title" = "Marked megvásárlása";
 # EN: Purchase Marked
 
 "hUe-f3-nB2.title" = "Sortörés megtartása";
@@ -483,28 +483,28 @@
 "jI6-wd-hfF.title" = "Minden";
 # EN: All
 
-"jjj-3j-jUJ.title" = "Távolítsa el a MMD metaadatokat";
+"jjj-3j-jUJ.title" = "MMD-metaadatok eltávolítása";
 # EN: Strip MMD Metadata
 
 "jv3-4R-YOE.title" = "Következő lap";
 # EN: Next Tab
 
-"kB9-oI-spA.title" = "Nyissa meg a Hibakeresési naplót";
+"kB9-oI-spA.title" = "Hibakeresési napló megnyitása";
 # EN: Open Debug Log
 
-"kFq-f8-ekM.title" = "Folyamat belül HTML";
+"kFq-f8-ekM.title" = "Feldolgozás HTML-en belül";
 # EN: Process Inside HTML
 
-"lWh-w8-GrU.title" = "Történeti elemek";
+"lWh-w8-GrU.title" = "Előzményelemek";
 # EN: History Items
 
-"lxk-ec-TjD.title" = "Ellenőrizze a Közleményeket";
+"lxk-ec-TjD.title" = "Közlemények ellenőrzése";
 # EN: Check for Announcements
 
 "mr4-ef-aIa.title" = "Címsorok megjelenítése";
 # EN: Show Title Bars
 
-"n87-en-SY7.title" = "Próbaidőszak lejárta";
+"n87-en-SY7.title" = "Próbaidőszak lejáratása";
 # EN: Expire Trial
 
 "nv5-HG-J2p.title" = "Gyors kapcsolók";
@@ -522,22 +522,22 @@
 "sVD-Bj-a6R.title" = "EPUB mentése";
 # EN: Save EPUB
 
-"tdq-3e-Ms3.title" = "Történelem";
+"tdq-3e-Ms3.title" = "Előzmények";
 # EN: History
 
-"tjV-qJ-Brk.title" = "Jelölje ki a Markup Errors (Jelölési hibák) elemet";
+"tjV-qJ-Brk.title" = "Jelölési hibák kiemelése";
 # EN: Highlight Markup Errors
 
 "u12-AJ-wpP.title" = "Új";
 # EN: New
 
-"vaQ-aQ-WkJ.title" = "Custom Szabálynapló megjelenítése";
+"vaQ-aQ-WkJ.title" = "Egyéni szabályok naplójának megjelenítése";
 # EN: Show Custom Rules Log
 
-"vbr-U8-Zji.title" = "Összes bezárása";
+"vbr-U8-Zji.title" = "Mind bezárása";
 # EN: Close All
 
-"w61-Cx-E11.title" = "Új Markdown fájl";
+"w61-Cx-E11.title" = "Új Markdown-fájl";
 # EN: New Markdown File
 
 "wXd-3T-JfY.title" = "Állapotsorok megjelenítése";
@@ -546,13 +546,13 @@
 "wg9-ft-A8i.title" = "Stíluslopó";
 # EN: Style Stealer
 
-"wia-bV-1X2.title" = "Hozzon létre egy Custom stílust";
+"wia-bV-1X2.title" = "Egyéni stílus létrehozása";
 # EN: Generate a Custom Style
 
 "xGZ-Bs-Msb.title" = "Hibák és figyelmeztetések";
 # EN: Errors and Warnings
 
-"xKs-gY-d0h.title" = "Képzeld el a szóismétlést";
+"xKs-gY-d0h.title" = "Szóismétlés megjelenítése";
 # EN: Visualize Word Repetition
 
 
@@ -585,7 +585,7 @@
 "100024.ibShadowedToolTip" = "Kattintás: Dokumentumstatisztika ⌥-Kattintás: Olvashatóság ⌥⌘-Kattintás: Részletes statisztikák";
 # EN: Click: Document statistics ⌥-Click: Readability ⌥⌘-Click: Detailed statistics
 
-"100025.ibShadowedToolTip" = "Tartsa az ablakot felül";
+"100025.ibShadowedToolTip" = "Ablak mindig felül";
 # EN: Keep Window on Top
 
 "100026.ibShadowedToolTip" = "További funkciók (⌘/)";
@@ -599,21 +599,21 @@
 
 "100042.title" = "OtherViews";
 
-"100043.title" = "Zoomolás";
+"100043.title" = "Nagyítás";
 # EN: Zoom
 
 "100045.title" = "Zárja be az ablakot";
 # EN: Close Window
 
-"100046.title" = "Tartsa az ablakot felül";
+"100046.title" = "Ablak mindig felül";
 # EN: Keep Window on Top
 
 "100049.title" = "Extras";
 
-"100050.title" = "Zoomolás";
+"100050.title" = "Nagyítás";
 # EN: Zoom
 
-"100051.title" = "Zoom Reset";
+"100051.title" = "Nagyítás visszaállítása";
 
 "100052.title" = "Kicsinyítés";
 # EN: Zoom Out
@@ -637,7 +637,7 @@
 "100115.title" = "Másolva HTML";
 # EN: Copied HTML
 
-"100129.title" = "Kapcsolja be a Forrásnézetet";
+"100129.title" = "Forrásnézet be-/kikapcsolása";
 # EN: Toggle Source View
 
 "100176.title" = "Keresés";
@@ -646,13 +646,13 @@
 "100177.title" = "Keresés";
 # EN: Search
 
-"100178.title" = "Keresse meg a Tovább lehetőséget";
+"100178.title" = "Következő találat";
 # EN: Find Next
 
-"100179.title" = "Keresse meg az Előnézetben";
+"100179.title" = "Keresés az előnézetben";
 # EN: Find in Preview
 
-"100182.title" = "Keresse meg az Előzőt";
+"100182.title" = "Előző találat";
 # EN: Find Previous
 
 "100238.title" = "Használja a Custom processzort";
@@ -732,7 +732,7 @@
 "100587.ibShadowedToolTip" = "Kapcsolja be az Összes kiemelést";
 # EN: Toggle All Highlights
 
-"100598.ibExternalAccessibilityDescription" = "Kulcsszó fiók";
+"100598.ibExternalAccessibilityDescription" = "Kulcsszavak panelje";
 # EN: Keyword Drawer
 
 "100598.ibExternalAccessibilityHelp" = "Nyissa meg a kulcsszófiókot";
@@ -761,7 +761,7 @@
 "100736.title" = "Összes szakasz összecsukása";
 # EN: Collapse All Sections
 
-"100737.title" = "Bontsa ki az összes szakaszt";
+"100737.title" = "Összes szakasz kibontása";
 # EN: Expand All Sections
 
 "100778.ibShadowedToolTip" = "A kimeneti fájlban szerepeljen a MathJax CDN-telepítés hivatkozása.";
@@ -775,7 +775,7 @@
 
 "100807.alternateTitle" = "BUY NOW";
 
-"100807.title" = "UNREGISTERED";
+"100807.title" = "NEM REGISZTRÁLT";
 
 "15N-ja-7ha.title" = "100000000";
 
@@ -836,7 +836,7 @@
 
 "8a9-2A-6kM.title" = "1000000000";
 
-"94e-Ua-AAZ.title" = "Kulcsszó fiók";
+"94e-Ua-AAZ.title" = "Kulcsszavak panelje";
 # EN: Keyword Drawer
 
 "9J9-p8-aYO.title" = "Vázlat mód";
@@ -903,7 +903,7 @@
 "Eun-Sx-rAU.title" = "Szótagok/szó:";
 # EN: Syllables/Word:
 
-"FAU-0H-4va.title" = "Jelölje ki a Markup Errors (Jelölési hibák) elemet";
+"FAU-0H-4va.title" = "Jelölési hibák kiemelése";
 # EN: Highlight Markup Errors
 
 "Fju-Kp-sJh.ibExternalAccessibilityDescription" = "RTF fájl exportálása";
@@ -963,7 +963,7 @@
 
 "Lni-gb-2Ry.ibShadowedIsNilPlaceholder" = "...";
 
-"LqR-mv-WeJ.title" = "Másolat";
+"LqR-mv-WeJ.title" = "Másolás";
 # EN: Copy
 
 "MAN-1l-7wq.title" = "Box";
@@ -1024,7 +1024,7 @@
 
 "T4C-QS-lVr.title" = "Code is Poetry";
 
-"T8N-PV-OjM.title" = "Szűrés Scrivener Dokumentumok";
+"T8N-PV-OjM.title" = "Scrivener-dokumentumok szűrése";
 # EN: Filter Scrivener Documents
 
 "TTB-If-1rr.title" = "Vágólap előnézetének mentése";
@@ -1096,7 +1096,7 @@
 "ZjP-IW-Ftq.title" = "Rich Text másolása";
 # EN: Copy Rich Text
 
-"aIp-FM-sUR.title" = "Képzeld el a szóismétlést";
+"aIp-FM-sUR.title" = "Szóismétlés megjelenítése";
 # EN: Visualize Word Repetition
 
 "aZf-qA-8lD.ibShadowedToolTip" = "Az osztályzati szint egy szám, amely megfelel annak az osztálynak, amelyet egy személynek el kell érnie ahhoz, hogy megértse.";
@@ -1237,7 +1237,7 @@
 "izv-tT-h2Y.ibShadowedToolTip" = "Ha CriticMarkup szerepel a dokumentumban, kiválaszthatja, hogy melyik nézetet szeretné exportálni.";
 # EN: If CriticMarkup is used in the document, you can select which view of it to export.
 
-"izy-xs-ibL.title" = "Export…";
+"izy-xs-ibL.title" = "Exportálás…";
 
 "j0C-5y-JL8.ibShadowedIsNilPlaceholder" = "...";
 
@@ -1248,7 +1248,7 @@
 
 "k6q-9b-7gF.ibShadowedIsNilPlaceholder" = "...";
 
-"kZ1-cM-l7u.title" = "Jelölje ki a Kulcsszavakat";
+"kZ1-cM-l7u.title" = "Kulcsszavak kiemelése";
 # EN: Highlight Keywords
 
 "kii-1q-HIj.ibExternalAccessibilityDescription" = "DOCX fájl exportálása";
@@ -1378,7 +1378,7 @@
 "uT1-1q-r4O.title" = "Mondatok:";
 # EN: Sentences:
 
-"uuB-6Q-nna.title" = "Érvényesítse a külső hivatkozásokat";
+"uuB-6Q-nna.title" = "Külső hivatkozások ellenőrzése";
 # EN: Validate External Links
 
 "v2x-0Z-4oB.ibShadowedIsNilPlaceholder" = "...";
@@ -1413,7 +1413,7 @@
 "yzZ-G8-1mv.title" = "Nyelvtan és helyesírás megjelenítése";
 # EN: Show Grammar with Spelling
 
-"z47-eD-ash.ibShadowedToolTip" = "Tartsa az ablakot felül";
+"z47-eD-ash.ibShadowedToolTip" = "Ablak mindig felül";
 # EN: Keep Window on Top
 
 "zCR-9D-qeF.ibShadowedToolTip" = "Ha CriticMarkup szerepel a dokumentumban, kiválaszthatja, hogy melyik nézetet szeretné exportálni.";
@@ -1429,7 +1429,7 @@
 "zhD-gi-tTB.title" = "Állapotsor megjelenítése";
 # EN: Show Status Bar
 
-"zls-1N-o9P.title" = "Közeli";
+"zls-1N-o9P.title" = "Bezárás";
 # EN: Close
 
 "zul-qv-D5i.title" = "A hibák automatikus javítása";
@@ -1655,7 +1655,7 @@
 "Copied response." = "Válasz másolva.";
 # EN: Copied response.
 
-"Copy" = "Másolat";
+"Copy" = "Másolás";
 # EN: Copy
 
 "Copy response" = "Válasz másolása";
@@ -1864,7 +1864,7 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "0KC-Ac-0Sw.title" = "Kedvezmény";
 # EN: Discount
 
-"0TU-06-h83.ibShadowedToolTip" = "Custom Szabályok szerkesztése";
+"0TU-06-h83.ibShadowedToolTip" = "Egyéni szabályok szerkesztése";
 # EN: Edit Custom Rules
 
 "0aN-Jh-IRH.title" = "Betűtípus:";
@@ -3306,7 +3306,7 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "pf3-ef-8Zs.title" = "További csomagok";
 # EN: Additional Packages
 
-"pnr-kp-kGo.ibExternalAccessibilityDescription" = "Jelölje ki a Markup Errors (Jelölési hibák) elemet";
+"pnr-kp-kGo.ibExternalAccessibilityDescription" = "Jelölési hibák kiemelése";
 # EN: Highlight Markup Errors
 
 "pnr-kp-kGo.ibExternalAccessibilityHelp" = "Jelölje ki a hibás Markdown linkeket és egyéb jelöléseket, amelyek esetleg helytelenül konvertáltak.";
@@ -3543,7 +3543,7 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "menu.enableCustomRule" = "Egyéni szabály engedélyezése";
 # EN: Enable Custom Rule
 
-"menu.highlightKeywords" = "Jelölje ki a Kulcsszavakat";
+"menu.highlightKeywords" = "Kulcsszavak kiemelése";
 # EN: Highlight Keywords
 
 "menu.ignoreWord" = "%@ figyelmen kívül hagyása";
@@ -3558,7 +3558,7 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "menu.learnWord" = "Tanulás %@";
 # EN: Learn %@
 
-"menu.markdownifyURL" = "MarkdownURL megadása";
+"menu.markdownifyURL" = "URL Markdownná alakítása";
 # EN: Markdownify URL
 
 "menu.newViewIntoCurrentFile" = "Új nézet az aktuális fájlban";
@@ -3576,7 +3576,7 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "menu.refresh" = "Frissítés";
 # EN: Refresh
 
-"menu.revealInFinder" = "Fedezd fel a Finderben";
+"menu.revealInFinder" = "Megjelenítés a Finderben";
 # EN: Reveal in Finder
 
 "menu.selectAnnotationEditor" = "Válassza a Jegyzetszerkesztő lehetőséget";
@@ -3824,19 +3824,19 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "kbs.action.clipboardPreview" = "Vágólap előnézete";
 # EN: Clipboard Preview
 
-"kbs.action.close" = "Közeli";
+"kbs.action.close" = "Bezárás";
 # EN: Close
 
-"kbs.action.closeAll" = "Összes bezárása";
+"kbs.action.closeAll" = "Mind bezárása";
 # EN: Close All
 
 "kbs.action.collapseAllSections" = "Összecsukja az összes szakaszt";
 # EN: Collapse all sections
 
-"kbs.action.copy" = "Másolat";
+"kbs.action.copy" = "Másolás";
 # EN: Copy
 
-"kbs.action.copyHTMLSource" = "HTML Forrás másolása";
+"kbs.action.copyHTMLSource" = "HTML-forrás másolása";
 # EN: Copy HTML Source
 
 "kbs.action.copyMarkdown" = "Markdown másolása";
@@ -3845,7 +3845,7 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "kbs.action.copyRichText" = "Rich Text másolása";
 # EN: Copy Rich Text
 
-"kbs.action.cut" = "Vágott";
+"kbs.action.cut" = "Kivágás";
 # EN: Cut
 
 "kbs.action.darkMode" = "Sötét mód";
@@ -3899,10 +3899,10 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "kbs.action.dingus.moveParagraphUp" = "Bekezdés mozgatása felfelé";
 # EN: Move paragraph up
 
-"kbs.action.dingus.open" = "Megnyitás: Dingus";
+"kbs.action.dingus.open" = "Megnyitás Dingusban";
 # EN: Open in Dingus
 
-"kbs.action.dingus.openInMarked" = "Dingus megnyitása itt: Marked";
+"kbs.action.dingus.openInMarked" = "Dingus megnyitása a Markedben";
 # EN: Open Dingus in Marked
 
 "kbs.action.dingus.outdent" = "Sor vagy listaelem kihúzása";
@@ -3926,7 +3926,7 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "kbs.action.documentStatistics" = "Dokumentumstatisztika";
 # EN: Basic Statistics
 
-"kbs.action.expandAllSections" = "Bontsa ki az összes szakaszt";
+"kbs.action.expandAllSections" = "Összes szakasz kibontása";
 # EN: Expand all sections
 
 "kbs.action.export" = "Exportálás";
@@ -3935,31 +3935,31 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "kbs.action.extractFromURL" = "Kivonat az URL-ből";
 # EN: Markdownify URL
 
-"kbs.action.filterScrivenerDocuments" = "Szűrés Scrivener Dokumentumok";
+"kbs.action.filterScrivenerDocuments" = "Scrivener-dokumentumok szűrése";
 # EN: Filter Scrivener Documents
 
-"kbs.action.findInPreview" = "Keresse meg az Előnézetben";
+"kbs.action.findInPreview" = "Keresés az előnézetben";
 # EN: Find in Preview
 
-"kbs.action.findNext" = "Keresse meg a Tovább lehetőséget";
+"kbs.action.findNext" = "Következő találat";
 # EN: Find Next
 
-"kbs.action.findPrevious" = "Keresse meg az Előzőt";
+"kbs.action.findPrevious" = "Előző találat";
 # EN: Find Previous
 
 "kbs.action.floatingStatistics" = "Lebegő statisztika";
 # EN: Floating Statistics
 
-"kbs.action.fullScreen" = "Teljes képernyő";
+"kbs.action.fullScreen" = "Teljes képernyős mód";
 # EN: Full Screen
 
 "kbs.action.gearMenu" = "Fogaskerék menü";
 # EN: Gear Menu
 
-"kbs.action.highlightKeywords" = "Jelölje ki a Kulcsszavakat";
+"kbs.action.highlightKeywords" = "Kulcsszavak kiemelése";
 # EN: Highlight Keywords
 
-"kbs.action.highlightMarkupErrors" = "Jelölje ki a Markup Errors (Jelölési hibák) elemet";
+"kbs.action.highlightMarkupErrors" = "Jelölési hibák kiemelése";
 # EN: Highlight Markup Errors
 
 "kbs.action.historyBack" = "Történelem Vissza";
@@ -3974,13 +3974,13 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "kbs.action.keepOnTop" = "Maradj a tetején";
 # EN: Keep on Top
 
-"kbs.action.keywordDrawer" = "Kulcsszó fiók";
+"kbs.action.keywordDrawer" = "Kulcsszavak panelje";
 # EN: Keyword Drawer
 
 "kbs.action.manageStyles" = "Stílusok kezelése";
 # EN: Manage Styles
 
-"kbs.action.minimize" = "Minimalizálja";
+"kbs.action.minimize" = "Minimalizálás";
 # EN: Minimize
 
 "kbs.action.newFile" = "Új fájl";
@@ -3992,10 +3992,10 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "kbs.action.open" = "Nyitott";
 # EN: Open
 
-"kbs.action.openInEditor" = "Megnyitás a Szerkesztőben";
+"kbs.action.openInEditor" = "Megnyitás szerkesztőben";
 # EN: Open in Editor
 
-"kbs.action.paste" = "Paszta";
+"kbs.action.paste" = "Beillesztés";
 # EN: Paste
 
 "kbs.action.previewClipboard" = "Vágólap előnézete";
@@ -4091,16 +4091,16 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "kbs.action.print" = "Nyomtatás";
 # EN: Print
 
-"kbs.action.quickOpen" = "Gyors nyitás";
+"kbs.action.quickOpen" = "Gyors megnyitás";
 # EN: Quick Open
 
 "kbs.action.quickToggles.criticMarkupAlways" = "CriticMarkup Mindig";
 # EN: CriticMarkup Always
 
-"kbs.action.quickToggles.idsOnHeadlines" = "Azonosítók a címsorokon";
+"kbs.action.quickToggles.idsOnHeadlines" = "Azonosítók a címsoroknál";
 # EN: IDs on Headlines
 
-"kbs.action.quickToggles.processInsideHTML" = "Folyamat belül HTML";
+"kbs.action.quickToggles.processInsideHTML" = "Feldolgozás HTML-en belül";
 # EN: Process Inside HTML
 
 "kbs.action.quickToggles.retainLineBreaks" = "Sortörés megtartása";
@@ -4109,16 +4109,16 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "kbs.action.quickToggles.scrollToFirstEdit" = "Görgessen az Első szerkesztés lehetőséghez";
 # EN: Scroll to First Edit
 
-"kbs.action.quickToggles.showDiffMarkers" = "Diff Markerek megjelenítése";
+"kbs.action.quickToggles.showDiffMarkers" = "Eltérésjelölők megjelenítése";
 # EN: Show Diff Markers
 
 "kbs.action.quickToggles.smartTypography" = "Intelligens tipográfia";
 # EN: Smart Typography
 
-"kbs.action.quickToggles.stripMMDMetadata" = "Távolítsa el a MMD metaadatokat";
+"kbs.action.quickToggles.stripMMDMetadata" = "MMD-metaadatok eltávolítása";
 # EN: Strip MMD Metadata
 
-"kbs.action.quickToggles.stripYAML" = "Strip YAML";
+"kbs.action.quickToggles.stripYAML" = "YAML eltávolítása";
 
 "kbs.action.readabilityStatistics" = "Olvashatósági statisztika";
 # EN: Readability Statistics
@@ -4135,7 +4135,7 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "kbs.action.resetTextSize" = "Szövegméret visszaállítása";
 # EN: Reset Text Size
 
-"kbs.action.revealInFinder" = "Fedezd fel a Finderben";
+"kbs.action.revealInFinder" = "Megjelenítés a Finderben";
 # EN: Reveal in Finder
 
 "kbs.action.saveClipboardPreview" = "Vágólap előnézetének mentése";
@@ -4156,7 +4156,7 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "kbs.action.saveRTF" = "RTF mentése";
 # EN: Save RTF
 
-"kbs.action.selectAll" = "Válassza az Összes lehetőséget";
+"kbs.action.selectAll" = "Mind kijelölése";
 # EN: Select All
 
 "kbs.action.selectBuiltinStyle" = "Válassza a Beépített stílus lehetőséget";
@@ -4219,7 +4219,7 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "kbs.action.toggleFountainScrivenerComments" = "Szökőkút/Scrivener Megjegyzések váltása";
 # EN: Toggle Fountain/Scrivener Comments
 
-"kbs.action.toggleSourceView" = "Kapcsolja be a Forrásnézetet";
+"kbs.action.toggleSourceView" = "Forrásnézet be-/kikapcsolása";
 # EN: Toggle Source View
 
 "kbs.action.toggleTOC" = "Tartalomjegyzék váltása";
@@ -4228,13 +4228,13 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "kbs.action.undo" = "Visszavonás";
 # EN: Undo
 
-"kbs.action.useSelectionForFind" = "Használja a kijelölést a kereséshez";
+"kbs.action.useSelectionForFind" = "Kijelölés használata kereséshez";
 # EN: Use Selection for Find
 
 "kbs.action.validateURLs" = "Érvényesítse az URL-eket";
 # EN: Validate External Links
 
-"kbs.action.visualizeWordRepetition" = "Képzeld el a szóismétlést";
+"kbs.action.visualizeWordRepetition" = "Szóismétlés megjelenítése";
 # EN: Visualize Word Repetition
 
 "kbs.caption.autoscroll" = "Automatikus görgetés";
@@ -4405,7 +4405,7 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "kbs.hud.toggleSpeedRead" = "Kapcsolja be a sebességolvasást";
 # EN: Toggle Speed Read
 
-"kbs.hud.validateExternalLinks" = "Érvényesítse a külső hivatkozásokat";
+"kbs.hud.validateExternalLinks" = "Külső hivatkozások ellenőrzése";
 # EN: Validate External Links
 
 "kbs.nav.application" = "Alkalmazás";
@@ -4436,10 +4436,10 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "0iO-Jd-3vX.title" = "Stílusok kezelése";
 # EN: Manage Styles
 
-"124.title" = "Nyissa meg a Legutóbbi lehetőséget";
+"124.title" = "Legutóbbiak megnyitása";
 # EN: Open Recent
 
-"125.title" = "Nyissa meg a Legutóbbi lehetőséget";
+"125.title" = "Legutóbbiak megnyitása";
 # EN: Open Recent
 
 "126.title" = "Menü törlése";
@@ -4457,40 +4457,40 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "134.title" = "Marked elrejtése";
 # EN: Hide Marked
 
-"136.title" = "Kilépés Marked";
+"136.title" = "Kilépés a Markedből";
 # EN: Quit Marked
 
 "145.title" = "Mások elrejtése";
 # EN: Hide Others
 
-"150.title" = "Összes megjelenítése";
+"150.title" = "Mind megjelenítése";
 # EN: Show All
 
 "19.title" = "Ablak";
 # EN: Window
 
-"195.title" = "Hagyd abba a beszédet";
+"195.title" = "Felolvasás leállítása";
 # EN: Stop Speaking
 
-"196.title" = "Kezdj el beszélni";
+"196.title" = "Felolvasás indítása";
 # EN: Start Speaking
 
-"197.title" = "Másolat";
+"197.title" = "Másolás";
 # EN: Copy
 
-"198.title" = "Válassza az Összes lehetőséget";
+"198.title" = "Mind kijelölése";
 # EN: Select All
 
-"199.title" = "Vágott";
+"199.title" = "Kivágás";
 # EN: Cut
 
 "1L3-bl-pki.title" = "Címsorok megjelenítése";
 # EN: Show Title Bars
 
-"1rJ-o9-D4P.title" = "Custom Szabályok szerkesztése";
+"1rJ-o9-D4P.title" = "Egyéni szabályok szerkesztése";
 # EN: Edit Custom Rules
 
-"203.title" = "Paszta";
+"203.title" = "Beillesztés";
 # EN: Paste
 
 "205.title" = "Szerkesztés";
@@ -4514,7 +4514,7 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "217.title" = "Szerkesztés";
 # EN: Edit
 
-"239.title" = "Zoom ablak";
+"239.title" = "Ablak nagyítása";
 # EN: Zoom Window
 
 "24.title" = "Ablak";
@@ -4531,56 +4531,56 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "298.title" = "Frissítés";
 # EN: Refresh
 
-"3t8-eH-dUy.title" = "Gyors nyitás";
+"3t8-eH-dUy.title" = "Gyors megnyitás";
 # EN: Quick Open
 
-"491.title" = "Segítség";
+"491.title" = "Súgó";
 # EN: Help
 
-"492.title" = "Segítség";
+"492.title" = "Súgó";
 # EN: Help
 
 "493.title" = "Marked Súgó";
 # EN: Marked Help
 
-"5.title" = "Vigyen mindenkit előre";
+"5.title" = "Mind előtérbe";
 # EN: Bring All to Front
 
 "56.title" = "Marked";
 
 "57.title" = "Marked";
 
-"58.title" = "Körülbelül Marked";
+"58.title" = "A Marked névjegye";
 # EN: About Marked
 
-"5TI-U8-WHR.title" = "Custom Stílusgaléria";
+"5TI-U8-WHR.title" = "Egyéni stílusgaléria";
 # EN: Custom Style Gallery
 
 "5VQ-XV-9lF.title" = "Streaming előnézet";
 # EN: Streaming Preview
 
-"610.title" = "Nyissa meg újra az utolsó fájlt";
+"610.title" = "Utolsó fájl újranyitása";
 # EN: Reopen Last File
 
-"MkC-Ed-001.ibShadowedToolTip" = "Másolja a Markdown forrást a vágólapra";
+"MkC-Ed-001.ibShadowedToolTip" = "Markdown-forrás másolása a vágólapra";
 # EN: Copy Markdown source to the clipboard
 
 "MkC-Ed-001.title" = "Markdown másolása";
 # EN: Copy Markdown
 
-"625.ibShadowedToolTip" = "Másolja a HTML forrást a vágólapra";
+"625.ibShadowedToolTip" = "HTML-forrás másolása a vágólapra";
 # EN: Copy HTML source to the clipboard
 
-"625.title" = "HTML Forrás másolása";
+"625.title" = "HTML-forrás másolása";
 # EN: Copy HTML Source
 
-"636.title" = "Zoomolás";
+"636.title" = "Nagyítás";
 # EN: Zoom
 
-"637.title" = "Zoomolás";
+"637.title" = "Nagyítás";
 # EN: Zoom
 
-"638.title" = "Zoom Reset";
+"638.title" = "Nagyítás visszaállítása";
 
 "639.title" = "Kicsinyítés";
 # EN: Zoom Out
@@ -4588,34 +4588,34 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "640.title" = "Nagyítás";
 # EN: Zoom In
 
-"647.title" = "Fedezd fel a Finderben";
+"647.title" = "Megjelenítés a Finderben";
 # EN: Reveal in Finder
 
-"650.title" = "Marked Webhely";
+"650.title" = "Marked webhelye";
 # EN: Marked Website
 
-"653.title" = "Probléma bejelentése";
+"653.title" = "Hiba bejelentése";
 # EN: Report an Issue
 
-"655.title" = "Megnyitás a Szerkesztőben";
+"655.title" = "Megnyitás szerkesztőben";
 # EN: Open in Editor
 
 "664.title" = "Gyors áttekintés";
 # EN: Quick Overview
 
-"672.title" = "Teljes képernyő";
+"672.title" = "Teljes képernyős mód";
 # EN: Full Screen
 
-"72.title" = "Nyitott…";
+"72.title" = "Megnyitás…";
 # EN: Open…
 
 "720.title" = "Sötét mód";
 # EN: Dark Mode
 
-"73.title" = "Közeli";
+"73.title" = "Bezárás";
 # EN: Close
 
-"738.ibShadowedToolTip" = "Másolja a RTF adatokat a vágólapra";
+"738.ibShadowedToolTip" = "RTF-adatok másolása a vágólapra";
 # EN: Copy RTF data to the clipboard
 
 "738.title" = "Rich Text másolása";
@@ -4624,7 +4624,7 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "748.title" = "Billentyűparancsok";
 # EN: Keyboard Shortcuts
 
-"752.title" = "Markdown Hivatkozás";
+"752.title" = "Markdown-referencia";
 # EN: Markdown Reference
 
 "78.title" = "Nyomtatás…";
@@ -4636,7 +4636,7 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "804.title" = "Összes szakasz összecsukása";
 # EN: Collapse All Sections
 
-"809.title" = "Bontsa ki az összes szakaszt";
+"809.title" = "Összes szakasz kibontása";
 # EN: Expand All Sections
 
 "81.title" = "Fájl";
@@ -4654,13 +4654,13 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "862.title" = "Keresés";
 # EN: Search
 
-"863.title" = "Keresse meg az Előnézetben";
+"863.title" = "Keresés az előnézetben";
 # EN: Find in Preview
 
-"864.title" = "Keresse meg az Előzőt";
+"864.title" = "Előző találat";
 # EN: Find Previous
 
-"865.title" = "Keresse meg a Tovább lehetőséget";
+"865.title" = "Következő találat";
 # EN: Find Next
 
 "866.title" = "Exportálás másként";
@@ -4681,13 +4681,13 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "880.title" = "ODT mentése";
 # EN: Save ODT
 
-"891.title" = "Tartsa az ablakot felül";
+"891.title" = "Ablak mindig felül";
 # EN: Keep Window on Top
 
-"895.title" = "Kapcsolja be a Forrásnézetet";
+"895.title" = "Forrásnézet be-/kikapcsolása";
 # EN: Toggle Source View
 
-"8I4-lW-Kgn.title" = "Történeti elemek";
+"8I4-lW-Kgn.title" = "Előzményelemek";
 # EN: History Items
 
 "9Jf-cv-ReI.title" = "Részletes statisztika";
@@ -4699,13 +4699,13 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "CIg-C0-cyi.title" = "Átmeneti előnézet mentése";
 # EN: Save Transient Preview
 
-"DJl-cP-TQ7.title" = "Azonosítók a címsorokon";
+"DJl-cP-TQ7.title" = "Azonosítók a címsoroknál";
 # EN: IDs on Headlines
 
-"DNB-2m-lXI.title" = "Történelem";
+"DNB-2m-lXI.title" = "Előzmények";
 # EN: History
 
-"Epb-cz-6CZ.title" = "Custom Szabálynapló megjelenítése";
+"Epb-cz-6CZ.title" = "Egyéni szabályok naplójának megjelenítése";
 # EN: Show Custom Rules Log
 
 "F2g-OQ-AX1.title" = "Markdown feldolgozása a HTML kifejezésen belül";
@@ -4723,13 +4723,13 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "JZK-Ml-vtI.title" = "Előre";
 # EN: Forward
 
-"KSt-Nd-YfH.title" = "Görgessen a Szerkesztés lehetőséghez";
+"KSt-Nd-YfH.title" = "Görgetés a szerkesztési ponthoz";
 # EN: Scroll to Edit
 
 "KSx-g2-ZbD.title" = "Gyors kapcsolók";
 # EN: Quick Toggles
 
-"L4k-JR-PBl.title" = "Képzeld el a szóismétlést";
+"L4k-JR-PBl.title" = "Szóismétlés megjelenítése";
 # EN: Visualize Word Repetition
 
 "LB1-ov-Lpp.title" = "Új";
@@ -4741,7 +4741,7 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "MAS-browser-extensions-menu.title" = "Böngészőbővítmények";
 # EN: Browser Extensions
 
-"MAS-expire-trial.title" = "Próbaidőszak lejárta";
+"MAS-expire-trial.title" = "Próbaidőszak lejáratása";
 # EN: Expire Trial
 
 "MAS-reset-review-prompt.title" = "Reset Review Prompt";
@@ -4752,10 +4752,10 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "MAS-show-review-prompt.title" = "Áttekintési kérés megjelenítése most";
 # EN: Show Review Prompt Now
 
-"MkF-AI-Ask-MAS.title" = "Kérdezzen a dokumentumról…";
+"MkF-AI-Ask-MAS.title" = "Kérdezés a dokumentumról…";
 # EN: Ask About Document…
 
-"MkF-Scriv-Filter-MAS.title" = "Szűrés Scrivener Dokumentumok";
+"MkF-Scriv-Filter-MAS.title" = "Scrivener-dokumentumok szűrése";
 # EN: Filter Scrivener Documents
 
 "MkQA-MAS-File.title" = "Gyors műveletek…";
@@ -4767,18 +4767,18 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "NMN-Qd-rWR.title" = "MarsEdit előnézet";
 # EN: MarsEdit Preview
 
-"OF5-3M-soB.title" = "Összes bezárása";
+"OF5-3M-soB.title" = "Mind bezárása";
 # EN: Close All
 
-"OH7-8B-tV7.title" = "Minimalizálja";
+"OH7-8B-tV7.title" = "Minimalizálás";
 # EN: Minimize
 
 "Pat-MN-4Mv.title" = "Állapotsorok megjelenítése";
 # EN: Show Status Bars
 
-"Pht-ls-sph.title" = "Export…";
+"Pht-ls-sph.title" = "Exportálás…";
 
-"Prs-jS-AkN.title" = "Marked Támogatás";
+"Prs-jS-AkN.title" = "Marked-támogatás";
 # EN: Marked Support
 
 "Qu4-zo-UZD.title" = "CriticMarkup Mindig";
@@ -4799,24 +4799,24 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "Xas-RR-kHk.title" = "Vissza";
 # EN: Back
 
-"XoP-n3-kF7.title" = "Kulcsszó fiók";
+"XoP-n3-kF7.title" = "Kulcsszavak panelje";
 # EN: Keyword Drawer
 
-"YP4-qu-5WE.title" = "MarkdownURL megadása";
+"YP4-qu-5WE.title" = "URL Markdownná alakítása";
 # EN: Markdownify URL
 
-"YaF-0Z-jJf.title" = "Strip YAML";
+"YaF-0Z-jJf.title" = "YAML eltávolítása";
 
-"Yiv-ef-LJF.title" = "Hozzon létre egy Custom stílust";
+"Yiv-ef-LJF.title" = "Egyéni stílus létrehozása";
 # EN: Generate a Custom Style
 
 "Z7o-lz-0ji.title" = "Intelligens tipográfia";
 # EN: Smart Typography
 
-"aIN-4X-d3H.title" = "Oszd meg a Custom stílust";
+"aIN-4X-d3H.title" = "Egyéni stílus megosztása";
 # EN: Share a Custom Style
 
-"blG-O8-4HT.title" = "Telepítse a Command Line Tool eszközt";
+"blG-O8-4HT.title" = "Parancssori eszköz telepítése";
 # EN: Install Command Line Tool
 
 "copy-uuid-menu.title" = "UUID másolása";
@@ -4834,16 +4834,16 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "did-pK-b6r.title" = "Vágólap előnézete";
 # EN: Clipboard Preview
 
-"dingus-load-menu-item-mas.title" = "Nyitás: Dingus…";
+"dingus-load-menu-item-mas.title" = "Megnyitás Dingusban…";
 # EN: Open in Dingus…
 
-"dingus-menu-mas.title" = "Megnyitás Markdown Dingus";
+"dingus-menu-mas.title" = "Markdown Dingus megnyitása";
 # EN: Open Markdown Dingus
 
-"dingus-open-marked-menu-item-mas.title" = "Dingus megnyitása itt: Marked";
+"dingus-open-marked-menu-item-mas.title" = "Dingus megnyitása a Markedben";
 # EN: Open Dingus in Marked
 
-"dingus-open-preview-item-mas.title" = "Megnyitás: Dingus";
+"dingus-open-preview-item-mas.title" = "Megnyitás Dingusban";
 # EN: Open in Dingus
 
 "dingus-save-as-menu-item-mas.title" = "Dingus mentése másként…";
@@ -4852,34 +4852,34 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "dingus-save-menu-item-mas.title" = "Dingus mentése";
 # EN: Save Dingus
 
-"f5U-Si-SjO.title" = "Használja a kijelölést a kereséshez";
+"f5U-Si-SjO.title" = "Kijelölés használata kereséshez";
 # EN: Use Selection for Find
 
 "hUe-f3-nB2.title" = "Sortörés megtartása";
 # EN: Retain Line Breaks
 
-"i7k-4X-HtN.title" = "Diff Markerek megjelenítése";
+"i7k-4X-HtN.title" = "Eltérésjelölők megjelenítése";
 # EN: Show Diff Markers
 
 "jCt-nW-lX6.title" = "Megjegyzések és lábjegyzetek megjelenítése";
 # EN: Show Comments and Footnotes
 
-"jjj-3j-jUJ.title" = "Távolítsa el a MMD metaadatokat";
+"jjj-3j-jUJ.title" = "MMD-metaadatok eltávolítása";
 # EN: Strip MMD Metadata
 
-"jtI-Qw-PKI.title" = "Ellenőrizze a Közleményeket";
+"jtI-Qw-PKI.title" = "Közlemények ellenőrzése";
 # EN: Check for Announcements
 
-"kAQ-wr-phn.title" = "Érvényesítse a külső hivatkozásokat";
+"kAQ-wr-phn.title" = "Külső hivatkozások ellenőrzése";
 # EN: Validate External Links
 
-"kFq-f8-ekM.title" = "Folyamat belül HTML";
+"kFq-f8-ekM.title" = "Feldolgozás HTML-en belül";
 # EN: Process Inside HTML
 
 "kWm-bU-qOg.title" = "Kulcsszavak szerkesztése";
 # EN: Edit Keywords
 
-"l0p-f0-KCw.title" = "Történeti elemek";
+"l0p-f0-KCw.title" = "Előzményelemek";
 # EN: History Items
 
 "lSX-4a-rct.title" = "Vélemény Marked";
@@ -4890,7 +4890,7 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "mvT-hU-P08.title" = "Hozzon létre azonosítókat a címsorokon";
 # EN: Generate IDs on Headlines
 
-"n5s-cy-b48.title" = "Vásárlás Marked";
+"n5s-cy-b48.title" = "Marked megvásárlása";
 # EN: Purchase Marked
 
 "naw-b7-sD3.title" = "Új";
@@ -4899,13 +4899,13 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "nv5-HG-J2p.title" = "Gyors kapcsolók";
 # EN: Quick Toggles
 
-"o9g-Z2-SNy.title" = "Történelem";
+"o9g-Z2-SNy.title" = "Előzmények";
 # EN: History
 
-"ohY-fz-OyI.title" = "Új Markdown fájl";
+"ohY-fz-OyI.title" = "Új Markdown-fájl";
 # EN: New Markdown File
 
-"pUH-zx-RNv.title" = "Jelölje ki a Kulcsszavakat";
+"pUH-zx-RNv.title" = "Kulcsszavak kiemelése";
 # EN: Highlight Keywords
 
 "rsp-tT-uRg.title" = "Lebegő statisztika";
@@ -4917,10 +4917,10 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "vMZ-hP-GSW.title" = "Olvashatósági statisztika";
 # EN: Readability Statistics
 
-"vve-nL-dqe.title" = "Jelölje ki a Markup Errors (Jelölési hibák) elemet";
+"vve-nL-dqe.title" = "Jelölési hibák kiemelése";
 # EN: Highlight Markup Errors
 
-"wHZ-BK-cam.title" = "Nyissa meg a Hibakeresési naplót";
+"wHZ-BK-cam.title" = "Hibakeresési napló megnyitása";
 # EN: Open Debug Log
 
 "yDa-5G-k44.title" = "EPUB mentése";
@@ -4937,13 +4937,13 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 # Strings in this section: 158
 # Pre-filled from Marked/hu.lproj. Edit values to fix inconsistencies; unchanged entries are left as-is on merge.
 
-"0KX-4L-z6e.title" = "Történeti elemek";
+"0KX-4L-z6e.title" = "Előzményelemek";
 # EN: History Items
 
-"124.title" = "Nyissa meg a Legutóbbi lehetőséget";
+"124.title" = "Legutóbbiak megnyitása";
 # EN: Open Recent
 
-"125.title" = "Nyissa meg a Legutóbbi lehetőséget";
+"125.title" = "Legutóbbiak megnyitása";
 # EN: Open Recent
 
 "126.title" = "Menü törlése";
@@ -4961,34 +4961,34 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "134.title" = "Marked elrejtése";
 # EN: Hide Marked
 
-"136.title" = "Kilépés Marked";
+"136.title" = "Kilépés a Markedből";
 # EN: Quit Marked
 
 "145.title" = "Mások elrejtése";
 # EN: Hide Others
 
-"150.title" = "Összes megjelenítése";
+"150.title" = "Mind megjelenítése";
 # EN: Show All
 
 "19.title" = "Ablak";
 # EN: Window
 
-"195.title" = "Hagyd abba a beszédet";
+"195.title" = "Felolvasás leállítása";
 # EN: Stop Speaking
 
-"196.title" = "Kezdj el beszélni";
+"196.title" = "Felolvasás indítása";
 # EN: Start Speaking
 
-"197.title" = "Másolat";
+"197.title" = "Másolás";
 # EN: Copy
 
-"198.title" = "Válassza az Összes lehetőséget";
+"198.title" = "Mind kijelölése";
 # EN: Select All
 
-"199.title" = "Vágott";
+"199.title" = "Kivágás";
 # EN: Cut
 
-"203.title" = "Paszta";
+"203.title" = "Beillesztés";
 # EN: Paste
 
 "205.title" = "Szerkesztés";
@@ -5009,10 +5009,10 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "217.title" = "Szerkesztés";
 # EN: Edit
 
-"23.title" = "Minimalizálja";
+"23.title" = "Minimalizálás";
 # EN: Minimize
 
-"239.title" = "Zoom ablak";
+"239.title" = "Ablak nagyítása";
 # EN: Zoom Window
 
 "24.title" = "Ablak";
@@ -5032,13 +5032,13 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "3Re-LO-HTZ.title" = "Vissza";
 # EN: Back
 
-"3va-8G-noL.title" = "Megnyitás a Szerkesztőben";
+"3va-8G-noL.title" = "Megnyitás szerkesztőben";
 # EN: Open in Editor
 
-"491.title" = "Segítség";
+"491.title" = "Súgó";
 # EN: Help
 
-"492.title" = "Segítség";
+"492.title" = "Súgó";
 # EN: Help
 
 "493.title" = "Marked Súgó";
@@ -5047,38 +5047,38 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "4cN-Ef-M7q.title" = "Új";
 # EN: New
 
-"5.title" = "Vigyen mindenkit előre";
+"5.title" = "Mind előtérbe";
 # EN: Bring All to Front
 
 "56.title" = "Marked";
 
 "57.title" = "Marked";
 
-"58.title" = "Körülbelül Marked";
+"58.title" = "A Marked névjegye";
 # EN: About Marked
 
-"610.title" = "Nyissa meg újra az utolsó fájlt";
+"610.title" = "Utolsó fájl újranyitása";
 # EN: Reopen Last File
 
-"MkC-Ed-001.ibShadowedToolTip" = "Másolja a Markdown forrást a vágólapra";
+"MkC-Ed-001.ibShadowedToolTip" = "Markdown-forrás másolása a vágólapra";
 # EN: Copy Markdown source to the clipboard
 
 "MkC-Ed-001.title" = "Markdown másolása";
 # EN: Copy Markdown
 
-"625.ibShadowedToolTip" = "Másolja a HTML forrást a vágólapra";
+"625.ibShadowedToolTip" = "HTML-forrás másolása a vágólapra";
 # EN: Copy HTML source to the clipboard
 
-"625.title" = "HTML Forrás másolása";
+"625.title" = "HTML-forrás másolása";
 # EN: Copy HTML Source
 
-"636.title" = "Zoomolás";
+"636.title" = "Nagyítás";
 # EN: Zoom
 
-"637.title" = "Zoomolás";
+"637.title" = "Nagyítás";
 # EN: Zoom
 
-"638.title" = "Zoom Reset";
+"638.title" = "Nagyítás visszaállítása";
 
 "639.title" = "Kicsinyítés";
 # EN: Zoom Out
@@ -5086,37 +5086,37 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "640.title" = "Nagyítás";
 # EN: Zoom In
 
-"647.title" = "Fedezd fel a Finderben";
+"647.title" = "Megjelenítés a Finderben";
 # EN: Reveal in Finder
 
-"650.title" = "Marked Webhely";
+"650.title" = "Marked webhelye";
 # EN: Marked Website
 
-"653.title" = "Probléma bejelentése";
+"653.title" = "Hiba bejelentése";
 # EN: Report an Issue
 
 "664.title" = "Gyors áttekintés";
 # EN: Quick Overview
 
-"672.title" = "Teljes képernyő";
+"672.title" = "Teljes képernyős mód";
 # EN: Full Screen
 
-"6Qj-Ma-gTl.title" = "Ellenőrizze a Közleményeket";
+"6Qj-Ma-gTl.title" = "Közlemények ellenőrzése";
 # EN: Check for Announcements
 
-"6TE-1X-Beu.title" = "Telepítse a Command Line Tool eszközt";
+"6TE-1X-Beu.title" = "Parancssori eszköz telepítése";
 # EN: Install Command Line Tool
 
-"72.title" = "Nyitott…";
+"72.title" = "Megnyitás…";
 # EN: Open…
 
 "720.title" = "Sötét mód";
 # EN: Dark Mode
 
-"73.title" = "Közeli";
+"73.title" = "Bezárás";
 # EN: Close
 
-"738.ibShadowedToolTip" = "Másolja a RTF adatokat a vágólapra";
+"738.ibShadowedToolTip" = "RTF-adatok másolása a vágólapra";
 # EN: Copy RTF data to the clipboard
 
 "738.title" = "Rich Text másolása";
@@ -5125,7 +5125,7 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "748.title" = "Billentyűparancsok";
 # EN: Keyboard Shortcuts
 
-"752.title" = "Markdown Hivatkozás";
+"752.title" = "Markdown-referencia";
 # EN: Markdown Reference
 
 "78.title" = "Nyomtatás…";
@@ -5137,7 +5137,7 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "804.title" = "Összes szakasz összecsukása";
 # EN: Collapse All Sections
 
-"809.title" = "Bontsa ki az összes szakaszt";
+"809.title" = "Összes szakasz kibontása";
 # EN: Expand All Sections
 
 "81.title" = "Fájl";
@@ -5155,13 +5155,13 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "862.title" = "Keresés";
 # EN: Search
 
-"863.title" = "Keresse meg az Előnézetben";
+"863.title" = "Keresés az előnézetben";
 # EN: Find in Preview
 
-"864.title" = "Keresse meg az Előzőt";
+"864.title" = "Előző találat";
 # EN: Find Previous
 
-"865.title" = "Keresse meg a Tovább lehetőséget";
+"865.title" = "Következő találat";
 # EN: Find Next
 
 "866.title" = "Exportálás másként";
@@ -5182,54 +5182,54 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "880.title" = "ODT mentése";
 # EN: Save ODT
 
-"891.title" = "Tartsa az ablakot felül";
+"891.title" = "Ablak mindig felül";
 # EN: Keep Window on Top
 
-"895.title" = "Kapcsolja be a Forrásnézetet";
+"895.title" = "Forrásnézet be-/kikapcsolása";
 # EN: Toggle Source View
 
-"AXd-Ii-niP.title" = "Jelölje ki a Markup Errors (Jelölési hibák) elemet";
+"AXd-Ii-niP.title" = "Jelölési hibák kiemelése";
 # EN: Highlight Markup Errors
 
-"AqK-WG-cNa.title" = "Export…";
+"AqK-WG-cNa.title" = "Exportálás…";
 
 "CIg-C0-cyi.title" = "Átmeneti előnézet mentése";
 # EN: Save Transient Preview
 
-"Cn0-Bw-QJL.title" = "Gyors nyitás";
+"Cn0-Bw-QJL.title" = "Gyors megnyitás";
 # EN: Quick Open
 
-"DJl-cP-TQ7.title" = "Azonosítók a címsorokon";
+"DJl-cP-TQ7.title" = "Azonosítók a címsoroknál";
 # EN: IDs on Headlines
 
 "DYj-2k-Sye.title" = "Részletes statisztika";
 # EN: Detailed Statistics
 
-"E34-rK-hez.title" = "Custom Stílusgaléria";
+"E34-rK-hez.title" = "Egyéni stílusgaléria";
 # EN: Custom Style Gallery
 
 "GM7-yN-MML.title" = "OPML mentése";
 # EN: Save OPML
 
-"Hsd-4d-hnG.title" = "Diff Markerek megjelenítése";
+"Hsd-4d-hnG.title" = "Eltérésjelölők megjelenítése";
 # EN: Show Diff Markers
 
 "IZT-Cp-EH0.title" = "Stílus";
 # EN: Style
 
-"KMF-gA-n9I.title" = "Oszd meg a Custom stílust";
+"KMF-gA-n9I.title" = "Egyéni stílus megosztása";
 # EN: Share a Custom Style
 
-"KSt-Nd-YfH.title" = "Görgessen a Szerkesztés lehetőséghez";
+"KSt-Nd-YfH.title" = "Görgetés a szerkesztési ponthoz";
 # EN: Scroll to Edit
 
 "KSx-g2-ZbD.title" = "Gyors kapcsolók";
 # EN: Quick Toggles
 
-"MkF-AI-Ask-Setapp.title" = "Kérdezzen a dokumentumról…";
+"MkF-AI-Ask-Setapp.title" = "Kérdezés a dokumentumról…";
 # EN: Ask About Document…
 
-"MkF-Scriv-Filter-Setapp.title" = "Szűrés Scrivener Dokumentumok";
+"MkF-Scriv-Filter-Setapp.title" = "Scrivener-dokumentumok szűrése";
 # EN: Filter Scrivener Documents
 
 "MkQA-Setapp-File.title" = "Gyors műveletek…";
@@ -5244,10 +5244,10 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "N3F-M4-ubG.title" = "Lektorálás";
 # EN: Proofing
 
-"Nv6-pe-hL2.title" = "Történeti elemek";
+"Nv6-pe-hL2.title" = "Előzményelemek";
 # EN: History Items
 
-"OL2-Ac-Bn0.title" = "Marked Támogatás";
+"OL2-Ac-Bn0.title" = "Marked-támogatás";
 # EN: Marked Support
 
 "Pxr-7G-lpI.title" = "Lebegő statisztika";
@@ -5271,7 +5271,7 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "U3u-Hv-G60.title" = "Statisztika";
 # EN: Statistics
 
-"Ulo-Rz-mJo.title" = "Custom Szabályok szerkesztése";
+"Ulo-Rz-mJo.title" = "Egyéni szabályok szerkesztése";
 # EN: Edit Custom Rules
 
 "UyV-DY-t88.title" = "RTF mentése";
@@ -5283,19 +5283,19 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "WEB-nV-sC8.title" = "Új";
 # EN: New
 
-"XFm-VF-DYu.title" = "Használja a kijelölést a kereséshez";
+"XFm-VF-DYu.title" = "Kijelölés használata kereséshez";
 # EN: Use Selection for Find
 
 "XIm-9A-I0A.title" = "MarsEdit előnézet";
 # EN: MarsEdit Preview
 
-"Xte-Pb-2gT.title" = "Hozzon létre egy Custom stílust";
+"Xte-Pb-2gT.title" = "Egyéni stílus létrehozása";
 # EN: Generate a Custom Style
 
-"XuF-Aa-LOa.title" = "Jelölje ki a Kulcsszavakat";
+"XuF-Aa-LOa.title" = "Kulcsszavak kiemelése";
 # EN: Highlight Keywords
 
-"YaF-0Z-jJf.title" = "Strip YAML";
+"YaF-0Z-jJf.title" = "YAML eltávolítása";
 
 "Z7o-lz-0ji.title" = "Intelligens tipográfia";
 # EN: Smart Typography
@@ -5306,7 +5306,7 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "bHz-de-bPE.title" = "Olvashatósági statisztika";
 # EN: Readability Statistics
 
-"bIf-Vt-nGj.title" = "Kulcsszó fiók";
+"bIf-Vt-nGj.title" = "Kulcsszavak panelje";
 # EN: Keyword Drawer
 
 "bQe-fm-O0c.title" = "Stílusok kezelése";
@@ -5318,16 +5318,16 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "c3N-Fk-pCg.title" = "Alapvető statisztika";
 # EN: Basic Statistics
 
-"dingus-load-menu-item-setapp.title" = "Nyitás: Dingus…";
+"dingus-load-menu-item-setapp.title" = "Megnyitás Dingusban…";
 # EN: Open in Dingus…
 
-"dingus-menu-setapp.title" = "Megnyitás Markdown Dingus";
+"dingus-menu-setapp.title" = "Markdown Dingus megnyitása";
 # EN: Open Markdown Dingus
 
-"dingus-open-marked-menu-item-setapp.title" = "Dingus megnyitása itt: Marked";
+"dingus-open-marked-menu-item-setapp.title" = "Dingus megnyitása a Markedben";
 # EN: Open Dingus in Marked
 
-"dingus-open-preview-item-setapp.title" = "Megnyitás: Dingus";
+"dingus-open-preview-item-setapp.title" = "Megnyitás Dingusban";
 # EN: Open in Dingus
 
 "dingus-save-as-menu-item-setapp.title" = "Dingus mentése másként…";
@@ -5342,19 +5342,19 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "gfe-v6-IFX.title" = "Markdown mentése";
 # EN: Save Markdown
 
-"hRA-Fs-2fE.title" = "Érvényesítse a külső hivatkozásokat";
+"hRA-Fs-2fE.title" = "Külső hivatkozások ellenőrzése";
 # EN: Validate External Links
 
 "hUe-f3-nB2.title" = "Sortörés megtartása";
 # EN: Retain Line Breaks
 
-"jjj-3j-jUJ.title" = "Távolítsa el a MMD metaadatokat";
+"jjj-3j-jUJ.title" = "MMD-metaadatok eltávolítása";
 # EN: Strip MMD Metadata
 
-"kB9-oI-spA.title" = "Nyissa meg a Hibakeresési naplót";
+"kB9-oI-spA.title" = "Hibakeresési napló megnyitása";
 # EN: Open Debug Log
 
-"kFq-f8-ekM.title" = "Folyamat belül HTML";
+"kFq-f8-ekM.title" = "Feldolgozás HTML-en belül";
 # EN: Process Inside HTML
 
 "ktI-Uv-CKg.title" = "Megjegyzések és lábjegyzetek megjelenítése";
@@ -5372,10 +5372,10 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "ona-9t-SQG.title" = "Stílus";
 # EN: Style
 
-"rIc-Cp-XEF.title" = "Új Markdown fájl";
+"rIc-Cp-XEF.title" = "Új Markdown-fájl";
 # EN: New Markdown File
 
-"rlb-Ms-WcB.title" = "Történelem";
+"rlb-Ms-WcB.title" = "Előzmények";
 # EN: History
 
 "usc-No-WBQ.title" = "EPUB mentése";
@@ -5384,22 +5384,22 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "vOL-4b-0Qf.title" = "Streaming előnézet";
 # EN: Streaming Preview
 
-"vaQ-aQ-WkJ.title" = "Custom Szabálynapló megjelenítése";
+"vaQ-aQ-WkJ.title" = "Egyéni szabályok naplójának megjelenítése";
 # EN: Show Custom Rules Log
 
-"vbr-U8-Zji.title" = "Összes bezárása";
+"vbr-U8-Zji.title" = "Mind bezárása";
 # EN: Close All
 
-"wPb-ZE-BKP.title" = "Történelem";
+"wPb-ZE-BKP.title" = "Előzmények";
 # EN: History
 
-"yDp-Rg-IuT.title" = "Képzeld el a szóismétlést";
+"yDp-Rg-IuT.title" = "Szóismétlés megjelenítése";
 # EN: Visualize Word Repetition
 
 "yIt-dA-sXK.title" = "Előző lap";
 # EN: Previous Tab
 
-"yff-uw-J2O.title" = "MarkdownURL megadása";
+"yff-uw-J2O.title" = "URL Markdownná alakítása";
 # EN: Markdownify URL
 
 "zpz-Nh-jcm.title" = "Előre";
