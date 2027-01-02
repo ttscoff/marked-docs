@@ -46,15 +46,15 @@ Sections:
     file: Live_Markdown_Preview_on_Mac
     description: A Marked 3 figyeli Markdown fájljait, és frissíti az élő előnézetet a mentés közben, miközben VS Code-ban, Obsidianban, Scrivenerben vagy bármilyen szerkesztőben ír.
     keywords:
-    - élő közel
-    - leértékelése
+    - élő előnézet
+    - markdown
     - mac
     - munkafolyamat
-    - kerékagy
+    - vault
     wiki_keywords:
-    - élő leértékelés
+    - élő markdown előnézet
     - preview markdown mac
-    - legjobb leértékelési alkalmazás
+    - legjobb markdown alkalmazás
   - title: Újdonságok
     file: Whats_New
     description: 'A Marked 3 legnagyobb változásai azoknak, akik a Marked 2-ről érkeznek. A teljes változásnapló minden kiadást tartalmaz.'
@@ -65,8 +65,8 @@ Sections:
     file: Opening_Files
     description: A Marked opciókat kínál. Tekintse meg az Élő Markdown előnézet Mac rendszeren a Vault megtekintését, a streaming előnézetét és a szerkesztő-specifikus útmutatókat.
     keywords:
-    - nyitott
-    - fájlokat
+    - megnyitás
+    - fájlok
     - legutóbbi
     wiki_keywords: []
   - title: A böngészőbővítmények használata
@@ -75,11 +75,11 @@ Sections:
     keywords:
     - böngésző bővítmény
     - kiterjesztések
-    - lebecsülni
+    - markdown
     - kiválasztás
     - url
-    - szafari
-    - króm
+    - safari
+    - chrome
     - firefox
     wiki_keywords: []
   - title: A Megosztás-bővítmény használata
@@ -113,7 +113,7 @@ Sections:
     wiki_keywords: [marked share, közzététel share-en, közzétett dokumentumok]
   - title: Marked Quick Look
     file: Quick_Look
-    description: Marked Quick Look is a separate Mac App Store app that previews Markdown in Finder using Apex. Troubleshoot Quick Look plugin conflicts with QLMarkdown, Peek, Folder Quick Look, and other extensions.
+    description: A Marked Quick Look külön Mac App Store-alkalmazás, amely az Apex segítségével Markdown-előnézetet mutat a Finderben. Segít elhárítani a QLMarkdown, a Peek, a Folder Quick Look és más bővítmények okozta Quick Look-ütközéseket.
     keywords:
     - quick look
     - quicklook
@@ -128,20 +128,20 @@ Sections:
     wiki_keywords:
     - quick look markdown
     - marked quick look
-    - qlmarkdown conflict
+    - qlmarkdown ütközés
     - peek quick look
-  - title: Gyors nyitás
+  - title: Gyors megnyitás
     file: Quick_Open
     description: A Quick Open gyors hozzáférést biztosít a megnyitott dokumentumokhoz és a legutóbbi fájlokhoz. A Gyors megnyitás panel elérése a Shift-Cmd-O billentyűkombinációval vagy a Fájl menü Gyors megnyitása...
     keywords:
     - gyors
-    - nyitott
-    - fájlokat
+    - megnyitás
+    - fájlok
     - legutóbbi
     wiki_keywords: []
   - title: Gyors műveletek
     file: Quick_Actions
-    description: A Gyors műveletek paletta egy kereshető parancsindító a Marked számára. A főmenüből és a fogaskerék előnézeti menüjéből gyűjti össze a műveleteket, valamint...
+    description: A Gyors műveletek paletta egy kereshető parancsindító a Marked számára. A főmenüből és az előnézet fogaskerékmenüjéből gyűjti össze a műveleteket, valamint...
     keywords:
     - gyors
     - akciók
@@ -154,35 +154,35 @@ Sections:
     - gyors cselekvések
     - akció paletta
     - parancspaletta
-    - reflektorfény
+    - spotlight
   - title: Processzor kiválasztása
     file: Choosing_a_Processor
-    description: Az Apex az első választás, ha egy processzornak együtt kell lefednie a CommonMark, a GitHub Flavored Markdown, a MultiMarkdown és a Kramdown funkcióit. Hasonlítsd össze a beépített processzorokat és az Apex beállításait.
+    description: Az Apex az első választás, ha egy processzornak együtt kell lefednie a CommonMark, a GitHub Flavored Markdown, a MultiMarkdown és a Kramdown funkcióit. Hasonlítsa össze a beépített processzorokat és az Apex beállításait.
     keywords:
     - processzor
     - apex
     - multimarkdown
     - kramdown
-    - közjegy
+    - commonmark
     - kedvezmény
     - gfm
-    - árleszállítás
+    - markdown
     wiki_keywords:
     - melyik processzor
-    - leértékelés processzor
-    - kijelölt ki a processzort
+    - markdown processzor
+    - processzor kiválasztása
   - title: Előnézet
     sidebar_title: Megjelenés előnézete
     file: Previewing
     description: Testreszabhatja a Marked előnézeti megjelenést a beépített és egyéni stílusokkal, tipográfiával és ablakbeállításokkal.
     keywords:
-    - között
-    - élő
+    - téma
+    - élő előnézet
     - frissítés
     wiki_keywords: []
   - title: Interfész jellemzők
     file: Interface_Features
-    description: A rugalmasság kulcsfontosságú. A Gear menü a menüsorban található funkciók többségét, valamint néhány előnézet-specifikus funkciót kínál. Csak kattintson a fogaskerékre az alsó...
+    description: A rugalmasság kulcsfontosságú. A Gear menü a menüsorban található funkciók többségét, valamint néhány előnézet-specifikus funkciót kínál. Csak kattintson a fogaskerék ikonra az alsó...
     keywords:
     - görgetni
     - forrás
@@ -217,19 +217,19 @@ Sections:
     keywords:
     - obszidián
     - összehasonlítás
-    - között
+    - téma
     - vs
     wiki_keywords:
     - obszidián előzetes
     - Marked vs obszidián
   - title: Markdown előnézeti GYIK
     file: Markdown_Preview_FAQ
-    description: Válaszok a Marked for Markdown előnézetével, exportálásával, szerkesztőivel és munkafolyamataival kapcsolatos gyakori kérdésekre Mac rendszeren.
+    description: Válaszok a Marked Markdown- előnézetével, exportálásával, szerkesztőivel és munkafolyamataival kapcsolatos gyakori kérdésekre Mac rendszeren.
     structured_data: FAQPage
     keywords:
     - gyk
-    - között
-    - árleszállítás
+    - téma
+    - markdown
     - kérdéseket
     wiki_keywords:
     - markdown miatt gyk
@@ -266,7 +266,7 @@ Sections:
     - wiki
     - linkeket
     - navigáció
-    - fájlokat
+    - fájlok
     wiki_keywords: [wiki links, wiki linking]
   - title: Nagyítás áttekintése
     file: Zoom_Overview
@@ -292,7 +292,7 @@ Sections:
     - kihangosított görgetés
   - title: Gyorsolvasás
     file: Speed_Reading
-    description: A Speed ​​Read egy RSVP-stílusú olvasási mód, amely egy-egy szót jelenít meg fókuszált fedvényben.
+    description: A Speed Read egy RSVP-stílusú olvasási mód, amely egy-egy szót jelenít meg fókuszált fedvényben.
     keywords:
     - gyorsolvasás
     - gyorsolvasás
@@ -304,7 +304,7 @@ Sections:
     wiki_keywords: [speed read, speed reading, rsvp mode]
   - title: Olvasási mód
     file: Reading_Mode
-    description: Az olvasási mód a aktuális blokkra fókuszál, megjegyzi a helyét hosszú dokumentumokban, és mentett kiemeléseket biztosít megosztáshoz, CriticMarkuphoz és nyomtatáshoz.
+    description: Az olvasási mód az aktuális blokkra fókuszál, megjegyzi a helyét hosszú dokumentumokban, és mentett kiemeléseket biztosít megosztáshoz, CriticMarkuphoz és nyomtatáshoz.
     keywords:
     - olvasási mód
     - fókusz
@@ -488,7 +488,7 @@ Sections:
     - oldalakat
     - textedit
     - import
-    - nyitott
+    - megnyitás
     wiki_keywords: [rtf, rtfd, rich text format, pages]
   - title: PDF importálás és exportálás
     sidebar_title: PDF
@@ -499,7 +499,7 @@ Sections:
     - import
     - export
     - nyomtatás
-    - nyitott
+    - megnyitás
     - ocr
     - letapogatás
     - átalakítás
@@ -859,7 +859,7 @@ Sections:
     - engedélyezze
     - letiltása
     - másolat
-    - között
+    - téma
     wiki_keywords: [manage custom styles, manage custom css]
   - title: Stíluslopó
     file: Style_Stealer
@@ -1066,7 +1066,7 @@ Sections:
     file: Settings_Preview
     description: 'Az Előnézet opciói: Minitérképes navigáció engedélyezése: Készítsen vizuális térképet a dokumentumról, amely akkor jelenik meg, ha megnyomja a \\"0\\" gombot. Rövid késéseket okozhat, ha...'
     keywords:
-    - között
+    - téma
     - összeomlás
     - főcímek
     - tartalomjegyzék
@@ -1088,7 +1088,7 @@ Sections:
     description: 'A Feldolgozó opciói: Alapértelmezett Markdown processzorban. A CommonMark processzort részesítik előnyben a GitHub-felhasználók, a MultiMarkdown ideális az íróknak, a Discount és...'
     keywords:
     - processzor
-    - közjegy
+    - commonmark
     - kedvezmény
     - kramdown
     - multimarkdown
@@ -1148,7 +1148,7 @@ Sections:
     file: Preview_doesn_t_update_when_file_is_saved
     description: Az előnézetek nem frissülnek a várt módon? Jelentettek néhány problémát a lassú (vagy nem létező) frissítésekkel kapcsolatban a Time Machine futtatása során. A frissítés...
     keywords:
-    - között
+    - téma
     - frissítés
     - fájlt
     - megtakarítás
@@ -1189,7 +1189,7 @@ Sections:
     keywords:
     - multimarkdown
     - kramdown
-    - közjegy
+    - commonmark
     - kedvezmény
     - processzor
     - kiválasztás
@@ -1199,7 +1199,7 @@ Sections:
     file: Markdown_Tutorial
     description: A Markdown egy könnyű jelölőnyelv, amely lehetővé teszi, hogy könnyen olvasható, könnyen írható egyszerű szöveges formátum használatával írjon, majd átalakítsa szerkezetileg...
     keywords:
-    - árleszállítás
+    - markdown
     - szintaxis
     - oktatóanyag
     wiki_keywords: []
@@ -1214,7 +1214,7 @@ Sections:
     - hibakeresés
     - szintaxis
     - html
-    - között
+    - téma
     wiki_keywords: []
   - title: MultiMarkdown v5 specifikáció
     file: MultiMarkdown_v5_Spec
@@ -1226,7 +1226,7 @@ Sections:
     file: CommonMark_Spec
     description: Tekintse meg a Markdown Dingust, hogy kísérletezzen a CommonMark (GFM) processzorral.
     keywords:
-    - közjegy
+    - commonmark
     - specifikáció
     wiki_keywords: [commonmark syntax]
   - title: Kramdown specifikáció
@@ -1295,7 +1295,7 @@ Sections:
     file: CommonMark_License
     description: 'A CommonMark specifikációja (spec.txt) és a DTD (CommonMark.dtd) szerzői jog (C) 2014-16 John MacFarlane, amely a Creative Commons CC-BY-SA 4.0 licenc alatt jelent meg:...'
     keywords:
-    - közjegy
+    - commonmark
     - engedélyt
     wiki_keywords: []
   - title: pdf22md licenc
