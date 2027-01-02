@@ -571,7 +571,7 @@
 
 "0TO-ti-aKy.title" = "10000000";
 
-"0dl-5E-EfZ.ibShadowedToolTip" = "Tömörítse a TextBundle kimenetet TextPack fájlba";
+"0dl-5E-EfZ.ibShadowedToolTip" = "A TextBundle kimenet tömörítése TextPack fájlba";
 # EN: Compress the TextBundle output to a TextPack file
 
 "0fH-I7-rrv.ibShadowedToolTip" = "A Flesch Reading Ease pontszáma. Minél nagyobb ez a szám, annál könnyebben olvasható a szöveg.";
@@ -582,7 +582,7 @@
 "100023.ibShadowedToolTip" = "Előnézet stílusának módosítása (⌘⌥/)";
 # EN: Change Preview Style (⌘⌥/)
 
-"100024.ibShadowedToolTip" = "Kattintás: Dokumentumstatisztika ⌥-Kattintás: Olvashatóság ⌥⌘-Kattintás: Részletes statisztikák";
+"100024.ibShadowedToolTip" = "Kattintás: Dokumentumstatisztika ⌥-Kattintás: Olvashatóság ⌥⌘-Kattintás: Részletes statisztika";
 # EN: Click: Document statistics ⌥-Click: Readability ⌥⌘-Click: Detailed statistics
 
 "100025.ibShadowedToolTip" = "Ablak mindig felül";
@@ -602,7 +602,7 @@
 "100043.title" = "Nagyítás";
 # EN: Zoom
 
-"100045.title" = "Zárja be az ablakot";
+"100045.title" = "Ablak bezárása";
 # EN: Close Window
 
 "100046.title" = "Ablak mindig felül";
@@ -623,7 +623,7 @@
 
 "100057.title" = "OtherViews";
 
-"100058.title" = "Custom";
+"100058.title" = "Egyéni";
 
 "100059.title" = "GitHub";
 
@@ -634,7 +634,7 @@
 
 "100062.title" = "Swiss";
 
-"100115.title" = "Másolva HTML";
+"100115.title" = "HTML másolva";
 # EN: Copied HTML
 
 "100129.title" = "Forrásnézet be-/kikapcsolása";
@@ -655,13 +655,13 @@
 "100182.title" = "Előző találat";
 # EN: Find Previous
 
-"100238.title" = "Használja a Custom processzort";
+"100238.title" = "Egyéni feldolgozó használata";
 # EN: Use Custom Processor
 
 "100301.ibExternalAccessibilityDescription" = "Tartalomjegyzék";
 # EN: Table of Contents
 
-"100301.ibExternalAccessibilityHelp" = "Nyissa meg a dokumentum tartalomjegyzékét";
+"100301.ibExternalAccessibilityHelp" = "A dokumentum tartalomjegyzékének megnyitása";
 # EN: Open the table of contents for this document
 
 "100301.ibShadowedToolTip" = "Tartalomjegyzék (⌘T)";
@@ -673,7 +673,7 @@
 "100328.title" = "Lektorálás";
 # EN: Proofing
 
-"100330.title" = "Lépjen a Következő hiba elemre";
+"100330.title" = "Ugrás a következő hibára";
 # EN: Go to Next Error
 
 "100335.title" = "Lektorálás (Dokumentum zárolása)";
@@ -700,13 +700,13 @@
 "100394.ibExternalAccessibilityDescription" = "Exportálás";
 # EN: Export
 
-"100394.ibShadowedToolTip" = "Fiók exportálása (⌘⇧E)";
+"100394.ibShadowedToolTip" = "Exportálási panel (⌘⇧E)";
 # EN: Export Drawer (⌘⇧E)
 
-"100513.ibShadowedToolTip" = "Szerkessze az ideiglenes kulcsszavakat kiemeléshez. Használja a „/expression/” kifejezést a reguláris kifejezéshez.";
+"100513.ibShadowedToolTip" = "Ideiglenes kulcsszavak szerkesztése kiemeléshez. Reguláris kifejezéshez használja a „/expression/” formát.";
 # EN: Edit temporary keywords for highlighting. Use "/expression/" for regex.
 
-"100520.ibShadowedToolTip" = "Frissítse a kiemeléseket ideiglenes kulcsszómódosításokkal. A ⌘↩ gombbal jelölje ki gépelés közben.";
+"100520.ibShadowedToolTip" = "Kiemelések frissítése az ideiglenes kulcsszavak módosításaival. ⌘↩: kiemelés gépelés közben.";
 # EN: Update highlights with temporary keyword changes. Use ⌘↩ to highlight while typing.
 
 "100524.ibShadowedToolTip" = "Ideiglenes kulcsszavak törlése (⌘⇧⌫)";
@@ -717,45 +717,45 @@
 
 "100554.title" = "241";
 
-"100571.ibShadowedToolTip" = "Kapcsolja be a Szókiemelések elkerülése lehetőséget";
+"100571.ibShadowedToolTip" = "Szókiemelések elkerülésének be-/kikapcsolása";
 # EN: Toggle Avoid Word Highlights
 
-"100573.ibShadowedToolTip" = "Kapcsolja be az Alternatív szókiemeléseket";
+"100573.ibShadowedToolTip" = "Alternatív szókiemelések be-/kikapcsolása";
 # EN: Toggle Alternate Word Highlights
 
-"100575.ibShadowedToolTip" = "Kapcsolja be a Custom Szókiemelést";
+"100575.ibShadowedToolTip" = "Egyéni szókiemelések be-/kikapcsolása";
 # EN: Toggle Custom Word Highlights
 
-"100577.ibShadowedToolTip" = "Kapcsolja be az Ideiglenes szókiemeléseket";
+"100577.ibShadowedToolTip" = "Ideiglenes szókiemelések be-/kikapcsolása";
 # EN: Toggle Temporary Word Highlights
 
-"100587.ibShadowedToolTip" = "Kapcsolja be az Összes kiemelést";
+"100587.ibShadowedToolTip" = "Összes kiemelés be-/kikapcsolása";
 # EN: Toggle All Highlights
 
-"100598.ibExternalAccessibilityDescription" = "Kulcsszavak panelje";
+"100598.ibExternalAccessibilityDescription" = "Kulcsszópanel";
 # EN: Keyword Drawer
 
-"100598.ibExternalAccessibilityHelp" = "Nyissa meg a kulcsszófiókot";
+"100598.ibExternalAccessibilityHelp" = "A kulcsszópanel megnyitása";
 # EN: Open the keyword drawer
 
-"100598.ibShadowedToolTip" = "Kulcsszókiemelő fiók (⌘⇧K)";
+"100598.ibShadowedToolTip" = "Kulcsszókiemelő panel (⌘⇧K)";
 # EN: Keyword Highlight Drawer (⌘⇧K)
 
 "100619.title" = "Részletes statisztika";
 # EN: Detailed Statistics
 
-"100628.title" = "Előnézet HTML Csak fájlok";
+"100628.title" = "Csak HTML-fájlok előnézete";
 # EN: Preview HTML Files Only
 
-"100703.ibShadowedToolTip" = "Tartalmazza a beágyazott szintaxiskiemelő Javascriptet";
+"100703.ibShadowedToolTip" = "Beágyazott szintaxiskiemelő JavaScriptet tartalmaz";
 # EN: Include embedded Syntax Highlighting Javascript
 
-"100704.title" = "Include Syntax Highlighting JavaScript";
+"100704.title" = "Szintaxiskiemelő JavaScript beillesztése";
 
-"100720.ibShadowedToolTip" = "Ha bejelöli, a helyi képek a base64 kódolással lesznek beágyazva a HTML fájlba. Ez nagy fájlokat eredményezhet, de könnyen megoszthatók bármely tárhelyszolgáltatáson.";
+"100720.ibShadowedToolTip" = "Bejelölve a helyi képek base64 kódolással beágyazódnak a HTML-fájlba. Ez nagy fájlokat eredményezhet, de bármely tárhelyszolgáltatáson könnyen megoszthatók.";
 # EN: If chekced, local images will be encoded with base64 and embedded in the HTML file. This can result in large files, but they are easily shareable on any hosting service.
 
-"100721.title" = "Helyi képek beágyazása önálló HTML";
+"100721.title" = "Helyi képek beágyazása önálló HTML-hez";
 # EN: Embed local images for standalone HTML
 
 "100736.title" = "Összes szakasz összecsukása";
@@ -764,18 +764,18 @@
 "100737.title" = "Összes szakasz kibontása";
 # EN: Expand All Sections
 
-"100778.ibShadowedToolTip" = "A kimeneti fájlban szerepeljen a MathJax CDN-telepítés hivatkozása.";
+"100778.ibShadowedToolTip" = "A kimeneti fájl tartalmazzon hivatkozást a MathJax CDN-telepítésre.";
 # EN: Include a link to the MathJax CDN install in the output file.
 
-"100779.title" = "Tartalmazza a MathJax CDN-linket";
+"100779.title" = "MathJax CDN-hivatkozás beillesztése";
 # EN: Include MathJax CDN link
 
-"100798.title" = "Használja a Custom előfeldolgozót";
+"100798.title" = "Egyéni előfeldolgozó használata";
 # EN: Use Custom Preprocessor
 
-"100807.alternateTitle" = "BUY NOW";
+"100807.alternateTitle" = "VÁSÁROLJA MEG MOST";
 
-"100807.title" = "NEM REGISZTRÁLT";
+"100807.title" = "NINCS REGISZTRÁLVA";
 
 "15N-ja-7ha.title" = "100000000";
 
@@ -792,7 +792,7 @@
 "2yc-2N-W2y.title" = "Olvashatósági statisztika";
 # EN: Readability Stats
 
-"3Ge-xR-6VR.title" = "Tartalmazza a fejléceket és a lábléceket";
+"3Ge-xR-6VR.title" = "Fejlécek és láblécek beillesztése";
 # EN: Include Headers and Footers
 
 "3LC-Fl-BlY.title" = "Szavak:";
@@ -801,10 +801,10 @@
 "3P0-If-w9z.title" = "Eredeti";
 # EN: Original
 
-"449-Uj-t8Q.ibShadowedToolTip" = "Az olvashatóság érdekében tördeljen Markdown bekezdést a megadott oszlopba.";
+"449-Uj-t8Q.ibShadowedToolTip" = "Markdown-bekezdések tördelése a megadott oszlopszélességre az olvashatóság érdekében.";
 # EN: Wrap Markdown paragraphs at the specified column for readability.
 
-"5RB-rA-kQ1.title" = "Kapcsolja be a Mini térképet";
+"5RB-rA-kQ1.title" = "Minitérkép be-/kikapcsolása";
 # EN: Toggle Mini Map
 
 "5Uo-Zq-AO9.title" = "100.00%";
@@ -812,31 +812,31 @@
 "5au-rU-NsY.ibShadowedToolTip" = "A Gunning-Fog index a szöveg olvashatóságának mérőszáma. A szövegértéshez szükséges hozzávetőleges életkort jelenti.";
 # EN: The Gunning-Fog index is a measure of text readability. It represents the approximate age required for comprehension.
 
-"6YJ-o3-W4K.ibExternalAccessibilityDescription" = "Keresse meg a következő ideiglenes kulcsszót";
+"6YJ-o3-W4K.ibExternalAccessibilityDescription" = "Következő ideiglenes kulcsszó megkeresése";
 # EN: Locate the next temporary keyword
 
 "6YJ-o3-W4K.ibShadowedToolTip" = "Következő megkeresése (Az előzőhöz tartsa lenyomva a Shift billentyűt)";
 # EN: Locate next (Hold Shift for previous)
 
-"7Ep-0B-vM3.title" = "A benne foglalt fájlok határainak megjelenítése";
+"7Ep-0B-vM3.title" = "Beágyazott fájlok határainak megjelenítése";
 # EN: Show Boundaries of Included Files
 
-"7VY-TX-zJj.title" = "A szó összetettségének kiszámítása";
+"7VY-TX-zJj.title" = "Szavak összetettségének kiszámítása";
 # EN: Calculating word complexity
 
-"7dn-D4-dfz.title" = "120.55";
+"7dn-D4-dfz.title" = "120,55";
 
-"7g8-dw-mfo.title" = "PDF Szélesség:";
+"7g8-dw-mfo.title" = "PDF-szélesség:";
 # EN: PDF Width:
 
 "7m7-JV-Ka1.title" = "100.00";
 
-"8EJ-gf-2Ao.ibShadowedToolTip" = "A végső PDF pixelszélessége. A tartalom illeszkedik.";
+"8EJ-gf-2Ao.ibShadowedToolTip" = "A végleges PDF szélessége képpontban. A tartalom ehhez igazodik.";
 # EN: The pixel width of the final PDF. Content will be adjusted to fit.
 
 "8a9-2A-6kM.title" = "1000000000";
 
-"94e-Ua-AAZ.title" = "Kulcsszavak panelje";
+"94e-Ua-AAZ.title" = "Kulcsszópanel";
 # EN: Keyword Drawer
 
 "9J9-p8-aYO.title" = "Vázlat mód";
@@ -849,12 +849,12 @@
 
 "A7G-cn-jiu.title" = "100.00%";
 
-"ACj-ef-aPG.title" = "Expand";
+"ACj-ef-aPG.title" = "Kibontás";
 
-"AG4-xD-Xom.ibShadowedToolTip" = "Válassza ki a használni kívánt stílust, ha előnézeti sablont tartalmaz a kimenetben";
+"AG4-xD-Xom.ibShadowedToolTip" = "Válassza ki a használandó stílust, ha az előnézeti sablon szerepel a kimenetben";
 # EN: Select the style to use if including preview template in output
 
-"AG8-ZJ-lXS.ibShadowedToolTip" = "Húzzon egy borítóképet a mélyedésbe, vagy kattintson rá a kép kiválasztásához a lemezről.";
+"AG8-ZJ-lXS.ibShadowedToolTip" = "Húzzon borítóképet a mezőbe, vagy kattintson rá kép kiválasztásához a lemezről.";
 # EN: Drag a cover image to the well, or click it to select an image from disk.
 
 "ARV-No-qWH.title" = "Ideiglenes kulcsszavak, soronként 1";
@@ -867,12 +867,12 @@
 
 "COR-Zc-NfU.ibShadowedIsNilPlaceholder" = "...";
 
-"D1Q-1o-6zS.ibShadowedToolTip" = "Az osztályzati szint egy szám, amely megfelel annak az osztálynak, amelyet egy személynek el kell érnie ahhoz, hogy megértse.";
+"D1Q-1o-6zS.ibShadowedToolTip" = "Az évfolyamszint azt az osztályt jelzi, amelyet el kell érni a szöveg megértéséhez.";
 # EN: Grade Level is a number that corresponds to the grade a person will need to have reached to understand it.
 
 "D1X-dq-wgT.title" = "120.55";
 
-"DBW-CS-wNl.ibShadowedToolTip" = "Váltás: Custom Előfeldolgozó";
+"DBW-CS-wNl.ibShadowedToolTip" = "Egyéni előfeldolgozó be-/kikapcsolása";
 # EN: Toggle Custom Preprocessor
 
 "DFb-Py-eXF.title" = "100000000000";
@@ -880,7 +880,7 @@
 "DJP-n1-t0P.title" = "XHTML érvényesítése";
 # EN: Validate XHTML
 
-"DKQ-NR-XF4.title" = "Átl. Szótagok/szó:";
+"DKQ-NR-XF4.title" = "Átlagos szótag/szó:";
 # EN: Avg. Syllables/Word:
 
 "DNQ-SQ-rhF.ibExternalAccessibilityDescription" = "OpenDocument fájl exportálása";
@@ -912,7 +912,7 @@
 "Fju-Kp-sJh.ibShadowedToolTip" = "RTF fájl exportálása";
 # EN: Export RTF file
 
-"Gfg-25-iR7.ibShadowedToolTip" = "Olvasási idő 200 szó/perc átlagos olvasási sebesség alapján. Állítsa be a Beállítások-> Korrektúra menüpontban";
+"Gfg-25-iR7.ibShadowedToolTip" = "Olvasási idő 200 szó/perc átlagos olvasási sebesség alapján. Beállítás a Beállítások → Korrektúra menüben.";
 # EN: Reading time based on an average reading speed of 200 words per minute. Adjust in Settings->Proofreading
 
 "HNo-Sq-xd9.title" = "RTF mentése";
@@ -923,7 +923,7 @@
 "Him-Lg-7fz.title" = "Összetett szavak:";
 # EN: Complex Words:
 
-"Io0-AI-ebS.title" = "Érettségi szint:";
+"Io0-AI-ebS.title" = "Évfolyamszint:";
 # EN: Grade Level:
 
 "J3Q-dQ-NLw.ibShadowedIsNilPlaceholder" = "...";
@@ -936,10 +936,10 @@
 "KHc-p8-5br.ibShadowedToolTip" = "A Flesch Reading Ease pontszáma. Minél nagyobb ez a szám, annál könnyebben olvasható a szöveg.";
 # EN: The Flesch Reading Ease score. The higher that number is, the easier the text is to read.
 
-"KMQ-y4-mBB.ibShadowedToolTip" = "Fejlécek és láblécek nyomtatása a Nyomtatási beállításokban";
+"KMQ-y4-mBB.ibShadowedToolTip" = "A Nyomtatási beállításokban megadott fejlécek és láblécek nyomtatása";
 # EN: Print headers and footers defined in Print Preferences
 
-"KZg-aK-H06.title" = "Folyamat szökőkútként";
+"KZg-aK-H06.title" = "Feldolgozás Fountain formátumként";
 # EN: Process as Fountain
 
 "Kad-dr-VgH.title" = "Szavak/mondat:";
@@ -968,7 +968,7 @@
 
 "MAN-1l-7wq.title" = "Box";
 
-"MJM-gk-9IQ.ibShadowedToolTip" = "Próbálja meg automatikusan kijavítani a generált XHTML hibáit";
+"MJM-gk-9IQ.ibShadowedToolTip" = "A generált XHTML hibáinak automatikus javítási kísérlete";
 # EN: Attempt to fix any errors in the generated XHTML automatically
 
 "NeX-ZS-Byd.title" = "Többoszlopos";
@@ -985,7 +985,7 @@
 "PK1-qr-vFd.title" = "Statisztika";
 # EN: Statistics
 
-"Pdg-PG-FjB.title" = "Markdown tekercselése szélességben:";
+"Pdg-PG-FjB.title" = "Markdown tördelése szélességre:";
 # EN: Wrap Markdown at width:
 
 "PhN-NU-uBW.title" = "Box";
@@ -996,7 +996,7 @@
 "Pw1-80-b4C.title" = "Statisztika";
 # EN: Statistics
 
-"QeI-12-7pN.ibShadowedToolTip" = "Az olvashatóság érdekében tördeljen Markdown bekezdést a megadott oszlopba.";
+"QeI-12-7pN.ibShadowedToolTip" = "Markdown-bekezdések tördelése a megadott oszlopszélességre az olvashatóság érdekében.";
 # EN: Wrap Markdown paragraphs at the specified column for readability.
 
 "QgI-3G-QpD.title" = "Cím:";
@@ -1004,22 +1004,22 @@
 
 "QzI-5H-8Hn.title" = "GitHub";
 
-"ReS-iL-lMC.ibShadowedToolTip" = "Gunning köd index: az angol írás olvashatóságát méri. Az index azt becsüli meg, hogy hány évnyi formális oktatás szükséges a szöveg első olvasatbeli megértéséhez";
+"ReS-iL-lMC.ibShadowedToolTip" = "Gunning-féle ködindex: az angol írás olvashatóságát méri. Az index azt becsüli meg, hány évnyi formális oktatás szükséges a szöveg első olvasásra történő megértéséhez";
 # EN: Gunning fog index: measures the readability of English writing. The index estimates the years of formal education needed to understand the text on a first reading
 
 "RsF-Ts-opS.ibShadowedIsNilPlaceholder" = "...";
 
-"Rzc-wD-mJY.title" = "Edited";
+"Rzc-wD-mJY.title" = "Szerkesztve";
 
 "S4h-4d-RQw.title" = "Helyesírási hibák megjelenítése";
 # EN: Show Spelling Errors
 
 "SPR-o7-rEL.ibShadowedIsNilPlaceholder" = "...";
 
-"SR4-qe-TGs.title" = "Dim Linkek";
+"SR4-qe-TGs.title" = "Hivatkozások elhalványítása";
 # EN: Dim Links
 
-"T4C-QS-lVr.ibShadowedToolTip" = "Tekintse meg a kódblokkokat költészetként";
+"T4C-QS-lVr.ibShadowedToolTip" = "Kódblokkok megjelenítése versként";
 # EN: View code blocks as poetry
 
 "T4C-QS-lVr.title" = "Code is Poetry";
@@ -1027,46 +1027,46 @@
 "T8N-PV-OjM.title" = "Scrivener-dokumentumok szűrése";
 # EN: Filter Scrivener Documents
 
-"TTB-If-1rr.title" = "Vágólap előnézetének mentése";
+"TTB-If-1rr.title" = "Vágólap-előnézet mentése";
 # EN: Save Clipboard Preview
 
-"TXt-8Q-xvo.ibShadowedToolTip" = "Ellenőrizze a generált XHTML érvényességét a EPUB exportálásakor.";
+"TXt-8Q-xvo.ibShadowedToolTip" = "A generált XHTML érvényességének ellenőrzése EPUB exportálásakor.";
 # EN: Check the validity of the generated XHTML when exporting an EPUB.
 
 "UNB-CO-mdT.title" = "1000000000";
 
-"UvW-CN-tsa.ibShadowedToolTip" = "Kapcsolja be a Passzív Hangkiemeléseket";
+"UvW-CN-tsa.ibShadowedToolTip" = "Szenvedő szerkezet kiemelésének be-/kikapcsolása";
 # EN: Toggle Passive Voice Highlights
 
-"V1r-3q-kdG.ibShadowedToolTip" = "Ha CriticMarkup szerepel a dokumentumban, kiválaszthatja, hogy melyik nézetet szeretné exportálni.";
+"V1r-3q-kdG.ibShadowedToolTip" = "Ha a dokumentum CriticMarkupot használ, kiválaszthatja, melyik nézetét exportálja.";
 # EN: If CriticMarkup is used in the document, you can select which view of it to export.
 
 "VEq-Ux-2uJ.title" = "100m";
 
-"VMg-Xe-Yxs.ibShadowedToolTip" = "A végső PDF pixelszélessége. A tartalom illeszkedik.";
+"VMg-Xe-Yxs.ibShadowedToolTip" = "A végleges PDF szélessége képpontban. A tartalom ehhez igazodik.";
 # EN: The pixel width of the final PDF. Content will be adjusted to fit.
 
 "VPx-Ei-Qh9.title" = "Decimális";
 # EN: Decimal
 
-"VYl-fm-uKG.ibShadowedToolTip" = "A kimeneti fájlban szerepeljen a KaTeX CDN-telepítés hivatkozása.";
+"VYl-fm-uKG.ibShadowedToolTip" = "A kimeneti fájl tartalmazzon hivatkozást a KaTeX CDN-telepítésre.";
 # EN: Include a link to the KaTeX CDN install in the output file.
 
 "W0d-0E-dj0.ibShadowedIsNilPlaceholder" = "...";
 
-"WQz-kW-hnP.title" = "Lépjen az Előző hiba elemre";
+"WQz-kW-hnP.title" = "Ugrás az előző hibára";
 # EN: Go to Previous Error
 
 "MkC-Gr-001.title" = "Markdown másolása";
 # EN: Copy Markdown
 
-"WSS-hA-Vi9.title" = "Másolás HTML";
+"WSS-hA-Vi9.title" = "HTML másolása";
 # EN: Copy HTML
 
-"XGv-4J-tjb.ibShadowedToolTip" = "A kimeneti fájlban szerepeljen a KaTeX CDN-telepítés hivatkozása.";
+"XGv-4J-tjb.ibShadowedToolTip" = "A kimeneti fájl tartalmazzon hivatkozást a KaTeX CDN-telepítésre.";
 # EN: Include a link to the KaTeX CDN install in the output file.
 
-"XwI-JW-MXm.ibShadowedToolTip" = "Húzzon ide egy borítóképet, vagy kattintson a kép kiválasztásához a lemezről.";
+"XwI-JW-MXm.ibShadowedToolTip" = "Húzzon ide borítóképet, vagy kattintson rá kép kiválasztásához a lemezről.";
 # EN: Drag a cover image here, or click to select an image from disk.
 
 "Y6t-h1-Qpz.ibExternalAccessibilityDescription" = "Markdown fájl exportálása";
@@ -1087,7 +1087,7 @@
 "ZJm-Jh-o6F.title" = "Szavak";
 # EN: Words
 
-"Zak-3k-Htw.ibExternalAccessibilityDescription" = "Keresse meg a következő passzív hangot";
+"Zak-3k-Htw.ibExternalAccessibilityDescription" = "Következő szenvedő szerkezet megkeresése";
 # EN: Locate the next passive voice
 
 "Zak-3k-Htw.ibShadowedToolTip" = "Következő megkeresése (Az előzőhöz tartsa lenyomva a Shift billentyűt)";
@@ -1099,7 +1099,7 @@
 "aIp-FM-sUR.title" = "Szóismétlés megjelenítése";
 # EN: Visualize Word Repetition
 
-"aZf-qA-8lD.ibShadowedToolTip" = "Az osztályzati szint egy szám, amely megfelel annak az osztálynak, amelyet egy személynek el kell érnie ahhoz, hogy megértse.";
+"aZf-qA-8lD.ibShadowedToolTip" = "Az évfolyamszint azt az osztályt jelzi, amelyet el kell érni a szöveg megértéséhez.";
 # EN: Grade Level is a number that corresponds to the grade a person will need to have reached to understand it.
 
 "aiN-s6-4Vf.title" = "Bekezdések";
@@ -1111,7 +1111,7 @@
 "bDB-0N-ZKm.title" = "Részletes statisztika";
 # EN: Detailed Stats
 
-"bMV-SF-Jk8.title" = "Custom";
+"bMV-SF-Jk8.title" = "Egyéni";
 
 "bYA-1b-mDV.ibShadowedIsNilPlaceholder" = "...";
 
@@ -1119,7 +1119,7 @@
 
 "bzA-wp-nuO.title" = "12.55";
 
-"cWb-ww-mBS.ibExternalAccessibilityDescription" = "Exportálás HTML";
+"cWb-ww-mBS.ibExternalAccessibilityDescription" = "HTML exportálása";
 # EN: Export HTML
 
 "cWb-ww-mBS.ibShadowedToolTip" = "HTML fájl exportálása";
@@ -1128,7 +1128,7 @@
 "chm-yQ-eUe.title" = "Dátum:";
 # EN: Date:
 
-"csg-tQ-4Sl.ibShadowedLabels[0]" = "Document";
+"csg-tQ-4Sl.ibShadowedLabels[0]" = "Dokumentum";
 
 "csg-tQ-4Sl.ibShadowedLabels[1]" = "Bekezdés";
 # EN: Paragraph
@@ -1145,7 +1145,7 @@
 "csg-tQ-4Sl.ibShadowedToolTips[2]" = "Ugyanabban a mondatban ismétlődő szavak";
 # EN: Words repeated within the same sentence
 
-"cxg-iB-jjm.title" = "Átl. Szavak/mondat:";
+"cxg-iB-jjm.title" = "Átlagos szó/mondat:";
 # EN: Avg. Words/Sentence:
 
 "dBz-0V-Bos.ibExternalAccessibilityDescription" = "Oldalszámozott PDF exportálása";
@@ -1162,22 +1162,22 @@
 "dmw-4H-NNc.ibShadowedToolTip" = "EPUB dokumentum exportálása";
 # EN: Export EPUB document
 
-"dpf-0Y-KHM.title" = "Könnyű olvasás:";
+"dpf-0Y-KHM.title" = "Olvashatósági pontszám:";
 # EN: Reading Ease:
 
-"eGo-9u-atE.ibShadowedToolTip" = "Használja az előnézet jelenlegi szélességét a PDF szélességének meghatározásához";
+"eGo-9u-atE.ibShadowedToolTip" = "Az előnézet aktuális szélességének használata a PDF szélességének meghatározásához";
 # EN: Use the current width of the Preview to determine the width of the PDF
 
-"eMt-Zz-avB.ibExternalAccessibilityDescription" = "Keresse meg a következő preferált alternatívát";
+"eMt-Zz-avB.ibExternalAccessibilityDescription" = "Következő preferált alternatíva megkeresése";
 # EN: Locate the next prefer alternate
 
 "eMt-Zz-avB.ibShadowedToolTip" = "Következő megkeresése (Az előzőhöz tartsa lenyomva a Shift billentyűt)";
 # EN: Locate next (Hold Shift for previous)
 
-"ehg-F8-fqB.ibShadowedToolTip" = "A mentés befejezése után jelenítse meg az exportált fájlt a Finderben";
+"ehg-F8-fqB.ibShadowedToolTip" = "Mentés után a fájl megjelenítése a Finderben";
 # EN: Reveal the exported file in Finder after the save completes
 
-"etQ-EA-55l.ibShadowedToolTip" = "Olvasási idő 200 szó/perc átlagos olvasási sebesség alapján. Állítsa be a Beállítások-> Korrektúra menüpontban";
+"etQ-EA-55l.ibShadowedToolTip" = "Olvasási idő 200 szó/perc átlagos olvasási sebesség alapján. Beállítás a Beállítások → Korrektúra menüben.";
 # EN: Reading time based on an average reading speed of 200 words per minute. Adjust in Settings->Proofreading
 
 "f5d-TZ-5hQ.ibShadowedIsNilPlaceholder" = "...";
@@ -1188,13 +1188,13 @@
 
 "fF1-K9-Cob.title" = "10000000";
 
-"fbb-hR-9IM.ibShadowedToolTip" = "Kapcsolja be a Custom Processzort";
+"fbb-hR-9IM.ibShadowedToolTip" = "Egyéni feldolgozó be-/kikapcsolása";
 # EN: Toggle Custom Processor
 
-"fbk-I5-dxu.ibShadowedToolTip" = "Olvasási idő 200 szó/perc átlagos olvasási sebesség alapján. Állítsa be a Beállítások-> Korrektúra menüpontban";
+"fbk-I5-dxu.ibShadowedToolTip" = "Olvasási idő 200 szó/perc átlagos olvasási sebesség alapján. Beállítás a Beállítások → Korrektúra menüben.";
 # EN: Reading time based on an average reading speed of 200 words per minute. Adjust in Settings->Proofreading
 
-"fi2-Ay-Out.ibShadowedToolTip" = "Ha bejelöli, a helyi képek a base64 kódolással lesznek beágyazva a HTML fájlba. Ez nagy fájlokat eredményezhet, de könnyen megoszthatók bármely tárhelyszolgáltatáson.";
+"fi2-Ay-Out.ibShadowedToolTip" = "Bejelölve a helyi képek base64 kódolással beágyazódnak a HTML-fájlba. Ez nagy fájlokat eredményezhet, de bármely tárhelyszolgáltatáson könnyen megoszthatók.";
 # EN: If chekced, local images will be encoded with base64 and embedded in the HTML file. This can result in large files, but they are easily shareable on any hosting service.
 
 "g5O-Xa-5B8.ibShadowedIsNilPlaceholder" = "...";
@@ -1204,10 +1204,10 @@
 "gDB-Dz-IEz.title" = "Olvasási idő:";
 # EN: Reading Time at 
 
-"gFw-Tm-9Mr.ibShadowedToolTip" = "Az e-könyv címe. Ez a mentett EPUB metaadataira vonatkozik.";
+"gFw-Tm-9Mr.ibShadowedToolTip" = "Az e-könyv címe. Ez kerül a mentett EPUB metaadataiba.";
 # EN: Title of the ebook. This will apply to the metadata in the saved EPUB.
 
-"geV-98-h0f.title" = "Tartalmazza a KaTeX CDN-linket";
+"geV-98-h0f.title" = "KaTeX CDN-hivatkozás beillesztése";
 # EN: Include KaTeX CDN link
 
 "glM-Vj-sKd.title" = "Kulcsszavak szerkesztése";
@@ -1262,25 +1262,25 @@
 
 "klg-Q8-rrG.ibShadowedIsNilPlaceholder" = "...";
 
-"kp8-lt-Cl9.ibExternalAccessibilityDescription" = "Kérdezzen a dokumentumról";
+"kp8-lt-Cl9.ibExternalAccessibilityDescription" = "Kérdezés a dokumentumról";
 # EN: Ask About Document
 
-"kp8-lt-Cl9.ibExternalAccessibilityHelp" = "A dokumentum lekérdezéséhez használja a Apple Intelligence kifejezést";
+"kp8-lt-Cl9.ibExternalAccessibilityHelp" = "Apple Intelligence használata a dokumentum lekérdezéséhez";
 # EN: Use Apple Intelligence to query this document
 
-"kp8-lt-Cl9.ibShadowedToolTip" = "A dokumentum lekérdezéséhez használja a Apple Intelligence kifejezést";
+"kp8-lt-Cl9.ibShadowedToolTip" = "Apple Intelligence használata a dokumentum lekérdezéséhez";
 # EN: Use Apple Intelligence to query this document
 
-"kp8-lt-Cl9.title" = "Kérdezzen a dokumentumról";
+"kp8-lt-Cl9.title" = "Kérdezés a dokumentumról";
 # EN: Ask About Document
 
-"kxZ-ks-bdx.ibExternalAccessibilityDescription" = "Folyamatos exportálás PDF";
+"kxZ-ks-bdx.ibExternalAccessibilityDescription" = "Folyamatos PDF exportálása";
 # EN: Export Continuous PDF
 
-"kxZ-ks-bdx.ibShadowedToolTip" = "Folyamatos exportálás PDF";
+"kxZ-ks-bdx.ibShadowedToolTip" = "Folyamatos PDF exportálása";
 # EN: Export Continuous PDF
 
-"l3i-mR-eEE.ibExternalAccessibilityDescription" = "Keresse meg a következő elkerülő szót";
+"l3i-mR-eEE.ibExternalAccessibilityDescription" = "Következő elkerülendő szó megkeresése";
 # EN: Locate the next avoid word
 
 "l3i-mR-eEE.ibShadowedToolTip" = "Következő megkeresése (Az előzőhöz tartsa lenyomva a Shift billentyűt)";
@@ -1308,7 +1308,7 @@
 
 "o0q-Kh-GnZ.title" = "12.55";
 
-"o3w-bo-bB3.ibShadowedToolTip" = "Egy szám, amely megfelel annak az osztályzatnak, amelyet egy személynek el kell érnie ahhoz, hogy megértse.";
+"o3w-bo-bB3.ibShadowedToolTip" = "Az évfolyamszint azt az osztályt jelzi, amelyet el kell érni a szöveg megértéséhez.";
 # EN: A number that corresponds to the grade a person will need to have reached to understand it.
 
 "oAk-Lm-2v5.ibShadowedIsNilPlaceholder" = "...";
@@ -1318,7 +1318,7 @@
 "pAV-yu-UqF.title" = "DOCX Stílus:";
 # EN: DOCX Style:
 
-"pFP-vP-qg0.title" = "Mentés után jelenítse meg a Finderben";
+"pFP-vP-qg0.title" = "Mentés után megjelenítés a Finderben";
 # EN: Reveal in Finder after saving
 
 "q15-Qw-MTD.title" = "Stílus szerepeltetése a kimenetben:";
@@ -1326,13 +1326,13 @@
 
 "q8E-Zh-uWx.title" = "60";
 
-"qKm-qj-Msf.title" = "Köd index:";
+"qKm-qj-Msf.title" = "Ködindex:";
 # EN: Fog Index:
 
 "qY5-ol-5HF.title" = "EPUB mentése";
 # EN: Save EPUB
 
-"qjI-4e-t9Y.ibShadowedToolTip" = "Gunning köd index: az angol írás olvashatóságát méri. Az index azt becsüli meg, hogy hány évnyi formális oktatás szükséges a szöveg első olvasatbeli megértéséhez";
+"qjI-4e-t9Y.ibShadowedToolTip" = "Gunning-féle ködindex: az angol írás olvashatóságát méri. Az index azt becsüli meg, hány évnyi formális oktatás szükséges a szöveg első olvasásra történő megértéséhez";
 # EN: Gunning fog index: measures the readability of English writing. The index estimates the years of formal education needed to understand the text on a first reading
 
 "qsm-Yj-h2V.title" = "Összetett szavak:";
@@ -1347,22 +1347,22 @@
 
 "sXS-g2-Vpx.ibShadowedIsNilPlaceholder" = "...";
 
-"sYi-U4-B9y.title" = "Eljárás CriticMarkup";
+"sYi-U4-B9y.title" = "CriticMarkup feldolgozása";
 # EN: Process CriticMarkup
 
-"sfw-LR-MtU.title" = "Köd index:";
+"sfw-LR-MtU.title" = "Ködindex:";
 # EN: Fog Index:
 
 "swg-pX-tDk.title" = "Bekezdések:";
 # EN: Paragraphs:
 
-"sxc-7y-sC5.ibShadowedToolTip" = "Olvasási idő 200 szó/perc átlagos olvasási sebesség alapján. Állítsa be a Beállítások-> Korrektúra menüpontban";
+"sxc-7y-sC5.ibShadowedToolTip" = "Olvasási idő 200 szó/perc átlagos olvasási sebesség alapján. Beállítás a Beállítások → Korrektúra menüben.";
 # EN: Reading time based on an average reading speed of 200 words per minute. Adjust in Settings->Proofreading
 
-"syW-Ae-1VZ.title" = "Tömörítés erre: TextPack";
+"syW-Ae-1VZ.title" = "Tömörítés TextPack formátumba";
 # EN: Compress to TextPack
 
-"tAL-6K-05I.ibExternalAccessibilityDescription" = "Keresse meg a következő egyéni kulcsszót";
+"tAL-6K-05I.ibExternalAccessibilityDescription" = "Következő egyéni kulcsszó megkeresése";
 # EN: Locate the next custom keyword
 
 "tAL-6K-05I.ibShadowedToolTip" = "Következő megkeresése (Az előzőhöz tartsa lenyomva a Shift billentyűt)";
@@ -1392,10 +1392,10 @@
 "wRM-hU-2Pt.title" = "Dokumentum címe";
 # EN: Document Title
 
-"wcA-w9-0Fc.title" = "Könnyű olvasás:";
+"wcA-w9-0Fc.title" = "Olvashatósági pontszám:";
 # EN: Reading Ease:
 
-"wer-k2-CyG.title" = "Távoli eszközök letöltése";
+"wer-k2-CyG.title" = "Távoli erőforrások letöltése";
 # EN: Download remote assets
 
 "wpx-15-POL.title" = "WPM:";
@@ -1416,12 +1416,12 @@
 "z47-eD-ash.ibShadowedToolTip" = "Ablak mindig felül";
 # EN: Keep Window on Top
 
-"zCR-9D-qeF.ibShadowedToolTip" = "Ha CriticMarkup szerepel a dokumentumban, kiválaszthatja, hogy melyik nézetet szeretné exportálni.";
+"zCR-9D-qeF.ibShadowedToolTip" = "Ha a dokumentum CriticMarkupot használ, kiválaszthatja, melyik nézetét exportálja.";
 # EN: If CriticMarkup is used in the document, you can select which view of it to export.
 
 "zGr-y2-xJ0.ibShadowedIsNilPlaceholder" = "...";
 
-"zXm-Yb-Fhb.title" = "Érettségi szint:";
+"zXm-Yb-Fhb.title" = "Évfolyamszint:";
 # EN: Grade Level:
 
 "zgO-ix-2Gx.title" = "Box";
@@ -1432,7 +1432,7 @@
 "zls-1N-o9P.title" = "Bezárás";
 # EN: Close
 
-"zul-qv-D5i.title" = "A hibák automatikus javítása";
+"zul-qv-D5i.title" = "Hibák automatikus javítása";
 # EN: Fix errors automatically
 
 
