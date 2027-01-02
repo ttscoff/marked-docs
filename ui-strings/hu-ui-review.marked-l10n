@@ -1874,25 +1874,25 @@ Minden válaszát %@ nyelven írja.";
 
 "0ay-mp-wPl.title" = "12";
 
-"0do-zT-NUL.ibShadowedToolTip" = "Adja hozzá az egyenletszámozást a bal vagy a jobb oldalon, vagy az egyenletet";
+"0do-zT-NUL.ibShadowedToolTip" = "Az egyenletszámozás hozzáadása az egyenlet bal vagy jobb oldalán";
 # EN: Add equation numbering on the left or right side or the equation
 
 "0rd-5d-52X.title" = "Frissítés";
 # EN: Refresh
 
-"1010.label" = "Használja az Alternate lehetőséget";
+"1010.label" = "Alternatív használata";
 # EN: Use Alternate
 
-"1012.label" = "Jelölje ki";
+"1012.label" = "Kiemelés";
 # EN: Highlight
 
 "1017.title" = "Alapértelmezett kifejezések visszaállítása";
 # EN: Restore Default Phrases
 
-"1018.title" = "Használja az alábbi mezőt szavak vagy kifejezések listájának létrehozásához – soronként egyet –, ahol alternatívát használhatott volna. Ezt általában az elavult kifejezések elkapására használják. Csak a teljes (kis- és nagybetűket nem érzékeny) egyezések lesznek kiemelve.";
+"1018.title" = "Használja az alábbi mezőt szavak vagy kifejezések listájának létrehozásához – soronként egyet –, ahol alternatívát használhatott volna. Ezt általában elavult kifejezések kiszűrésére használják. Csak a teljes (kis- és nagybetűkre nem érzékeny) egyezések lesznek kiemelve.";
 # EN: Use the field below to create a list of words or phrases—one per line—where you could have used an alternative. This is commonly used to catch outdated terms. Only complete (case insensitive) matches will be highlighted.
 
-"1028.title" = "Használja az alábbi mezőt azon szavak vagy kifejezések listájának létrehozásához – soronként egyet –, amelyeket bármilyen más okból ki szeretne emelni. Csak a teljes (kis- és nagybetűket nem érzékeny) egyezések lesznek kiemelve. Környezet a / gombbal a regexhez.";
+"1028.title" = "Használja az alábbi mezőt azon szavak vagy kifejezések listájának létrehozásához – soronként egyet –, amelyeket bármilyen más okból ki szeretne emelni. Csak a teljes (kis- és nagybetűkre nem érzékeny) egyezések lesznek kiemelve. Regexhez tegye / jelek közé.";
 # EN: Use the field below to create a list of words or phrases—one per line—that you'd like to highlight for any other reason. Only complete (case insensitive) matches will be highlighted. Surround with / for regex.
 
 "1119.title" = "Markdown feldolgozása a következővel:";
@@ -1901,13 +1901,13 @@ Minden válaszát %@ nyelven írja.";
 "1172.title" = "Frissítés";
 # EN: Refresh
 
-"1193.title" = "A szintaktikai különbségekkel kapcsolatos információkért lásd: Súgó→Markdown Referencia.";
+"1193.title" = "A szintaktikai különbségekről a Súgó → Markdown-referencia részben olvashat.";
 # EN: See Help→Markdown Reference for information on syntax differences.
 
-"1197.ibShadowedToolTip" = "Ha változást észlel, az adott dokumentum ablaka az Asztalon lévő többi ablak fölé emelkedik a Marked aktiválása nélkül. Nem vonatkozik arra az esetre, ha a „Frissített dokumentum előterjesztése” egyedül a láthatóságot kezeli; mindkettő együtt használható.";
+"1197.ibShadowedToolTip" = "Ha változást észlel, az adott dokumentum ablaka az asztalon lévő többi ablak fölé emelkedik a Marked aktiválása nélkül. Nem vonatkozik arra az esetre, ha a „Frissített dokumentum előtérbe hozása” egyedül kezeli a láthatóságot; mindkettő együtt is használható.";
 # EN: When a change is detected, the window for that document will rise above other windows on your Desktop without activating Marked. Does not apply when "Bring updated document to front" handles visibility alone; both can be used together.
 
-"1198.title" = "Emelje fel az ablakot frissítéskor";
+"1198.title" = "Ablak előtérbe hozása frissítéskor";
 # EN: Raise window on update
 
 "1214.placeholderString" = "70";
@@ -1930,7 +1930,7 @@ Minden válaszát %@ nyelven írja.";
 "1377.ibShadowedToolTip" = "A legördülő menük segítségével állítsa be a listaelem-jelölőt a tartalomjegyzék minden egyes behúzási szintjéhez";
 # EN: Use the dropdowns to set the list item marker for each level of indentation in a table of contents
 
-"1378.title" = "Tartalomjegyzék szintjelzők";
+"1378.title" = "Tartalomjegyzék-szintjelzők";
 # EN: Table of contents level markers
 
 "1380.ibShadowedToolTip" = "Válassza ki a felsorolás típusát a gyökér behúzási szintjéhez.";
@@ -1938,10 +1938,10 @@ Minden válaszát %@ nyelven írja.";
 
 "1382.title" = "OtherViews";
 
-"1383.title" = "ÉN.";
+"1383.title" = "I.";
 # EN: I.
 
-"1384.title" = "én.";
+"1384.title" = "i.";
 # EN: i.
 
 "1385.title" = "1.";
@@ -1981,10 +1981,10 @@ Minden válaszát %@ nyelven írja.";
 
 "1433.title" = "1.";
 
-"1434.title" = "én.";
+"1434.title" = "i.";
 # EN: i.
 
-"1435.title" = "ÉN.";
+"1435.title" = "I.";
 # EN: I.
 
 "1436.ibShadowedToolTip" = "Válassza ki a felsorolás típusát a második behúzási szinthez.";
@@ -2008,10 +2008,10 @@ Minden válaszát %@ nyelven írja.";
 
 "1446.title" = "1.";
 
-"1447.title" = "én.";
+"1447.title" = "i.";
 # EN: i.
 
-"1448.title" = "ÉN.";
+"1448.title" = "I.";
 # EN: I.
 
 "1449.ibShadowedToolTip" = "Válassza ki a felsorolás típusát a harmadik behúzási szinthez.";
@@ -2035,10 +2035,10 @@ Minden válaszát %@ nyelven írja.";
 
 "1459.title" = "1.";
 
-"1460.title" = "én.";
+"1460.title" = "i.";
 # EN: i.
 
-"1461.title" = "ÉN.";
+"1461.title" = "I.";
 # EN: I.
 
 "1462.ibShadowedToolTip" = "Válassza ki a felsorolás típusát a negyedik behúzási szinthez.";
@@ -2062,10 +2062,10 @@ Minden válaszát %@ nyelven írja.";
 
 "1472.title" = "1.";
 
-"1473.title" = "én.";
+"1473.title" = "i.";
 # EN: i.
 
-"1474.title" = "ÉN.";
+"1474.title" = "I.";
 # EN: I.
 
 "1475.ibShadowedToolTip" = "Válassza ki a felsorolás típusát az ötödik behúzási szinthez. A további behúzási szintek alapértelmezés szerint erre a beállításra vonatkoznak.";
@@ -2089,10 +2089,10 @@ Minden válaszát %@ nyelven írja.";
 
 "1485.title" = "1.";
 
-"1486.title" = "én.";
+"1486.title" = "i.";
 # EN: i.
 
-"1487.title" = "ÉN.";
+"1487.title" = "I.";
 # EN: I.
 
 "1512.title" = "Egyik sem";
@@ -2113,7 +2113,7 @@ Minden válaszát %@ nyelven írja.";
 "1517.title" = "Egyik sem";
 # EN: None
 
-"199-YT-EsR.title" = "Bal felső";
+"199-YT-EsR.title" = "Balra fent";
 # EN: Top Left
 
 "1Gh-xv-5H5.title" = "egy új Marked ablak";
@@ -2122,7 +2122,7 @@ Minden válaszát %@ nyelven írja.";
 "1Lu-iY-qzQ.ibShadowedToolTip" = "Nyomtasson egy vízszintes vonalat a fejléc alá és/vagy a lábléc fölé";
 # EN: Print a horizontal line below the header and/or above the footer
 
-"1SM-eh-7o2.ibShadowedToolTip" = "Ha nem ad meg cím metaadatait, használja az első H1 fejlécet nyomtatási/mentési címként az átmeneti előnézeteknél.";
+"1SM-eh-7o2.ibShadowedToolTip" = "Ha nincs megadva cím a metaadatokban, az első H1 címsor szolgál nyomtatási/mentési címként az átmeneti előnézetekben.";
 # EN: If no title metadata is provided, use the first H1 header as the print/save title on transient previews.
 
 "1eU-OY-EjJ.ibShadowedToolTip" = "A megfelelő szintaxis észlelésekor engedélyezze a CriticMarkup feldolgozást.";
@@ -2130,7 +2130,7 @@ Minden válaszát %@ nyelven írja.";
 
 "1hb-Ih-LRV.title" = "CommonMark (GFM)";
 
-"1lQ-6n-ZAi.title" = "Profil exportálása:";
+"1lQ-6n-ZAi.title" = "Exportálási profil:";
 # EN: Export Profile:
 
 "1om-K7-Ro2.title" = "Új";
@@ -2139,16 +2139,16 @@ Minden válaszát %@ nyelven írja.";
 "1tt-Ka-Puc.ibShadowedToolTip" = "Sötét mód kényszerítése minden ablakban";
 # EN: Force Dark Mode in all windows
 
-"1zn-0P-IC1.ibExternalAccessibilityHelp" = "Kis ereszcsatorna-jelölők megjelenítése az észlelt szerkesztési helyek kiemeléséhez.";
+"1zn-0P-IC1.ibExternalAccessibilityHelp" = "Kis margójelölők megjelenítése az észlelt szerkesztési helyek kiemeléséhez.";
 # EN: Show small gutter markers to highlight detected edit locations.
 
-"1zn-0P-IC1.ibShadowedToolTip" = "Kis ereszcsatorna-jelölők megjelenítése az észlelt szerkesztési helyek kiemeléséhez.";
+"1zn-0P-IC1.ibShadowedToolTip" = "Kis margójelölők megjelenítése az észlelt szerkesztési helyek kiemeléséhez.";
 # EN: Show small gutter markers to highlight detected edit locations.
 
 "21s-Tu-UhY.title" = "Időformátum";
 # EN: Time Format
 
-"27J-dC-nHz.ibExternalAccessibilityDescription" = "Konvertálja a Wiki hivatkozásokat";
+"27J-dC-nHz.ibExternalAccessibilityDescription" = "Wiki-hivatkozások konvertálása";
 # EN: Convert Wiki Links
 
 "27J-dC-nHz.ibExternalAccessibilityHelp" = "Konvertálja a [[wiki link]] stílusú hivatkozásokat. Csak a meglévő fájlneveknek megfelelő hivatkozások konvertálódnak.";
@@ -2157,7 +2157,7 @@ Minden válaszát %@ nyelven írja.";
 "27J-dC-nHz.ibShadowedToolTip" = "Konvertálja a [[wiki link]] stílusú hivatkozásokat. Csak a meglévő fájlneveknek megfelelő hivatkozások konvertálódnak.";
 # EN: Convert [[wiki link]] style links. Only links that match existing filenames will be converted.
 
-"2NR-Pg-rVO.ibShadowedToolTip" = "Render - [ ] és - [x] jelölőnégyzetek létrehozásához. A jelölőnégyzetek előnézethez jelennek meg, de nem működnek a Marked kifejezésen belül.";
+"2NR-Pg-rVO.ibShadowedToolTip" = "A - [ ] és - [x] jelölőnégyzetként jelenik meg. A jelölőnégyzetek az előnézetben megjelennek, de a Markedben nem használhatók.";
 # EN: Render - [ ] and - [x] for creating checkboxes. Checkboxes are rendered for preview but not functional within Marked.
 
 "2Sb-Zo-zN8.ibShadowedToolTip" = "Az alapértelmezett decimális formátum helyett használjon APA-stílusú körvonalakat";
@@ -2168,13 +2168,13 @@ Minden válaszát %@ nyelven írja.";
 "2Wz-uH-Rha.title" = "Az új fájlok automatikus szerkesztése";
 # EN: Edit new files automatically
 
-"2bS-qi-EZL.title" = "Linkek/kiemelések letiltása a PDF/Print";
+"2bS-qi-EZL.title" = "Hivatkozások/kiemelések letiltása PDF-ben/nyomtatásban";
 # EN: Disable links/highlights for PDF/Print
 
 "2xe-JO-xwk.title" = "Képszerkesztő:";
 # EN: Image editor:
 
-"2yD-dI-tT9.ibShadowedToolTip" = "Ha a fejléc és/vagy lábléc opció nincs bejelölve, az első oldal nem a megadott típust nyomtatja ki.";
+"2yD-dI-tT9.ibShadowedToolTip" = "Ha a fejléc és/vagy a lábléc beállítása nincs bejelölve, az első oldalra nem nyomtatódik ki a megadott típus.";
 # EN: If the option for header and/or footer are unchecked, the first page will not print the specified type.
 
 "3Bp-76-Wma.ibShadowedToolTip" = "Ha be van jelölve, a Scrivener dokumentumokban készült megjegyzések kiemelve jelennek meg az előnézetben. Törölje a jelölést a teljes elrejtéshez.";
@@ -2183,12 +2183,12 @@ Minden válaszát %@ nyelven írja.";
 "3T3-Yr-oY8.title" = "Blokkidézetek";
 # EN: Blockquotes
 
-"3e5-za-8Nz.title" = "Dátum formátum";
+"3e5-za-8Nz.title" = "Dátumformátum";
 # EN: Date Format
 
 "3kz-yn-eUL.title" = "4";
 
-"44F-fD-bAO.ibShadowedToolTip" = "A YAML front anyag figyelmen kívül hagyható, feldolgozás céljából átalakítható MMD metaadatokká, vagy teljesen lecsupaszítható.";
+"44F-fD-bAO.ibShadowedToolTip" = "A YAML front matter figyelmen kívül hagyható, feldolgozáshoz MMD-metaadatokká alakítható, vagy teljesen eltávolítható.";
 # EN: YAML front matter can be ignored, converted to MMD metadata for processing, or stripped completely.
 
 "46.title" = "Állapotsor:";
@@ -2209,13 +2209,13 @@ Minden válaszát %@ nyelven írja.";
 "4Tq-ex-j8N.title" = "Szövegszerkesztő:";
 # EN: Text editor:
 
-"4ZA-zY-xwY.ibShadowedToolTip" = "A SmartyPants segítségével intelligens idézeteket, ellipszisek konvertálását és egyéb tipográfiai funkciókat készíthet.";
+"4ZA-zY-xwY.ibShadowedToolTip" = "A SmartyPants tipográfiai idézőjeleket, három ponttá alakítást és egyéb tipográfiai funkciókat biztosít.";
 # EN: Use SmartyPants for smart quotes, ellipses conversion, and other typography features.
 
-"4bM-vg-xuR.ibShadowedToolTip" = "Használja a 2. szintű fejléceket szakaszelválasztóként, és mindig új oldalon kezdje.";
+"4bM-vg-xuR.ibShadowedToolTip" = "Használja a 2. szintű címsorokat szakaszelválasztóként, és mindig új oldalon kezdje őket.";
 # EN: Use level 2 headers as section dividers, always starting them on a new page.
 
-"4g5-9T-SlB.ibShadowedToolTip" = "Eltávolítja a MultiMarkdown metaadatokat a dokumentum tetejéről. Ez akkor hasznos, ha nem használja a MultiMarkdown kifejezést, de szeretné használni a fejléc metaadatait anélkül, hogy azok megjelennének a dokumentumban. A metaadatokat a rendszer beolvassa, mielőtt ez megtörténne, így továbbra is használhatja a Marked-specifikus metaadat-utasításokat, és más változók is rendelkezésre állnak.";
+"4g5-9T-SlB.ibShadowedToolTip" = "Eltávolítja a MultiMarkdown-metaadatokat a dokumentum tetejéről. Ez akkor hasznos, ha nem használja a MultiMarkdownot, de szeretné használni a fejléc-metaadatokat anélkül, hogy azok megjelennének a dokumentumban. A metaadatokat a rendszer ez előtt olvassa be, így továbbra is használhatja a Marked-specifikus metaadat-utasításokat, és más változók is rendelkezésre állnak.";
 # EN: Removes MultiMarkdown metadata from the top of the document. This is useful if you're not using MultiMarkdown, but want to make use of header metadata without it appearing in your document.Metadata is read in before this happens, so you can still use Marked-specific metadata instructions and other variables are availble.
 
 "4tm-Oq-PB1.ibShadowedToolTip" = "Mappa megnyitásakor a Marked a legutóbb módosított dokumentumot keresi, alapértelmezés szerint az „md”, „mmd” és „html” kiterjesztéssel. Az itt található beállítások felülírják az alapértelmezettet.";
@@ -2232,7 +2232,7 @@ Minden válaszát %@ nyelven írja.";
 
 "5dI-aN-lDE.title" = "5";
 
-"5dR-ru-CgB.ibShadowedToolTip" = "Az itt hozzáadott CSS az összes témát tartalmazó normál stíluslap után fog megjelenni. Többek között a belső stílusok szerkesztése nélkül is felülírhatja a beállításokat. Vegye figyelembe, hogy a Processzorbeállítások Custom Szabályait is használhatja, hogy egyéni CSS-t alkalmazzon a szabályok egyezése alapján.";
+"5dR-ru-CgB.ibShadowedToolTip" = "Az itt hozzáadott CSS az összes témát tartalmazó normál stíluslap után fog megjelenni. Többek között a belső stílusok szerkesztése nélkül is felülírhatja a beállításokat. Vegye figyelembe, hogy a Feldolgozó beállításainak Egyéni szabályait is használhatja egyéni CSS alkalmazására a szabályok egyezése alapján.";
 # EN: CSS added here will be included after the normal stylesheet with all themes. Among other things, you can use it to override settings across the board without editing internal styles. Note that you can also use Custom Rules in Processor Settings to apply custom CSS based on rule matches.
 
 "5kr-qf-ruU.ibShadowedToolTip" = "Időformátum strftime formázással.";
@@ -2241,16 +2241,16 @@ Minden válaszát %@ nyelven írja.";
 "5xX-bk-GW2.ibShadowedToolTip" = "Kapcsolja be a naplózást";
 # EN: Turn on logging
 
-"5zt-WW-4HK.ibShadowedToolTip" = "Kattintson a parancsikonmezőre egy gyorsbillentyű rögzítéséhez, amellyel bármely alkalmazásból válthat a Marked kifejezésre";
+"5zt-WW-4HK.ibShadowedToolTip" = "Kattintson a parancsikonmezőre egy gyorsbillentyű rögzítéséhez, amellyel bármely alkalmazásból válthat a Markedre";
 # EN: Click the shortcut field to record a hotkey for switching to Marked from any application
 
 "684.ibShadowedToolTip" = "Az új ablakok automatikus beállítása úgy, hogy „lebegjen” a többi alkalmazás felett.";
 # EN: Automatically set new windows to "float" above other applications.
 
-"687.title" = "Tartsa felül az új ablakokat";
+"687.title" = "Új ablakok mindig legfelül";
 # EN: Keep new windows on top
 
-"699.ibShadowedToolTip" = "Adja meg az automatikus tartalomjegyzéket a print/pdf-ben.";
+"699.ibShadowedToolTip" = "Automatikus tartalomjegyzék beszúrása nyomtatásba/PDF-be.";
 # EN: Include automatic table of contents in print/pdf.
 
 "6BY-fF-uhl.ibShadowedToolTip" = "Válasszon ki egy logót a lemezről";
@@ -2262,7 +2262,7 @@ Minden válaszát %@ nyelven írja.";
 "6CB-xj-2CC.title" = "Jobb oldal";
 # EN: Right Side
 
-"6DH-bD-fSO.ibShadowedToolTip" = "Előugró menü megjelenítése, amikor a külső hivatkozásokra kattintanak, és lenyomják őket, mielőtt elengedik.";
+"6DH-bD-fSO.ibShadowedToolTip" = "Előugró menü megjelenítése, ha egy külső hivatkozást kattintva lenyomva tartanak, mielőtt elengednék.";
 # EN: Show a popup menu when external links are clicked and held before releasing.
 
 "6Jn-ZY-hjQ.ibShadowedToolTip" = "Ha be van jelölve, használja az alapértelmezett MultiMarkdown formázást a lábjegyzetjelölőkhöz ([1]). Törölje a jelet a szögletes zárójelek eltávolításához.";
@@ -2271,25 +2271,25 @@ Minden válaszát %@ nyelven írja.";
 "6Tu-DY-ZuH.title" = "Gondolattérképek";
 # EN: Mind maps
 
-"6UV-QY-m2l.title" = "H2s előtt";
+"6UV-QY-m2l.title" = "H2-k előtt";
 # EN: Before H2s
 
 "6Wi-LR-aSB.ibExternalAccessibilityDescription" = "A legutóbbi szerkesztési jelző megjelenítése";
 # EN: Show most recent edit marker
 
-"6Wi-LR-aSB.ibExternalAccessibilityHelp" = "Jelölő megjelenítése a legfrissebb szerkesztési ponton (az utolsó különbség első, a \"Diff sorrend fordított sorrendje\" beállítástól függően).";
+"6Wi-LR-aSB.ibExternalAccessibilityHelp" = "Jelölő megjelenítése a legfrissebb szerkesztési ponton (az utolsó különbség első eleme, a „Különbségek sorrendjének megfordítása” beállítástól függően).";
 # EN: Show a marker at the most recnt edit point (first of last diff, depending on "Reverse diff order" setting).
 
-"6Wi-LR-aSB.ibShadowedToolTip" = "Jelölő megjelenítése a legfrissebb szerkesztési ponton (az utolsó különbség első, a \"Diff sorrend fordított sorrendje\" beállítástól függően).";
+"6Wi-LR-aSB.ibShadowedToolTip" = "Jelölő megjelenítése a legfrissebb szerkesztési ponton (az utolsó különbség első eleme, a „Különbségek sorrendjének megfordítása” beállítástól függően).";
 # EN: Show a marker at the most recnt edit point (first of last diff, depending on "Reverse diff order" setting).
 
-"6cZ-wJ-eUc.ibShadowedToolTip" = "Nyelv érzékelése elemenként a dokumentumban és ennek megfelelően jobbról balra";
+"6cZ-wJ-eUc.ibShadowedToolTip" = "Nyelv észlelése a dokumentum minden eleménél, és ennek megfelelő jobbról balra irányú formázás";
 # EN: Detect langauge per element in document and style Right To Left accordingly
 
 "6iu-Hv-rnF.title" = "A nagyméretű dokumentumok memóriaigényes funkcióinak letiltása";
 # EN: Disable memory-intensive features on large documents
 
-"6jZ-PG-IiX.title" = "Renderer GitHub jelölőnégyzeteket";
+"6jZ-PG-IiX.title" = "GitHub-jelölőnégyzetek megjelenítése";
 # EN: Render GitHub checkboxes
 
 "6zx-Ta-74D.ibShadowedToolTip" = "Nyissa meg a Stíluskezelőt";
@@ -2298,63 +2298,63 @@ Minden válaszát %@ nyelven írja.";
 "700.title" = "Tartalomjegyzék nyomtatása";
 # EN: Print table of contents
 
-"771.title" = "Szkriptek szerepeltetése:";
+"771.title" = "Szkriptek beillesztése:";
 # EN: Include scripts:
 
-"77z-6i-hcu.title" = "Alkalmazás-specifikus beállítások:";
+"77z-6i-hcu.title" = "Alkalmazásspecifikus beállítások:";
 # EN: Application-specific settings:
 
 "7HE-R3-mYR.ibShadowedToolTip" = "Mappa megnyitásakor a Marked a legutóbb módosított dokumentumot keresi, alapértelmezés szerint az „md”, „mmd” és „html” kiterjesztéssel. Az itt található beállítások felülírják az alapértelmezettet.";
 # EN: When opening a folder, Marked will look for the most recently changed document, defaulting to the extensions "md," "mmd," and "html." Settings here override the default.
 
-"7Jg-MC-eJc.title" = "Kerékpár körvonalai";
+"7Jg-MC-eJc.title" = "Bike-vázlatok";
 # EN: Bike outlines
 
 "7Q4-GR-OcM.ibShadowedToolTip" = "Ha be van állítva, akkor az összes szöveg a kiválasztott pontbeállítás alapján lesz méretezve. Alapértelmezés szerint 10 pont.";
 # EN: If set, all text will be scaled based on the point setting selected. Defaults to a base of 10 points.
 
-"7UG-xf-faf.title" = "Jelölje ki a Markdown szintaktikai hibákat";
+"7UG-xf-faf.title" = "Markdown szintaktikai hibák kiemelése";
 # EN: Highlight Markdown syntax errors
 
 "7mf-mC-cc1.title" = "3";
 
-"7yZ-lB-6aI.title" = "Adja meg az URL-t szöveges megjegyzésként";
+"7yZ-lB-6aI.title" = "URL beszúrása szöveges megjegyzésként";
 # EN: Include URL as text annotation
 
-"8RH-UB-6WZ.title" = "Beágyazás sellő gondolattérképként:";
+"8RH-UB-6WZ.title" = "Beágyazás Mermaid-gondolattérképként:";
 # EN: Embed as Mermaid mind maps:
 
-"8af-LK-6C0.ibShadowedToolTip" = "Embed Bike (.bike) körvonalait Mermaid gondolattérképként. Ha le van tiltva, a benne foglalt kerékpárfájlok Markdown listákként jelennek meg (nincs dokumentum címe).";
+"8af-LK-6C0.ibShadowedToolTip" = "A Bike (.bike) vázlatok beágyazása Mermaid-gondolattérképként. Ha le van tiltva, a beillesztett Bike-fájlok Markdown-listaként jelennek meg (dokumentumcím nélkül).";
 # EN: Embed Bike (.bike) outlines as Mermaid mind maps. If disabled, included Bike files will be rendered as Markdown lists (no document title).
 
 "8eu-5U-k7Q.ibShadowedToolTip" = "Olvasási sebesség az olvasási idő kiszámításához (szó per perc)";
 # EN: Reading speed for reading time calculation (words per minute)
 
-"8jU-97-dbv.ibShadowedToolTip" = "Az itt kiválasztott stílus minden új ablakhoz betöltődik, kivéve, ha a metaadatokban dokumentum-specifikus stílus szerepel (pl. \"Marked Stílus: Grump\")";
+"8jU-97-dbv.ibShadowedToolTip" = "Az itt kiválasztott stílus minden új ablakhoz betöltődik, kivéve, ha a metaadatokban dokumentumspecifikus stílus szerepel (pl. \"Marked Style: Grump\")";
 # EN: The style selected here will be loaded for all new windows, unless a document-specific style is indicated in metadata (e.g. "Marked Style: Grump")
 
-"8t8-km-W9F.title" = "Pásztázási és nagyítási diagramok";
+"8t8-km-W9F.title" = "Diagramok pásztázása és nagyítása";
 # EN: Pan and zoom diagrams
 
 "8yt-gU-k63.ibShadowedToolTip" = "Lehetővé teszi, hogy a szavak automatikusan törjenek az elválasztással.";
 # EN: Allow words to break with hyphenation automatically.
 
-"981.title" = "Használja az alábbi mezőt azon szavak vagy kifejezések listájának létrehozásához – soronként egyet –, amelyeket el szeretne kerülni az írás során. Ezt leggyakrabban a túlhasznált kifejezések elkapására használják. Csak a teljes (kis- és nagybetűket nem érzékeny) egyezések lesznek kiemelve.";
+"981.title" = "Használja az alábbi mezőt azon szavak vagy kifejezések listájának létrehozásához – soronként egyet –, amelyeket el szeretne kerülni az írás során. Ezt leggyakrabban a túl gyakran használt kifejezések kiszűrésére használják. Csak a teljes (kis- és nagybetűkre nem érzékeny) egyezések lesznek kiemelve.";
 # EN: Use the field below to create a list of words or phrases—one per line—that you'd like to avoid in your writing. This is most commonly used to catch overused terms. Only complete (case insensitive) matches will be highlighted.
 
-"985.label" = "Elkerül";
+"985.label" = "Kerülendő";
 # EN: Avoid
 
 "990.title" = "Alapértelmezett kifejezések visszaállítása";
 # EN: Restore Default Phrases
 
-"9Cx-rV-3Ib.title" = "Görgessen a szerkesztéshez:";
+"9Cx-rV-3Ib.title" = "Görgetés a szerkesztéshez:";
 # EN: Scroll to edit:
 
 "9Yl-2p-W4T.title" = "Konvertálás MultiMarkdown metaadatokká";
 # EN: Convert to MultiMarkdown Metadata
 
-"9ny-nM-7Ku.ibShadowedToolTip" = "A ==text== megjelenítése <mark> címkeként. Megjeleníti a ~~áthúzást~~ és ~aláhúzást~ is.";
+"9ny-nM-7Ku.ibShadowedToolTip" = "A ==text== megjelenítése <mark> címkeként. A ~~áthúzott~~ és a ~aláhúzott~ szöveg is megjelenik.";
 # EN: Render ==text== as a <mark> tag. Also renders ~~strikethrough~~ and ~underline~.
 
 "9sl-AY-z4F.placeholderString" = "900";
@@ -2366,34 +2366,34 @@ Minden válaszát %@ nyelven írja.";
 "AEI-oa-8kh.ibShadowedToolTip" = "Adjon hozzá JSON-formátumú konfigurációs beállításokat";
 # EN: Add JSON-formatted configuration options
 
-"AWu-BS-7M8.ibShadowedToolTip" = "Használja a kiválasztott bejegyzés címét Markdown fejlécként.";
+"AWu-BS-7M8.ibShadowedToolTip" = "Használja a kiválasztott bejegyzés címét Markdown-címsorként.";
 # EN: Use the title of the selected post as a Markdown header.
 
 "Ae8-Hs-Xgr.ibShadowedToolTip" = "Ha le van tiltva, a ⌘E megnyitja az alapértelmezett szerkesztőt. Ha ez be van kapcsolva, a ⌘E meghívja a „Keresés kijelöléssel” parancsot, keresést indít, az ⌘⌥E pedig megnyitja a szerkesztőt.";
 # EN: If disabled, ⌘E will open the default Editor. If this is enabled, ⌘E will invoke "Find with Selection" and begin a search and ⌘⌥E will open the editor.
 
-"Afs-Wz-5DI.ibShadowedToolTip" = "Fedezze fel a Stlye galériát, ahol letöltheti vagy telepítheti a Custom Styles-t";
+"Afs-Wz-5DI.ibShadowedToolTip" = "Fedezze fel a Stílusgalériát, ahol Egyéni stílusokat tölthet le vagy telepíthet";
 # EN: Explore the Stlye Gallery, where you can download or install Custom Styles
 
-"AgC-KM-ZS1.title" = "Konvertálni [[Wiki linkek]]";
+"AgC-KM-ZS1.title" = "[[Wiki-hivatkozások]] konvertálása";
 # EN: Convert [[Wiki Links]]
 
-"Agf-Nf-uzQ.title" = "Nyomtasson háttérszíneket és képeket";
+"Agf-Nf-uzQ.title" = "Háttérszínek és képek nyomtatása";
 # EN: Print background colors and images
 
-"ApR-bQ-bzl.ibShadowedToolTip" = "Az itt kiválasztott stílus minden új ablakhoz betöltődik, kivéve, ha a metaadatokban dokumentum-specifikus stílus szerepel (pl. \"Marked Stílus: Grump\")";
+"ApR-bQ-bzl.ibShadowedToolTip" = "Az itt kiválasztott stílus minden új ablakhoz betöltődik, kivéve, ha a metaadatokban dokumentumspecifikus stílus szerepel (pl. \"Marked Style: Grump\")";
 # EN: The style selected here will be loaded for all new windows, unless a document-specific style is indicated in metadata (e.g. "Marked Style: Grump")
 
-"Ark-2L-TuI.title" = "(TöbbMarkdown)";
+"Ark-2L-TuI.title" = "(MultiMarkdown)";
 # EN: (MultiMarkdown)
 
-"B0V-OS-ffz.title" = "Megőrzi a sortöréseket a bekezdésekben";
+"B0V-OS-ffz.title" = "Sortörések megőrzése a bekezdésekben";
 # EN: Retain line breaks in paragraphs
 
-"BKc-0V-UHA.ibShadowedToolTip" = "Az itt hozzáadott CSS az összes témát tartalmazó normál stíluslap után fog megjelenni. Többek között a belső stílusok szerkesztése nélkül is felülírhatja a beállításokat. Vegye figyelembe, hogy a Processzorbeállítások Custom Szabályait is használhatja, hogy egyéni CSS-t alkalmazzon a szabályok egyezése alapján.";
+"BKc-0V-UHA.ibShadowedToolTip" = "Az itt hozzáadott CSS az összes témát tartalmazó normál stíluslap után fog megjelenni. Többek között a belső stílusok szerkesztése nélkül is felülírhatja a beállításokat. Vegye figyelembe, hogy a Feldolgozó beállításainak Egyéni szabályait is használhatja egyéni CSS alkalmazására a szabályok egyezése alapján.";
 # EN: CSS added here will be included after the normal stylesheet with all themes. Among other things, you can use it to override settings across the board without editing internal styles. Note that you can also use Custom Rules in Processor Settings to apply custom CSS based on rule matches.
 
-"BNz-Av-4gu.title" = "Fordított különbségi sorrend";
+"BNz-Av-4gu.title" = "Különbségek fordított sorrendje";
 # EN: Reverse diff order
 
 "BcD-Yq-kf9.title" = "További CSS";
@@ -2414,25 +2414,25 @@ Minden válaszát %@ nyelven írja.";
 "C0w-j3-n7E.ibShadowedToolTip" = "Hozzon létre egy új exportálási profilt. Az aktuális profil módosításai automatikusan mentésre kerülnek, amikor a beállítások megváltoznak.";
 # EN: Create a new Export Profile. Changes to the current profile are automatically saved when settings change.
 
-"C16-Vu-yVf.title" = "Profil exportálása";
+"C16-Vu-yVf.title" = "Exportálási profil";
 # EN: Export Profile
 
-"CHF-fL-i3f.title" = "Kövesse nyomon a CSS-módosításokat";
+"CHF-fL-i3f.title" = "CSS-módosítások nyomon követése";
 # EN: Track CSS changes
 
 "D2D-Cz-EdL.title" = "3. tétel";
 # EN: Item 3
 
-"DCs-BY-jED.ibExternalAccessibilityDescription" = "Összecsukható főcímek";
+"DCs-BY-jED.ibExternalAccessibilityDescription" = "Összecsukható címsorok";
 # EN: Collapsible Headlines
 
-"DCs-BY-jED.ibExternalAccessibilityHelp" = "Ha rákattint egy címsorelemre, a rész összecsukódik az elem és a következő címsor között.";
+"DCs-BY-jED.ibExternalAccessibilityHelp" = "Ha egy címsorelemre kattint, összecsukódik az elem és a következő címsor közötti szakasz.";
 # EN: Clicking a headline element collapses the section between it and the next headline.
 
-"DCs-BY-jED.ibShadowedToolTip" = "Ha rákattint egy címsorelemre, a rész összecsukódik az elem és a következő címsor között.";
+"DCs-BY-jED.ibShadowedToolTip" = "Ha egy címsorelemre kattint, összecsukódik az elem és a következő címsor közötti szakasz.";
 # EN: Clicking a headline element collapses the section between it and the next headline.
 
-"DN1-tH-Aj0.title" = "Wiki linkelés:";
+"DN1-tH-Aj0.title" = "Wiki-linkelés:";
 # EN: Wiki Linking:
 
 "Ds3-B9-viR.ibShadowedToolTip" = "Helyezze el a lábjegyzeteket annak az oldalnak az aljára, amelyen megjelennek, ne a dokumentum végére.";
@@ -2443,7 +2443,7 @@ Minden válaszát %@ nyelven írja.";
 "E4H-pN-SH5.title" = "Frissítés";
 # EN: Refresh
 
-"E5N-05-NLH.ibShadowedToolTip" = "A Custom Előfeldolgozó automatikus engedélyezése új ablakokhoz/lapokhoz";
+"E5N-05-NLH.ibShadowedToolTip" = "Az Egyéni előfeldolgozó automatikus engedélyezése új ablakokhoz/lapokhoz";
 # EN: Automatically enable Custom Preprocessor for new windows/tabs
 
 "E87-Bs-laZ.title" = "Scrivener:";
@@ -2456,19 +2456,19 @@ Minden válaszát %@ nyelven írja.";
 "Ed2-GZ-CNO.title" = "Használja az alábbi mezőt azon szavak listájának létrehozásához – soronként egyet –, amelyeket általánosan figyelmen kívül szeretne hagyni a „Szóismétlések megjelenítése” használatakor.";
 # EN: Use the field below to create a list of words—one per line—that you'd like universally ignore when using "Visualize Word Repetition."
 
-"EiQ-Gt-GvH.title" = "#A szöveg címke";
+"EiQ-Gt-GvH.title" = "A #szöveg címkének számít";
 # EN: #Text is tag
 
 "Ejq-px-WuN.ibShadowedToolTip" = "Alapértelmezés szerint a tárolt képek nem kerülnek gyorsítótárba, hogy megjelenjenek a változások. Ha statikus gazdagépet használ, ahol a képek soha nem változnak, a gyorsítótárazás engedélyezése felgyorsítja az oldal frissítését.";
 # EN: By default, hosted images are not cached to allow changes to show up. If using a static host where the images will never change, enabling caching will help speed up page refreshes.
 
-"Esj-1Y-RPS.title" = "Cserélje le a vízszintes szabályokat oldaltörésekkel";
+"Esj-1Y-RPS.title" = "Vízszintes vonalak cseréje oldaltörésekre";
 # EN: Replace horizontal rules with page breaks
 
-"Ey6-97-BZ4.ibShadowedIsNilPlaceholder" = "Válassza az Alkalmazás lehetőséget";
+"Ey6-97-BZ4.ibShadowedIsNilPlaceholder" = "Alkalmazás kiválasztása";
 # EN: Choose Application
 
-"FH9-Kd-LRS.ibExternalAccessibilityDescription" = "Mini térkép engedélyezése";
+"FH9-Kd-LRS.ibExternalAccessibilityDescription" = "Minitérkép engedélyezése";
 # EN: Enable mini map
 
 "FH9-Kd-LRS.ibExternalAccessibilityHelp" = "Készítsen egy vizuális térképet a dokumentumról, amely megjelenik a „0” lenyomásakor. Rövid késéseket okozhat nagyméretű dokumentumok előállítása során.";
@@ -2483,36 +2483,36 @@ Minden válaszát %@ nyelven írja.";
 "Ffw-Od-r8t.ibShadowedToolTip" = "Fejlécazonosítókat generál a h1-h6 címke tartalma alapján.";
 # EN: Generate header IDs based on contents of h1-h6 tag.
 
-"FiV-I8-zx2.ibShadowedIsNilPlaceholder" = "Válassza az Alkalmazás lehetőséget";
+"FiV-I8-zx2.ibShadowedIsNilPlaceholder" = "Alkalmazás kiválasztása";
 # EN: Choose Application
 
-"Fk3-QS-gxA.title" = "MathJax Konfig";
+"Fk3-QS-gxA.title" = "MathJax-konfiguráció";
 # EN: MathJax Config
 
-"FpN-Rk-Lmh.title" = "Válassza az Alkalmazást";
+"FpN-Rk-Lmh.title" = "Alkalmazás kiválasztása";
 # EN: Choose App
 
 "GD3-4P-38f.title" = "MathJax";
 
-"GIa-J7-BXT.title" = "Mindig csomagolja be a kódot";
+"GIa-J7-BXT.title" = "Kód mindig tördelve";
 # EN: Always wrap code
 
 "GxK-mf-f1J.title" = "Súgó > Nyissa meg a Hibakeresési naplót a tevékenységek megtekintéséhez";
 # EN: Help > Open Debug Log to view activity\n\n
 
-"H0h-si-KPK.title" = "felfedi a Finderben";
+"H0h-si-KPK.title" = "megjelenítés a Finderben";
 # EN: reveal in Finder
 
 "H5g-RT-nrc.ibShadowedToolTip" = "Alapértelmezés szerint a Marked a bármely más alkalmazásban használt legutóbbi keresési szöveget tölti be. Törölje a jelölést a szöveg figyelmen kívül hagyásához.";
 # EN: By default, Marked loads the last search text used in any other application. Uncheck this to ignore that text.
 
-"H7Y-VM-OwA.ibShadowedToolTip" = "Adjon hozzá egy képet a fejléchez. Ebbe a mélyedésbe dobjon egy képet a logó meghatározásához. Ezt fogja használni, ha a %logo megjelenik az alábbi formátum karakterláncokban.";
+"H7Y-VM-OwA.ibShadowedToolTip" = "Adjon hozzá egy képet a fejléchez. Ebbe a mezőbe húzzon egy képet a logó megadásához. Ezt fogja használni, ha a %logo megjelenik az alábbi formátum karakterláncokban.";
 # EN: Add an image to the header. Drop an image in this well to define the logo. This is what will be used if %logo appears in the format strings below.
 
-"HFr-db-GQM.ibExternalAccessibilityDescription" = "Parancskulcs szükséges";
+"HFr-db-GQM.ibExternalAccessibilityDescription" = "Command billentyű szükséges";
 # EN: Require Command Key
 
-"HFr-db-GQM.ibExternalAccessibilityHelp" = "A parancsbillentyű lenyomva tartását írja elő, amikor egy címsorra kattint az összecsukáshoz/kibontáshoz";
+"HFr-db-GQM.ibExternalAccessibilityHelp" = "A Command billentyű lenyomva tartását írja elő, amikor egy címsorra kattint az összecsukáshoz/kibontáshoz";
 # EN: Require that the command key be held when clicking a headline to collapse/expand
 
 "HFr-db-GQM.ibShadowedToolTip" = "Ha ez be van jelölve, a címsorok csak akkor fognak összecsukódni/kibontakozni, ha a Command billentyű lenyomva tartásával kattintanak rájuk.";
@@ -2524,10 +2524,10 @@ Minden válaszát %@ nyelven írja.";
 "HqO-s8-yX7.ibShadowedToolTip" = "Kattintson a parancsikon mezőre egy gyorsbillentyű rögzítéséhez a műveleti paletta megnyitásához";
 # EN: Click the shortcut field to record a hotkey for opening the actions palette
 
-"I30-g4-XjK.ibShadowedToolTip" = "A blokk idézőjeles szöveg figyelmen kívül hagyása a szószámban";
+"I30-g4-XjK.ibShadowedToolTip" = "A blokkidézetek szövegének figyelmen kívül hagyása a szószámban";
 # EN: Ignore block quoted text in word count
 
-"I4p-yl-edz.title" = "Előzetes viselkedés:";
+"I4p-yl-edz.title" = "Előnézet viselkedése:";
 # EN: Preview behavior:
 
 "I5o-BY-DxZ.ibShadowedToolTip" = "Jelenítse meg a metaadatokat, például a kulcsszavakat és kategóriákat táblázatban az előnézet tetején";
@@ -2536,22 +2536,22 @@ Minden válaszát %@ nyelven írja.";
 "IJn-41-e8h.title" = "alapértelmezett alkalmazásuk";
 # EN: their default application
 
-"IQ8-Fj-4UY.ibShadowedToolTip" = "A fájlbefoglalási szintaxissal hozzáadott iThoughts X, Freemind és MindManager térképek Mermaid diagramokként való beágyazása. Ha hamis, használja a Quick Look Preview-t, ha elérhető, ellenkező esetben a Markdown vázlatot.";
+"IQ8-Fj-4UY.ibShadowedToolTip" = "A fájlbefoglalási szintaxissal hozzáadott iThoughts X, Freemind és MindManager térképek Mermaid diagramokként való beágyazása. Ha nincs engedélyezve, a Quick Look előnézetet használja, ha elérhető, ellenkező esetben Markdown-vázlatot.";
 # EN: Embed iThoughts X, Freemind, and MindManager maps added with file inclusion syntax as Mermaid diagrams. If false, use Quick Look Preview when available, otherwise a Markdown outline.
 
-"ITh-gm-46F.title" = "Használjon véletlenszerű lábjegyzet-azonosítókat";
+"ITh-gm-46F.title" = "Véletlenszerű lábjegyzet-azonosítók használata";
 # EN: Use random footnote IDs
 
-"IVH-Jr-IkW.title" = "Használj strftime formátumot";
+"IVH-Jr-IkW.title" = "strftime formátum használata";
 # EN: Use strftime format
 
-"IZg-ti-hnv.title" = "H1s előtt";
+"IZg-ti-hnv.title" = "H1-ek előtt";
 # EN: Before H1s
 
-"IhI-cQ-v2U.title" = "Akadályozza meg az özvegyek megjelenését a címsorokban és a bekezdésekben";
+"IhI-cQ-v2U.title" = "Özvegysorok megakadályozása címsorokban és bekezdésekben";
 # EN: Prevent widows in headlines and paragraphs
 
-"JGR-Av-Wfn.ibShadowedToolTip" = "Ha egy Scrivener dokumentumot a Marked kifejezéssel nyit meg, akkor automatikusan nyissa meg a Scrivener kifejezéssel is.";
+"JGR-Av-Wfn.ibShadowedToolTip" = "Ha egy Scrivener-dokumentumot megnyit a Markedben, automatikusan nyissa meg a Scrivenerben is.";
 # EN: When a Scrivener document is opened in Marked, automatically open it in Scrivener as well.
 
 "JLp-l0-ioD.ibShadowedToolTip" = "Ha be van jelölve, a Scrivener dokumentumokban készült megjegyzések kiemelve jelennek meg az előnézetben. Törölje a jelölést a teljes elrejtéshez.";
@@ -2584,13 +2584,13 @@ Minden válaszát %@ nyelven írja.";
 "Kh0-Vf-5CX.title" = "az aktuális ablakot";
 # EN: the current window
 
-"KuU-LW-ujd.title" = "A lábjegyzetjelzőket szögletes zárójelekkel körbe kell venni";
+"KuU-LW-ujd.title" = "Lábjegyzetjelölők szögletes zárójelek közé tétele";
 # EN: Surround footnote markers with square brackets
 
-"KuV-0Q-4Pv.title" = "Stílus szó szerinti (kód) blokkok költészet";
+"KuV-0Q-4Pv.title" = "Szó szerinti (kód)blokkok formázása versként";
 # EN: Style verbatim (code) blocks as poetry
 
-"L0D-Jd-N9X.title" = "Válassza az Alkalmazást";
+"L0D-Jd-N9X.title" = "Alkalmazás kiválasztása";
 # EN: Choose App
 
 "LEm-ar-mkL.ibShadowedToolTip" = "Halványítsa el az ablakot, ha nincs fókuszban. Használja a csúszkát az átlátszóság beállításához.";
@@ -2604,7 +2604,7 @@ Minden válaszát %@ nyelven írja.";
 
 "LuR-pP-xeu.title" = "14";
 
-"M7o-ma-vSC.ibShadowedToolTip" = "A :név: szintaxis megjelenítése GitHub hangulatjelként";
+"M7o-ma-vSC.ibShadowedToolTip" = "A :name: szintaxis megjelenítése GitHub-emojiként";
 # EN: Render :name: syntax as GitHub emoji
 
 "MDL-6U-a9Z.title" = "Fejléc";
@@ -2613,7 +2613,7 @@ Minden válaszát %@ nyelven írja.";
 "MIS-0g-3Yg.ibShadowedToolTip" = "Határozza meg a megjelenítendő naplózás szintjét. Ha naplózást használ a támogatás benyújtásához, állítsa ezt az Összes értékre.";
 # EN: Define the level of logging to display. If using logging to submit for support, set this to All.
 
-"MK1-clr-ann.ibShadowedToolTip" = "Törölje a kiválasztott kommentárszerkesztőt, és jelenítse meg az alkalmazásválasztót a képek megjegyzésekor.";
+"MK1-clr-ann.ibShadowedToolTip" = "A kiválasztott megjegyzésszerkesztő törlése és az alkalmazásválasztó megjelenítése képek megjegyzésekor.";
 # EN: Clear the selected annotation editor and show the app picker when annotating images.
 
 "MK1-clr-img.ibShadowedToolTip" = "Törölje a kiválasztott képszerkesztőt, és jelenítse meg az alkalmazásválasztót a képek szerkesztésekor.";
@@ -2622,31 +2622,31 @@ Minden válaszát %@ nyelven írja.";
 "MK1-clr-txt.ibShadowedToolTip" = "Törölje a kiválasztott szövegszerkesztőt, és szerkesztés közben mutassa meg az alkalmazásválasztót.";
 # EN: Clear the selected text editor and show the app picker when editing.
 
-"MKC-t1-NID.ibShadowedToolTip" = "Válasszon egy Exportálási profilt a pressts betöltéséhez. Az aktuális profil az, ami a beállítások megváltozásakor frissül.";
+"MKC-t1-NID.ibShadowedToolTip" = "Válasszon exportálási profilt az előre beállított értékek betöltéséhez. Az aktuális profil frissül a beállítások megváltozásakor.";
 # EN: Select an Export Profile to load presests. The current Profile is what is updated when settings change.
 
 "MKc-Ft-Ctr.ibShadowedToolTip" = "A lábléc közepének formázása.";
 # EN: Formatting for the center of the footer.
 
-"MKc-Ft-LblC.title" = "Alsó központ";
+"MKc-Ft-LblC.title" = "Lent középen";
 # EN: Bottom Center
 
 "MKc-Hd-Ctr.ibShadowedToolTip" = "A fejléc közepének formázása.";
 # EN: Formatting for the center of the header.
 
-"MKc-Hd-LblC.title" = "Felső központ";
+"MKc-Hd-LblC.title" = "Fent középen";
 # EN: Top Center
 
 "MdN-sr-Pc8.ibShadowedToolTip" = "A wiki-hivatkozású fájlok alapértelmezett kiterjesztése. Ha ez be van állítva, kihagyhatja a kiterjesztést a [[wikilink]]-ből.";
 # EN: Default extension for wiki-linked files. If this is set, you can omit the extension from a [[wiki link]].
 
-"MeS-Nh-evV.title" = "Renderelés előtt távolítsa el";
+"MeS-Nh-evV.title" = "Eltávolítás renderelés előtt";
 # EN: Remove before rendering
 
 "Mf6-wk-Yq2.title" = "Alapértelmezett stílus:";
 # EN: Default style:
 
-"MhT-dx-CLj.title" = "Az új dokumentumokat mindig lektorálási módban nyissa meg";
+"MhT-dx-CLj.title" = "Új dokumentumok mindig lektorálási módban nyíljanak meg";
 # EN: Always open new documents in proofing mode
 
 "Mlj-LN-4UN.title" = "Helyette a karakterszám megjelenítése";
@@ -2677,7 +2677,7 @@ Minden válaszát %@ nyelven írja.";
 "Oi5-Z5-rJa.title" = "A CriticMarkup automatikus engedélyezése";
 # EN: Enable CriticMarkup automatically
 
-"Omh-HV-uOd.ibShadowedToolTip" = "Állítsa be az áttetsző háttérablak átlátszatlanságát";
+"Omh-HV-uOd.ibShadowedToolTip" = "Az áttetsző háttérablak áttetszőségének beállítása";
 # EN: Set the opacity of a translucent background window
 
 "OsX-xc-G6C.title" = "Akciópaletta megnyitása:";
@@ -2686,21 +2686,21 @@ Minden válaszát %@ nyelven írja.";
 "OuF-Ny-wbW.title" = "Hibák és figyelmeztetések";
 # EN: Errors and warnings
 
-"OxR-5f-L0P.title" = "Szintaxis kiemelés";
+"OxR-5f-L0P.title" = "Szintaxiskiemelés";
 # EN: Syntax highlighting
 
-"P68-Ab-P9o.ibShadowedToolTip" = "Tartalmazza és töltse be a KaTeX kifejezést a LaTeX/MathML egyenletek megjelenítéséhez. Gyorsabb, mint a MathJax, de kevesebb funkcióval.";
+"P68-Ab-P9o.ibShadowedToolTip" = "A KaTeX beépítése és betöltése a LaTeX/MathML-egyenletek megjelenítéséhez. Gyorsabb, mint a MathJax, de kevesebb funkcióval rendelkezik.";
 # EN: Include and load KaTeX for displaying LaTeX/MathML equations. Faster than MathJax but with fewer features.
 
-"PCa-hl-R5C.title" = "Számegyenletek be";
+"PCa-hl-R5C.title" = "Egyenletek számozása";
 # EN: Number equations on
 
-"PJB-9U-ID9.title" = "Figyelmen kívül hagyni";
+"PJB-9U-ID9.title" = "Figyelmen kívül hagyás";
 # EN: Ignore
 
 "PLZ-vq-5jG.placeholderString" = "itmz, mm, opml";
 
-"PO1-MV-JTk.title" = "processzor";
+"PO1-MV-JTk.title" = "feldolgozó";
 # EN: processor
 
 "PSf-q5-RfW.title" = "Beállítások importálása";
@@ -2718,10 +2718,10 @@ Minden válaszát %@ nyelven írja.";
 "Q60-Vq-7a6.title" = "Oldalszámozás eltolása:";
 # EN: Page numbering offset:
 
-"QbK-bc-clJ.title" = "Csak ezeknek a bővítményeknek az előnézete:";
+"QbK-bc-clJ.title" = "Csak e kiterjesztések előnézete:";
 # EN: Only preview these extensions:
 
-"Qc9-WE-2sr.ibShadowedToolTip" = "MathJax szerepeltetése a helyi csomagból (v3)";
+"Qc9-WE-2sr.ibShadowedToolTip" = "A MathJax beépítése a helyi csomagból (v3)";
 # EN: Include MathJax from local bundle (v3)
 
 "Qc9-WE-2sr.title" = "Helyi";
@@ -2730,10 +2730,10 @@ Minden válaszát %@ nyelven írja.";
 "Qi0-3X-zug.ibShadowedToolTip" = "Ha be van jelölve, a Scrivener dokumentumokban készült megjegyzések kiemelve jelennek meg az előnézetben. Törölje a jelölést a teljes elrejtéshez.";
 # EN: If checked, annotations made in Scrivener documents will show up highlighted in the preview. Uncheck to hide completely.
 
-"QmQ-of-AsC.ibShadowedToolTip" = "Ha H1-eket használ oldaltörésként, hagyja figyelmen kívül a dokumentum első első szintű címsorát.";
+"QmQ-of-AsC.ibShadowedToolTip" = "Ha H1-eket használ oldaltörésként, hagyja figyelmen kívül a dokumentum első H1 címsorát.";
 # EN: Ignore the first level-one headline in the document when using H1s as page breaks.
 
-"Qz7-4r-MXY.ibShadowedToolTip" = "A blokk idézőjeles szöveg figyelmen kívül hagyása a szószámban";
+"Qz7-4r-MXY.ibShadowedToolTip" = "Idézett blokkok kihagyása a szószámlálásból";
 # EN: Ignore block quoted text in word count
 
 "RGW-BJ-5Zj.title" = "Nyomdailag helyes idézőjelek és írásjelek létrehozása";
@@ -2741,18 +2741,18 @@ Minden válaszát %@ nyelven írja.";
 
 "RL3-oF-r0C.title" = "Leanpub/GitBook:";
 
-"RTI-D2-a9q.ibShadowedToolTip" = "Tartalmazza a MathJax kifejezést a tartalomelosztó hálózatról (v3) (intenret kapcsolat szükséges)";
+"RTI-D2-a9q.ibShadowedToolTip" = "A MathJax beépítése tartalomelosztó hálózatról (v3) (internetkapcsolat szükséges)";
 # EN: Include MathJax from Content Distribution Network (v3) (requires intenret connection)
 
 "RTI-D2-a9q.title" = "CDN";
 
-"RTW-vf-ycw.ibShadowedToolTip" = "Teljes lemezhozzáférés biztosítása a következőnek: Marked. Ez segíthet az egyéni processzorok futtatásában, és lehetővé teszi a Wiki hivatkozások működését és a képbetöltést engedélykérés nélkül. Ez a gomb utasításokat jelenít meg a Rendszerbeállítások->Adatvédelem és biztonság->Teljes lemezhozzáférés menüponthoz.";
+"RTW-vf-ycw.ibShadowedToolTip" = "Teljes lemezhozzáférés biztosítása a Marked számára. Ez segíthet az egyéni feldolgozók futtatásában, és lehetővé teszi a wikihivatkozások működését és a képek betöltését engedélykérés nélkül. Ez a gomb utasításokat jelenít meg a Rendszerbeállítások > Adatvédelem és biztonság > Teljes lemezhozzáférés menüponthoz.";
 # EN: Grant full disk access to Marked. This can help with running custom processors and allow functioning of Wiki Links and image loading without having to request permissions. This button will display instructions for accessing System Settings->Privacy & Security->Full Disk Access.
 
 "RVc-RV-blW.title" = "Képannotáció/jelölőszerkesztő:";
 # EN: Image annotation/markup editor:
 
-"RYg-nX-enl.title" = "Balra lent";
+"RYg-nX-enl.title" = "Bal alsó sarok";
 # EN: Bottom Left
 
 "RdT-wT-vMQ.ibShadowedToolTip" = "A lábléc jobb oldalának formázása.";
@@ -2767,7 +2767,7 @@ Minden válaszát %@ nyelven írja.";
 "Rgj-wK-JAZ.title" = "Fejléc alatt";
 # EN: Below Header
 
-"S9C-5F-fjM.ibShadowedToolTip" = "Ez a beállítás megakadályozza, hogy a következő szakasz címsorai megjelenjenek az oldal alján, anélkül, hogy tartalom következne be";
+"S9C-5F-fjM.ibShadowedToolTip" = "Ez a beállítás megakadályozza, hogy a következő szakasz címsorai az oldal alján jelenjenek meg anélkül, hogy tartalom követné őket";
 # EN: This option prevents headlines for the next section from appearing at the bottom of a page without succeeding content
 
 "S9S-ig-vSU.title" = "Az összes különbségjelző megjelenítése";
@@ -2776,19 +2776,19 @@ Minden válaszát %@ nyelven írja.";
 "S9e-pQ-ucC.title" = "Sötét mód";
 # EN: Dark Mode
 
-"SFF-15-E3P.ibShadowedToolTip" = "Válasszon ki egy alkalmazást, amely megnyílik, ha a helyi képre jobb gombbal kattint, és a „Kép szerkesztése” lehetőséget választja.";
+"SFF-15-E3P.ibShadowedToolTip" = "Válasszon ki egy alkalmazást, amely megnyílik, ha egy helyi képre jobb gombbal kattint, és a „Kép szerkesztése” lehetőséget választja.";
 # EN: Select an application to open when a local image is right clicked and "Edit image" is selected.
 
-"SGK-88-OvM.title" = "Gondolattérképek és körvonalak:";
+"SGK-88-OvM.title" = "Gondolattérképek és vázlatok:";
 # EN: Mind Maps and Outlines:
 
-"SMh-60-p6C.title" = "Adja meg a bejegyzés címét H1 címsorként";
+"SMh-60-p6C.title" = "A bejegyzés címének szerepeltetése H1 címsorként";
 # EN: Include post title as H1 Headline
 
-"SWA-N0-eSk.ibShadowedToolTip" = "Kezelje az Exportálási profil előbeállításait";
+"SWA-N0-eSk.ibShadowedToolTip" = "Az exportálási profil előbeállításainak kezelése";
 # EN: Manage Export Profile presets
 
-"Scr-Cm-Md1.ibShadowedToolTip" = "Ha nincs jelen metaadat-dokumentum, a Scrivener projekt fordítási beállításaiból írja elé a Címet és a Szerzőt.";
+"Scr-Cm-Md1.ibShadowedToolTip" = "Ha nincs jelen metaadat-dokumentum, a Scrivener projekt fordítási beállításaiból illessze elé a címet és a szerzőt.";
 # EN: When no metadata document is present, prepend Title and Author from the Scrivener project's compile settings.
 
 "Scr-Cm-Md2.title" = "Ha hiányzik, adja hozzá a fordítási metaadatokat (cím, szerző).";
@@ -2797,52 +2797,52 @@ Minden válaszát %@ nyelven írja.";
 "Sdx-KR-dGL.ibShadowedToolTip" = "A szószám (és a statisztika gomb) megjelenítése az előnézeti ablak alsó sávjában.";
 # EN: Show word count (and statistics button) in the bottom bar of the preview window.
 
-"SiX-cw-FAe.title" = "RTL-szöveg észlelése és stílusa";
+"SiX-cw-FAe.title" = "Jobbról balra írt szöveg felismerése és formázása";
 # EN: Detect and style RTL text
 
 "Sre-H2-Wzk.title" = "3. tétel";
 # EN: Item 3
 
-"T9h-aY-5E3.title" = "Outline engedélyezése a bővítményekhez:";
+"T9h-aY-5E3.title" = "Vázlat engedélyezése e kiterjesztésekhez:";
 # EN: Enable Outline for extensions:
 
-"TNs-O2-x5B.title" = "Engedélyezze a hivatkozások felbukkanását";
+"TNs-O2-x5B.title" = "Hivatkozás-előugró ablakok engedélyezése";
 # EN: Enable link popovers
 
-"TPp-Ke-U9k.title" = "Használja az APA stílust";
+"TPp-Ke-U9k.title" = "Használja az APA-stílust";
 # EN: Use APA Style
 
-"TcW-Xs-Ysi.ibExternalAccessibilityDescription" = "Görgessen a szerkesztéshez";
+"TcW-Xs-Ysi.ibExternalAccessibilityDescription" = "Görgetés a szerkesztéshez";
 # EN: Scroll to edit
 
-"TcW-Xs-Ysi.ibExternalAccessibilityHelp" = "Az előnézet frissítésekor a Marked meg tudja határozni, hol változott a dokumentum, és automatikusan rágörget. A rádiógombok segítségével válassza ki, hogy az első vagy az utolsó szerkesztést célozza-e meg.";
+"TcW-Xs-Ysi.ibExternalAccessibilityHelp" = "Az előnézet frissítésekor a Marked felismeri, hol változott a dokumentum, és automatikusan odagörget. A választógombokkal válassza ki, hogy az első vagy az utolsó szerkesztés legyen a cél.";
 # EN: When updating the preview, Marked can determine where the document changed and automatically scroll to it. Use the radio buttons to choose whether the first or last edit is targeted.
 
-"TcW-Xs-Ysi.ibShadowedToolTip" = "Az előnézet frissítésekor a Marked meg tudja határozni, hol változott a dokumentum, és automatikusan rágörget. A rádiógombok segítségével válassza ki, hogy az első vagy az utolsó szerkesztést célozza-e meg.";
+"TcW-Xs-Ysi.ibShadowedToolTip" = "Az előnézet frissítésekor a Marked felismeri, hol változott a dokumentum, és automatikusan odagörget. A választógombokkal válassza ki, hogy az első vagy az utolsó szerkesztés legyen a cél.";
 # EN: When updating the preview, Marked can determine where the document changed and automatically scroll to it. Use the radio buttons to choose whether the first or last edit is targeted.
 
 "Tmj-K9-Wme.ibShadowedToolTip" = "Tegyen lábjegyzeteket (ha vannak) a saját oldalukra a nyomtatott dokumentum végére.";
 # EN: Put footnotes (if any) on their own page at the end of the printed document.
 
-"Tqt-fq-FsL.title" = "Adja meg a dokumentumok címét címsorként";
+"Tqt-fq-FsL.title" = "Dokumentumcímek szerepeltetése címsorként";
 # EN: Include document titles as headlines
 
-"U3r-q6-mHL.title" = "Minimális előfordulások az ismétlés megfontolásához:";
+"U3r-q6-mHL.title" = "Ismétlésnek számító előfordulások minimális száma:";
 # EN: Minimum occurrences to consider a repeat:
 
 "U7q-wI-xVS.title" = "Olvashatósági statisztikák elemzése";
 # EN: Analyze readability statistics
 
-"U8g-ad-L13.title" = "Válassza a Logo lehetőséget";
+"U8g-ad-L13.title" = "Logó kiválasztása";
 # EN: Select Logo
 
-"UFU-6X-tIJ.title" = "Az új dokumentumok egyéni használata:";
+"UFU-6X-tIJ.title" = "Az új dokumentumoknál használt egyéni:";
 # EN: New documents use custom:
 
 "UKR-2T-kb6.ibShadowedToolTip" = "Alapértelmezés szerint a Marked fehér háttérrel nyomtat/exportál. Ha egyéni témákból szeretne háttérszíneket és képeket használni, engedélyezze ezt a lehetőséget.";
 # EN: By default Marked will print/export with a white background. If you want to include background colors and images from custom themes, enable this option.
 
-"UN9-2r-shh.title" = "Az alapértelmezett szerkesztő megnyitásához használja a ⌥⌘E gombot.";
+"UN9-2r-shh.title" = "Az alapértelmezett szerkesztő megnyitásához használja a ⌥⌘E billentyűkombinációt.";
 # EN: Use ⌥⌘E to open default editor.
 
 "URP-XW-mRF.title" = "Kész";
@@ -2854,7 +2854,7 @@ Minden válaszát %@ nyelven írja.";
 "Ucy-tz-SJn.title" = "Stílusok:";
 # EN: Styles:
 
-"UnC-df-7Tf.title" = "A megnyitott dokumentumokat be kell zárni, majd újra meg kell nyitni, hogy az alkalmazásmódosítások hatályba lépjenek";
+"UnC-df-7Tf.title" = "A megnyitott dokumentumokat be kell zárni, majd újra meg kell nyitni, hogy az alkalmazás módosításai életbe lépjenek";
 # EN: Open documents must be closed and reopened for App changes to take effect
 
 "VXI-JI-yLT.title" = "200";
@@ -2862,7 +2862,7 @@ Minden válaszát %@ nyelven írja.";
 "Vgw-RR-opt.title" = "Elérhető változók:";
 # EN: Variables available:
 
-"Vpb-AA-dA9.title" = "Világos";
+"Vpb-AA-dA9.title" = "Törlés";
 # EN: Clear
 
 "Vvh-pv-YEe.title" = "Leanpub támogatás engedélyezése";
@@ -2871,16 +2871,16 @@ Minden válaszát %@ nyelven írja.";
 "Vxy-KJ-QGj.title" = "Csak a nyelv megadása esetén";
 # EN: Only if language specified
 
-"W8i-Kd-FGD.title" = "Szinkronizálja az előnézetet és a forrás görgetését";
+"W8i-Kd-FGD.title" = "Az előnézet görgetésének szinkronizálása a forráséval";
 # EN: Sync preview and source scroll
 
-"WMu-Ng-C1G.ibShadowedToolTip" = "Tartsa tiszteletben a bekezdésszöveg sortöréseit, és az előző sorral való összefűzés helyett kemény törésekre cserélje.";
+"WMu-Ng-C1G.ibShadowedToolTip" = "A bekezdésszöveg sortöréseinek megtartása kemény törésként, az előző sorral való összefűzés helyett.";
 # EN: Respect line breaks in paragraph text, replacing with hard breaks instead of concatenating with the previous line.
 
-"WOj-Fg-hnd.ibShadowedToolTip" = "Az OmniOutliner (.ooutline) fájlokat Mermaid diagramokként ágyazhatja be. Ha le van tiltva, akkor az include szintaxishoz tartozó OmniOutlineir fájlok Markdown listák/ellenőrző listák formájában jelennek meg.";
+"WOj-Fg-hnd.ibShadowedToolTip" = "Az OmniOutliner (.ooutline) fájlok beágyazhatók Mermaid-diagramokként. Ha le van tiltva, az include szintaxissal beágyazott OmniOutliner fájlok Markdown-listákként/jelölőnégyzet-listákként jelennek meg.";
 # EN: Embed OmniOutliner (.ooutline) files as Mermaid diagrams. If disabled, OmniOutlineir files included with include syntax will be rendered as Markdown lists/checklists.
 
-"Wcb-ed-SyD.title" = "A ~szöveg~ megjelenítése aláhúzásként";
+"Wcb-ed-SyD.title" = "A ~szöveg~ megjelenítése aláhúzásjelként";
 # EN: Render ~text~ as underscore
 
 "Wif-YO-AUc.title" = "A címsorok összecsukják a szakaszokat";
@@ -2889,37 +2889,37 @@ Minden válaszát %@ nyelven írja.";
 "Wkh-0o-sjb.title" = "Nyomtatás/PDF:";
 # EN: Print/PDF:
 
-"WpI-FN-1um.title" = "Renderer GitHub :emoji:";
+"WpI-FN-1um.title" = "GitHub-hangulatjelek megjelenítése";
 # EN: Render GitHub :emoji:
 
-"WtW-MJ-k53.ibShadowedToolTip" = "Válasszon ki egy alkalmazást, amely megnyílik, ha a helyi képre jobb gombbal kattint, és a „Kép szerkesztése” lehetőséget választja.";
+"WtW-MJ-k53.ibShadowedToolTip" = "Válasszon ki egy alkalmazást, amely megnyílik, ha egy helyi képre jobb gombbal kattint, és a „Kép szerkesztése” lehetőséget választja.";
 # EN: Select an application to open when a local image is right clicked and "Edit image" is selected.
 
 "X4i-G8-Z34.ibShadowedToolTip" = "Ha nincs bejelölve, az első oldal nem nyomtat fejlécet.";
 # EN: If unchecked, the first page will not print a header.
 
-"X9J-Tv-1N2.title" = "A lábléc felett";
+"X9J-Tv-1N2.title" = "Lábléc fölött";
 # EN: Above Footer
 
-"XeI-Ez-OJE.ibShadowedToolTip" = "Az olvashatósági elemzés letiltása (Gunning Fog index, olvasási idő stb.). Ha a dokumentumok elég nagyok ahhoz, hogy terheléskor meghosszabbodjanak a \"forgó kerekek\", valószínűleg ez az oka.";
+"XeI-Ez-OJE.ibShadowedToolTip" = "Az olvashatósági elemzés letiltása (Gunning Fog index, olvasási idő stb.). Ha a dokumentumok elég nagyok ahhoz, hogy betöltéskor hosszan pörögjön a várakozást jelző kurzor, valószínűleg ez az oka.";
 # EN: Disable readability analysis (Gunning Fog index, reading time, etc.). If your documents are large enough to cause extended "spinning wheels" on load, this is likely the cause.
 
-"XzC-mD-IIK.ibShadowedToolTip" = "Oldalszámozásnál alkalmazott eltolás: 0 az első oldal számozása \"1\". 1, hogy az oldalszámozást 2-vel kezdje, -1, hogy a második oldal 1 legyen.";
+"XzC-mD-IIK.ibShadowedToolTip" = "Az oldalszámozásra alkalmazott eltolás: 0 esetén az első oldal száma „1”, 1 esetén a számozás 2-vel kezdődik, -1 esetén a második oldal lesz az 1.";
 # EN: Offset applied to page numbering: 0 to number the first page "1". 1 to start page numbering at 2, -1 to make the second page page 1.
 
-"Xzn-6O-vFG.ibShadowedToolTip" = "OPML fájl beágyazása sellődiagramként. Ha le van tiltva, az include szintaxishoz tartozó OPML fájlok Markdown listákként jelennek meg.";
+"Xzn-6O-vFG.ibShadowedToolTip" = "OPML-fájlok beágyazása Mermaid-diagramként. Ha le van tiltva, az include szintaxissal beágyazott OPML-fájlok Markdown-listákként jelennek meg.";
 # EN: Embed OPML files as Mermaid diagrams. If disabled, OPML files included with include syntax will be rendered as Markdown lists.
 
-"Y6m-B7-bA2.title" = "Custom Szabályok";
+"Y6m-B7-bA2.title" = "Egyéni szabályok";
 # EN: Custom Rules
 
-"YKB-Zl-d5d.ibShadowedToolTip" = "Válasszon egy szövegszerkesztőt az aktuális dokumentum fogadásához, amikor ⌘⌥E beírja.";
+"YKB-Zl-d5d.ibShadowedToolTip" = "Válasszon ki egy szövegszerkesztőt az aktuális dokumentum fogadásához, amikor megnyomja a ⌘⌥E billentyűkombinációt.";
 # EN: Select a text editor to receive the current document when you type ⌘⌥E.
 
 "YQ3-UW-R5s.ibShadowedToolTip" = "Értelmezze a SUMMARY.md nevű fájlokat indexfájlként a GitBook dokumentációhoz.";
 # EN: Interpret files named SUMMARY.md as index files for GitBook documentation.
 
-"YWC-gr-yeu.ibShadowedToolTip" = "Ha be van jelölve, a témák elő->kód blokkokba burkolózhatnak. Ha egy téma nem biztosít burkolást, a túlcsorduló kódblokkok kinyúlnak a képernyőről. Ha nincs bejelölve, a vízszintes túlcsordulás mindig gördül.";
+"YWC-gr-yeu.ibShadowedToolTip" = "Ha be van jelölve, a témák tördelhetik a szöveget a pre>code blokkokban. Ha egy téma nem biztosít tördelést, a túlnyúló kódblokkok kilógnak a képernyőről. Ha nincs bejelölve, a vízszintesen túlnyúló tartalom mindig görgethető.";
 # EN: If checked, themes are allowed to cause wrapping within pre>code blocks. If a theme doesn't provide wrapping, overflowing code blocks will extend off the screen. If unchecked, horizontal overflow will always scroll.
 
 "YXS-n3-wSV.title" = "Renderelés:";
@@ -2928,7 +2928,7 @@ Minden válaszát %@ nyelven írja.";
 "Ymy-c6-Yb7.title" = "OPML fájlokat";
 # EN: OPML files
 
-"Yrs-be-jLg.title" = "Képek beágyazása másoláskor HTML";
+"Yrs-be-jLg.title" = "Képek beágyazása HTML másolásakor";
 # EN: Embed images when copying HTML
 
 "Z6J-1d-jGy.title" = "Parancsikonok:";
@@ -2943,27 +2943,27 @@ Minden válaszát %@ nyelven írja.";
 "a2v-00-Rwj.ibShadowedToolTip" = "Dátumformátum strftime formázással.";
 # EN: Date format using strftime formatting.
 
-"aEa-mI-GYx.ibShadowedToolTip" = "Pásztázás (húzás) és nagyítás (⌘ görgetés) hozzáadása";
+"aEa-mI-GYx.ibShadowedToolTip" = "Mozgatás (húzással) és nagyítás (⌘+görgetés) engedélyezése";
 # EN: Add panning (drag) and zooming (⌘-scroll)
 
-"aMd-UD-exr.ibShadowedToolTip" = "Ha engedélyezve van, a HTML vágólapra másolása megkeresi a helyi képeket, és a Base64 kódolja azokat, hogy adat URL-ként szerepeljen a forráskódban";
+"aMd-UD-exr.ibShadowedToolTip" = "Ha engedélyezve van, a HTML vágólapra másolása megkeresi a helyi képeket, és Base64-kódolással adat-URL-ként ágyazza be őket a forráskódba";
 # EN: When enabled, copying HTML to the clipboard will scan for local images and Base64 encode them to include as data urls in the source code
 
 "aQJ-xH-0Q0.title" = "A legutóbbi szerkesztési jelző megjelenítése";
 # EN: Show most recent edit marker
 
-"aUB-nd-9T9.ibShadowedToolTip" = "Alapértelmezés szerint a Markdown a HTML címkéken belül általában figyelmen kívül marad. Ez az opció arra kényszeríti a Marked-t, hogy folytassa a feldolgozást a blokkelemeken belül. Vegye figyelembe, hogy bizonyos jelölések problémákat okozhatnak.";
+"aUB-nd-9T9.ibShadowedToolTip" = "Alapértelmezés szerint a HTML-címkéken belüli Markdownt a rendszer általában figyelmen kívül hagyja. Ez a beállítás arra kényszeríti a Markedot, hogy a feldolgozást a blokkszintű elemekben is folytassa. Vegye figyelembe, hogy bizonyos jelölések problémákat okozhatnak.";
 # EN: By default, Markdown inside of HTML tags is usually ignored. This option forces Marked to continue processing within block elements. Note that some markup may cause issues.
 
-"agx-YP-Lfh.title" = "Match System Setting";
+"agx-YP-Lfh.title" = "Rendszerbeállításhoz igazodás";
 
-"azh-dp-9Z9.ibExternalAccessibilityDescription" = "Fordított különbségi sorrend";
+"azh-dp-9Z9.ibExternalAccessibilityDescription" = "Eltérések fordított sorrendje";
 # EN: Reverse diff order
 
-"azh-dp-9Z9.ibExternalAccessibilityHelp" = "A különbségek sorrendje fordított sorrendben, a dokumentum utolsó különbsége a legfrissebb. Befolyásolja a navigációs sorrendet.";
+"azh-dp-9Z9.ibExternalAccessibilityHelp" = "Az eltérések fordított sorrendben jelennek meg, a dokumentum utolsó eltérése számít a legfrissebbnek. Befolyásolja a navigációs sorrendet.";
 # EN: Order diffs in reverse, with the last diff in the document assumed to be most recent. Affects navigation order.
 
-"azh-dp-9Z9.ibShadowedToolTip" = "A különbségek sorrendje fordított sorrendben, a dokumentum utolsó különbsége a legfrissebb. Befolyásolja a navigációs sorrendet.";
+"azh-dp-9Z9.ibShadowedToolTip" = "Az eltérések fordított sorrendben jelennek meg, a dokumentum utolsó eltérése számít a legfrissebbnek. Befolyásolja a navigációs sorrendet.";
 # EN: Order diffs in reverse, with the last diff in the document assumed to be most recent. Affects navigation order.
 
 "b4z-LX-6L3.title" = "Hookmark:";
@@ -2982,7 +2982,7 @@ Minden válaszát %@ nyelven írja.";
 "bVP-wP-y5z.title" = "A tartalomjegyzék követi a görgetés pozícióját";
 # EN: Table of Contents tracks scroll position
 
-"cEO-06-mT0.ibShadowedToolTip" = "Kattintson a parancsikonmezőre egy gyorsbillentyű rögzítéséhez a legelső (utolsó aktív) Marked előnézeti ablak előtérbe emeléséhez anélkül, hogy elhagyná az aktuális alkalmazást";
+"cEO-06-mT0.ibShadowedToolTip" = "Kattintson a billentyűparancs mezőjére a legelöl lévő (utoljára aktív) Marked-előnézeti ablak előtérbe hozásához használt gyorsbillentyű rögzítéséhez anélkül, hogy elhagyná az aktuális alkalmazást";
 # EN: Click the shortcut field to record a hotkey for raising the frontmost (last active) Marked preview window to the foreground without leaving the current application
 
 "cHT-ml-WaG.ibShadowedToolTip" = "A tartalomjegyzék kiemeli az aktuális részt.";
@@ -3002,21 +3002,21 @@ Minden válaszát %@ nyelven írja.";
 "dCL-aL-acF.ibShadowedToolTip" = "Nyomtasson egy vízszintes vonalat a fejléc alá.";
 # EN: Print a horizontal line below the header.
 
-"dCX-j9-zi7.title" = "Megjelenítés mint CriticMarkup";
+"dCX-j9-zi7.title" = "Megjelenítés CriticMarkupként";
 # EN: Render as CriticMarkup
 
-"dSO-yT-31X.title" = "Custom betűméret az exportáláshoz/nyomtatáshoz";
+"dSO-yT-31X.title" = "Egyéni betűméret exportáláshoz/nyomtatáshoz";
 # EN: Custom font size for export/print
 
-"dZZ-wP-dmM.title" = "Használja a rendszerszintű Kereső pasztalapot";
+"dZZ-wP-dmM.title" = "Rendszerszintű keresési vágólap használata";
 # EN: Use system-wide Find pasteboard
 
-"dfR-ic-D1A.title" = "Szinkronizálja a gyorsolvasást görgetési pozícióval";
+"dfR-ic-D1A.title" = "A gyorsolvasás szinkronizálása a görgetési pozícióval";
 # EN: Sync Speed Reading with scroll position
 
 "docc-pref-label-cell.title" = "DocC:";
 
-"docc-resolve-cb.ibShadowedToolTip" = "A .docc dokumentációkatalógusban oldja fel a ![](ImageName) fájlt a katalógus Erőforrások mappájában lévő képekre (beleértve a ~dark és @2x változatokat is).";
+"docc-resolve-cb.ibShadowedToolTip" = "A .docc dokumentációkatalógusban oldja fel a ![](ImageName) hivatkozást a katalógus Resources mappájában lévő képekre (beleértve a ~dark és @2x változatokat is).";
 # EN: Inside a .docc documentation catalog, resolve ![](ImageName) to images in the catalog Resources folder (including ~dark and @2x variants).
 
 "docc-resolve-cell.title" = "DocC képhivatkozások feloldása";
@@ -3028,18 +3028,18 @@ Minden válaszát %@ nyelven írja.";
 "dxe-xB-aG6.title" = "YAML és a Pandoc metaadatai:";
 # EN: YAML and Pandoc Metadata:
 
-"e0R-rb-ZL3.ibShadowedToolTip" = "A Custom Processzor automatikus engedélyezése új ablakokhoz/lapokhoz";
+"e0R-rb-ZL3.ibShadowedToolTip" = "Az egyéni feldolgozó automatikus engedélyezése új ablakokhoz/lapokhoz";
 # EN: Automatically enable Custom Processor for new windows/tabs
 
 "e8N-xm-3WU.title" = "11";
 
-"eIP-HK-bSZ.title" = "Törölje a többMarkdown metaadatfejlécet";
+"eIP-HK-bSZ.title" = "MultiMarkdown-metaadatfejlécek eltávolítása";
 # EN: Strip MultiMarkdown Metadata headers
 
-"eLh-lb-5Lp.title" = "Engedélyezze a témáknak, hogy szöveget kódblokkokba burkoljanak";
+"eLh-lb-5Lp.title" = "Engedélyezze a témáknak a kódblokkok szövegének tördelését";
 # EN: Allow themes to wrap text inside code blocks
 
-"eMJ-jD-zMf.title" = "kérdezd meg minden alkalommal";
+"eMJ-jD-zMf.title" = "Minden alkalommal kérdezzen rá";
 # EN: ask me each time
 
 "eOT-Vx-WiJ.ibShadowedToolTip" = "Nyomtatáskor eltávolítja a formázást (aláhúzás és színes) a hivatkozásokról.";
@@ -3056,7 +3056,7 @@ Minden válaszát %@ nyelven írja.";
 "erp-3U-Dg4.title" = "Szószám megjelenítése";
 # EN: Show word count
 
-"ewh-zn-Iix.ibShadowedToolTip" = "A hook:// hivatkozásokat a Hookmark.app alkalmazásban hivatkozott fájl elérési útjaként értelmezze. Csak a fájlhivatkozásokon működik, a többi típus figyelmen kívül hagyva.";
+"ewh-zn-Iix.ibShadowedToolTip" = "A hook:// hivatkozásokat a Hookmark.app alkalmazásban hivatkozott fájl elérési útjaként értelmezze. Csak fájlhivatkozásokon működik, a többi típust figyelmen kívül hagyja.";
 # EN: Interpret hook:// links as paths to the file they refer to in Hookmark.app. Only functions on file links, other types ignored.
 
 "f4d-fF-jqH.ibShadowedToolTip" = "A PDF kinyomtatása vagy exportálása során a link URL-címe a hivatkozott szöveg után jelenik meg.";
@@ -3065,7 +3065,7 @@ Minden válaszát %@ nyelven írja.";
 "fBQ-Bn-JSp.ibShadowedToolTip" = "A Book.txt nevű fájlokat indexfájlként értelmezi, és speciális Leanpub szintaxist kezel.";
 # EN: Interpret files named Book.txt as index files and handle special Leanpub syntax.
 
-"fJZ-eg-9pc.title" = "A szöveges fájlokra mutató hivatkozásoknak a következő helyen kell megnyílniuk:";
+"fJZ-eg-9pc.title" = "Szövegfájlokra mutató hivatkozások megnyitása itt:";
 # EN: Links to text files should open in:
 
 "fMi-KN-YJF.ibShadowedToolTip" = "Ha nincs bejelölve, az első oldal nem nyomtat láblécet.";
@@ -3074,7 +3074,7 @@ Minden válaszát %@ nyelven írja.";
 "fPz-q9-hqF.title" = "2. tétel";
 # EN: Item 2
 
-"fWL-nw-WbV.ibShadowedToolTip" = "Határozza meg a Marked viselkedését, amikor az előnézeti ablakban kattintott hivatkozás helyi szövegfájlhoz vezet.";
+"fWL-nw-WbV.ibShadowedToolTip" = "Határozza meg a Marked viselkedését, amikor az előnézeti ablakban egy hivatkozásra kattintva helyi szövegfájl nyílik meg.";
 # EN: Determine Marked's behavior when a link clicked in a preview window leads to a local text file.
 
 "faH-CX-nOt.ibShadowedToolTip" = "Állítsa vissza az alapértelmezett dátum/idő formátumot.";
@@ -3086,16 +3086,16 @@ Minden válaszát %@ nyelven írja.";
 "fl8-n5-SyT.title" = "Mappák:";
 # EN: Folders:
 
-"fya-Q4-cDZ.ibShadowedToolTip" = "Határozza meg, hogyan kell kezelni a YAML frontügyet. Az Ignore funkció a helyén hagyja a processzor számára, vagy átalakítja MMD metaadatokká, vagy teljesen eltávolítja.";
+"fya-Q4-cDZ.ibShadowedToolTip" = "Határozza meg a YAML-előtag (frontmatter) kezelését. A „Figyelmen kívül hagyás” a helyén hagyja a feldolgozónak; átalakítható MMD-metaadatokká, vagy teljesen eltávolítható.";
 # EN: Determine how to handle YAML frontmatter. Ignore will leave it in place for the processor to handle, or you an convert it to MMD metadata or remove it entirely.
 
-"gMl-tR-Hdh.title" = "Hozzon létre azonosítókat a címsorokon";
+"gMl-tR-Hdh.title" = "Azonosítók létrehozása a címsorokhoz";
 # EN: Generate IDs on headlines
 
-"ga6-Ze-7r4.ibShadowedToolTip" = "Törésmentes szóközt kényszerít a címsorok és bekezdések utolsó két szava közé, hogy megakadályozza, hogy egyetlen szó új sorba kerüljön.";
+"ga6-Ze-7r4.ibShadowedToolTip" = "Nem törhető szóközt kényszerít a címsorok és bekezdések utolsó két szava közé, hogy megakadályozza, hogy egyetlen szó új sorba kerüljön.";
 # EN: Forces a non-breaking space between the last two words of headlines and paragraphs to prevent single words from wrapping to a new line.
 
-"gq4-eK-xLl.ibShadowedToolTip" = "Válassza ki az alapértelmezett processzort a Markdown rendereléséhez. Ez a beállítás felülbírálásra kerül, ha egy fájlhoz van egyező Custom szabály.";
+"gq4-eK-xLl.ibShadowedToolTip" = "Válassza ki az alapértelmezett feldolgozót a Markdown megjelenítéséhez. Ez a beállítás felülíródik, ha egy fájlhoz van egyező egyéni szabály.";
 # EN: Select the default processor to use for rendering Markdown. This setting is overridden if there's a matching Custom Rule for a file.
 
 "h1N-69-8ia.title" = "Használja az első H1-et tartalék címként";
@@ -3103,13 +3103,13 @@ Minden válaszát %@ nyelven írja.";
 
 "hZR-Bj-3ZW.placeholderString" = "md, mmd, html";
 
-"heh-wu-x9x.ibExternalAccessibilityDescription" = "Mini térkép engedélyezése";
+"heh-wu-x9x.ibExternalAccessibilityDescription" = "Minitérkép engedélyezése";
 # EN: Enable mini map
 
-"heh-wu-x9x.ibExternalAccessibilityHelp" = "Készítsen egy vizuális térképet a dokumentumról, amely megjelenik a „0” lenyomásakor. Rövid késéseket okozhat nagyméretű dokumentumok előállítása során.";
+"heh-wu-x9x.ibExternalAccessibilityHelp" = "A dokumentum vizuális térképének létrehozása, amely a „0” billentyű lenyomásakor jelenik meg. Nagy dokumentumok megjelenítésekor rövid késést okozhat.";
 # EN: Generate a visual map of the document which shows up when "0" is pressed. May cause short delays when rendering large documents.
 
-"heh-wu-x9x.ibShadowedToolTip" = "Szinkronizálja a forráskód nézet görgetési pozícióját az Előnézet görgetéssel";
+"heh-wu-x9x.ibShadowedToolTip" = "A forrásnézet görgetési pozíciójának szinkronizálása az előnézettel";
 # EN: Sync the source code view scroll position with the Preview scroll
 
 "hh4-dx-rF5.title" = "Lábjegyzetek az oldal alján";
@@ -3117,13 +3117,13 @@ Minden válaszát %@ nyelven írja.";
 
 "huc-20-R8u.title" = "HTML:";
 
-"i0L-3g-y5o.title" = "Markdown feldolgozása a HTML kifejezésen belül";
+"i0L-3g-y5o.title" = "Markdown feldolgozása HTML-en belül";
 # EN: Process Markdown inside of HTML
 
 "iCM-VI-bND.title" = "Teljes lemezhozzáférés:";
 # EN: Full Disk Access:
 
-"iDT-BO-bY1.ibShadowedToolTip" = "Elemezze az oldalak és a beágyazott oldalak címét hierarchikus Markdown fejlécek létrehozásához.";
+"iDT-BO-bY1.ibShadowedToolTip" = "Elemezze az oldalak és a beágyazott oldalak címét hierarchikus Markdown-címsorok létrehozásához.";
 # EN: Parse the title of pages and nested pages to create hierarchical Markdown headers.
 
 "iX2-FA-n0U.ibShadowedToolTip" = "Az új dokumentumokat mindig új ablakban nyissa meg";
@@ -3134,13 +3134,13 @@ Minden válaszát %@ nyelven írja.";
 
 "iaV-oc-Xdw.title" = "9pt";
 
-"img-variant-resolve-cb.ibShadowedToolTip" = "Fájlkiterjesztéssel rendelkező helyi képek esetén észleli a ~sötét és @2x kísérőfájlokat, és érzékeny képjelölést bocsát ki. A DocC csomagokon kívül működik.";
+"img-variant-resolve-cb.ibShadowedToolTip" = "Fájlkiterjesztéssel rendelkező helyi képek esetén észleli a ~dark és @2x kísérőfájlokat, és reszponzív képjelölést hoz létre. A DocC-csomagokon kívül működik.";
 # EN: For local images with a file extension, detect ~dark and @2x companion files and emit responsive picture markup. Works outside of DocC bundles.
 
 "img-variant-resolve-cell.title" = "Sötét és @2x képváltozatok feloldása";
 # EN: Resolve dark and @2x image variants
 
-"ixM-VJ-sV6.title" = "Átlátszó a háttérben";
+"ixM-VJ-sV6.title" = "Áttetsző háttérben";
 # EN: Translucent in background
 
 "j8n-js-3Kh.title" = "16";
@@ -3151,7 +3151,7 @@ Minden válaszát %@ nyelven írja.";
 "jvs-JQ-gVi.title" = "Bal oldal";
 # EN: Left Side
 
-"jw4-RG-W3m.ibShadowedToolTip" = "Használja az 1/2-es szintű fejléceket szakaszelválasztóként, és mindig új oldalon kezdje";
+"jw4-RG-W3m.ibShadowedToolTip" = "1. és 2. szintű címsorok használata szakaszelválasztóként, mindig új oldalon kezdve őket";
 # EN: Use level 1/2 headers as section dividers, always starting them on a new page
 
 "jw8-mG-8ba.title" = "Oldaltörés után";
@@ -3166,16 +3166,16 @@ Minden válaszát %@ nyelven írja.";
 "kLP-gZ-m5G.ibShadowedToolTip" = "Megjeleníti a stílusválasztót az előnézeti ablak alsó sávjában.";
 # EN: Shows the style picker in the bottom bar of the preview window.
 
-"kT6-ea-4Q4.title" = "Sellő:";
+"kT6-ea-4Q4.title" = "Mermaid:";
 # EN: Mermaid:
 
 "kZl-d1-5M3.title" = "Frissítés";
 # EN: Refresh
 
-"kbn-do-TaT.title" = "Render ==kiemelés== és ~~törlés~~";
+"kbn-do-TaT.title" = "==kiemelés== és ~~törlés~~ megjelenítése";
 # EN: Render ==highlight== and ~~delete~~
 
-"khL-0a-Mvw.title" = "Jobbra lent";
+"khL-0a-Mvw.title" = "Jobb alsó sarok";
 # EN: Bottom Right
 
 "klo-aL-Ktm.ibExternalAccessibilityDescription" = "Nyissa meg az új fájlokat a szerkesztőben";
@@ -3190,19 +3190,19 @@ Minden válaszát %@ nyelven írja.";
 "kr7-y4-QmU.ibShadowedToolTip" = "Állítsa be az előnézet törzsének maximális szélességét.";
 # EN: Set a maximum width for the body of the preview.
 
-"kts-6l-T4g.ibExternalAccessibilityDescription" = "Wiki link kiterjesztés";
+"kts-6l-T4g.ibExternalAccessibilityDescription" = "Wikihivatkozás-kiterjesztés";
 # EN: Wiki Link Extension
 
-"kts-6l-T4g.ibExternalAccessibilityHelp" = "A wiki-hivatkozású fájlok alapértelmezett kiterjesztése. Ha ez be van állítva, kihagyhatja a kiterjesztést a [[wikilink]]-ből.";
+"kts-6l-T4g.ibExternalAccessibilityHelp" = "A wikihivatkozással megadott fájlok alapértelmezett kiterjesztése. Ha ez be van állítva, a [[wiki link]] hivatkozásból elhagyható a kiterjesztés.";
 # EN: Default extension for wiki-linked files. If this is set, you can omit the extension from a [[wiki link]].
 
-"kts-6l-T4g.ibShadowedToolTip" = "A wiki-hivatkozású fájlok alapértelmezett kiterjesztése. Ha ez be van állítva, kihagyhatja a kiterjesztést a [[wikilink]]-ből.";
+"kts-6l-T4g.ibShadowedToolTip" = "A wikihivatkozással megadott fájlok alapértelmezett kiterjesztése. Ha ez be van állítva, a [[wiki link]] hivatkozásból elhagyható a kiterjesztés.";
 # EN: Default extension for wiki-linked files. If this is set, you can omit the extension from a [[wiki link]].
 
-"kyX-ST-sbt.title" = "Matek:";
+"kyX-ST-sbt.title" = "Matematika:";
 # EN: Math:
 
-"lAg-Gu-92X.ibShadowedToolTip" = "Adjon hozzá további MathJax csomagokat, például a fizika és a kémia";
+"lAg-Gu-92X.ibShadowedToolTip" = "További MathJax-csomagok hozzáadása, például Physics és Chemistry";
 # EN: Add additional MathJax packages like Physics and Chemistry
 
 "lBl-gz-aUc.ibShadowedToolTip" = "A lábléc bal oldalának formázása.";
@@ -3214,33 +3214,33 @@ Minden válaszát %@ nyelven írja.";
 "lHA-eS-GQd.title" = "Minden";
 # EN: All
 
-"lMe-yt-yjQ.ibShadowedToolTip" = "Tartalmazza és töltse be a MathJax kifejezést a LaTeX/MathML egyenletek megjelenítéséhez.";
+"lMe-yt-yjQ.ibShadowedToolTip" = "A MathJax beépítése és betöltése a LaTeX/MathML-egyenletek megjelenítéséhez.";
 # EN: Include and load MathJax for displaying LaTeX/MathML equations.
 
-"leK-yx-9dP.ibShadowedToolTip" = "Kattintson a parancsikonmezőre egy gyorsbillentyű rögzítéséhez a legelső (utolsó aktív) Marked előnézeti ablak előtérbe emeléséhez anélkül, hogy elhagyná az aktuális alkalmazást";
+"leK-yx-9dP.ibShadowedToolTip" = "Kattintson a billentyűparancs mezőjére a legelöl lévő (utoljára aktív) Marked-előnézeti ablak előtérbe hozásához használt gyorsbillentyű rögzítéséhez anélkül, hogy elhagyná az aktuális alkalmazást";
 # EN: Click the shortcut field to record a hotkey for raising the frontmost (last active) Marked preview window to the foreground without leaving the current application
 
-"lg7-A2-UfB.ibShadowedToolTip" = "Válassza a \"lapok\", \"Windows\" vagy \"automatikus\" lehetőséget (tiszteletben tartja a rendszerbeállításokat)";
+"lg7-A2-UfB.ibShadowedToolTip" = "Válassza a „lapok”, „ablakok” vagy „automatikus” lehetőséget (a rendszerbeállítást követi)";
 # EN: Select "tabs", "windows", or "automatic" (respects system setting)
 
-"llt-8c-Uhu.ibShadowedToolTip" = "Stílus alkalmazása csak meghatározott nyelvű, elkerített kódblokkokra, pl. ```js";
+"llt-8c-Uhu.ibShadowedToolTip" = "Formázás alkalmazása csak a megadott nyelvű, körülhatárolt kódblokkokra, pl. ```js";
 # EN: Apply styling only to fenced code blocks with a language specified, e.g. ```js
 
-"lnJ-Dg-7Yd.ibShadowedToolTip" = "A dokumentum vízszintes szabályait oldaltörésekké alakítja (ez ráadásul a lábjegyzeteket is új oldalra kényszeríti).";
+"lnJ-Dg-7Yd.ibShadowedToolTip" = "A dokumentum vízszintes vonalait oldaltörésekké alakítja (ez a lábjegyzeteket is új oldalra kényszeríti).";
 # EN: Turn horizontal rules in document into page breaks (this will additionally force footnotes onto a new page).
 
 "m3u-3a-mEr.title" = "Kulcsszókiemelés:";
 # EN: Keyword Highlighting:
 
-"mRY-2S-7NF.ibShadowedToolTip" = "Mutasson világos szaggatott vonalat, ahol a töréseket <!--BREAK--> szintaxissal szúrja be, vagy ellenőrizze az automatikus törés opciókat az Exportálási beállításokban.";
+"mRY-2S-7NF.ibShadowedToolTip" = "Halvány szaggatott vonal megjelenítése ott, ahol a törések <!--BREAK--> szintaxissal vannak beszúrva, vagy az Exportálás beállításainál bekapcsolt automatikus törés hozza létre őket.";
 # EN: Show a light dashed line where breaks are inserted with <!--BREAK--> syntax or by checking auto-break options in Export settings.
 
 "mcb-pU-l1D.title" = "10";
 
-"mdifier-inline-pref-cb.ibShadowedToolTip" = "Miután konvertált egy weboldalt a Markdown kifejezésre, alakítsa át a hivatkozási stílusú hivatkozásokat soron belüli [text](url) formátumba.";
+"mdifier-inline-pref-cb.ibShadowedToolTip" = "Weboldal Markdownná alakítása után a hivatkozásstílusú linkek átalakítása beágyazott [text](url) formátumra.";
 # EN: After converting a web page to Markdown, convert reference-style links to inline [text](url) format.
 
-"mdifier-inline-pref-cell.title" = "Használjon beépített hivatkozásokat";
+"mdifier-inline-pref-cell.title" = "Beágyazott hivatkozások használata";
 # EN: Use inline links
 
 "mdifier-pref-label-cell.title" = "Markdownifier:";
@@ -3248,25 +3248,25 @@ Minden válaszát %@ nyelven írja.";
 "n6M-g3-8qL.ibShadowedToolTip" = "További információ";
 # EN: More info
 
-"n9f-sf-kcj.title" = "Görgessen a szerkesztéshez";
+"n9f-sf-kcj.title" = "Görgetés a szerkesztéshez";
 # EN: Scroll to edit
 
 "nFn-GQ-2Jj.title" = "Logó:";
 # EN: Logo:
 
-"nPd-8B-GbS.ibShadowedToolTip" = "A ~szöveg~ megjelenítése aláhúzásként az alsó index helyett (MultiMarkdown)";
+"nPd-8B-GbS.ibShadowedToolTip" = "A ~szöveg~ megjelenítése aláhúzásjelként az alsó index helyett (MultiMarkdown)";
 # EN: Render ~text~ as underscore instead of subscript (MultiMarkdown)
 
-"newBringToFrontCheckbox.ibShadowedToolTip" = "Ha a rendszer fájlmódosítást észlel, válassza ki ennek a dokumentumnak a lapját, vagy csak Marked időn belül rendezze az ablakot előre. Ha egy másik alkalmazás van a legelső helyen, a Marked a háttérben marad. Használja az „Ablak felemelése frissítéskor” lehetőséget, hogy más alkalmazások fölé ugorjon.";
+"newBringToFrontCheckbox.ibShadowedToolTip" = "Fájlmódosítás észlelésekor válassza ki a dokumentum lapját, vagy hozza előre az ablakát csak a Markeden belül. Ha egy másik alkalmazás van elöl, a Marked a háttérben marad. Használja az „Ablak előtérbe hozása frissítéskor” beállítást, hogy más alkalmazások fölé kerüljön.";
 # EN: When a file change is detected, select this document's tab or order its window to the front within Marked only. If another app is frontmost, Marked stays in the background. Use "Raise window on update" to pop above other applications.
 
-"newBringToFrontCheckboxCell.title" = "Vigye elő a frissített dokumentumot";
+"newBringToFrontCheckboxCell.title" = "Frissített dokumentum előtérbe hozása";
 # EN: Bring updated document to front
 
-"ntv-d4-tOz.ibShadowedToolTip" = "Érvényesítse az URL-eket a dokumentum betöltésekor és frissítésekor. Csak akkor jeleníti meg az eredményeket, ha hibák vannak.";
+"ntv-d4-tOz.ibShadowedToolTip" = "URL-ek ellenőrzése a dokumentum betöltésekor és frissítésekor. Az eredmények csak hibák esetén jelennek meg.";
 # EN: Validate URLs on document load and refresh. Only displays results if there are errors.
 
-"o5w-Sg-lZb.ibShadowedToolTip" = "Tartalmazza és töltse be a KaTeX kifejezést a LaTeX/MathML egyenletek megjelenítéséhez. Gyorsabb, mint a MathJax, de kevesebb funkcióval.";
+"o5w-Sg-lZb.ibShadowedToolTip" = "A KaTeX beépítése és betöltése a LaTeX/MathML-egyenletek megjelenítéséhez. Gyorsabb, mint a MathJax, de kevesebb funkcióval rendelkezik.";
 # EN: Include and load KaTeX for displaying LaTeX/MathML equations. Faster than MathJax but with fewer features.
 
 "oCe-0U-oKy.ibShadowedToolTip" = "Mutassa meg az aktuális fájl teljes elérési útját a fájlnév helyett.";
@@ -3275,15 +3275,15 @@ Minden válaszát %@ nyelven írja.";
 "oIO-H7-gle.title" = "Automatikus elválasztás a bekezdésekben";
 # EN: Auto-hyphenate in paragraphs
 
-"oiA-xW-UVz.ibShadowedToolTip" = "Válasszon egy szövegszerkesztőt az aktuális dokumentum fogadásához, amikor ⌘E beírja.";
+"oiA-xW-UVz.ibShadowedToolTip" = "Válasszon ki egy szövegszerkesztőt az aktuális dokumentum fogadásához, amikor megnyomja a ⌘E billentyűkombinációt.";
 # EN: Select a text editor to receive the current document when you type ⌘E.
 
-"okK-cA-IJX.ibShadowedToolTip" = "Tartalmazza a MathJax kifejezést a helyi csomagból vagy CDN-ből";
+"okK-cA-IJX.ibShadowedToolTip" = "A MathJax beépítése helyi csomagból vagy CDN-ről";
 # EN: Include MathJax from local bundle or CDN
 
 "p2Q-RV-dNJ.title" = "8";
 
-"p46-yr-3Uf.title" = "OmniOutliner körvonalai";
+"p46-yr-3Uf.title" = "OmniOutliner-vázlatok";
 # EN: OmniOutliner outlines
 
 "p92-2y-6zh.title" = "OtherViews";
@@ -3299,33 +3299,33 @@ Minden válaszát %@ nyelven írja.";
 "pXN-Ub-Ood.title" = "Használja a ⌘E gombot a Keresés kijelöléssel funkcióhoz";
 # EN: Use ⌘E for Find With Selection
 
-"pZg-9z-YEa.title" = "Helyezzen el lábjegyzeteket a megjegyzés oldalsávon";
+"pZg-9z-YEa.title" = "Lábjegyzetek megjelenítése a megjegyzések oldalsávján";
 # EN: Include footnotes in comment sidebar
 
-"pbl-03-803.ibShadowedToolTip" = "Az elkerített kódblokkokat mindig figyelmen kívül hagyja";
+"pbl-03-803.ibShadowedToolTip" = "A körülhatárolt kódblokkokat a rendszer mindig figyelmen kívül hagyja";
 # EN: Fenced code blocks are always ignored
 
 "pf3-ef-8Zs.title" = "További csomagok";
 # EN: Additional Packages
 
-"pnr-kp-kGo.ibExternalAccessibilityDescription" = "Jelölési hibák kiemelése";
+"pnr-kp-kGo.ibExternalAccessibilityDescription" = "Jelöléshibák kiemelése";
 # EN: Highlight Markup Errors
 
-"pnr-kp-kGo.ibExternalAccessibilityHelp" = "Jelölje ki a hibás Markdown linkeket és egyéb jelöléseket, amelyek esetleg helytelenül konvertáltak.";
+"pnr-kp-kGo.ibExternalAccessibilityHelp" = "A hibás Markdown-hivatkozások és más, esetleg helytelenül átalakult jelölések kiemelése.";
 # EN: Highlight broken Markdown links and other markup that may have converted improperly.
 
-"pnr-kp-kGo.ibShadowedToolTip" = "Jelölje ki a hibás Markdown linkeket és egyéb jelöléseket, amelyek esetleg helytelenül konvertáltak.";
+"pnr-kp-kGo.ibShadowedToolTip" = "A hibás Markdown-hivatkozások és más, esetleg helytelenül átalakult jelölések kiemelése.";
 # EN: Highlight broken Markdown links and other markup that may have converted improperly.
 
 "qLr-xl-R8A.title" = "100";
 
-"qel-yf-jHo.ibShadowedToolTip" = "Az összes beállítást JSON-fájlként exportálhatja, amelyet később importálhat.";
+"qel-yf-jHo.ibShadowedToolTip" = "Az összes beállítás exportálása JSON-fájlba, amely később importálható.";
 # EN: Export all prefeerences as a JSON file that can be imported later.
 
-"qhd-i1-jMC.title" = "A lábjegyzetek előtt";
+"qhd-i1-jMC.title" = "Lábjegyzetek előtt";
 # EN: Before Footnotes
 
-"qnH-cj-k1j.ibShadowedIsNilPlaceholder" = "Válassza az Alkalmazás lehetőséget";
+"qnH-cj-k1j.ibShadowedIsNilPlaceholder" = "Alkalmazás kiválasztása";
 # EN: Choose Application
 
 "qos-qB-P0Q.title" = "Csak AMS";
@@ -3334,22 +3334,22 @@ Minden válaszát %@ nyelven írja.";
 "qpM-y7-hSc.ibShadowedToolTip" = "Kövesse a rendszer sötét mód beállítását.";
 # EN: Follow the system Dark Mode setting.
 
-"rFP-2c-xKa.title" = "További jellemzők:";
+"rFP-2c-xKa.title" = "További funkciók:";
 # EN: Additional features:
 
-"rIg-O3-BDH.ibShadowedToolTip" = "Teljes lemezhozzáférés biztosítása a következőnek: Marked. Ez segíthet az egyéni processzorok futtatásában, és lehetővé teszi a Wiki hivatkozások működését és a képbetöltést engedélykérés nélkül. Ez a gomb utasításokat jelenít meg a Rendszerbeállítások->Adatvédelem és biztonság->Teljes lemezhozzáférés menüponthoz.";
+"rIg-O3-BDH.ibShadowedToolTip" = "Teljes lemezhozzáférés biztosítása a Marked számára. Ez segíthet az egyéni feldolgozók futtatásában, és lehetővé teszi a wikihivatkozások működését és a képek betöltését engedélykérés nélkül. Ez a gomb utasításokat jelenít meg a Rendszerbeállítások > Adatvédelem és biztonság > Teljes lemezhozzáférés menüponthoz.";
 # EN: Grant full disk access to Marked. This can help with running custom processors and allow functioning of Wiki Links and image loading without having to request permissions. This button will display instructions for accessing System Settings->Privacy & Security->Full Disk Access.
 
 "rbv-px-urQ.title" = "Alapértelmezett kiterjesztés:";
 # EN: Default Extension:
 
-"returnFocusOnUpdateCheckbox.ibShadowedToolTip" = "Ha engedélyezve van, ha a Marked előtérbe kerül egy emelés/frissítés közben, akkor állítsa vissza a billentyűzetfókuszt arra az alkalmazásra, amelyik a frissítés előtt a legelső volt. Nincs hatása, ha ez az opció ki van kapcsolva, vagy ha a Marked a háttérben marad.";
+"returnFocusOnUpdateCheckbox.ibShadowedToolTip" = "Ha engedélyezve van, és a Marked frissítéskor előtérbe kerül, a billentyűzetfókusz visszakerül a frissítés előtt elöl lévő alkalmazáshoz. Nincs hatása, ha ez a beállítás ki van kapcsolva, vagy ha a Marked a háttérben marad.";
 # EN: When enabled, if Marked takes foreground focus during a raise/bring-on-update, return keyboard focus to the app that was frontmost before the update. Has no effect when this option is off, or when Marked stays in the background.
 
-"returnFocusOnUpdateCheckboxCell.title" = "Visszatérés az előző alkalmazáshoz";
+"returnFocusOnUpdateCheckboxCell.title" = "Fókusz visszaadása az előző alkalmazásnak";
 # EN: Return focus to previous app
 
-"rjR-WB-Rw1.ibShadowedToolTip" = "Ha be van jelölve, a tabulátoros behúzású, elkerített vagy beépített kód költészetként jelenik meg kódblokk helyett. (Nincs szintaktikai kiemelés, és speciális stílus a témától függően.)";
+"rjR-WB-Rw1.ibShadowedToolTip" = "Ha be van jelölve, a tabulátorral behúzott, körülhatárolt vagy beágyazott kód versként jelenik meg kódblokk helyett. (Nincs szintaxiskiemelés, a speciális formázás a témától függ.)";
 # EN: If checked, tab-indented, fenced or included code is displayed as poetry instead of a code block. (No syntax highlighting, and special styling depending on the theme.)
 
 "rob-zI-FHX.ibShadowedToolTip" = "Az új dokumentumok alapértelmezés szerint kulcsszókiemeléseket jelenítenek meg";
@@ -3364,16 +3364,16 @@ Minden válaszát %@ nyelven írja.";
 "t1j-c5-Onm.title" = "A teljes elérési út megjelenítése az ablak címében";
 # EN: Show full path in window title
 
-"t7n-mT-E6V.ibShadowedToolTip" = "Tiltsa le bizonyos processzorigényes funkciókat, például az összecsukható címsorokat, ha a dokumentumok mérete meghaladja a 100 000-at.";
+"t7n-mT-E6V.ibShadowedToolTip" = "Bizonyos erőforrás-igényes funkciók, például az összecsukható címsorok letiltása 100 000-nél nagyobb dokumentumoknál.";
 # EN: Disable some processor-intensive features such as collapsible headlines when documents are over 100k.
 
-"tG0-rU-aLw.title" = "Gyorsítótárban tárolt képek";
+"tG0-rU-aLw.title" = "Távoli képek gyorsítótárazása";
 # EN: Cache hosted images
 
 "tQ4-9b-B6e.ibShadowedToolTip" = "Állítsa vissza a „Soha többé ne jelenjen meg” vagy „Emlékezzen a választásomra” beállítású figyelmeztetéseket.";
 # EN: Restore alerts that have been set to "Never show again" or "Remember my choice."
 
-"tTB-p7-P4g.ibShadowedToolTip" = "Használja az 1. szintű fejléceket szakaszelválasztóként, és mindig új oldalon kezdje.";
+"tTB-p7-P4g.ibShadowedToolTip" = "1. szintű címsorok használata szakaszelválasztóként, mindig új oldalon kezdve őket.";
 # EN: Use level 1 headers as section dividers, always starting them on a new page.
 
 "tWa-A7-If6.title" = "A szószám nem tartalmazza:";
@@ -3382,28 +3382,28 @@ Minden válaszát %@ nyelven írja.";
 "tY7-C4-5py.ibShadowedToolTip" = "Csak az AMS-egyenleteket számozza meg";
 # EN: Only number AMS equations
 
-"tfb-VY-Tqp.ibShadowedToolTip" = "Kattintson a parancsikon mezőre egy gyorsbillentyű rögzítéséhez a műveleti paletta megnyitásához";
+"tfb-VY-Tqp.ibShadowedToolTip" = "Kattintson a billentyűparancs mezőjére a műveletpaletta megnyitásához használt gyorsbillentyű rögzítéséhez";
 # EN: Click the shortcut field to record a hotkey for opening the actions palette
 
-"tfi-st-aSZ.ibShadowedToolTip" = "A kiemelt kódblokkok szintaxisához használt téma.";
+"tfi-st-aSZ.ibShadowedToolTip" = "A szintaxiskiemeléssel megjelenített kódblokkokhoz használt téma.";
 # EN: The theme used for syntax highlighted code blocks.
 
 "tpi-5S-1mf.ibShadowedToolTip" = "Az állapotsor számlálója szavak helyett karaktereket mutat.";
 # EN: The counter in the status bar shows characters instead of words.
 
-"tyM-gC-XBb.ibShadowedToolTip" = "Mindig nyissa meg az új dokumentumokat a lapokon";
+"tyM-gC-XBb.ibShadowedToolTip" = "Új dokumentumok mindig lapokon nyíljanak meg";
 # EN: Always open new documents in tabs
 
-"tyM-gC-XBb.title" = "lapokat";
+"tyM-gC-XBb.title" = "lapok";
 # EN: tabs
 
 "u0o-bq-IQb.title" = "Frissítés";
 # EN: Refresh
 
-"uBk-yg-ER4.title" = "Alapértelmezés szerint a megjegyzések és megjegyzések megjelenítése";
+"uBk-yg-ER4.title" = "Megjegyzések és jegyzetek megjelenítése alapértelmezés szerint";
 # EN: Show comments and annotations by default
 
-"uIc-gm-aQz.title" = ".scriv fájlok megnyitása Scrivener kifejezéssel, ha Marked";
+"uIc-gm-aQz.title" = ".scriv fájlok megnyitása Scrivenerben, amikor a Markedben nyitják meg őket";
 # EN: Open .scriv files in Scrivener when opened in Marked
 
 "uJ6-Mq-rcV.title" = "Változáskövetés konvertálása <-> CriticMarkup";
@@ -3412,41 +3412,41 @@ Minden válaszát %@ nyelven írja.";
 "ueP-7h-rCf.title" = "Az első oldalon szerepeljen:";
 # EN: Include on first page:
 
-"ug7-rp-qmA.ibShadowedToolTip" = "Egyetlen hash szóköz nélkül hashtag, nem címsor. Mindig igaz a Bear-jegyzetek előnézetének megtekintésekor.";
+"ug7-rp-qmA.ibShadowedToolTip" = "Az egyetlen, szóköz nélküli # jel hashtag, nem címsor. Bear-jegyzetek előnézetekor ez mindig érvényes.";
 # EN: A single hash with no space is a hashtag, not a headline. Always true when previewing Bear notes.
 
 "ujD-ZF-ytu.ibShadowedToolTip" = "Véletlenszerű lábjegyzet-azonosítókat generál, hogy elkerülje az ütközéseket, amikor több dokumentum jelenik meg az interneten.";
 # EN: Generate random footnote IDs to avoid conflicts when multiple documents are displayed on the web.
 
-"ung-Uh-qLP.ibShadowedToolTip" = "Válasszon ki egy alkalmazást, amely megnyílik, ha a helyi képre jobb gombbal kattint, és a „Kép szerkesztése” lehetőséget választja.";
+"ung-Uh-qLP.ibShadowedToolTip" = "Válasszon ki egy alkalmazást, amely megnyílik, ha egy helyi képre jobb gombbal kattint, és a „Kép szerkesztése” lehetőséget választja.";
 # EN: Select an application to open when a local image is right clicked and "Edit image" is selected.
 
-"v4s-Gx-SpR.ibExternalAccessibilityDescription" = "Szinkronizálja a gyorsolvasást görgetési pozícióval";
+"v4s-Gx-SpR.ibExternalAccessibilityDescription" = "A gyorsolvasás szinkronizálása a görgetési pozícióval";
 # EN: Sync Speed Reading with scroll position
 
-"v4s-Gx-SpR.ibExternalAccessibilityHelp" = "Indítsa el az olvasási sebességet az aktuális nézetből, és görgessen az előnézeten a lejátszás előrehaladtával.";
+"v4s-Gx-SpR.ibExternalAccessibilityHelp" = "A gyorsolvasás indítása az aktuális nézetből, az előnézet görgetésével a lejátszás előrehaladtával.";
 # EN: Start Speed Read from the current viewport and scroll the preview as playback advances.
 
-"v4s-Gx-SpR.ibShadowedToolTip" = "Indítsa el az olvasási sebességet az aktuális nézetből, és görgessen az előnézeten a lejátszás előrehaladtával.";
+"v4s-Gx-SpR.ibShadowedToolTip" = "A gyorsolvasás indítása az aktuális nézetből, az előnézet görgetésével a lejátszás előrehaladtával.";
 # EN: Start Speed Read from the current viewport and scroll the preview as playback advances.
 
 "v64-XC-XzK.title" = "2";
 
-"vGN-QS-Vh3.ibShadowedToolTip" = "Oldalszámozásnál alkalmazott eltolás: 0 az első oldal számozása \"1\". 1, hogy az oldalszámozást 2-vel kezdje, -1, hogy a második oldal 1 legyen.";
+"vGN-QS-Vh3.ibShadowedToolTip" = "Az oldalszámozásra alkalmazott eltolás: 0 esetén az első oldal száma „1”, 1 esetén a számozás 2-vel kezdődik, -1 esetén a második oldal lesz az 1.";
 # EN: Offset applied to page numbering: 0 to number the first page "1". 1 to start page numbering at 2, -1 to make the second page page 1.
 
 "vOV-jm-UBU.title" = "OtherViews";
 
-"vSr-qn-WW8.ibShadowedToolTip" = "A kiválasztott szöveg szószámláló előugró ablakának megjelenítése, amikor kijelölés történik.";
+"vSr-qn-WW8.ibShadowedToolTip" = "Szószámot mutató előugró ablak megjelenítése a kijelölt szöveghez minden kijelöléskor.";
 # EN: Show a word count popup for the selected text whenever a selection is made.
 
-"vcK-UV-o4U.ibShadowedToolTip" = "Határozza meg a Marked viselkedését, amikor az előnézeti ablakban kattintott hivatkozás helyi szövegfájlhoz vezet.";
+"vcK-UV-o4U.ibShadowedToolTip" = "Határozza meg a Marked viselkedését, amikor az előnézeti ablakban egy hivatkozásra kattintva helyi szövegfájl nyílik meg.";
 # EN: Determine Marked's behavior when a link clicked in a preview window leads to a local text file.
 
 "vda-v3-Xx6.title" = "Frissítés";
 # EN: Refresh
 
-"vo9-JH-ze6.title" = "Felugró statisztika a szöveg kiválasztásához";
+"vo9-JH-ze6.title" = "Előugró statisztika a kijelölt szöveghez";
 # EN: Popup stats for text selection
 
 "voM-LV-KIa.title" = "Szó:";
@@ -3461,16 +3461,16 @@ Minden válaszát %@ nyelven írja.";
 "x6M-HE-xmK.title" = "Frissítés";
 # EN: Refresh
 
-"x7a-1t-d1y.ibShadowedToolTip" = "Kapcsolja be a Vázlatos nézet módot a felsorolt ​​kiterjesztésű fájlokhoz.";
+"x7a-1t-d1y.ibShadowedToolTip" = "Vázlatnézet bekapcsolása a felsorolt kiterjesztésű fájlokhoz.";
 # EN: Turn on Outline view mode for files with listed extensions.
 
 "x7j-MM-FWA.title" = "Riasztások visszaállítása";
 # EN: Reset Alerts
 
-"x8A-em-R2B.title" = "Válassza az Alkalmazást";
+"x8A-em-R2B.title" = "Alkalmazás kiválasztása";
 # EN: Choose App
 
-"xC2-nA-NrV.title" = "Emelje fel az első ablakot:";
+"xC2-nA-NrV.title" = "Első ablak előtérbe hozása:";
 # EN: Raise first window:
 
 "xOz-LD-8sy.title" = "KaTeX";
@@ -3480,10 +3480,10 @@ Minden válaszát %@ nyelven írja.";
 
 "y3G-eL-BMV.title" = "MultiMarkdown";
 
-"yE8-wi-t88.title" = "Oldja fel a hook:// URL-eket a képekben/linkekben";
+"yE8-wi-t88.title" = "hook:// URL-ek feloldása képekben és hivatkozásokban";
 # EN: Resolve hook:// urls in images/links
 
-"yEj-Gr-Evm.ibShadowedToolTip" = "Jelölje ki a kódblokkokat a highlight.js segítségével.";
+"yEj-Gr-Evm.ibShadowedToolTip" = "Kódblokkok kiemelése a highlight.js segítségével.";
 # EN: Highlight code blocks with highlight.js.
 
 "yaf-cg-saC.title" = "További témák";
@@ -3495,7 +3495,7 @@ Minden válaszát %@ nyelven írja.";
 "z2V-nL-4sl.title" = "Elrendezés és tipográfia:";
 # EN: Layout and typography:
 
-"zFI-uC-4c5.title" = "Kezelése";
+"zFI-uC-4c5.title" = "Kezelés";
 # EN: Manage
 
 "zJe-dt-F3x.title" = "Csak hibák";
@@ -3504,7 +3504,7 @@ Minden válaszát %@ nyelven írja.";
 "zga-hN-HSv.title" = "előfeldolgozó";
 # EN: preprocessor
 
-"zky-Tf-Zjn.ibShadowedToolTip" = "Megjelenítés ==kiemelés== és ~~törlés~~ mint CriticMarkup";
+"zky-Tf-Zjn.ibShadowedToolTip" = "==kiemelés== és ~~törlés~~ megjelenítése CriticMarkupként";
 # EN: Render ==highlight== and ~~delete~~ as CriticMarkup
 
 "zm8-V2-fa1.ibShadowedToolTip" = "Olvasási sebesség az olvasási idő kiszámításához (szó per perc)";
@@ -3829,10 +3829,10 @@ Minden válaszát %@ nyelven írja.";
 "kbs.action.close" = "Bezárás";
 # EN: Close
 
-"kbs.action.closeAll" = "Mind bezárása";
+"kbs.action.closeAll" = "Összes bezárása";
 # EN: Close All
 
-"kbs.action.collapseAllSections" = "Összecsukja az összes szakaszt";
+"kbs.action.collapseAllSections" = "Összes szakasz összecsukása";
 # EN: Collapse all sections
 
 "kbs.action.copy" = "Másolás";
@@ -3859,22 +3859,22 @@ Minden válaszát %@ nyelven írja.";
 "kbs.action.detailedStatistics" = "Részletes statisztika";
 # EN: Detailed Statistics
 
-"kbs.action.dingus.bold" = "Félkövér: tördelje a kijelölést **-ba, vagy szúrja be a kurzort közé";
+"kbs.action.dingus.bold" = "Félkövér: a kijelölés körbefogása ** jellel, vagy beszúrás a kurzorral középen";
 # EN: Bold: wrap selection in ** or insert with cursor between
 
-"kbs.action.dingus.contractSelection" = "Szerződés kiválasztása";
+"kbs.action.dingus.contractSelection" = "Kijelölés szűkítése";
 # EN: Contract selection
 
-"kbs.action.dingus.cycleListMarker" = "Cikluslista jelölő (rendezetlen ↔ rendezett)";
+"kbs.action.dingus.cycleListMarker" = "Listajelölő váltása (rendezetlen ↔ rendezett)";
 # EN: Cycle list marker (unordered ↔ ordered)
 
 "kbs.action.dingus.expandSelection" = "Kijelölés bővítése (szó → határolók → mondat → bekezdés → blokk → dokumentum)";
 # EN: Expand selection (word → delimiters → sentence → paragraph → block → document)
 
-"kbs.action.dingus.findNext" = "Következő keresése (amikor a keresősáv látható)";
+"kbs.action.dingus.findNext" = "Ugrás a következő találatra (amikor a keresősáv látható)";
 # EN: Find next (when find bar is visible)
 
-"kbs.action.dingus.findPrevious" = "Előző keresése (amikor a keresősáv látható)";
+"kbs.action.dingus.findPrevious" = "Ugrás az előző találatra (amikor a keresősáv látható)";
 # EN: Find previous (when find bar is visible)
 
 "kbs.action.dingus.indent" = "Sor vagy listaelem behúzása";
@@ -3883,19 +3883,19 @@ Minden válaszát %@ nyelven írja.";
 "kbs.action.dingus.indentTab" = "Sor vagy listaelem behúzása (ugyanaz, mint a Tab)";
 # EN: Indent line or list item (same as Tab)
 
-"kbs.action.dingus.insertLink" = "A Markdown hivatkozás beszúrása vagy tördelése";
+"kbs.action.dingus.insertLink" = "Markdown-hivatkozás beszúrása vagy a kijelölés körbefogása vele";
 # EN: Insert or wrap Markdown link
 
-"kbs.action.dingus.italic" = "Dőlt: a kijelölés tördelése _ karakterrel vagy beszúrás a kurzorral között";
+"kbs.action.dingus.italic" = "Dőlt betű: a kijelölés körbefogása _ jellel, vagy beszúrás a kurzorral középen";
 # EN: Italic: wrap selection in _ or insert with cursor between
 
-"kbs.action.dingus.magicFootnote" = "Mágikus lábjegyzet: szúrja be az [^n] pontot a pontba, és fűzze hozzá a megfelelőt [^n]: meghatározás a dokumentum végén; ugrás a marker és a definíció között, ha a caret a meglévő lábjegyzeten van";
+"kbs.action.dingus.magicFootnote" = "Varázslábjegyzet: [^n] beszúrása a kurzornál, és a hozzá tartozó [^n]: definíció hozzáfűzése a dokumentum végéhez; ugrás a jelölő és a definíció között, ha a kurzor meglévő lábjegyzeten áll";
 # EN: Magic footnote: insert [^n] at caret and append matching [^n]: definition at end of document; jump between marker and definition when caret is on existing footnote
 
-"kbs.action.dingus.magicReferenceLink" = "Varázslatos hivatkozási hivatkozás: a kijelölés tördelése [szöveg][n]-ként, és [n] hozzáfűzése: meghatározás a dokumentum végén; ugrás a marker és a definíció között, ha a caret a meglévő hivatkozáson van";
+"kbs.action.dingus.magicReferenceLink" = "Varázshivatkozás: a kijelölés körbefogása [szöveg][n] alakban, és [n]: definíció hozzáfűzése a dokumentum végéhez; ugrás a jelölő és a definíció között, ha a kurzor meglévő hivatkozáson áll";
 # EN: Magic reference link: wrap selection as [text][n] and append a [n]: definition at end of document; jump between marker and definition when caret is on existing reference
 
-"kbs.action.dingus.moveParagraphDown" = "Mozgassa a bekezdést lefelé";
+"kbs.action.dingus.moveParagraphDown" = "Bekezdés mozgatása lefelé";
 # EN: Move paragraph down
 
 "kbs.action.dingus.moveParagraphUp" = "Bekezdés mozgatása felfelé";
@@ -3907,10 +3907,10 @@ Minden válaszát %@ nyelven írja.";
 "kbs.action.dingus.openInMarked" = "Dingus megnyitása a Markedben";
 # EN: Open Dingus in Marked
 
-"kbs.action.dingus.outdent" = "Sor vagy listaelem kihúzása";
+"kbs.action.dingus.outdent" = "Sor vagy listaelem behúzásának csökkentése";
 # EN: Outdent line or list item
 
-"kbs.action.dingus.outdentShiftTab" = "Sor vagy listaelem kihúzása (ugyanaz, mint a Shift+Tab)";
+"kbs.action.dingus.outdentShiftTab" = "Sor vagy listaelem behúzásának csökkentése (ugyanaz, mint a Shift+Tab)";
 # EN: Outdent line or list item (same as Shift+Tab)
 
 "kbs.action.dingus.save" = "Dingus mentése";
@@ -3919,13 +3919,13 @@ Minden válaszát %@ nyelven írja.";
 "kbs.action.dingus.saveAs" = "Dingus mentése másként…";
 # EN: Save Dingus As…
 
-"kbs.action.dingus.showFindBar" = "A keresősáv megjelenítése vagy elrejtése a Markdown Beviteli ablaktáblában";
+"kbs.action.dingus.showFindBar" = "Keresősáv megjelenítése vagy elrejtése a Markdown-beviteli panelen";
 # EN: Show or hide find bar in Markdown Input pane
 
-"kbs.action.dingus.toggleOutputPane" = "Kimeneti ablaktábla váltása (Forrás/Előnézet)";
+"kbs.action.dingus.toggleOutputPane" = "Kimeneti panel váltása (Forrás/Előnézet)";
 # EN: Toggle output pane (Source/Preview)
 
-"kbs.action.documentStatistics" = "Dokumentumstatisztika";
+"kbs.action.documentStatistics" = "Alapstatisztika";
 # EN: Basic Statistics
 
 "kbs.action.expandAllSections" = "Összes szakasz kibontása";
@@ -3934,7 +3934,7 @@ Minden válaszát %@ nyelven írja.";
 "kbs.action.export" = "Exportálás";
 # EN: Export
 
-"kbs.action.extractFromURL" = "Kivonat az URL-ből";
+"kbs.action.extractFromURL" = "URL átalakítása Markdownná";
 # EN: Markdownify URL
 
 "kbs.action.filterScrivenerDocuments" = "Scrivener-dokumentumok szűrése";
@@ -3955,7 +3955,7 @@ Minden válaszát %@ nyelven írja.";
 "kbs.action.fullScreen" = "Teljes képernyős mód";
 # EN: Full Screen
 
-"kbs.action.gearMenu" = "Fogaskerék menü";
+"kbs.action.gearMenu" = "Fogaskerékmenü";
 # EN: Gear Menu
 
 "kbs.action.highlightKeywords" = "Kulcsszavak kiemelése";
@@ -3964,16 +3964,16 @@ Minden válaszát %@ nyelven írja.";
 "kbs.action.highlightMarkupErrors" = "Jelölési hibák kiemelése";
 # EN: Highlight Markup Errors
 
-"kbs.action.historyBack" = "Történelem Vissza";
+"kbs.action.historyBack" = "Vissza az előzményekben";
 # EN: History Back
 
-"kbs.action.historyForward" = "Történelem Előre";
+"kbs.action.historyForward" = "Előre az előzményekben";
 # EN: History Forward
 
 "kbs.action.increaseTextSize" = "Szövegméret növelése";
 # EN: Increase Text Size
 
-"kbs.action.keepOnTop" = "Maradj a tetején";
+"kbs.action.keepOnTop" = "Mindig felül";
 # EN: Keep on Top
 
 "kbs.action.keywordDrawer" = "Kulcsszavak panelje";
@@ -3982,7 +3982,7 @@ Minden válaszát %@ nyelven írja.";
 "kbs.action.manageStyles" = "Stílusok kezelése";
 # EN: Manage Styles
 
-"kbs.action.minimize" = "Minimalizálás";
+"kbs.action.minimize" = "Kicsinyítés";
 # EN: Minimize
 
 "kbs.action.newFile" = "Új fájl";
@@ -3991,7 +3991,7 @@ Minden válaszát %@ nyelven írja.";
 "kbs.action.nextTab" = "Következő lap";
 # EN: Next Tab
 
-"kbs.action.open" = "Nyitott";
+"kbs.action.open" = "Megnyitás";
 # EN: Open
 
 "kbs.action.openInEditor" = "Megnyitás szerkesztőben";
@@ -4009,28 +4009,28 @@ Minden válaszát %@ nyelven írja.";
 "kbs.action.previewNav.autoscroll" = "Automatikus görgetés";
 # EN: Auto-scroll
 
-"kbs.action.previewNav.bookmarkNearestHeadline" = "Jelölje meg a legközelebbi címsort";
+"kbs.action.previewNav.bookmarkNearestHeadline" = "Könyvjelző a legközelebbi címsorhoz";
 # EN: Bookmark nearest headline
 
-"kbs.action.previewNav.bookmarkScrollPosition" = "Könyvjelző görgetési pozíciója";
+"kbs.action.previewNav.bookmarkScrollPosition" = "Könyvjelző a görgetési pozícióhoz";
 # EN: Bookmark scroll position
 
-"kbs.action.previewNav.closeOverlayDeselect" = "Fedvény bezárása/Szöveg kijelölésének törlése";
+"kbs.action.previewNav.closeOverlayDeselect" = "Átfedés bezárása / szövegkijelölés törlése";
 # EN: Close overlay/Deselect text
 
 "kbs.action.previewNav.criticMarkupNextPrev" = "CriticMarkup következő/előző";
 # EN: CriticMarkup next/prev
 
-"kbs.action.previewNav.cycleCommentsFootnotes" = "Ciklus megjegyzések és lábjegyzetek";
+"kbs.action.previewNav.cycleCommentsFootnotes" = "Végigléptetés a megjegyzéseken és lábjegyzeteken";
 # EN: Cycle comments and footnotes
 
-"kbs.action.previewNav.cycleEditMarkers" = "Szerkessze a jelölőket és a CriticMarkup módosításokat";
+"kbs.action.previewNav.cycleEditMarkers" = "Végigléptetés a szerkesztési jelölőkön és a CriticMarkup-módosításokon";
 # EN: Cycle edit markers and CriticMarkup changes
 
-"kbs.action.previewNav.displayIncludedFilename" = "Az aktuális fájlnév megjelenítése";
+"kbs.action.previewNav.displayIncludedFilename" = "Aktuális beágyazott fájl nevének megjelenítése";
 # EN: Display current included filename
 
-"kbs.action.previewNav.displayMiniMap" = "Mini térkép megjelenítése";
+"kbs.action.previewNav.displayMiniMap" = "Minitérkép megjelenítése";
 # EN: Display Mini Map
 
 "kbs.action.previewNav.focusVisibleSection" = "Fókusz a látható részre";
@@ -4045,46 +4045,46 @@ Minden válaszát %@ nyelven írja.";
 "kbs.action.previewNav.jumpToTop" = "Ugrás a tetejére";
 # EN: Jump to Top
 
-"kbs.action.previewNav.navigateAllHeaders" = "Navigáljon az összes fejlécben";
+"kbs.action.previewNav.navigateAllHeaders" = "Navigálás az összes címsor között";
 # EN: Navigate all headers
 
-"kbs.action.previewNav.navigateAllHighlights" = "Navigáljon az összes kiemelt helyen";
+"kbs.action.previewNav.navigateAllHighlights" = "Navigálás az összes kiemelés között";
 # EN: Navigate all highlights
 
-"kbs.action.previewNav.navigateH1H2Headers" = "Navigáljon a H1/H2 fejlécekben";
+"kbs.action.previewNav.navigateH1H2Headers" = "Navigálás a H1/H2 címsorok között";
 # EN: Navigate H1/H2 headers
 
-"kbs.action.previewNav.navigateTargetHighlights" = "Navigáljon a kiemelt célpontok között";
+"kbs.action.previewNav.navigateTargetHighlights" = "Navigálás a kiemelt célpontok között";
 # EN: Navigate target highlights
 
-"kbs.action.previewNav.nextPrevBookmarkNumeric" = "Következő/Előző könyvjelző (numerikus)";
+"kbs.action.previewNav.nextPrevBookmarkNumeric" = "Következő/előző könyvjelző (szám szerint)";
 # EN: Next/Prev bookmark (numeric)
 
-"kbs.action.previewNav.nextPrevBookmarkPageOrder" = "Következő/Előző könyvjelző (oldalsorrend)";
+"kbs.action.previewNav.nextPrevBookmarkPageOrder" = "Következő/előző könyvjelző (oldalsorrendben)";
 # EN: Next/Prev bookmark (page order)
 
-"kbs.action.previewNav.openFastSwitcher" = "Nyissa meg a gyorsváltót";
+"kbs.action.previewNav.openFastSwitcher" = "Gyorsváltó megnyitása";
 # EN: Open fast switcher
 
 "kbs.action.previewNav.reverseAutoscroll" = "Fordított automatikus görgetés";
 # EN: Reverse auto-scroll
 
-"kbs.action.previewNav.scrollDownUp" = "Görgessen le/fel";
+"kbs.action.previewNav.scrollDownUp" = "Görgetés le/fel";
 # EN: Scroll down/up
 
 "kbs.action.previewNav.scrollFaster" = "Gyorsabb görgetés";
 # EN: Scroll faster
 
-"kbs.action.previewNav.scrollToBookmark" = "Görgessen a könyvjelzőhöz";
+"kbs.action.previewNav.scrollToBookmark" = "Görgetés a könyvjelzőhöz";
 # EN: Scroll to bookmark
 
 "kbs.action.previewNav.showHideHelpHUD" = "Súgó HUD megjelenítése/elrejtése";
 # EN: Show/Hide Help HUD
 
-"kbs.action.previewNav.slowSpeedAutoscroll" = "Az automatikus görgetés lassítása/gyorsítása";
+"kbs.action.previewNav.slowSpeedAutoscroll" = "Automatikus görgetés lassítása/gyorsítása";
 # EN: Slow down/Speed up auto-scroll
 
-"kbs.action.previewNav.zoomOverviewToggle" = "Nagyítás áttekintése kapcsoló";
+"kbs.action.previewNav.zoomOverviewToggle" = "Nagyítási áttekintés be-/kikapcsolása";
 # EN: Zoom overview toggle
 
 "kbs.action.previousTab" = "Előző lap";
@@ -4096,7 +4096,7 @@ Minden válaszát %@ nyelven írja.";
 "kbs.action.quickOpen" = "Gyors megnyitás";
 # EN: Quick Open
 
-"kbs.action.quickToggles.criticMarkupAlways" = "CriticMarkup Mindig";
+"kbs.action.quickToggles.criticMarkupAlways" = "CriticMarkup mindig";
 # EN: CriticMarkup Always
 
 "kbs.action.quickToggles.idsOnHeadlines" = "Azonosítók a címsoroknál";
@@ -4105,13 +4105,13 @@ Minden válaszát %@ nyelven írja.";
 "kbs.action.quickToggles.processInsideHTML" = "Feldolgozás HTML-en belül";
 # EN: Process Inside HTML
 
-"kbs.action.quickToggles.retainLineBreaks" = "Sortörés megtartása";
+"kbs.action.quickToggles.retainLineBreaks" = "Sortörések megtartása";
 # EN: Retain Line Breaks
 
-"kbs.action.quickToggles.scrollToFirstEdit" = "Görgessen az Első szerkesztés lehetőséghez";
+"kbs.action.quickToggles.scrollToFirstEdit" = "Görgetés az első szerkesztéshez";
 # EN: Scroll to First Edit
 
-"kbs.action.quickToggles.showDiffMarkers" = "Eltérésjelölők megjelenítése";
+"kbs.action.quickToggles.showDiffMarkers" = "Különbségjelölők megjelenítése";
 # EN: Show Diff Markers
 
 "kbs.action.quickToggles.smartTypography" = "Intelligens tipográfia";
@@ -4131,7 +4131,7 @@ Minden válaszát %@ nyelven írja.";
 "kbs.action.reloadPreview" = "Előnézet újratöltése";
 # EN: Reload Preview
 
-"kbs.action.reopenLast" = "Nyissa meg újra Utoljára";
+"kbs.action.reopenLast" = "Utolsó újramegnyitása";
 # EN: Re-open Last
 
 "kbs.action.resetTextSize" = "Szövegméret visszaállítása";
@@ -4140,7 +4140,7 @@ Minden válaszát %@ nyelven írja.";
 "kbs.action.revealInFinder" = "Megjelenítés a Finderben";
 # EN: Reveal in Finder
 
-"kbs.action.saveClipboardPreview" = "Vágólap előnézetének mentése";
+"kbs.action.saveClipboardPreview" = "Ideiglenes előnézet mentése";
 # EN: Save Transient Preview
 
 "kbs.action.saveDOCX" = "DOCX mentése";
@@ -4152,34 +4152,34 @@ Minden válaszát %@ nyelven írja.";
 "kbs.action.savePDF" = "PDF mentése";
 # EN: Save PDF
 
-"kbs.action.savePDFPaginated" = "PDF mentése (oldalszámozva)";
+"kbs.action.savePDFPaginated" = "PDF mentése (oldalakra bontva)";
 # EN: Save PDF (Paginated)
 
 "kbs.action.saveRTF" = "RTF mentése";
 # EN: Save RTF
 
-"kbs.action.selectAll" = "Mind kijelölése";
+"kbs.action.selectAll" = "Összes kijelölése";
 # EN: Select All
 
-"kbs.action.selectBuiltinStyle" = "Válassza a Beépített stílus lehetőséget";
+"kbs.action.selectBuiltinStyle" = "Beépített stílus kiválasztása";
 # EN: Select Built-in Style
 
-"kbs.action.selectCustomStyle" = "Válassza a Custom Stílus lehetőséget";
+"kbs.action.selectCustomStyle" = "Egyéni stílus kiválasztása";
 # EN: Select Custom Style
 
-"kbs.action.settings" = "Beállítások elemre";
+"kbs.action.settings" = "Beállítások";
 # EN: Settings
 
 "kbs.action.showCommentsAndFootnotes" = "Megjegyzések és lábjegyzetek megjelenítése";
 # EN: Show Comments and Footnotes
 
-"kbs.action.showIncludedFileBoundaries" = "A benne foglalt fájlok határainak megjelenítése";
+"kbs.action.showIncludedFileBoundaries" = "Beágyazott fájlok határainak megjelenítése";
 # EN: Show Boundaries of Included Files
 
 "kbs.action.showKeyboardShortcuts" = "Billentyűparancsok megjelenítése";
 # EN: Show Keyboard Shortcuts
 
-"kbs.action.showMarkdownReference" = "Mutasd a Markdown hivatkozást";
+"kbs.action.showMarkdownReference" = "Markdown-referencia megjelenítése";
 # EN: Show Markdown Reference
 
 "kbs.action.showStatusBars" = "Állapotsorok megjelenítése";
@@ -4191,40 +4191,40 @@ Minden válaszát %@ nyelven írja.";
 "kbs.action.styleStealer" = "Stíluslopó";
 # EN: Style Stealer
 
-"kbs.action.tocNav.clearSearchDismissTOC" = "Keresés törlése/tartalomjegyzék elvetése";
+"kbs.action.tocNav.clearSearchDismissTOC" = "Keresés törlése / tartalomjegyzék bezárása";
 # EN: Clear search/Dismiss TOC
 
-"kbs.action.tocNav.openTOC" = "Nyissa meg a TOC-t";
+"kbs.action.tocNav.openTOC" = "Tartalomjegyzék megnyitása";
 # EN: Open TOC
 
-"kbs.action.tocNav.openTOCQuickSearch" = "Nyissa meg a TOC gyorskeresőt";
+"kbs.action.tocNav.openTOCQuickSearch" = "Tartalomjegyzék megnyitása gyorskereséssel";
 # EN: Open TOC quick-search
 
-"kbs.action.tocNav.openTOCSearchFocused" = "Nyissa meg a TOC-t kereséssel";
+"kbs.action.tocNav.openTOCSearchFocused" = "Tartalomjegyzék megnyitása a keresésre fókuszálva";
 # EN: Open TOC with search focused
 
-"kbs.action.tocNav.scrollToSelection" = "Görgessen a kijelöléshez";
+"kbs.action.tocNav.scrollToSelection" = "Görgetés a kijelöléshez";
 # EN: Scroll to selection
 
-"kbs.action.tocNav.selectFirstNextItem" = "Válassza ki az első/következő elemet";
+"kbs.action.tocNav.selectFirstNextItem" = "Első/következő elem kiválasztása";
 # EN: Select first/next item
 
-"kbs.action.tocNav.selectFirstSearchResult" = "Válassza ki az első keresési eredményt";
+"kbs.action.tocNav.selectFirstSearchResult" = "Első keresési eredmény kiválasztása";
 # EN: Select first search result
 
-"kbs.action.tocNav.selectPreviousItem" = "Válassza ki az előző elemet";
+"kbs.action.tocNav.selectPreviousItem" = "Előző elem kiválasztása";
 # EN: Select previous item
 
-"kbs.action.toggleCustomProcessor" = "Kapcsolja be a Custom Processzort";
+"kbs.action.toggleCustomProcessor" = "Egyéni feldolgozó be-/kikapcsolása";
 # EN: Toggle Custom Processor
 
-"kbs.action.toggleFountainScrivenerComments" = "Szökőkút/Scrivener Megjegyzések váltása";
+"kbs.action.toggleFountainScrivenerComments" = "Fountain/Scrivener-megjegyzések be-/kikapcsolása";
 # EN: Toggle Fountain/Scrivener Comments
 
 "kbs.action.toggleSourceView" = "Forrásnézet be-/kikapcsolása";
 # EN: Toggle Source View
 
-"kbs.action.toggleTOC" = "Tartalomjegyzék váltása";
+"kbs.action.toggleTOC" = "Tartalomjegyzék be-/kikapcsolása";
 # EN: Toggle Table of Contents
 
 "kbs.action.undo" = "Visszavonás";
@@ -4233,10 +4233,10 @@ Minden válaszát %@ nyelven írja.";
 "kbs.action.useSelectionForFind" = "Kijelölés használata kereséshez";
 # EN: Use Selection for Find
 
-"kbs.action.validateURLs" = "Érvényesítse az URL-eket";
+"kbs.action.validateURLs" = "Külső hivatkozások ellenőrzése";
 # EN: Validate External Links
 
-"kbs.action.visualizeWordRepetition" = "Szóismétlés megjelenítése";
+"kbs.action.visualizeWordRepetition" = "Szóismétlés vizualizálása";
 # EN: Visualize Word Repetition
 
 "kbs.caption.autoscroll" = "Automatikus görgetés";
@@ -4263,7 +4263,7 @@ Minden válaszát %@ nyelven írja.";
 "kbs.header.function" = "Funkció";
 # EN: Function
 
-"kbs.header.shortcut" = "Parancsikon";
+"kbs.header.shortcut" = "Billentyűparancs";
 # EN: Shortcut
 
 "kbs.hud.addBookmark" = "Könyvjelző hozzáadása";
@@ -4272,19 +4272,19 @@ Minden válaszát %@ nyelven írja.";
 "kbs.hud.addNumberedBookmark" = "Számozott könyvjelző hozzáadása";
 # EN: Add Numbered Bookmark
 
-"kbs.hud.advancedStatisticsFloating" = "Speciális statisztikák lebegő panel";
+"kbs.hud.advancedStatisticsFloating" = "Részletes statisztika lebegő panelje";
 # EN: Advanced Statistics Floating Panel
 
-"kbs.hud.advancedStatisticsOverlay" = "Speciális statisztikai átfedés";
+"kbs.hud.advancedStatisticsOverlay" = "Részletes statisztika (átfedés)";
 # EN: Advanced Statistics Overlay
 
 "kbs.hud.autoscroll" = "Automatikus görgetés";
 # EN: Autoscroll
 
-"kbs.hud.basicStatisticsDrawer" = "Alapvető statisztikák (fiók)";
+"kbs.hud.basicStatisticsDrawer" = "Alapstatisztika (panel)";
 # EN: Basic Statistics (Drawer)
 
-"kbs.hud.bookmarkNearestHeadline" = "Könyvjelző legközelebbi címsor";
+"kbs.hud.bookmarkNearestHeadline" = "Könyvjelző a legközelebbi címsorhoz";
 # EN: Bookmark Nearest Headline
 
 "kbs.hud.clearAllBookmarks" = "Az összes könyvjelző törlése";
@@ -4293,73 +4293,73 @@ Minden válaszát %@ nyelven írja.";
 "kbs.hud.clearFocusedBookmark" = "Fókuszált könyvjelző törlése";
 # EN: Clear Focused Bookmark
 
-"kbs.hud.closeOverlayDeselect" = "Sablon bezárása/Szöveg kijelölésének törlése";
+"kbs.hud.closeOverlayDeselect" = "Átfedés bezárása / szövegkijelölés törlése";
 # EN: Close Overlay/Deselect Text
 
-"kbs.hud.cssElementSearch" = "Keresse meg a CSS elemet";
+"kbs.hud.cssElementSearch" = "CSS-elem keresése";
 # EN: Search For CSS Element
 
-"kbs.hud.cycleEditMarkers" = "Jelölők szerkesztésének ciklusa előre/hátra";
+"kbs.hud.cycleEditMarkers" = "Végigléptetés a szerkesztési jelölőkön előre/hátra";
 # EN: Cycle Edit Markers Forward/Backward
 
 "kbs.hud.editCurrentFile" = "Az aktuális fájl szerkesztése";
 # EN: Edit Current File
 
-"kbs.hud.editVisibleIncludedFile" = "Látható mellékelt fájl szerkesztése";
+"kbs.hud.editVisibleIncludedFile" = "Látható beágyazott fájl szerkesztése";
 # EN: Edit Visible Included File
 
-"kbs.hud.goToNextError" = "Lépjen a Következő hiba elemre";
+"kbs.hud.goToNextError" = "Ugrás a következő hibára";
 # EN: Go to Next Error
 
-"kbs.hud.goToPreviousError" = "Lépjen az Előző hiba elemre";
+"kbs.hud.goToPreviousError" = "Ugrás az előző hibára";
 # EN: Go to Previous Error
 
-"kbs.hud.navigateAllHeaders" = "Navigálás az összes fejlécben";
+"kbs.hud.navigateAllHeaders" = "Navigálás az összes címsor között";
 # EN: Navigate All Headers
 
-"kbs.hud.navigateAllHighlights" = "Navigáljon az összes kiemelt helyen";
+"kbs.hud.navigateAllHighlights" = "Navigálás az összes kiemelés között";
 # EN: Navigate all highlights
 
-"kbs.hud.navigateH1H2Headers" = "Navigáljon a H1/H2 fejlécekben";
+"kbs.hud.navigateH1H2Headers" = "Navigálás a H1/H2 címsorok között";
 # EN: Navigate H1/H2 Headers
 
-"kbs.hud.navigateTargetHighlights" = "Navigáljon a kiemelt célpontok között";
+"kbs.hud.navigateTargetHighlights" = "Navigálás a kiemelt célpontok között";
 # EN: Navigate target highlights
 
-"kbs.hud.nextPrevBookmarkNumeric" = "Következő/Előző Könyvjelző számszerűen";
+"kbs.hud.nextPrevBookmarkNumeric" = "Következő/előző könyvjelző szám szerint";
 # EN: Next/Prev Bookmark Numerically
 
-"kbs.hud.nextPrevBookmarkPageOrder" = "Következő/Előző Könyvjelző oldalsorrendben";
+"kbs.hud.nextPrevBookmarkPageOrder" = "Következő/előző könyvjelző oldalsorrendben";
 # EN: Next/Prev Bookmark in Page Order
 
-"kbs.hud.openFastSwitcher" = "Nyissa meg a \"Gyorsváltót\"";
+"kbs.hud.openFastSwitcher" = "\"Gyorsváltó\" megnyitása";
 # EN: Open "Fast Switcher"
 
-"kbs.hud.openGearMenu" = "Nyissa meg a Fogaskerék menüt";
+"kbs.hud.openGearMenu" = "Fogaskerékmenü megnyitása";
 # EN: Open Gear Menu
 
-"kbs.hud.playPauseAutoscroll" = "Lejátszás/Szünet automatikus görgetés";
+"kbs.hud.playPauseAutoscroll" = "Automatikus görgetés lejátszása/szüneteltetése";
 # EN: Play/Pause Autoscroll
 
-"kbs.hud.quickActionsPalette" = "Gyors műveletek paletta";
+"kbs.hud.quickActionsPalette" = "Gyorsműveletek palettája";
 # EN: Quick Actions Palette
 
-"kbs.hud.readabilityStatisticsDrawer" = "Olvashatósági statisztikák (fiók)";
+"kbs.hud.readabilityStatisticsDrawer" = "Olvashatósági statisztika (panel)";
 # EN: Readability Statistics (Drawer)
 
 "kbs.hud.regexSearch" = "Reguláris kifejezés keresése";
 # EN: Regular Expression Search
 
-"kbs.hud.revealCurrentFile" = "Jelenítse meg az aktuális fájlt a Finderben";
+"kbs.hud.revealCurrentFile" = "Aktuális fájl megjelenítése a Finderben";
 # EN: Reveal Current File in Finder
 
 "kbs.hud.reverseAutoscroll" = "Fordított automatikus görgetés";
 # EN: Reverse Autoscroll
 
-"kbs.hud.scrollDownUp" = "Görgessen fel/le";
+"kbs.hud.scrollDownUp" = "Görgetés fel/le";
 # EN: Scroll Up/Down
 
-"kbs.hud.scrollFaster" = "Görgessen fel/le gyorsabban";
+"kbs.hud.scrollFaster" = "Gyorsabb görgetés fel/le";
 # EN: Scroll Up/Down Faster
 
 "kbs.hud.search" = "Keresés";
@@ -4368,7 +4368,7 @@ Minden válaszát %@ nyelven írja.";
 "kbs.hud.searchNextPrevious" = "Következő/Előző keresési eredmény";
 # EN: Next/Previous Search Result
 
-"kbs.hud.showCommentsSidebar" = "Megjegyzések oldalsávja";
+"kbs.hud.showCommentsSidebar" = "Megjegyzések oldalsávjának megjelenítése";
 # EN: Show Comments Sidebar
 
 "kbs.hud.showGrammarWithSpelling" = "Nyelvtan és helyesírás megjelenítése";
@@ -4386,25 +4386,25 @@ Minden válaszát %@ nyelven írja.";
 "kbs.hud.showStyleStealer" = "Stíluslopó megjelenítése";
 # EN: Show Style Stealer
 
-"kbs.hud.slowSpeedAutoscroll" = "Az automatikus görgetés felgyorsítása/lassítása";
+"kbs.hud.slowSpeedAutoscroll" = "Automatikus görgetés gyorsítása/lassítása";
 # EN: Speed up/Slow Down Autoscroll
 
-"kbs.hud.tocOpenQuickSearch" = "Nyissa meg a TOC gyorskeresőt";
+"kbs.hud.tocOpenQuickSearch" = "Tartalomjegyzék megnyitása gyorskereséssel";
 # EN: Open TOC Quick-search
 
-"kbs.hud.tocScrollToSelection" = "Görgessen a Kijelöléshez";
+"kbs.hud.tocScrollToSelection" = "Görgetés a kijelöléshez";
 # EN: Scroll To Selection
 
-"kbs.hud.tocSelectFirstNext" = "Válassza az Első/következő elemet";
+"kbs.hud.tocSelectFirstNext" = "Első/következő elem kiválasztása";
 # EN: Select First/next Item
 
-"kbs.hud.tocSelectFirstSearch" = "Válassza az Első keresési eredmény lehetőséget";
+"kbs.hud.tocSelectFirstSearch" = "Első keresési eredmény kiválasztása";
 # EN: Select First Search Result
 
-"kbs.hud.toggleDiffMarkers" = "Diff Markers váltása";
+"kbs.hud.toggleDiffMarkers" = "Különbségjelölők be-/kikapcsolása";
 # EN: Toggle Diff Markers
 
-"kbs.hud.toggleSpeedRead" = "Kapcsolja be a sebességolvasást";
+"kbs.hud.toggleSpeedRead" = "Gyorsolvasás be-/kikapcsolása";
 # EN: Toggle Speed Read
 
 "kbs.hud.validateExternalLinks" = "Külső hivatkozások ellenőrzése";
@@ -4413,16 +4413,16 @@ Minden válaszát %@ nyelven írja.";
 "kbs.nav.application" = "Alkalmazás";
 # EN: Application
 
-"kbs.nav.dingusEditor" = "Dingus Szerkesztő";
+"kbs.nav.dingusEditor" = "Dingus-szerkesztő";
 # EN: Dingus Editor
 
-"kbs.nav.previewNav" = "Előnézet Nav";
+"kbs.nav.previewNav" = "Előnézet navigációja";
 # EN: Preview Nav
 
 "kbs.nav.quickToggles" = "Gyors kapcsolók";
 # EN: Quick Toggles
 
-"kbs.nav.tocNav" = "TOC Nav";
+"kbs.nav.tocNav" = "Tartalomjegyzék navigációja";
 
 "kbs.panelTitle" = "Billentyűparancsok";
 # EN: Keyboard Shortcuts
