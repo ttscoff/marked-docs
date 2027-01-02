@@ -1455,13 +1455,13 @@
 "Clear All Bookmarks" = "Az összes könyvjelző törlése";
 # EN: Clear All Bookmarks
 
-"Clear Focused Bookmark" = "Fókuszált könyvjelző törlése";
+"Clear Focused Bookmark" = "A fókuszban lévő könyvjelző törlése";
 # EN: Clear Focused Bookmark
 
-"Display Current Included Filename" = "Az aktuális fájlnév megjelenítése";
+"Display Current Included Filename" = "Az aktuális beágyazott fájlnév megjelenítése";
 # EN: Display Current Included Filename
 
-"Display Mini Map" = "Mini térkép megjelenítése";
+"Display Mini Map" = "Minitérkép megjelenítése";
 # EN: Display Mini Map
 
 "Focus Visible Section" = "Fókusz a látható szakaszra";
@@ -1482,34 +1482,34 @@
 "Next Bookmark (Page Order)" = "Következő könyvjelző (oldalsorrend)";
 # EN: Next Bookmark (Page Order)
 
-"Next CriticMarkup Change" = "Következő CriticMarkup Módosítás";
+"Next CriticMarkup Change" = "Következő CriticMarkup-módosítás";
 # EN: Next CriticMarkup Change
 
-"Next Edit Marker" = "Következő Marker szerkesztése";
+"Next Edit Marker" = "Következő szerkesztési jelző";
 # EN: Next Edit Marker
 
-"Next H1/H2 Header" = "Következő H1/H2 fejléc";
+"Next H1/H2 Header" = "Következő H1/H2 címsor";
 # EN: Next H1/H2 Header
 
-"Next Header" = "Következő fejléc";
+"Next Header" = "Következő címsor";
 # EN: Next Header
 
 "Next Highlight (All Types)" = "Következő kiemelés (minden típus)";
 # EN: Next Highlight (All Types)
 
-"Next Highlight Target" = "Következő kiemelés cél";
+"Next Highlight Target" = "Következő kiemelt célpont";
 # EN: Next Highlight Target
 
-"Open Fast Switcher" = "Nyissa meg a Fast Switchert";
+"Open Fast Switcher" = "Nyissa meg a gyorsváltót";
 # EN: Open Fast Switcher
 
-"Open Other…" = "Nyissa meg az Egyéb…";
+"Open Other…" = "Egyéb megnyitása…";
 # EN: Open Other…
 
 "Open a file or folder" = "Nyisson meg egy fájlt vagy mappát";
 # EN: Open a file or folder
 
-"Play/Pause Autoscroll" = "Lejátszás/Szünet automatikus görgetés";
+"Play/Pause Autoscroll" = "Automatikus görgetés lejátszása/szüneteltetése";
 # EN: Play/Pause Autoscroll
 
 "Preview" = "Előnézet";
@@ -1524,22 +1524,22 @@
 "Previous Bookmark (Page Order)" = "Előző könyvjelző (oldalsorrend)";
 # EN: Previous Bookmark (Page Order)
 
-"Previous CriticMarkup Change" = "Előző CriticMarkup Változás";
+"Previous CriticMarkup Change" = "Előző CriticMarkup-módosítás";
 # EN: Previous CriticMarkup Change
 
-"Previous Edit Marker" = "Előző Marker szerkesztése";
+"Previous Edit Marker" = "Előző szerkesztési jelző";
 # EN: Previous Edit Marker
 
-"Previous H1/H2 Header" = "Előző H1/H2 fejléc";
+"Previous H1/H2 Header" = "Előző H1/H2 címsor";
 # EN: Previous H1/H2 Header
 
-"Previous Header" = "Előző fejléc";
+"Previous Header" = "Előző címsor";
 # EN: Previous Header
 
 "Previous Highlight (All Types)" = "Előző kiemelés (minden típus)";
 # EN: Previous Highlight (All Types)
 
-"Previous Highlight Target" = "Előző kiemelt cél";
+"Previous Highlight Target" = "Előző kiemelt célpont";
 # EN: Previous Highlight Target
 
 "Recent" = "Legutóbbi";
@@ -1548,31 +1548,31 @@
 "Recent Documents" = "Legutóbbi dokumentumok";
 # EN: Recent Documents
 
-"Reverse Autoscroll" = "Fordított automatikus görgetés";
+"Reverse Autoscroll" = "Automatikus görgetés megfordítása";
 # EN: Reverse Autoscroll
 
-"Scroll Down" = "Görgessen le";
+"Scroll Down" = "Lefelé görgetés";
 # EN: Scroll Down
 
-"Scroll Down Faster" = "Görgessen le gyorsabban";
+"Scroll Down Faster" = "Gyorsabb lefelé görgetés";
 # EN: Scroll Down Faster
 
-"Scroll Up" = "Görgessen felfelé";
+"Scroll Up" = "Felfelé görgetés";
 # EN: Scroll Up
 
-"Scroll Up Faster" = "Görgessen fel gyorsabban";
+"Scroll Up Faster" = "Gyorsabb felfelé görgetés";
 # EN: Scroll Up Faster
 
 "Search" = "Keresés";
 # EN: Search
 
-"Search actions…" = "Keresési műveletek…";
+"Search actions…" = "Műveletek keresése…";
 # EN: Search actions…
 
 "Search in Preview" = "Keresés az Előnézetben";
 # EN: Search in Preview
 
-"Search open documents…" = "Nyitott dokumentumok keresése…";
+"Search open documents…" = "Keresés a nyitott dokumentumokban…";
 # EN: Search open documents…
 
 "Show/Hide Help HUD" = "Súgó HUD megjelenítése/elrejtése";
@@ -1581,19 +1581,19 @@
 "Slow Down Autoscroll" = "Az automatikus görgetés lassítása";
 # EN: Slow Down Autoscroll
 
-"Speed Up Autoscroll" = "Gyorsítsa fel az automatikus görgetést";
+"Speed Up Autoscroll" = "Az automatikus görgetés gyorsítása";
 # EN: Speed Up Autoscroll
 
 "Table of Contents" = "Tartalomjegyzék";
 # EN: Table of Contents
 
-"Toggle Pagination" = "Lapozás váltása";
+"Toggle Pagination" = "Lapozás be-/kikapcsolása";
 # EN: Toggle Pagination
 
-"Toggle Zoom Overview" = "Kapcsolja be a Zoom áttekintését";
+"Toggle Zoom Overview" = "Nagyítási áttekintés be-/kikapcsolása";
 # EN: Toggle Zoom Overview
 
-"Untitled" = "Cím nélkül";
+"Untitled" = "Névtelen";
 # EN: Untitled
 
 "Window" = "Ablak";
@@ -1610,7 +1610,7 @@
 # Strings in this section: 59
 # Pre-filled from Marked/hu.lproj. Edit values to fix inconsistencies; unchanged entries are left as-is on merge.
 
-"%@ section %ld of %ld…" = "%1$@ %2$ld/%3$ld szakasz…";
+"%@ section %ld of %ld…" = "%1$@, %2$ld/%3$ld. szakasz…";
 # EN: %1$@ section %2$ld of %3$ld…
 
 "Analyzing" = "Elemzés";
@@ -1619,37 +1619,37 @@
 "Apple Intelligence could not complete this request." = "Apple Intelligence nem tudta teljesíteni ezt a kérést.";
 # EN: Apple Intelligence could not complete this request.
 
-"Apple Intelligence is not available on this Mac." = "A Apple Intelligence nem érhető el ezen a Mac-en.";
+"Apple Intelligence is not available on this Mac." = "Apple Intelligence nem érhető el ezen a Macen.";
 # EN: Apple Intelligence is not available on this Mac.
 
-"Apple Intelligence is not available right now." = "A Apple Intelligence jelenleg nem érhető el.";
+"Apple Intelligence is not available right now." = "Apple Intelligence jelenleg nem érhető el.";
 # EN: Apple Intelligence is not available right now.
 
-"Apple Intelligence is still preparing on this Mac. Try again shortly." = "Apple Intelligence még készül ezen a Mac-en. Próbálja újra rövidesen.";
+"Apple Intelligence is still preparing on this Mac. Try again shortly." = "Apple Intelligence még készül ezen a Macen. Próbálja újra rövidesen.";
 # EN: Apple Intelligence is still preparing on this Mac. Try again shortly.
 
 "Apple Intelligence requires macOS Tahoe or later." = "Apple Intelligence macOS Tahoe vagy újabb verziót igényel.";
 # EN: Apple Intelligence requires macOS Tahoe or later.
 
-"Ask" = "Kérdez";
+"Ask" = "Kérdezés";
 # EN: Ask
 
-"Ask About Document" = "Kérdezzen a dokumentumról";
+"Ask About Document" = "Kérdezés a dokumentumról";
 # EN: Ask About Document
 
-"Building outline…" = "Építési vázlat…";
+"Building outline…" = "Vázlat készítése…";
 # EN: Building outline…
 
-"Cancel" = "Mégsem";
+"Cancel" = "Mégse";
 # EN: Cancel
 
-"Cancelled." = "Törölve.";
+"Cancelled." = "Megszakítva.";
 # EN: Cancelled.
 
-"Copied Markdown." = "Másolva: Markdown.";
+"Copied Markdown." = "Markdown másolva.";
 # EN: Copied Markdown.
 
-"Copied RTF." = "Másolva: RTF.";
+"Copied RTF." = "RTF másolva.";
 # EN: Copied RTF.
 
 "Copied response." = "Válasz másolva.";
@@ -1661,10 +1661,10 @@
 "Copy response" = "Válasz másolása";
 # EN: Copy response
 
-"Copy response as Markdown" = "Válasz másolása mint Markdown";
+"Copy response as Markdown" = "Válasz másolása Markdown formátumban";
 # EN: Copy response as Markdown
 
-"Copy response as RTF" = "Válasz másolása mint RTF";
+"Copy response as RTF" = "Válasz másolása RTF formátumban";
 # EN: Copy response as RTF
 
 "Could not complete the request. %@" = "Nem sikerült teljesíteni a kérést. %@";
@@ -1688,8 +1688,8 @@ Respond in the same language as the Question." = "Dokumentum szövege:
 
 Kérdés: %2$@
 
-Válaszoljon a kérdésre csak a fenti dokumentum szövegével.
-Válaszoljon ugyanazon a nyelven, mint a kérdés.";
+Csak a fenti dokumentum szövegét használja a válaszhoz.
+A kérdés nyelvén válaszoljon.";
 # EN: Document text:\n---\n%1$@\n---\n\nQuestion: %2$@\n\nAnswer the question using only the document text above.\nRespond in the same language as the Question.
 
 "Done." = "Kész.";
@@ -1698,10 +1698,10 @@ Válaszoljon ugyanazon a nyelven, mint a kérdés.";
 "Enter a question first." = "Először írjon be egy kérdést.";
 # EN: Enter a question first.
 
-"Extracting key points…" = "A kulcspontok kiemelése…";
+"Extracting key points…" = "Kulcspontok kinyerése…";
 # EN: Extracting key points…
 
-"Finishing…" = "Végső…";
+"Finishing…" = "Befejezés…";
 # EN: Finishing…
 
 "Formatted" = "Formázott";
@@ -1710,24 +1710,24 @@ Válaszoljon ugyanazon a nyelven, mint a kérdés.";
 "Key Points" = "Kulcspontok";
 # EN: Key Points
 
-"List the five to eight most important points from the document as a Markdown bullet list." = "Sorolja fel a dokumentum öt-nyolc legfontosabb pontját Markdown felsorolásjelként.";
+"List the five to eight most important points from the document as a Markdown bullet list." = "Sorolja fel a dokumentum öt-nyolc legfontosabb pontját Markdown felsorolásként.";
 # EN: List the five to eight most important points from the document as a Markdown bullet list.
 
 "Markdown" = "Markdown";
 
-"No document text to analyze." = "Nincs elemezni kívánt dokumentumszöveg.";
+"No document text to analyze." = "Nincs elemezhető dokumentumszöveg.";
 # EN: No document text to analyze.
 
 "Outline" = "Vázlat";
 # EN: Outline
 
-"Outlining" = "Körvonalazás";
+"Outlining" = "Vázlatkészítés";
 # EN: Outlining
 
-"Preparing" = "Felkészülés";
+"Preparing" = "Előkészítés";
 # EN: Preparing
 
-"Produce a hierarchical outline of the document using Markdown headings and bullet points." = "Készítse el a dokumentum hierarchikus vázlatát a Markdown címsorok és felsoroláspontok használatával.";
+"Produce a hierarchical outline of the document using Markdown headings and bullet points." = "Készítse el a dokumentum hierarchikus vázlatát Markdown-címsorok és felsoroláselemek használatával.";
 # EN: Produce a hierarchical outline of the document using Markdown headings and bullet points.
 
 "Question: %@
@@ -1736,7 +1736,9 @@ Document text:
 
 " = "Kérdés: %@
 
-Dokumentum szövege:";
+Dokumentum szövege:
+
+";
 # EN: Question: %@\n\nDocument text:\n\n
 
 "Section %ld: %@" = "%ld. szakasz: %@";
@@ -1761,61 +1763,61 @@ Dokumentum szövege:";
 "Summaries and answers appear here, just above your question." = "Az összefoglalók és a válaszok itt, közvetlenül a kérdése felett jelennek meg.";
 # EN: Summaries and answers appear here, just above your question.
 
-"Summarize Document" = "Összefoglaló dokumentum";
+"Summarize Document" = "Dokumentum összegzése";
 # EN: Summarize Document
 
-"Summarize Selection" = "A kiválasztás összefoglalása";
+"Summarize Selection" = "A kijelölés összegzése";
 # EN: Summarize Selection
 
-"Summarize the following excerpt in three to five sentences." = "Foglalja össze három-öt mondatban a következő részletet!";
+"Summarize the following excerpt in three to five sentences." = "Foglalja össze a következő részletet három-öt mondatban.";
 # EN: Summarize the following excerpt in three to five sentences.
 
-"Summarize this section in two or three sentences." = "Foglalja össze ezt a részt két vagy három mondatban.";
+"Summarize this section in two or three sentences." = "Foglalja össze ezt a szakaszt két vagy három mondatban.";
 # EN: Summarize this section in two or three sentences.
 
 "Summarizing" = "Összegzés";
 # EN: Summarizing
 
-"Summarizing document…" = "Összefoglaló dokumentum…";
+"Summarizing document…" = "Dokumentum összegzése…";
 # EN: Summarizing document…
 
-"Summarizing selection…" = "Kiválasztás összegzése…";
+"Summarizing selection…" = "Kijelölés összegzése…";
 # EN: Summarizing selection…
 
 "Thinking…" = "Gondolkodás…";
 # EN: Thinking…
 
-"This Mac does not support Apple Intelligence." = "Ez a Mac nem támogatja a Apple Intelligence kifejezést.";
+"This Mac does not support Apple Intelligence." = "Ez a Mac nem támogatja az Apple Intelligence-t.";
 # EN: This Mac does not support Apple Intelligence.
 
 "This document has no text to analyze." = "Ebben a dokumentumban nincs elemeznivaló szöveg.";
 # EN: This document has no text to analyze.
 
-"This document is too large for a single request. Try selecting a smaller passage or ask a narrower question." = "Ez a dokumentum túl nagy egyetlen kérelemhez. Próbáljon meg egy kisebb részt kiválasztani, vagy tegyen fel egy szűkebb kérdést.";
+"This document is too large for a single request. Try selecting a smaller passage or ask a narrower question." = "Ez a dokumentum túl nagy egyetlen kéréshez. Próbáljon meg egy kisebb részletet kiválasztani, vagy tegyen fel egy szűkebb körű kérdést.";
 # EN: This document is too large for a single request. Try selecting a smaller passage or ask a narrower question.
 
-"Turn on Apple Intelligence in System Settings to use Ask About Document." = "A Kérdezzen a dokumentumról funkció használatához kapcsolja be a Apple Intelligence funkciót a Rendszerbeállításokban.";
+"Turn on Apple Intelligence in System Settings to use Ask About Document." = "A Kérdezés a dokumentumról funkció használatához kapcsolja be az Apple Intelligence funkciót a Rendszerbeállításokban.";
 # EN: Turn on Apple Intelligence in System Settings to use Ask About Document.
 
-"Turn on Apple Intelligence in System Settings to use this feature." = "A funkció használatához kapcsolja be a Apple Intelligence kifejezést a Rendszerbeállításokban.";
+"Turn on Apple Intelligence in System Settings to use this feature." = "A funkció használatához kapcsolja be az Apple Intelligence funkciót a Rendszerbeállításokban.";
 # EN: Turn on Apple Intelligence in System Settings to use this feature.
 
-"Uses on-device Apple Intelligence." = "Az eszközön használja a Apple Intelligence.";
+"Uses on-device Apple Intelligence." = "Eszközön futó Apple Intelligence-t használ.";
 # EN: Uses on-device Apple Intelligence.
 
-"What's on your mind?" = "Mi jár a fejedben?";
+"What's on your mind?" = "Mi foglalkoztatja?";
 # EN: What's on your mind?
 
-"Write a cohesive summary of the full document in four to eight sentences." = "Írja le a teljes dokumentum összefoglalóját négy-nyolc mondatban.";
+"Write a cohesive summary of the full document in four to eight sentences." = "Írjon összefüggő összefoglalót a teljes dokumentumról négy-nyolc mondatban.";
 # EN: Write a cohesive summary of the full document in four to eight sentences.
 
 "You help someone review a document open in Marked, a Markdown preview app.
 Use only the document text provided in the prompt. Be accurate and concise.
 If the text does not contain enough information, say so briefly.
-Write all responses in %@." = "Segít másoknak áttekinteni a Marked, a Markdown előnézeti alkalmazásban megnyitott dokumentumot.
+Write all responses in %@." = "Segít a felhasználónak áttekinteni a Markedben, egy Markdown-előnézeti alkalmazásban megnyitott dokumentumot.
 Csak a promptban megadott dokumentumszöveget használja. Legyen pontos és tömör.
-Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
-Írja be az összes választ ide: %@.";
+Ha a szöveg nem tartalmaz elegendő információt, jelezze röviden.
+Minden válaszát %@ nyelven írja.";
 # EN: You help someone review a document open in Marked, a Markdown preview app.\nUse only the document text provided in the prompt. Be accurate and concise.\nIf the text does not contain enough information, say so briefly.\nWrite all responses in %@.
 
 
@@ -3516,10 +3518,10 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 # Strings in this section: 29
 # Pre-filled from Marked/hu.lproj. Edit values to fix inconsistencies; unchanged entries are left as-is on merge.
 
-"menu.annotateWithApp" = "Jegyzet a következővel: %@";
+"menu.annotateWithApp" = "Jegyzet készítése a következővel: %@";
 # EN: Annotate with %@
 
-"menu.copyHTML" = "Másolás HTML";
+"menu.copyHTML" = "HTML másolása";
 # EN: Copy HTML
 
 "menu.copyMarkdown" = "Markdown másolása";
@@ -3534,7 +3536,7 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "menu.customRuleOverride" = "Egyéni szabály felülírása";
 # EN: Custom Rule Override
 
-"menu.dimLinks" = "Dim Linkek";
+"menu.dimLinks" = "Hivatkozások elhalványítása";
 # EN: Dim Links
 
 "menu.editWithApp" = "Szerkesztés a következővel: %@";
@@ -3555,22 +3557,22 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "menu.ignoreWordTemporarily" = "A szó ideiglenes figyelmen kívül hagyása";
 # EN: Ignore word temporarily
 
-"menu.learnWord" = "Tanulás %@";
+"menu.learnWord" = "%@ megtanulása";
 # EN: Learn %@
 
 "menu.markdownifyURL" = "URL Markdownná alakítása";
 # EN: Markdownify URL
 
-"menu.newViewIntoCurrentFile" = "Új nézet az aktuális fájlban";
+"menu.newViewIntoCurrentFile" = "Új nézet az aktuális fájlhoz";
 # EN: New View into Current File
 
-"menu.openInApp" = "Megnyitás itt: %@";
+"menu.openInApp" = "Megnyitás ezzel: %@";
 # EN: Open in %@
 
-"menu.openInBrowser" = "Nyissa meg a böngészőben";
+"menu.openInBrowser" = "Megnyitás böngészőben";
 # EN: Open In Browser
 
-"menu.openInBrowserNamed" = "Megnyitás itt: %@";
+"menu.openInBrowserNamed" = "Megnyitás a következőben: %@";
 # EN: Open In %@
 
 "menu.refresh" = "Frissítés";
@@ -3579,25 +3581,25 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "menu.revealInFinder" = "Megjelenítés a Finderben";
 # EN: Reveal in Finder
 
-"menu.selectAnnotationEditor" = "Válassza a Jegyzetszerkesztő lehetőséget";
+"menu.selectAnnotationEditor" = "Jegyzetszerkesztő kiválasztása";
 # EN: Select Annotation Editor
 
-"menu.selectImageEditor" = "Válassza a Képszerkesztő lehetőséget";
+"menu.selectImageEditor" = "Képszerkesztő kiválasztása";
 # EN: Select Image Editor
 
 "menu.showComments" = "Megjegyzések megjelenítése";
 # EN: Show Comments
 
-"menu.showIncludeBoundaries" = "A benne foglalt fájlok határainak megjelenítése";
+"menu.showIncludeBoundaries" = "A beágyazott fájlok határainak megjelenítése";
 # EN: Show Boundaries of Included Files
 
-"menu.toggleMiniMap" = "Mini térkép váltása";
+"menu.toggleMiniMap" = "Minitérkép be-/kikapcsolása";
 # EN: Toggle Mini Map
 
-"menu.unignoreWord" = "%@ figyelmen kívül hagyása";
+"menu.unignoreWord" = "%@ figyelmen kívül hagyásának visszavonása";
 # EN: Unignore %@
 
-"menu.unlearnSpelling" = "Helyesírás elsajátítása";
+"menu.unlearnSpelling" = "Helyesírás elfelejtése";
 # EN: Unlearn spelling
 
 "menu.validateAllLinks" = "Minden hivatkozás érvényesítése";
@@ -3614,7 +3616,7 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "stats.char.plural" = "karakterek";
 # EN: chars
 
-"stats.char.singular" = "char";
+"stats.char.singular" = "karakter";
 
 "stats.countWithNumber" = "%@ %@";
 
@@ -3624,29 +3626,29 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "stats.drawer.placeholder" = "Szavak: Sorok: Karakterek:";
 # EN: Words:    Lines:    Characters:
 
-"stats.drawer.readability" = "Könnyű olvasás: %@ fokozat: %@ Köd index: %@";
+"stats.drawer.readability" = "Olvashatósági pontszám: %@  Évfolyamszint: %@  Ködindex: %@";
 # EN: Reading Ease: %@    Grade Level: %@    Fog Index: %@
 
 "stats.drawer.summary" = "Bekezdések: %@ Mondatok: %@ Karakterek: %@";
 # EN: Paragraphs: %@     Sentences: %@    Characters: %@
 
-"stats.label.gradeLevel" = "Érettségi szint:";
+"stats.label.gradeLevel" = "Évfolyamszint:";
 # EN: Grade Level:
 
 "stats.label.gulpease" = "Gulpease:";
 
-"stats.label.gulpeaseBand" = "Gulpease zenekar:";
+"stats.label.gulpeaseBand" = "Gulpease-sáv:";
 # EN: Gulpease band:
 
-"stats.label.readingEase" = "Könnyű olvasás:";
+"stats.label.readingEase" = "Olvashatósági pontszám:";
 # EN: Reading Ease:
 
-"stats.selection.char" = "Char:";
+"stats.selection.char" = "Karakterek:";
 
-"stats.selection.sent" = "Küldött:";
+"stats.selection.sent" = "Mondatok:";
 # EN: Sent:
 
-"stats.selection.word" = "Szó:";
+"stats.selection.word" = "Szavak:";
 # EN: Word:
 
 "stats.status.calculatingBasicStats" = "Alapvető statisztikák kiszámítása";
@@ -3667,43 +3669,43 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "stats.status.countingWords" = "Szavak számolása";
 # EN: Counting words
 
-"stats.targetProgress" = "%.0f szócél: %2.1f%%";
+"stats.targetProgress" = "Szócél teljesítése: %2.1f%% (cél: %.0f szó)";
 # EN: %2.1f%% of %.0f word target
 
 "stats.tooltip.fleschEnglish" = "Flesch-Kincaid Reading Ease (angol). Minél nagyobb ez a szám, annál könnyebben olvasható a szöveg.";
 # EN: Flesch-Kincaid Reading Ease (English). The higher that number is, the easier the text is to read.
 
-"stats.tooltip.fleschFrench" = "Flesch Reading Ease (francia adaptáció). A magasabb könnyebben olvasható.";
+"stats.tooltip.fleschFrench" = "Flesch Reading Ease (francia adaptáció). A magasabb érték könnyebben olvasható szöveget jelez.";
 # EN: Flesch Reading Ease (French adaptation). Higher is easier to read.
 
-"stats.tooltip.fleschGerman" = "Flesch Reading Ease (német/Amstad adaptáció). A magasabb könnyebben olvasható.";
+"stats.tooltip.fleschGerman" = "Flesch Reading Ease (német/Amstad adaptáció). A magasabb érték könnyebben olvasható szöveget jelez.";
 # EN: Flesch Reading Ease (German/Amstad adaptation). Higher is easier to read.
 
-"stats.tooltip.fleschPortuguese" = "Flesch Reading Ease (portugál adaptáció). A magasabb könnyebben olvasható.";
+"stats.tooltip.fleschPortuguese" = "Flesch Reading Ease (portugál adaptáció). A magasabb érték könnyebben olvasható szöveget jelez.";
 # EN: Flesch Reading Ease (Portuguese adaptation). Higher is easier to read.
 
-"stats.tooltip.fleschSpanish" = "Flesch Reading Ease (spanyol/Fernández-Huerta adaptáció). A magasabb könnyebben olvasható.";
+"stats.tooltip.fleschSpanish" = "Flesch Reading Ease (spanyol/Fernández-Huerta adaptáció). A magasabb érték könnyebben olvasható szöveget jelez.";
 # EN: Flesch Reading Ease (Spanish/Fernández-Huerta adaptation). Higher is easier to read.
 
-"stats.tooltip.gradeLevel" = "Egy szám, amely megfelel annak az osztályzatnak, amelyet egy személynek el kell érnie ahhoz, hogy megértse.";
+"stats.tooltip.gradeLevel" = "Az az évfolyamszint, amelyet az olvasónak el kell érnie a szöveg megértéséhez.";
 # EN: A number that corresponds to the grade a person will need to have reached to understand it.
 
 "stats.tooltip.gulpeaseBand.1" = "0–39: Nehéz (még tapasztalt olvasóknak is)";
 # EN: 0–39: Difficult (even for experienced readers)
 
-"stats.tooltip.gulpeaseBand.2" = "40–59: Meglehetősen nehéz (felső középfokú)";
+"stats.tooltip.gulpeaseBand.2" = "40–59: Meglehetősen nehéz (középiskolai szint)";
 # EN: 40–59: Fairly difficult (upper secondary)
 
-"stats.tooltip.gulpeaseBand.3" = "60–79: Közepes nehézségű (alsó középfokú)";
+"stats.tooltip.gulpeaseBand.3" = "60–79: Közepes nehézségű (általános iskola felső tagozata)";
 # EN: 60–79: Medium difficulty (lower secondary)
 
-"stats.tooltip.gulpeaseBand.4" = "80-100: Nagyon könnyű (általános iskola)";
+"stats.tooltip.gulpeaseBand.4" = "80–100: Nagyon könnyű (általános iskola alsó tagozata)";
 # EN: 80–100: Very easy (primary school)
 
 "stats.tooltip.gulpeaseBandDefault" = "Gulpease-sáv (1–4), a Gulpease-pontszámból származik.";
 # EN: Gulpease band (1–4), derived from the Gulpease score.
 
-"stats.tooltip.gulpeasePrimary" = "A Gulpease index használata (olasz olvashatóság). A magasabb könnyebben olvasható.";
+"stats.tooltip.gulpeasePrimary" = "A Gulpease-indexet használja (olasz olvashatósági mutató). A magasabb érték könnyebben olvasható szöveget jelez.";
 # EN: Using the Gulpease index (Italian readability). Higher is easier to read.
 
 "stats.word.plural" = "szavak";
@@ -3723,7 +3725,7 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "tip.bookmarkNumber" = "Könyvjelző %@";
 # EN: Bookmark %@
 
-"tip.commentMarker" = "%2$@/%1$@. megjegyzés. Navigáljon a C/⇧C gombbal.";
+"tip.commentMarker" = "%1$@/%2$@. megjegyzés. Navigáljon a C/⇧C billentyűvel.";
 # EN: Comment %1$@ of %2$@. Navigate with C/⇧C.
 
 "tip.commentsHidden" = "Megjegyzések elrejtve";
@@ -3732,7 +3734,7 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "tip.compiling" = "Összeállítás";
 # EN: Compiling
 
-"tip.conductorOverrideAccessibility" = "Custom szabály felülbírálása";
+"tip.conductorOverrideAccessibility" = "Egyéni szabály felülírása";
 # EN: Custom rule override
 
 "tip.conductorOverrideClickEnable" = "Kattintson a felülírások engedélyezéséhez";
@@ -3741,40 +3743,40 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "tip.conductorOverrideClickSuspend" = "Kattintson a felülírások felfüggesztéséhez";
 # EN: Click to suspend overrides
 
-"tip.conductorOverrideManual" = "%lu egyéni szabályok manuálisan engedélyezve";
+"tip.conductorOverrideManual" = "%lu egyéni szabály manuálisan engedélyezve";
 # EN: %lu custom rules manually enabled
 
-"tip.conductorOverridePinned" = "Felülbírálás: %@";
+"tip.conductorOverridePinned" = "Felülírás: %@";
 # EN: Override: %@
 
 "tip.converting" = "Konvertálás";
 # EN: Converting
 
-"tip.enableMiniMapInSettings" = "Engedélyezze a Mini térképet a Beállítások > Előnézet panelen";
+"tip.enableMiniMapInSettings" = "Engedélyezze a minitérképet a Beállítások > Előnézet panelen";
 # EN: Enable Mini Map in Settings > Preview pane
 
-"tip.focused" = "Összpontosított";
+"tip.focused" = "Fókuszban";
 # EN: Focused
 
-"tip.includeMarkersPending" = "Tartalmazza a talált jelzőket, de a határok még nincsenek megjelenítve; előnézet frissítése";
+"tip.includeMarkersPending" = "Beágyazási jelzők találhatók, de a határok még nincsenek megjelenítve; frissítse az előnézetet";
 # EN: Include markers found but boundaries are not rendered yet; refresh preview
 
 "tip.invalidBookmarkNumber" = "Érvénytelen könyvjelzőszám: %@";
 # EN: Invalid bookmark number: %@
 
-"tip.linksDimmed" = "A linkek elhalványultak";
+"tip.linksDimmed" = "A hivatkozások halványítva";
 # EN: Links dimmed
 
-"tip.mathJaxConfigError" = "Hiba a további MathJax konfiguráció elemzésekor";
+"tip.mathJaxConfigError" = "Hiba a kiegészítő MathJax-konfiguráció elemzésekor";
 # EN: Error parsing additional MathJax configuration
 
-"tip.miniMapDisabled" = "MiniMap letiltva";
+"tip.miniMapDisabled" = "Minitérkép letiltva";
 # EN: MiniMap disabled
 
-"tip.miniMapDisabledLargeDoc" = "A Mini Map le van tiltva nagyméretű dokumentum feldolgozási módban";
+"tip.miniMapDisabledLargeDoc" = "A minitérkép le van tiltva nagy dokumentumok feldolgozási módjában";
 # EN: Mini Map disabled for large document processing mode
 
-"tip.miniMapDisabledShortDoc" = "A MiniMap le van tiltva a rövid dokumentumokon";
+"tip.miniMapDisabledShortDoc" = "A minitérkép le van tiltva rövid dokumentumoknál";
 # EN: MiniMap disabled on short documents
 
 "tip.minimapCreateError" = "Hiba a minitérkép létrehozásakor";
@@ -3795,19 +3797,19 @@ Ha a szöveg nem tartalmaz elegendő információt, mondja el röviden.
 "tip.noEditMarkers" = "Nem állnak rendelkezésre szerkesztési jelzők";
 # EN: No edit markers available
 
-"tip.noIncludeBoundaries" = "Ebben a dokumentumban nem találhatók beletartozó fájlhatárok";
+"tip.noIncludeBoundaries" = "Ebben a dokumentumban nem találhatók beágyazott fájlok határai";
 # EN: No included-file boundaries found in this document
 
-"tip.recentEditMarker" = "Legutóbbi szerkesztési jelző %1$@ / %2$@. Navigáljon az E/⇧E gombbal.";
+"tip.recentEditMarker" = "Legutóbbi szerkesztési jelző %1$@ / %2$@. Navigáljon az E/⇧E billentyűvel.";
 # EN: Recent edit marker %1$@ of %2$@. Navigate with E/⇧E.
 
-"tip.switchToPreview" = "Váltson az Előnézetre";
+"tip.switchToPreview" = "Váltás az Előnézetre";
 # EN: Switch to Preview
 
 "tip.switchToSourceView" = "Váltás a HTML Forrásnézetre";
 # EN: Switch to HTML Source View
 
-"tip.syntaxHighlightDisabledSize" = "A szintaxis kiemelése a fájl mérete miatt le van tiltva";
+"tip.syntaxHighlightDisabledSize" = "A szintaxiskiemelés a fájl mérete miatt le van tiltva";
 # EN: Syntax highlighting disabled due to file size
 
 "tip.zoomedOut" = "Kicsinyítve";
