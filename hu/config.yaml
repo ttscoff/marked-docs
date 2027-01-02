@@ -46,15 +46,15 @@ Sections:
     file: Live_Markdown_Preview_on_Mac
     description: A Marked 3 figyeli Markdown fájljait, és frissíti az élő előnézetet a mentés közben, miközben VS Code-ban, Obsidianban, Scrivenerben vagy bármilyen szerkesztőben ír.
     keywords:
-    - élő közel
-    - leértékelése
+    - élő előnézet
+    - markdown
     - mac
     - munkafolyamat
-    - kerékagy
+    - vault
     wiki_keywords:
-    - élő leértékelés
+    - élő markdown előnézet
     - preview markdown mac
-    - legjobb leértékelési alkalmazás
+    - legjobb markdown alkalmazás
   - title: Újdonságok
     file: Whats_New
     description: 'A Marked 3 legnagyobb változásai azoknak, akik a Marked 2-ről érkeznek. A teljes változásnapló minden kiadást tartalmaz.'
@@ -65,8 +65,8 @@ Sections:
     file: Opening_Files
     description: A Marked opciókat kínál. Tekintse meg az Élő Markdown előnézet Mac rendszeren a Vault megtekintését, a streaming előnézetét és a szerkesztő-specifikus útmutatókat.
     keywords:
-    - nyitott
-    - fájlokat
+    - megnyitás
+    - fájlok
     - legutóbbi
     wiki_keywords: []
   - title: A böngészőbővítmények használata
@@ -75,11 +75,11 @@ Sections:
     keywords:
     - böngésző bővítmény
     - kiterjesztések
-    - lebecsülni
+    - markdown
     - kiválasztás
     - url
-    - szafari
-    - króm
+    - safari
+    - chrome
     - firefox
     wiki_keywords: []
   - title: A Megosztás-bővítmény használata
@@ -113,7 +113,7 @@ Sections:
     wiki_keywords: [marked share, közzététel share-en, közzétett dokumentumok]
   - title: Marked Quick Look
     file: Quick_Look
-    description: Marked Quick Look is a separate Mac App Store app that previews Markdown in Finder using Apex. Troubleshoot Quick Look plugin conflicts with QLMarkdown, Peek, Folder Quick Look, and other extensions.
+    description: A Marked Quick Look külön Mac App Store-alkalmazás, amely az Apex segítségével Markdown-előnézetet mutat a Finderben. Segít elhárítani a QLMarkdown, a Peek, a Folder Quick Look és más bővítmények okozta Quick Look-ütközéseket.
     keywords:
     - quick look
     - quicklook
@@ -128,20 +128,20 @@ Sections:
     wiki_keywords:
     - quick look markdown
     - marked quick look
-    - qlmarkdown conflict
+    - qlmarkdown ütközés
     - peek quick look
-  - title: Gyors nyitás
+  - title: Gyors megnyitás
     file: Quick_Open
     description: A Quick Open gyors hozzáférést biztosít a megnyitott dokumentumokhoz és a legutóbbi fájlokhoz. A Gyors megnyitás panel elérése a Shift-Cmd-O billentyűkombinációval vagy a Fájl menü Gyors megnyitása...
     keywords:
     - gyors
-    - nyitott
-    - fájlokat
+    - megnyitás
+    - fájlok
     - legutóbbi
     wiki_keywords: []
   - title: Gyors műveletek
     file: Quick_Actions
-    description: A Gyors műveletek paletta egy kereshető parancsindító a Marked számára. A főmenüből és a fogaskerék előnézeti menüjéből gyűjti össze a műveleteket, valamint...
+    description: A Gyors műveletek paletta egy kereshető parancsindító a Marked számára. A főmenüből és az előnézet fogaskerékmenüjéből gyűjti össze a műveleteket, valamint...
     keywords:
     - gyors
     - akciók
@@ -154,41 +154,41 @@ Sections:
     - gyors cselekvések
     - akció paletta
     - parancspaletta
-    - reflektorfény
+    - spotlight
   - title: Processzor kiválasztása
     file: Choosing_a_Processor
-    description: Az Apex az első választás, ha egy processzornak együtt kell lefednie a CommonMark, a GitHub Flavored Markdown, a MultiMarkdown és a Kramdown funkcióit. Hasonlítsd össze a beépített processzorokat és az Apex beállításait.
+    description: Az Apex az első választás, ha egy processzornak együtt kell lefednie a CommonMark, a GitHub Flavored Markdown, a MultiMarkdown és a Kramdown funkcióit. Hasonlítsa össze a beépített processzorokat és az Apex beállításait.
     keywords:
     - processzor
     - apex
     - multimarkdown
     - kramdown
-    - közjegy
-    - kedvezmény
+    - commonmark
+    - discount
     - gfm
-    - árleszállítás
+    - markdown
     wiki_keywords:
     - melyik processzor
-    - leértékelés processzor
-    - kijelölt ki a processzort
+    - markdown processzor
+    - processzor kiválasztása
   - title: Előnézet
     sidebar_title: Megjelenés előnézete
     file: Previewing
     description: Testreszabhatja a Marked előnézeti megjelenést a beépített és egyéni stílusokkal, tipográfiával és ablakbeállításokkal.
     keywords:
-    - között
-    - élő
+    - előnézet
+    - élő előnézet
     - frissítés
     wiki_keywords: []
   - title: Interfész jellemzők
     file: Interface_Features
-    description: A rugalmasság kulcsfontosságú. A Gear menü a menüsorban található funkciók többségét, valamint néhány előnézet-specifikus funkciót kínál. Csak kattintson a fogaskerékre az alsó...
+    description: A rugalmasság kulcsfontosságú. A Gear menü a menüsorban található funkciók többségét, valamint néhány előnézet-specifikus funkciót kínál. Csak kattintson a fogaskerék ikonra az alsó...
     keywords:
     - görgetni
     - forrás
     - keresni
-    - lelet
-    - összeomlás
+    - találat
+    - összecsukás
     - főcímek
     - fejlécek
     - szakaszok
@@ -215,21 +215,21 @@ Sections:
     file: Marked_vs_Obsidian_Preview
     description: Az Obsidian beépített Markdown előnézetet tartalmaz. A Marked 3 egy dedikált előnézeti és közzétételi alkalmazás, amely együttműködik az Obsidiannal és sok más szerkesztővel. Ez az oldal...
     keywords:
-    - obszidián
+    - obsidian
     - összehasonlítás
-    - között
+    - előnézet
     - vs
     wiki_keywords:
     - obszidián előzetes
     - Marked vs obszidián
   - title: Markdown előnézeti GYIK
     file: Markdown_Preview_FAQ
-    description: Válaszok a Marked for Markdown előnézetével, exportálásával, szerkesztőivel és munkafolyamataival kapcsolatos gyakori kérdésekre Mac rendszeren.
+    description: Válaszok a Marked Markdown- előnézetével, exportálásával, szerkesztőivel és munkafolyamataival kapcsolatos gyakori kérdésekre Mac rendszeren.
     structured_data: FAQPage
     keywords:
     - gyk
-    - között
-    - árleszállítás
+    - előnézet
+    - markdown
     - kérdéseket
     wiki_keywords:
     - markdown miatt gyk
@@ -266,7 +266,7 @@ Sections:
     - wiki
     - linkeket
     - navigáció
-    - fájlokat
+    - fájlok
     wiki_keywords: [wiki links, wiki linking]
   - title: Nagyítás áttekintése
     file: Zoom_Overview
@@ -292,7 +292,7 @@ Sections:
     - kihangosított görgetés
   - title: Gyorsolvasás
     file: Speed_Reading
-    description: A Speed ​​Read egy RSVP-stílusú olvasási mód, amely egy-egy szót jelenít meg fókuszált fedvényben.
+    description: A Speed Read egy RSVP-stílusú olvasási mód, amely egy-egy szót jelenít meg fókuszált fedvényben.
     keywords:
     - gyorsolvasás
     - gyorsolvasás
@@ -304,7 +304,7 @@ Sections:
     wiki_keywords: [speed read, speed reading, rsvp mode]
   - title: Olvasási mód
     file: Reading_Mode
-    description: Az olvasási mód a aktuális blokkra fókuszál, megjegyzi a helyét hosszú dokumentumokban, és mentett kiemeléseket biztosít megosztáshoz, CriticMarkuphoz és nyomtatáshoz.
+    description: Az olvasási mód az aktuális blokkra fókuszál, megjegyzi a helyét hosszú dokumentumokban, és mentett kiemeléseket biztosít megosztáshoz, CriticMarkuphoz és nyomtatáshoz.
     keywords:
     - olvasási mód
     - fókusz
@@ -384,11 +384,11 @@ Sections:
     - karcsú kocsma
     - mmd_merge
     - gitbook
-  - title: Szökőkút forgatókönyvíróknak
+  - title: Fountain forgatókönyvíróknak
     file: Fountain_for_Screenwriters
     description: 'A \\".fountain\\" kiterjesztésű fájl megnyitása automatikusan engedélyezi a Fountain támogatást az ablakhoz. A program egy alapértelmezett Fountain stíluslapot alkalmaz...'
     keywords:
-    - szökőkút
+    - fountain
     - forgatókönyv
     - forgatókönyvírás
     wiki_keywords: []
@@ -488,7 +488,7 @@ Sections:
     - oldalakat
     - textedit
     - import
-    - nyitott
+    - megnyitás
     wiki_keywords: [rtf, rtfd, rich text format, pages]
   - title: PDF importálás és exportálás
     sidebar_title: PDF
@@ -499,7 +499,7 @@ Sections:
     - import
     - export
     - nyomtatás
-    - nyitott
+    - megnyitás
     - ocr
     - letapogatás
     - átalakítás
@@ -622,22 +622,22 @@ Sections:
     - jelölési sebesség
     - néz mappa
     wiki_keywords: [folder preview, notebook folder, folder watching]
-  - title: Felvidéki
+  - title: Highland
     file: Highland
     description: A Marked frissíti az előnézetet, amikor a fájl megváltozik a lemezen, akárcsak egy normál Markdown fájl.
     keywords:
-    - felvidéki
-    - szökőkút
+    - highland
+    - fountain
     - forgatókönyv
     wiki_keywords: [highland, fountain, screenplay]
   - title: Hookmark
     file: Hookmark
     description: 'A Marked képes feloldani a hook:// hivatkozásokat a képekhez és más fájlokhoz, ha a Hookmark integráció engedélyezve van.'
     keywords:
-    - horogmark
-    - horog
-    - horog url
-    - horog://
+    - hookmark
+    - hook
+    - hook url
+    - hook://
     wiki_keywords: [hookmark, hookmark image urls]
   - title: iA író
     file: iA_Writer
@@ -699,8 +699,8 @@ Sections:
     file: Obsidian
     description: 'A Marked kétféleképpen működik az [Obsidian][obsidian-app] jegyzetekkel: nyisson meg egy tároló mappát az automatikus követéshez, vagy használja a közösségi beépülő modult a szorosabb szinkronizáláshoz.'
     keywords:
-    - obszidián
-    - boltozat
+    - obsidian
+    - vault
     - wiki linkek
     - visszamutató linkek
     wiki_keywords: [obsidian vault, obsidian plugin]
@@ -711,14 +711,14 @@ Sections:
     - opml
     - omnioutliner
     - vázlat
-    - sellő
+    - mermaid
     wiki_keywords: [opml, omnioutliner]
   - title: Scrivener 3 támogatás
     sidebar_title: Scrivener 3
     file: Scrivener_Support
     description: Használja együtt két kedvenc íróeszközét. Húzzon egy Scrivener projektet (.scriv) a Marked elemre, és a rendszer lefordítja és megtekinti az előnézetet. Ha azt a lehetőséget választja, hogy...
     keywords:
-    - írnok
+    - scrivener
     wiki_keywords: [scrivener]
   - title: Az archívum
     file: The_Archive
@@ -791,7 +791,7 @@ Sections:
     file: DocC_Support
     description: A Marked megérti az Apple DocC dokumentációkatalógusait (.docc csomagok). Ha megtekinti a Markdown előnézetét, amely egy katalógusban vagy mellett található, a Marked képes megoldani...
     keywords:
-    - dok
+    - doc
     - dokumentációt
     - katalógus
     - xcode
@@ -811,27 +811,27 @@ Sections:
 - title: Speciális funkciók
   folder: Special_Features
   pages:
-  - title: Egyedi stílusok
+  - title: Egyéni stílusok
     file: Custom_Styles
     description: Tekintse meg dokumentumait a kívánt módon. Az egyéni stílusok felfedezésének legegyszerűbb módja a rendelkezésre álló stílusok működés közbeni, telepítése egy gombnyomással,...
     keywords:
-    - szokás
+    - egyéni
     - stílus
     - stílus
     - téma
     - css
     wiki_keywords: [custom styles, custom css]
-  - title: Egyedi stílusok létrehozása
+  - title: Egyéni stílusok létrehozása
     file: Writing_Custom_CSS
     description: A Marked beépített stílusszerkesztővel rendelkezik, és egyéni CSS-fájlokat is tud alkalmazni. A szerkesztővel gyönyörű stílusokat hozhat létre, vagy ha csak annyi CSS-t ismer, hogy...
     keywords:
-    - szokás
+    - egyéni
     - téma
     - stílus
     - css
     wiki_keywords:
     - írd meg a sajátodat
-  - title: Egyedi stílusgenerátor
+  - title: Egyéni stílusgenerátor
     file: Custom_Style_Generator
     description: A Custom Style Generator egy webalapú eszköz, amely lehetővé teszi egyéni stílusok létrehozását a Marked számára anélkül, hogy kézzel írna CSS-t. Vizuális felületet biztosít...
     keywords:
@@ -854,14 +854,14 @@ Sections:
     - menedzser
     - kezelni
     - stílusok
-    - szokás
+    - egyéni
     - beépített
     - engedélyezze
     - letiltása
     - másolat
-    - között
+    - téma
     wiki_keywords: [manage custom styles, manage custom css]
-  - title: Stíluslopó
+  - title: Style Stealer
     file: Style_Stealer
     description: Bármely webhelyről stílusokat nyerhet ki és lophat el. A Style Stealer egy olyan eszköz, amellyel bármilyen webhelyről kinyerhet CSS-stílusokat, és alkalmazhatja őket...
     keywords:
@@ -870,7 +870,7 @@ Sections:
     - kivonat
     - css
     - weboldal
-    - kaparás
+    - webkaparás
     - tervezés
     wiki_keywords:
     - stílus kivonás
@@ -882,21 +882,21 @@ Sections:
     keywords:
     - markdownifier
     - tartalom
-    - elszívó
+    - kinyerő
     - web
-    - kaparás
+    - webkaparás
     - url
     - cikk
     - kivonat
     wiki_keywords:
     - importáljon egy URL-t
     - egy url-ről
-  - title: Egyedi processzor
+  - title: Egyéni processzor
     file: Custom_Processor
     description: A Marked teljes irányítást biztosít az egyéni szabályokkal, szövegátalakításokkal, valamint saját parancsok futtatásának lehetőségével vagy különböző processzorok futtatásának lehetőségével az egyeztetés alapján...
     keywords:
-    - szokás
-    - forgatókönyv
+    - egyéni
+    - szkript
     - scriptelés
     wiki_keywords:
     - karmester
@@ -952,7 +952,7 @@ Sections:
     - opml
     - a gondolatok
     - gondolatmenedzser
-    - sellő
+    - mermaid
     wiki_keywords: [embed mind map, embed outline, opml include]
   - title: Billentyűparancsok
     file: Keyboard_Shortcuts
@@ -1001,7 +1001,7 @@ Sections:
     - cli
     - terminál
     - héj
-    - forgatókönyv
+    - szkript
     - automatizálás
     - mkmarked
     wiki_keywords: [marked cli, mk, command line utility]
@@ -1039,10 +1039,10 @@ Sections:
     file: Embedding_Scripts
     description: Többféleképpen is beágyazhat további JavaScripteket a Markedbe. A szkripteket egyetlen dokumentumba is beillesztheti a <script> címkék használatával magában a tartalomban....
     keywords:
-    - forgatókönyv
+    - szkript
     - scriptelés
     - javascript
-    - sellő
+    - mermaid
     wiki_keywords: []
   - title: JavaScript API dokumentumok
     external: true
@@ -1066,8 +1066,8 @@ Sections:
     file: Settings_Preview
     description: 'Az Előnézet opciói: Minitérképes navigáció engedélyezése: Készítsen vizuális térképet a dokumentumról, amely akkor jelenik meg, ha megnyomja a \\"0\\" gombot. Rövid késéseket okozhat, ha...'
     keywords:
-    - között
-    - összeomlás
+    - előnézet
+    - összecsukás
     - főcímek
     - tartalomjegyzék
     - toc
@@ -1088,8 +1088,8 @@ Sections:
     description: 'A Feldolgozó opciói: Alapértelmezett Markdown processzorban. A CommonMark processzort részesítik előnyben a GitHub-felhasználók, a MultiMarkdown ideális az íróknak, a Discount és...'
     keywords:
     - processzor
-    - közjegy
-    - kedvezmény
+    - commonmark
+    - discount
     - kramdown
     - multimarkdown
     wiki_keywords: [processor settings]
@@ -1097,12 +1097,12 @@ Sections:
     file: Settings_Apps
     description: 'Az Alkalmazások opciói: (Lásd: További alkalmazástámogatás) Szövegszerkesztő : Válasszon ki egy szövegszerkesztőt, amely a Cmd-E beírása közben fogadja az aktuális dokumentumot.'
     keywords:
-    - írnok
-    - szökőkút
-    - kritikai jelölés
+    - scrivener
+    - fountain
+    - criticmarkup
     - megjegyzéseket
     - címkéket
-    - dok
+    - doc
     - képváltozatok
     - sötét mód
     wiki_keywords: [apps settings]
@@ -1148,10 +1148,10 @@ Sections:
     file: Preview_doesn_t_update_when_file_is_saved
     description: Az előnézetek nem frissülnek a várt módon? Jelentettek néhány problémát a lassú (vagy nem létező) frissítésekkel kapcsolatban a Time Machine futtatása során. A frissítés...
     keywords:
-    - között
+    - előnézet
     - frissítés
     - fájlt
-    - megtakarítás
+    - mentés
     wiki_keywords: []
   - title: Teljes teljesítmény
     file: Overall_Performance
@@ -1168,7 +1168,7 @@ Sections:
     - hibakeresés
     - konzol
     - hibákat
-    - szokás
+    - egyéni
     - processzor
     wiki_keywords: []
   - title: További segítség
@@ -1189,8 +1189,8 @@ Sections:
     keywords:
     - multimarkdown
     - kramdown
-    - közjegy
-    - kedvezmény
+    - commonmark
+    - discount
     - processzor
     - kiválasztás
     - markdown szintaxis
@@ -1199,7 +1199,7 @@ Sections:
     file: Markdown_Tutorial
     description: A Markdown egy könnyű jelölőnyelv, amely lehetővé teszi, hogy könnyen olvasható, könnyen írható egyszerű szöveges formátum használatával írjon, majd átalakítsa szerkezetileg...
     keywords:
-    - árleszállítás
+    - markdown
     - szintaxis
     - oktatóanyag
     wiki_keywords: []
@@ -1214,7 +1214,7 @@ Sections:
     - hibakeresés
     - szintaxis
     - html
-    - között
+    - előnézet
     wiki_keywords: []
   - title: MultiMarkdown v5 specifikáció
     file: MultiMarkdown_v5_Spec
@@ -1226,7 +1226,7 @@ Sections:
     file: CommonMark_Spec
     description: Tekintse meg a Markdown Dingust, hogy kísérletezzen a CommonMark (GFM) processzorral.
     keywords:
-    - közjegy
+    - commonmark
     - specifikáció
     wiki_keywords: [commonmark syntax]
   - title: Kramdown specifikáció
@@ -1236,11 +1236,11 @@ Sections:
     - kramdown
     - specifikáció
     wiki_keywords: [kramdown syntax]
-  - title: Akciós GFM specifikáció
+  - title: Discount GFM specifikáció
     file: Discount_GFM_Spec
     description: Tekintse meg a Markdown Dingust, hogy kísérletezzen a Discount processzorral. A Discount GFM (GitHub Flavored Markdown) egy C-alapú Markdown processzor, amely...
     keywords:
-    - kedvezmény
+    - discount
     - gfm
     - specifikáció
     wiki_keywords: [discount syntax, gfm syntax]
@@ -1266,43 +1266,43 @@ Sections:
     keywords:
     - krediteket
     - nyílt forráskódú
-    - engedélyt
+    - licenc
     - köszönetnyilvánítások
     - harmadik fél
     wiki_keywords: [open source, third party libraries, acknowledgments]
   - title: MultiMarkdown licenc
     file: MultiMarkdown_License
-    description: Eredeti leértékelési kód Copyright (c) 2003-2007 John Gruber Minden jog fenntartva.<br> MultiMarkdown változások Copyright (c) 2005-2009 Fletcher T. Penney All...
+    description: Original Markdown code Copyright (c) 2003-2007 John Gruber Minden jog fenntartva.<br> MultiMarkdown változások Copyright (c) 2005-2009 Fletcher T. Penney All...
     keywords:
     - multimarkdown
-    - engedélyt
+    - licenc
     wiki_keywords: []
-  - title: Kedvezményes licenc
+  - title: Discount licenc
     file: Discount_License
     description: Copyright © 2007 David Loren Parsons.<br/> Minden jog fenntartva. Ezúton ingyenes engedélyt adunk minden olyan személynek, aki másolatot kap erről...
     keywords:
-    - kedvezmény
-    - engedélyt
+    - discount
+    - licenc
     wiki_keywords: []
   - title: Kramdown licenc
     file: Kramdown_License
     description: Copyright (c) 2010-2015 Carsten Bormann <cabo@tzi.org> Ezúton ingyenes engedélyt adunk minden olyan személynek, aki megszerzi a szoftver másolatát és...
     keywords:
     - kramdown
-    - engedélyt
+    - licenc
     wiki_keywords: []
   - title: CommonMark licenc
     file: CommonMark_License
     description: 'A CommonMark specifikációja (spec.txt) és a DTD (CommonMark.dtd) szerzői jog (C) 2014-16 John MacFarlane, amely a Creative Commons CC-BY-SA 4.0 licenc alatt jelent meg:...'
     keywords:
-    - közjegy
-    - engedélyt
+    - commonmark
+    - licenc
     wiki_keywords: []
   - title: pdf22md licenc
     file: PDF22MD_License
     description: A Marked PDF importálási funkciója a pdf22md (PDF22MD Swift csomag) összetevőit használja.
     keywords:
     - pdf22md
-    - engedélyt
+    - licenc
     - mit
     wiki_keywords: []
